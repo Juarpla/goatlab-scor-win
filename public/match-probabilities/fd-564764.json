@@ -4,7 +4,7 @@
   "away": "Sevilla FC",
   "competition": "laliga",
   "kickoff": "2026-11-29T20:00:00Z",
-  "updatedAt": "2026-11-29T15:25:26.937Z",
+  "updatedAt": "2026-11-29T20:30:57.672Z",
   "schemaVersion": 5,
   "inputs": {
     "lambdas": {
@@ -14,7 +14,7 @@
     "lambdaSource": "Poisson",
     "lambdasBlend": {
       "home": 1.77,
-      "away": 1.237
+      "away": 1.241
     },
     "firstGoalSource": "Blend Poisson+xG",
     "sample": {
@@ -138,7 +138,7 @@
       {
         "from": 0,
         "to": 15,
-        "p": 0.394
+        "p": 0.395
       },
       {
         "from": 15,
@@ -166,8 +166,8 @@
         "p": 0.032
       }
     ],
-    "firstHome": 0.56,
-    "firstAway": 0.391
+    "firstHome": 0.559,
+    "firstAway": 0.392
   },
   "scorers": {
     "home": [
@@ -215,95 +215,95 @@
   "method": "poisson-blend-v1",
   "provider": {
     "oneX2": {
-      "home": 0.445,
+      "home": 0.446,
       "draw": 0.266,
-      "away": 0.289,
+      "away": 0.287,
       "predicted": "H"
     },
     "xg": {
       "home": 1.83,
-      "away": 1.17
+      "away": 1.18
     },
-    "over15": 0.76,
-    "over25": 0.535,
-    "over35": 0.331,
-    "btts": 0.581,
+    "over15": 0.769,
+    "over25": 0.5579999999999999,
+    "over35": 0.35,
+    "btts": 0.59,
     "score": "1-1",
-    "cornersOver95": 0.493,
+    "cornersOver95": 0.494,
     "recommendations": {
       "favorite": "H",
-      "favoriteProb": 0.445,
+      "favoriteProb": 0.446,
       "over25": false,
       "btts": false
     },
-    "confidence": 0.4449,
+    "confidence": 0.4461,
     "model": "dc-blend-v1",
-    "capturedAt": "2026-11-29T15:25:20.119Z",
+    "capturedAt": "2026-11-29T20:30:55.909Z",
     "source": "Bzzoiro"
   },
   "afPrediction": null,
   "afOdds": null,
   "xgMarkets": {
     "oneX2": {
-      "home": 0.517,
+      "home": 0.515,
       "draw": 0.25,
-      "away": 0.232
+      "away": 0.234
     },
     "doubleChance": {
       "12": 0.75,
-      "1X": 0.768,
-      "X2": 0.483
+      "1X": 0.766,
+      "X2": 0.485
     },
     "dnb": {
-      "home": 0.69,
-      "away": 0.31
+      "home": 0.687,
+      "away": 0.313
     },
     "totals": {
-      "over15": 0.811,
-      "under15": 0.189,
-      "over25": 0.577,
-      "under25": 0.423,
-      "over35": 0.353,
-      "under35": 0.647
+      "over15": 0.813,
+      "under15": 0.187,
+      "over25": 0.579,
+      "under25": 0.421,
+      "over35": 0.355,
+      "under35": 0.645
     },
     "btts": {
-      "yes": 0.59,
-      "no": 0.41
+      "yes": 0.592,
+      "no": 0.408
     },
     "cleanSheet": {
-      "home": 0.31,
+      "home": 0.307,
       "away": 0.16
     },
     "exactScores": [
       {
         "home": 1,
         "away": 1,
-        "p": 0.123,
-        "share": 0.2757847533632287
+        "p": 0.121,
+        "share": 0.2725225225225225
       },
       {
         "home": 2,
         "away": 1,
-        "p": 0.098,
-        "share": 0.21973094170403587
+        "p": 0.097,
+        "share": 0.21846846846846849
       },
       {
         "home": 2,
         "away": 0,
         "p": 0.083,
-        "share": 0.1860986547085202
+        "share": 0.18693693693693694
       },
       {
         "home": 1,
         "away": 0,
         "p": 0.08,
-        "share": 0.17937219730941703
+        "share": 0.18018018018018017
       },
       {
         "home": 1,
         "away": 2,
-        "p": 0.062,
-        "share": 0.1390134529147982
+        "p": 0.063,
+        "share": 0.14189189189189189
       }
     ],
     "providerPick": {
@@ -420,7 +420,7 @@
     "away": {
       "shots": 14.26,
       "shotsOnTarget": 4.57,
-      "xg": 1.17,
+      "xg": 1.18,
       "corners": 4.71,
       "fouls": 12.14,
       "yellowCards": 2.28,
@@ -511,8 +511,8 @@
       "away": 0.397
     },
     "lastGoal": {
-      "home": 0.56,
-      "away": 0.391,
+      "home": 0.559,
+      "away": 0.392,
       "noGoal": 0.049
     },
     "cornerRace": {
@@ -628,9 +628,9 @@
   },
   "llmReview": {
     "flag": false,
-    "note": "Los porcentajes y estimaciones numéricas proporcionados en P, B y B2 se mantienen consistentes entre sí y no presentan desviaciones claras respecto a los datos históricos o de forma recientes. La interpretación se basa estrictamente en el input telegráfico.",
+    "note": "Los porcentajes de los modelos P y B son coherentes entre sí y con la lectura de la B2. No se detectan desviaciones graves respecto al historial de goles ni a la clasificación actual.",
     "provider": "AGNES",
     "model": "agnes-3.0-flash",
-    "generatedAt": "2026-11-29T15:30:56.519Z"
+    "generatedAt": "2026-11-29T20:31:04.706Z"
   }
 }
