@@ -1,0 +1,621 @@
+{
+  "id": "fd-560681",
+  "home": "Everton FC",
+  "away": "Fulham FC",
+  "competition": "premier",
+  "kickoff": "2026-12-06T14:00:00Z",
+  "updatedAt": "2026-11-30T18:56:06.042Z",
+  "schemaVersion": 5,
+  "inputs": {
+    "lambdas": {
+      "home": 0.9,
+      "away": 1.227
+    },
+    "lambdaSource": "Poisson",
+    "lambdasBlend": {
+      "home": 1.125,
+      "away": 1.189
+    },
+    "firstGoalSource": "Blend Poisson+xG",
+    "sample": {
+      "home": 6,
+      "away": 6
+    },
+    "standings": {
+      "Everton FC": {
+        "position": 10,
+        "team": "Everton FC",
+        "played": 12,
+        "won": 4,
+        "drawn": 5,
+        "lost": 3,
+        "goalsFor": 13,
+        "goalsAgainst": 15,
+        "goalDifference": -2,
+        "points": 17,
+        "form": null
+      },
+      "Fulham FC": {
+        "position": 17,
+        "team": "Fulham FC",
+        "played": 12,
+        "won": 2,
+        "drawn": 5,
+        "lost": 5,
+        "goalsFor": 12,
+        "goalsAgainst": 15,
+        "goalDifference": -3,
+        "points": 11,
+        "form": null
+      }
+    },
+    "scorers": {
+      "updatedAt": "2026-11-30T18:55:55.007Z",
+      "provider": "Bzzoiro + Football-Data.org",
+      "fallbackSource": null,
+      "scorerSource": "leaderboard"
+    },
+    "resultsWindowDays": 180,
+    "weather": {
+      "sampledAt": "2026-12-06T14:00:00Z",
+      "source": "bzzoiro"
+    },
+    "discipline": {
+      "updatedAt": "2026-11-30T18:55:55.007Z",
+      "provider": "Bzzoiro + Football-Data.org"
+    },
+    "history": {
+      "rows": 509
+    },
+    "venue": {
+      "city": "Liverpool",
+      "tz": "Europe/London"
+    }
+  },
+  "markets": {
+    "oneX2": {
+      "home": 0.258,
+      "draw": 0.318,
+      "away": 0.424
+    },
+    "doubleChance": {
+      "12": 0.682,
+      "1X": 0.576,
+      "X2": 0.742
+    },
+    "dnb": {
+      "home": 0.378,
+      "away": 0.622
+    },
+    "totals": {
+      "over15": 0.64,
+      "under15": 0.36,
+      "over25": 0.358,
+      "under25": 0.642,
+      "over35": 0.166,
+      "under35": 0.834
+    },
+    "btts": {
+      "yes": 0.433,
+      "no": 0.567
+    },
+    "cleanSheet": {
+      "home": 0.293,
+      "away": 0.407
+    },
+    "exactScores": [
+      {
+        "home": 1,
+        "away": 1,
+        "p": 0.145
+      },
+      {
+        "home": 0,
+        "away": 1,
+        "p": 0.133
+      },
+      {
+        "home": 0,
+        "away": 0,
+        "p": 0.132
+      },
+      {
+        "home": 1,
+        "away": 0,
+        "p": 0.094
+      },
+      {
+        "home": 0,
+        "away": 2,
+        "p": 0.09
+      }
+    ]
+  },
+  "firstGoal": {
+    "lambdaTotal": 2.31,
+    "noGoal": 0.099,
+    "bands": [
+      {
+        "from": 0,
+        "to": 15,
+        "p": 0.32
+      },
+      {
+        "from": 15,
+        "to": 30,
+        "p": 0.218
+      },
+      {
+        "from": 30,
+        "to": 45,
+        "p": 0.148
+      },
+      {
+        "from": 45,
+        "to": 60,
+        "p": 0.101
+      },
+      {
+        "from": 60,
+        "to": 75,
+        "p": 0.068
+      },
+      {
+        "from": 75,
+        "to": 90,
+        "p": 0.047
+      }
+    ],
+    "firstHome": 0.438,
+    "firstAway": 0.463
+  },
+  "scorers": {
+    "home": [
+      {
+        "player": "Thierno Barry",
+        "goals": 6,
+        "matches": 12,
+        "share": 0.462,
+        "rate": 0.52,
+        "anytime": 0.405,
+        "first": 0.225
+      },
+      {
+        "player": "Kiernan Dewsbury-Hall",
+        "goals": 3,
+        "matches": 12,
+        "share": 0.231,
+        "rate": 0.26,
+        "anytime": 0.229,
+        "first": 0.113
+      }
+    ],
+    "away": [
+      {
+        "player": "Rodrigo Muniz",
+        "goals": 3,
+        "matches": 12,
+        "share": 0.25,
+        "rate": 0.3,
+        "anytime": 0.257,
+        "first": 0.129
+      }
+    ]
+  },
+  "hasScorers": true,
+  "method": "poisson-blend-v1",
+  "provider": {
+    "oneX2": {
+      "home": 0.40700000000000003,
+      "draw": 0.28800000000000003,
+      "away": 0.305,
+      "predicted": "H"
+    },
+    "xg": {
+      "home": 1.35,
+      "away": 1.15
+    },
+    "over15": 0.7120000000000001,
+    "over25": 0.45899999999999996,
+    "over35": 0.239,
+    "btts": 0.509,
+    "score": "1-1",
+    "cornersOver95": 0.524,
+    "recommendations": {
+      "favorite": "H",
+      "favoriteProb": 0.407,
+      "over25": false,
+      "btts": false
+    },
+    "confidence": 0.4069,
+    "model": "dc-blend-v1",
+    "capturedAt": "2026-11-30T18:56:01.762Z",
+    "source": "Bzzoiro"
+  },
+  "afPrediction": null,
+  "afOdds": null,
+  "xgMarkets": {
+    "oneX2": {
+      "home": 0.401,
+      "draw": 0.294,
+      "away": 0.305
+    },
+    "doubleChance": {
+      "12": 0.706,
+      "1X": 0.695,
+      "X2": 0.599
+    },
+    "dnb": {
+      "home": 0.567,
+      "away": 0.433
+    },
+    "totals": {
+      "over15": 0.725,
+      "under15": 0.275,
+      "over25": 0.456,
+      "under25": 0.544,
+      "over35": 0.242,
+      "under35": 0.758
+    },
+    "btts": {
+      "yes": 0.519,
+      "no": 0.481
+    },
+    "cleanSheet": {
+      "home": 0.317,
+      "away": 0.259
+    },
+    "exactScores": [
+      {
+        "home": 1,
+        "away": 1,
+        "p": 0.123,
+        "share": 0.25413223140495866
+      },
+      {
+        "home": 1,
+        "away": 0,
+        "p": 0.098,
+        "share": 0.2024793388429752
+      },
+      {
+        "home": 0,
+        "away": 0,
+        "p": 0.095,
+        "share": 0.19628099173553717
+      },
+      {
+        "home": 2,
+        "away": 1,
+        "p": 0.086,
+        "share": 0.1776859504132231
+      },
+      {
+        "home": 0,
+        "away": 1,
+        "p": 0.082,
+        "share": 0.16942148760330578
+      }
+    ],
+    "providerPick": {
+      "home": 1,
+      "away": 1
+    },
+    "method": "poisson-xg-bzzoiro-v1",
+    "source": "derivado-xG-Bzzoiro"
+  },
+  "market": null,
+  "h2h": {
+    "totalMatches": 41,
+    "homeWins": 22,
+    "draws": 6,
+    "awayWins": 13,
+    "avgTotalGoals": 2.5365853658536586,
+    "recent": [
+      {
+        "eventId": 248,
+        "date": "2026-02-07T15:00:00+00:00",
+        "home": "Fulham",
+        "away": "Everton",
+        "homeTeamId": 6,
+        "awayTeamId": 20,
+        "homeScore": 1,
+        "awayScore": 2
+      },
+      {
+        "eventId": 102,
+        "date": "2025-11-08T15:00:00+00:00",
+        "home": "Everton",
+        "away": "Fulham",
+        "homeTeamId": 20,
+        "awayTeamId": 6,
+        "homeScore": 2,
+        "awayScore": 0
+      },
+      {
+        "eventId": 307002,
+        "date": "2025-05-10T14:00:00+00:00",
+        "home": "Fulham",
+        "away": "Everton",
+        "homeTeamId": 6,
+        "awayTeamId": 20,
+        "homeScore": 1,
+        "awayScore": 3
+      },
+      {
+        "eventId": 306736,
+        "date": "2024-10-26T16:30:00+00:00",
+        "home": "Everton",
+        "away": "Fulham",
+        "homeTeamId": 20,
+        "awayTeamId": 6,
+        "homeScore": 1,
+        "awayScore": 1
+      },
+      {
+        "eventId": 312334,
+        "date": "2024-01-30T19:45:00+00:00",
+        "home": "Fulham",
+        "away": "Everton",
+        "homeTeamId": 6,
+        "awayTeamId": 20,
+        "homeScore": 0,
+        "awayScore": 0
+      }
+    ],
+    "source": "Bzzoiro"
+  },
+  "discipline": {
+    "method": "stats-ratings-v1",
+    "home": {
+      "yellowOver35": null,
+      "redAnytime": null,
+      "foulsAvg": null
+    },
+    "away": {
+      "yellowOver35": null,
+      "redAnytime": null,
+      "foulsAvg": null
+    },
+    "sample": {
+      "scorers": 50,
+      "historyRows": 509
+    },
+    "source": "GoatLab",
+    "expectedTotal": 4
+  },
+  "setPieces": {
+    "method": "stats-ratings-v1",
+    "cornersOver95": null,
+    "shots": null,
+    "xgTotal": null,
+    "sample": {
+      "historyRows": 509
+    },
+    "source": "GoatLab",
+    "expectedTotal": 10.3
+  },
+  "statsForecast": {
+    "method": "stats-ratings-v2",
+    "home": {
+      "shots": 12.93,
+      "shotsOnTarget": 4.12,
+      "xg": 1.35,
+      "corners": 4.59,
+      "fouls": 10.43,
+      "yellowCards": 1.92,
+      "redCards": 0.17,
+      "offsides": 1.72,
+      "possession": 46.58
+    },
+    "away": {
+      "shots": 14.3,
+      "shotsOnTarget": 4.53,
+      "xg": 1.15,
+      "corners": 5.74,
+      "fouls": 11.4,
+      "yellowCards": 2.04,
+      "redCards": 0.21,
+      "offsides": 1.6,
+      "possession": 53.42
+    },
+    "sample": {
+      "home": 10,
+      "away": 10
+    },
+    "coverage": {
+      "home": {
+        "possession": 10,
+        "shots": 10,
+        "shotsOnTarget": 10,
+        "xg": 10,
+        "corners": 10,
+        "fouls": 10,
+        "yellowCards": 10,
+        "redCards": 7,
+        "offsides": 10
+      },
+      "away": {
+        "possession": 10,
+        "shots": 10,
+        "shotsOnTarget": 10,
+        "xg": 10,
+        "corners": 10,
+        "fouls": 10,
+        "yellowCards": 10,
+        "redCards": 7,
+        "offsides": 10
+      }
+    },
+    "league": {
+      "possession": 50,
+      "shots": 13.72,
+      "shotsOnTarget": 4.41,
+      "xg": 1.46,
+      "corners": 4.81,
+      "fouls": 11.56,
+      "yellowCards": 2.11,
+      "redCards": 0.2,
+      "offsides": 1.84
+    },
+    "sources": {
+      "home": {
+        "shots": "Bzzoiro",
+        "shotsOnTarget": "Bzzoiro",
+        "xg": "Bzzoiro",
+        "corners": "Bzzoiro",
+        "fouls": "Bzzoiro",
+        "yellowCards": "Bzzoiro",
+        "redCards": "Bzzoiro",
+        "offsides": "Bzzoiro",
+        "possession": "Bzzoiro"
+      },
+      "away": {
+        "shots": "Bzzoiro",
+        "shotsOnTarget": "Bzzoiro",
+        "xg": "Bzzoiro",
+        "corners": "Bzzoiro",
+        "fouls": "Bzzoiro",
+        "yellowCards": "Bzzoiro",
+        "redCards": "Bzzoiro",
+        "offsides": "Bzzoiro",
+        "possession": "Bzzoiro"
+      }
+    },
+    "origins": [
+      "Bzzoiro"
+    ],
+    "xgSource": "Bzzoiro",
+    "shortSample": false,
+    "source": "Bzzoiro"
+  },
+  "dominance": {
+    "method": "dominance-v1",
+    "cornersDuel": {
+      "home": 0.303,
+      "draw": 0.118,
+      "away": 0.579
+    },
+    "cardsDuel": {
+      "home": 0.373,
+      "draw": 0.208,
+      "away": 0.419
+    },
+    "lastGoal": {
+      "home": 0.438,
+      "away": 0.463,
+      "noGoal": 0.099
+    },
+    "cornerRace": {
+      "3": {
+        "home": 0.396,
+        "away": 0.604
+      },
+      "5": {
+        "home": 0.365,
+        "away": 0.635
+      },
+      "7": {
+        "home": 0.341,
+        "away": 0.659
+      }
+    },
+    "cornerMargin": {
+      "home3plus": 0.125,
+      "home12": 0.178,
+      "level": 0.118,
+      "away12": 0.246,
+      "away3plus": 0.333
+    },
+    "source": "GoatLab"
+  },
+  "weatherVenue": {
+    "weather": {
+      "temp": null,
+      "precipitation": null,
+      "weathercode": null,
+      "wind": 21,
+      "condition": null,
+      "sampledAt": "2026-12-06T14:00:00Z",
+      "source": "bzzoiro"
+    },
+    "venue": {
+      "stadium": "Hill Dickinson Stadium",
+      "city": "Liverpool",
+      "capacity": 52888,
+      "tz": "Europe/London"
+    },
+    "referee": null,
+    "pitch": null,
+    "attendance": null,
+    "derby": null,
+    "neutral": null,
+    "travelKm": null
+  },
+  "availability": {
+    "status": null,
+    "unavailablePlayers": null,
+    "source": null
+  },
+  "context": {
+    "home": {
+      "team": "Everton FC",
+      "recentSample": 5,
+      "debut": false,
+      "cleanSheets": {
+        "value": 1,
+        "sample": 5
+      },
+      "biggestWin": {
+        "value": 2,
+        "sample": 5
+      },
+      "unbeaten": {
+        "value": 1,
+        "sample": 5
+      },
+      "season": {
+        "position": 10,
+        "played": 12,
+        "gf": 13,
+        "ga": 15,
+        "provider": null
+      },
+      "player": {
+        "name": "Thierno Barry",
+        "detail": "6 goles en 12 partidos",
+        "source": "líder del equipo en la temporada"
+      }
+    },
+    "away": {
+      "team": "Fulham FC",
+      "recentSample": 5,
+      "debut": false,
+      "cleanSheets": {
+        "value": 1,
+        "sample": 5
+      },
+      "biggestWin": {
+        "value": 1,
+        "sample": 5
+      },
+      "unbeaten": {
+        "value": 0,
+        "sample": 5
+      },
+      "season": {
+        "position": 17,
+        "played": 12,
+        "gf": 12,
+        "ga": 15,
+        "provider": null
+      },
+      "player": {
+        "name": "Rodrigo Muniz",
+        "detail": "3 goles en 12 partidos",
+        "source": "líder del equipo en la temporada"
+      }
+    }
+  },
+  "llmReview": null
+}

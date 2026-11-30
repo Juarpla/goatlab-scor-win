@@ -1,284 +1,6 @@
 {
-  "updatedAt": "2026-11-30T08:43:30.827Z",
+  "updatedAt": "2026-11-30T18:57:54.019Z",
   "runs": [
-    {
-      "at": "2026-11-22T06:50:14.104Z",
-      "matchId": "fd-560646",
-      "attempts": 1,
-      "failures": [],
-      "ok": {
-        "provider": "AGNES",
-        "model": "agnes-3.0-flash"
-      },
-      "usage": {
-        "inputTokens": 1498,
-        "outputTokens": 997
-      },
-      "truncated": false,
-      "maxTokens": 15000,
-      "batchSize": 1,
-      "callId": "a187b620-9ed9-4492-9ac8-0351da78172e"
-    },
-    {
-      "at": "2026-11-22T06:50:24.187Z",
-      "matchId": "fd-564750",
-      "attempts": 1,
-      "failures": [],
-      "ok": {
-        "provider": "AGNES",
-        "model": "agnes-3.0-flash"
-      },
-      "usage": {
-        "inputTokens": 1442,
-        "outputTokens": 1203
-      },
-      "truncated": false,
-      "maxTokens": 15000,
-      "batchSize": 1,
-      "callId": "0c54ec86-232a-4117-b610-5a0f0f462c1b"
-    },
-    {
-      "at": "2026-11-22T06:56:39.145Z",
-      "task": "shorts",
-      "matchId": "real-madrid-vs-psv-eindhoven-2026-11-24",
-      "attempts": 2,
-      "failures": [
-        {
-          "provider": "AGNES",
-          "model": "agnes-3.0-flash",
-          "kind": "validation",
-          "reason": "guion 2: falta Real Madrid CF; guion 2: falta PSV; guion 2: 53 palabras, mínimo 55; guion 3: falta Real Madrid CF; guion 5: falta Real Madrid CF; guion 5: 53 palabras, mínimo 55; guion 6: falta Real Madrid CF; guion 6: falta PSV",
-          "truncated": false,
-          "usage": {
-            "inputTokens": 7183,
-            "outputTokens": 2703
-          },
-          "retryAfterMs": 0,
-          "latencyMs": 8671
-        },
-        {
-          "provider": "AGNES",
-          "model": "agnes-3.0-flash",
-          "kind": "validation",
-          "reason": "guion 2: falta Real Madrid CF; guion 2: falta PSV; guion 2: 53 palabras, mínimo 55; guion 3: falta Real Madrid CF; guion 6: falta Real Madrid CF; guion 6: falta PSV; guion 6: 50 palabras, mínimo 55; guion 8: falta Real Madrid CF",
-          "truncated": false,
-          "usage": {
-            "inputTokens": 9333,
-            "outputTokens": 1350
-          },
-          "retryAfterMs": 0,
-          "latencyMs": 3443
-        },
-        {
-          "provider": "AGNES",
-          "model": "agnes-3.0-flash",
-          "kind": "validation",
-          "reason": "guion 6: 54 palabras, mínimo 55",
-          "truncated": false,
-          "usage": {
-            "inputTokens": 9276,
-            "outputTokens": 1620
-          },
-          "retryAfterMs": 0,
-          "latencyMs": 4405
-        },
-        {
-          "provider": "MISTRAL",
-          "model": "ministral-8b-2512",
-          "kind": "validation",
-          "reason": "guion 2: falta Real Madrid CF; guion 3: 4 cifras, máximo 3; guion 6: falta Real Madrid CF; guion 6: falta PSV; guion 6: 53 palabras, mínimo 55; guion 8: 52 palabras, mínimo 55; guion 9: falta PSV; guion 9: proyección fuera de rango",
-          "truncated": false,
-          "usage": {
-            "inputTokens": 7309,
-            "outputTokens": 2242
-          },
-          "retryAfterMs": 0,
-          "latencyMs": 18089
-        },
-        {
-          "provider": "MISTRAL",
-          "model": "ministral-8b-2512",
-          "kind": "validation",
-          "reason": "guion 2: 4 cifras, máximo 3; guion 2: porcentajes bloqueados: evaluation.published es false; guion 3: 5 cifras, máximo 3; guion 8: 4 cifras, máximo 3; guion 9: proyección fuera de rango; guion 9: 4 cifras, máximo 3",
-          "truncated": false,
-          "usage": {
-            "inputTokens": 9527,
-            "outputTokens": 1202
-          },
-          "retryAfterMs": 0,
-          "latencyMs": 13150
-        },
-        {
-          "provider": "MISTRAL",
-          "model": "ministral-8b-2512",
-          "kind": "validation",
-          "reason": "guion 2: 4 cifras, máximo 3; guion 3: cifra 20 no está en los hechos; guion 3: 6 cifras, máximo 3; guion 8: 4 cifras, máximo 3; guion 9: proyección fuera de rango; guion 9: 4 cifras, máximo 3",
-          "truncated": false,
-          "usage": {
-            "inputTokens": 9809,
-            "outputTokens": 1003
-          },
-          "retryAfterMs": 0,
-          "latencyMs": 12091
-        },
-        {
-          "provider": "WORKERS_AI",
-          "model": "@cf/zai-org/glm-4.7-flash",
-          "kind": "transport",
-          "reason": "HTTP 408",
-          "truncated": false,
-          "usage": null,
-          "retryAfterMs": 0,
-          "latencyMs": 235135
-        },
-        {
-          "provider": "AGNES",
-          "model": "agnes-3.0-flash",
-          "kind": "validation",
-          "reason": "guion 4: falta PSV; guion 9: falta PSV",
-          "truncated": false,
-          "usage": {
-            "inputTokens": 7183,
-            "outputTokens": 2893
-          },
-          "retryAfterMs": 0,
-          "latencyMs": 9222
-        }
-      ],
-      "ok": {
-        "provider": "AGNES",
-        "model": "agnes-3.0-flash",
-        "latencyMs": 1906
-      },
-      "usage": {
-        "inputTokens": 9270,
-        "outputTokens": 578
-      },
-      "truncated": false,
-      "maxTokens": 131072,
-      "batchSize": 1,
-      "callId": "ef234b88-6779-4d8e-b114-cf7ac534a0d2"
-    },
-    {
-      "at": "2026-11-22T06:56:51.384Z",
-      "task": "image-prompts",
-      "matchId": "real-madrid-vs-psv-eindhoven-2026-11-24",
-      "instructionVersion": "0bfb7a545fb6062bb7f8304d7765e17a08fb5785f413243c10ddc7c3ac23607c",
-      "ok": {
-        "provider": "AGNES",
-        "model": "agnes-3.0-flash"
-      },
-      "failures": [],
-      "usage": {
-        "inputTokens": 2468,
-        "outputTokens": 2530
-      }
-    },
-    {
-      "at": "2026-11-22T14:27:52.936Z",
-      "matchId": "fd-564749",
-      "attempts": 1,
-      "failures": [],
-      "ok": {
-        "provider": "AGNES",
-        "model": "agnes-3.0-flash"
-      },
-      "usage": {
-        "inputTokens": 2346,
-        "outputTokens": 2369
-      },
-      "charged": true,
-      "truncated": false,
-      "maxTokens": 40000,
-      "batchSize": 2,
-      "callId": "e42b851f-885c-402b-85a0-16889bf5a7b5"
-    },
-    {
-      "at": "2026-11-22T14:27:52.936Z",
-      "matchId": "fd-560646",
-      "attempts": 1,
-      "failures": [],
-      "ok": {
-        "provider": "AGNES",
-        "model": "agnes-3.0-flash"
-      },
-      "usage": null,
-      "charged": false,
-      "truncated": false,
-      "maxTokens": 40000,
-      "batchSize": 2,
-      "callId": "e42b851f-885c-402b-85a0-16889bf5a7b5"
-    },
-    {
-      "at": "2026-11-22T14:28:10.602Z",
-      "matchId": "fd-564750",
-      "attempts": 1,
-      "failures": [],
-      "ok": {
-        "provider": "AGNES",
-        "model": "agnes-3.0-flash"
-      },
-      "usage": {
-        "inputTokens": 2211,
-        "outputTokens": 1823
-      },
-      "charged": true,
-      "truncated": false,
-      "maxTokens": 40000,
-      "batchSize": 2,
-      "callId": "17f38e81-678d-4205-a6d5-4cbe551ff6ae"
-    },
-    {
-      "at": "2026-11-22T14:28:10.602Z",
-      "matchId": "fd-560645",
-      "attempts": 1,
-      "failures": [],
-      "ok": {
-        "provider": "AGNES",
-        "model": "agnes-3.0-flash"
-      },
-      "usage": null,
-      "charged": false,
-      "truncated": false,
-      "maxTokens": 40000,
-      "batchSize": 2,
-      "callId": "17f38e81-678d-4205-a6d5-4cbe551ff6ae"
-    },
-    {
-      "at": "2026-11-22T14:28:31.420Z",
-      "matchId": "fd-564752",
-      "attempts": 1,
-      "failures": [],
-      "ok": {
-        "provider": "AGNES",
-        "model": "agnes-3.0-flash"
-      },
-      "usage": {
-        "inputTokens": 2204,
-        "outputTokens": 2331
-      },
-      "charged": true,
-      "truncated": false,
-      "maxTokens": 40000,
-      "batchSize": 2,
-      "callId": "b4eafcf1-11b2-438e-8ca8-7eb4766688a6"
-    },
-    {
-      "at": "2026-11-22T14:28:31.420Z",
-      "matchId": "fd-564753",
-      "attempts": 1,
-      "failures": [],
-      "ok": {
-        "provider": "AGNES",
-        "model": "agnes-3.0-flash"
-      },
-      "usage": null,
-      "charged": false,
-      "truncated": false,
-      "maxTokens": 40000,
-      "batchSize": 2,
-      "callId": "b4eafcf1-11b2-438e-8ca8-7eb4766688a6"
-    },
     {
       "at": "2026-11-22T14:28:52.914Z",
       "matchId": "fd-564757",
@@ -7056,6 +6778,181 @@
       "maxTokens": 131072,
       "batchSize": 1,
       "callId": "3a20ed1f-3d8a-4fd7-a357-9ed4a9013b03"
+    },
+    {
+      "at": "2026-11-30T18:56:19.554Z",
+      "matchId": "fd-564763",
+      "attempts": 1,
+      "failures": [],
+      "ok": {
+        "provider": "AGNES",
+        "model": "agnes-3.0-flash"
+      },
+      "usage": {
+        "inputTokens": 2268,
+        "outputTokens": 1566
+      },
+      "charged": true,
+      "truncated": false,
+      "maxTokens": 40000,
+      "batchSize": 2,
+      "callId": "73f5d5d7-1770-4873-9532-da81c19be73f"
+    },
+    {
+      "at": "2026-11-30T18:56:19.554Z",
+      "matchId": "fd-560668",
+      "attempts": 1,
+      "failures": [],
+      "ok": {
+        "provider": "AGNES",
+        "model": "agnes-3.0-flash"
+      },
+      "usage": null,
+      "charged": false,
+      "truncated": false,
+      "maxTokens": 40000,
+      "batchSize": 2,
+      "callId": "73f5d5d7-1770-4873-9532-da81c19be73f"
+    },
+    {
+      "at": "2026-11-30T18:56:41.357Z",
+      "matchId": "fd-564855",
+      "attempts": 1,
+      "failures": [],
+      "ok": {
+        "provider": "AGNES",
+        "model": "agnes-3.0-flash"
+      },
+      "usage": {
+        "inputTokens": 2285,
+        "outputTokens": 2152
+      },
+      "charged": true,
+      "truncated": false,
+      "maxTokens": 40000,
+      "batchSize": 2,
+      "callId": "d860f364-8fab-4528-9a0c-35960915b2af"
+    },
+    {
+      "at": "2026-11-30T18:56:41.357Z",
+      "matchId": "fd-560663",
+      "attempts": 1,
+      "failures": [],
+      "ok": {
+        "provider": "AGNES",
+        "model": "agnes-3.0-flash"
+      },
+      "usage": null,
+      "charged": false,
+      "truncated": false,
+      "maxTokens": 40000,
+      "batchSize": 2,
+      "callId": "d860f364-8fab-4528-9a0c-35960915b2af"
+    },
+    {
+      "at": "2026-11-30T18:57:03.718Z",
+      "matchId": "fd-560669",
+      "attempts": 1,
+      "failures": [],
+      "ok": {
+        "provider": "AGNES",
+        "model": "agnes-3.0-flash"
+      },
+      "usage": {
+        "inputTokens": 2218,
+        "outputTokens": 1981
+      },
+      "charged": true,
+      "truncated": false,
+      "maxTokens": 40000,
+      "batchSize": 2,
+      "callId": "f55dab9c-a593-4466-b7a5-9add682daa60"
+    },
+    {
+      "at": "2026-11-30T18:57:03.718Z",
+      "matchId": "fd-560665",
+      "attempts": 1,
+      "failures": [],
+      "ok": {
+        "provider": "AGNES",
+        "model": "agnes-3.0-flash"
+      },
+      "usage": null,
+      "charged": false,
+      "truncated": false,
+      "maxTokens": 40000,
+      "batchSize": 2,
+      "callId": "f55dab9c-a593-4466-b7a5-9add682daa60"
+    },
+    {
+      "at": "2026-11-30T18:57:22.212Z",
+      "matchId": "fd-560664",
+      "attempts": 1,
+      "failures": [],
+      "ok": {
+        "provider": "AGNES",
+        "model": "agnes-3.0-flash"
+      },
+      "usage": {
+        "inputTokens": 2375,
+        "outputTokens": 1943
+      },
+      "charged": true,
+      "truncated": false,
+      "maxTokens": 40000,
+      "batchSize": 2,
+      "callId": "0af974db-7aed-4dff-9f6f-1e0e65aff994"
+    },
+    {
+      "at": "2026-11-30T18:57:22.212Z",
+      "matchId": "fd-560671",
+      "attempts": 1,
+      "failures": [],
+      "ok": {
+        "provider": "AGNES",
+        "model": "agnes-3.0-flash"
+      },
+      "usage": null,
+      "charged": false,
+      "truncated": false,
+      "maxTokens": 40000,
+      "batchSize": 2,
+      "callId": "0af974db-7aed-4dff-9f6f-1e0e65aff994"
+    },
+    {
+      "at": "2026-11-30T18:57:42.820Z",
+      "matchId": "fd-560667",
+      "attempts": 1,
+      "failures": [],
+      "ok": {
+        "provider": "AGNES",
+        "model": "agnes-3.0-flash"
+      },
+      "usage": {
+        "inputTokens": 2268,
+        "outputTokens": 2503
+      },
+      "charged": true,
+      "truncated": false,
+      "maxTokens": 40000,
+      "batchSize": 2,
+      "callId": "324da97a-5f9c-411e-a99d-76771b0a2d72"
+    },
+    {
+      "at": "2026-11-30T18:57:42.820Z",
+      "matchId": "fd-560666",
+      "attempts": 1,
+      "failures": [],
+      "ok": {
+        "provider": "AGNES",
+        "model": "agnes-3.0-flash"
+      },
+      "usage": null,
+      "charged": false,
+      "truncated": false,
+      "maxTokens": 40000,
+      "batchSize": 2,
+      "callId": "324da97a-5f9c-411e-a99d-76771b0a2d72"
     }
   ]
 }
