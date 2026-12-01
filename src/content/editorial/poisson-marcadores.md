@@ -51,7 +51,7 @@ La sumatoria de goles sigue una Poisson combinada cuya media es 2,4, sumando 1,5
 
 Para dos goles, el cálculo es e a la menos 2,4 por 2,4 al cuadrado entre 2 factorial. El resultado es 26,13%. La probabilidad de tres o más goles se obtiene restando las anteriores de cien, logrando 43,03%. Esta cola superior agrupa todos los marcadores posibles desde 1–2 hasta 5–0 o más. Asumir independencia asegura que estas probabilidades sean exactas bajo el modelo teórico, sin ajustes por dinámica del juego ni presión psicológica.
 
-Una prueba de sensibilidad altera la media combinada a 3,0 manteniendo la proporción relativa. P(0) baja a 4,98%, P(1) sube a 14,94% y P(2) cae a 22,40%. El cambio dramático en la cola corta revela el riesgo de confiar en tasas fijas. Si el modelo subestima el total esperado, la probabilidad de partidos de alto marcador aumenta desproporcionadamente. Comprobar cómo varía cada celda ante pequeñas modificaciones evita la rigidez en la predicción futura de eventos extremos.
+Una prueba de sensibilidad eleva la media combinada a 3,0. P(0) baja a 4,98%, P(1) pasa a 14,94% y P(2) a 22,40%. La probabilidad de tres o más aumenta de 43,03% a alrededor de 57,68%. Esta comparación muestra cuánto cambia la distribución con las tasas de entrada. Conserva las dos hipótesis para que el lector pueda reconstruir la magnitud del cambio.
 
 ## Lectura de la cuadrícula
 

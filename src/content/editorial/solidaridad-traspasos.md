@@ -47,11 +47,11 @@ Las primeras pistas son la fecha del traspaso, la edad del jugador, las fechas d
 
 La compensación por formación sigue otro supuesto del reglamento. El informe de la Cámara de Compensación puede sumar ambos mecanismos al hablar del dinero dirigido a clubes formadores. Para reconstruir el importe de una operación concreta, hay que revisar a qué figura corresponde la cifra publicada.
 
-## La base imponible real
+## Qué importe entra en el cálculo
 
-El cálculo de solidaridad no parte del precio de portada, sino de la **compensación elegible** que el reglamento reconoce. Esta base puede excluir bonificaciones, variables por rendimiento y deudas preexistentes entre clubes. Identificar qué suma exacta entra en la fórmula evita sobreestimar la bolsa final. El lector debe aislar la parte fija del importe total antes de aplicar cualquier porcentaje.
+El cálculo de solidaridad parte de la **compensación elegible** de la operación y de la edición del reglamento aplicable. Para identificarla, separa la cuantía fija y las variables, y conserva las fechas y condiciones documentadas de cada pago. Un precio citado como máximo posible en un titular no permite saber qué parte ya se ha devengado o pagado.
 
-Al fijar la base, cada componente documental pesa distinto. Una transferencia de 8 millones no equivale automáticamente a esa cifra para el mecanismo de formación. Si el acuerdo divide el pago en 5 millones fijos y 3 millones condicionados, solo la parte activada o asegurada suele integrarse según el reglamento citado. Verificar el estado de cada cláusula es el primer paso para la trazabilidad.
+Imagina un precio fijo de cinco millones más tres sujetos a condiciones. La diferencia entre un caso inicial de cinco y un máximo de ocho se puede explicar con escenarios separados. Para atribuir un ingreso real a un club formador, comprueba además qué conceptos reconoce la operación y qué hitos se han cumplido en la fecha del documento.
 
 Este enfoque convierte el importe anunciado en una variable más de la ecuación. No se trata de asumir que todos los pagos se materializan, sino de documentar cuáles constituyen la base sobre la que operan los porcentajes. La precisión aquí define si el lector está analizando un escenario completo o una fracción del máximo teórico posible en la operación.
 
@@ -65,11 +65,11 @@ Este valor de 40.000 euros es solo una parte de la distribución total. No impli
 
 ## Distinción entre mecanismos
 
-La solidaridad es automática y retroactiva: paga a los clubes de formación previa al 12 al 23 años según porcentajes fijos. Es distinta a la **compensación por formación**, que requiere la falta de inscripción anterior a la edad legal y un registro posterior. Mezclar ambos conceptos en un mismo informe puede distorsionar la lectura del dinero recibido por cada entidad. Cada mecanismo tiene su propia puerta de entrada documental.
+En las reglas de FIFA que cita la guía, la contribución de solidaridad depende de un traspaso cubierto y del historial de formación. La **compensación por formación** tiene otros supuestos. La Cámara de Compensación identifica, entre sus desencadenantes, primeras inscripciones profesionales y transferencias, según los requisitos aplicables. El pasaporte electrónico ayuda a establecer qué clubes registraron al jugador y en qué periodos.
 
 También difiere de los pagos por futura venta pactada, que son clausulas contractuales privadas entre clubes. El reglamento de solidaridad opera independientemente de lo que firmaron las partes para el traspaso inmediato. El lector debe separar los flujos legales obligatorios de los acuerdos comerciales. Un club puede recibir solidaridad y no indemnización de formación, o viceversa, dependiendo de la edad y el historial.
 
-Esta separación obliga a revisar las actas de la Cámara de Compensación con cuidado. No todas las cifras dirigidas a formadores nacen de la solidaridad. Algunas provienen de la falta de inscripción en menores. Atribuir todo el flujo al 5% global es un error frecuente. La trazabilidad exige identificar el origen exacto de cada partida dentro del historial del jugador.
+Un informe de la Cámara de Compensación puede agrupar ambos mecanismos bajo la etiqueta de recompensas por formación. Para explicar una cifra particular, busca el desglose. Un monto calculado con el 5% de un traspaso y otro reconocido por costes de formación proceden de bases distintas. La edición del reglamento y la fecha de la operación permiten volver al texto que se aplicó.
 
 ## Moneda y conversión documental
 
