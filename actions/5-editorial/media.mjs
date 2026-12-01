@@ -2,10 +2,25 @@ import { createHash } from 'node:crypto';
 import { mkdir, readFile, writeFile } from 'node:fs/promises';
 import { execFile } from 'node:child_process';
 import { promisify } from 'node:util';
+import { setTimeout as delay } from 'node:timers/promises';
 import { queryD1 } from '../../scripts/d1-query.mjs';
 import { exists, get, put, publicUrl } from '../../scripts/r2-media.mjs';
 import { editorialImage } from '../../src/lib/editorial-media.js';
 import { EDITORIAL_LIMIT, isEditorialSlug } from '../../src/lib/editorial.js';
+import { parseRetryAfter } from '../../src/lib/llm.js';
+
+async function publishObject(key, bytes, type, headers = {}) {
+  // Retrying the same bytes at the same public key does not create another Agnes image.
+  for (const wait of [1500, 3000, 6000, 0]) {
+    try {
+      return await put(key, bytes, type, {}, headers);
+    } catch (error) {
+      const retryIn = Math.max(wait, parseRetryAfter(error.retryAfter));
+      if (error.status !== 429 || !wait || retryIn > 30_000) throw error;
+      await delay(retryIn);
+    }
+  }
+}
 
 const run = promisify(execFile);
 const root = '.cache/editorial-media';
@@ -60,8 +75,8 @@ for (const { slug } of catalog.results) {
         image = { source: 'agnes', url: publicUrl(key), width, height,
           alt: `Ilustración conceptual: ${row.title}`, caption: role === 'detail' ? 'Una mirada visual al contexto del artículo.' : 'Fútbol, cifras y contexto.',
           model: generated.model, generatedAt: generated.at, sha256: createHash('sha256').update(bytes).digest('hex') };
-        await put(key, bytes, 'image/webp', {}, { 'cache-control': 'public, max-age=31536000, immutable' });
-        await put(metadataKey, Buffer.from(JSON.stringify(image)), 'application/json');
+        await publishObject(key, bytes, 'image/webp', { 'cache-control': 'public, max-age=31536000, immutable' });
+        await publishObject(metadataKey, Buffer.from(JSON.stringify(image)), 'application/json');
       }
       const [saved] = await queryD1({ sql: `UPDATE editorials SET payload = json_set(payload, '$.media.${role}', json(?)), updated_at = ? WHERE slug = ? AND retired_at IS NULL AND (json_extract(payload, '$.media.${role}.url') IS NULL OR json_extract(payload, '$.media.${role}.reviewStatus') = 'rejected')`, params: [JSON.stringify(image), new Date().toISOString(), slug] });
       if (!saved.meta.changes) throw new Error('Editorial changed before media publication');

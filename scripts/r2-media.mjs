@@ -50,7 +50,12 @@ async function req(method, key, { body, contentType, headers: extra = {} } = {})
 export async function put(key, bytes, contentType, meta = {}, condition = {}) {
   const metaHeaders = Object.fromEntries(Object.entries(meta).filter(([, v]) => v != null).map(([k, v]) => [`x-amz-meta-${k}`, String(v).slice(0, 1500)]));
   const r = await req('PUT', key, { body: bytes, contentType, headers: {...metaHeaders,...condition} });
-  if (!r.ok) throw new Error(`R2 PUT ${r.status}: ${(await r.text()).slice(0, 160)}`);
+  if (!r.ok) {
+    const error = new Error(`R2 PUT ${r.status}: ${(await r.text()).slice(0, 160)}`);
+    error.status = r.status;
+    error.retryAfter = r.headers.get('retry-after');
+    throw error;
+  }
   return { key, bytes: bytes.length };
 }
 export async function get(key, limit = 64_000_000) {
