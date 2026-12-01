@@ -1,69 +1,6 @@
 {
-  "updatedAt": "2026-12-01T02:03:35.767Z",
+  "updatedAt": "2026-12-01T02:09:00.211Z",
   "runs": [
-    {
-      "at": "2026-11-22T14:29:12.880Z",
-      "matchId": "fd-575395",
-      "attempts": 1,
-      "failures": [],
-      "ok": {
-        "provider": "AGNES",
-        "model": "agnes-3.0-flash"
-      },
-      "usage": null,
-      "charged": false,
-      "truncated": false,
-      "maxTokens": 40000,
-      "batchSize": 2,
-      "callId": "68c905f3-7136-48cf-bdf4-b955d8ee18e5"
-    },
-    {
-      "at": "2026-11-22T14:30:51.216Z",
-      "task": "shorts",
-      "matchId": "sabah-fk-vs-barcelona-2026-11-25",
-      "attempts": 1,
-      "failures": [
-        {
-          "provider": "AGNES",
-          "model": "agnes-3.0-flash",
-          "kind": "validation",
-          "reason": "guion 1: 4 cifras, máximo 3; guion 1: 54 palabras, mínimo 55; guion 2: 4 cifras, máximo 3; guion 3: 4 cifras, máximo 3; guion 4: falta FC Barcelona; guion 5: 5 cifras, máximo 3; guion 8: falta Sabah FK; guion 8: falta FC Barcelona",
-          "truncated": false,
-          "usage": {
-            "inputTokens": 7300,
-            "outputTokens": 2837
-          },
-          "retryAfterMs": 0,
-          "latencyMs": 8463
-        },
-        {
-          "provider": "AGNES",
-          "model": "agnes-3.0-flash",
-          "kind": "validation",
-          "reason": "guion 1: 54 palabras, mínimo 55; guion 2: 52 palabras, mínimo 55",
-          "truncated": false,
-          "usage": {
-            "inputTokens": 9845,
-            "outputTokens": 1408
-          },
-          "retryAfterMs": 0,
-          "latencyMs": 4757
-        }
-      ],
-      "ok": {
-        "provider": "AGNES",
-        "model": "agnes-3.0-flash",
-        "latencyMs": 1680
-      },
-      "usage": {
-        "inputTokens": 9291,
-        "outputTokens": 391
-      },
-      "truncated": false,
-      "maxTokens": 131072,
-      "batchSize": 1,
-      "callId": "73a706eb-110f-453f-bfdf-8b18c0bb8f81"
-    },
     {
       "at": "2026-11-22T14:31:03.763Z",
       "task": "shorts",
@@ -6953,6 +6890,127 @@
       "maxTokens": 15000,
       "batchSize": 1,
       "callId": "f35583e1-117c-410f-b6dc-e4919c1b6221"
+    },
+    {
+      "at": "2026-12-01T02:08:46.487Z",
+      "task": "shorts",
+      "matchId": "hull-city-vs-nottingham-forest-2026-12-02",
+      "attempts": 2,
+      "failures": [
+        {
+          "provider": "AGNES",
+          "model": "agnes-3.0-flash",
+          "kind": "validation",
+          "reason": "guion 1: el cero no se escribe en dígitos; guion 1: 4 cifras, máximo 3; guion 1: 53 palabras, mínimo 55; guion 2: falta Nottingham Forest FC; guion 3: falta Nottingham Forest FC; guion 3: 4 cifras, máximo 3; guion 5: falta Nottingham Forest FC; guion 6: falta Hull City AFC",
+          "truncated": false,
+          "usage": {
+            "inputTokens": 7950,
+            "outputTokens": 2684
+          },
+          "retryAfterMs": 0,
+          "latencyMs": 7642
+        },
+        {
+          "provider": "AGNES",
+          "model": "agnes-3.0-flash",
+          "kind": "validation",
+          "reason": "guion 1: 54 palabras, mínimo 55; guion 3: 4 cifras, máximo 3; guion 3: 54 palabras, mínimo 55; guion 5: 51 palabras, mínimo 55",
+          "truncated": false,
+          "usage": {
+            "inputTokens": 10072,
+            "outputTokens": 1811
+          },
+          "retryAfterMs": 0,
+          "latencyMs": 4938
+        },
+        {
+          "provider": "AGNES",
+          "model": "agnes-3.0-flash",
+          "kind": "validation",
+          "reason": "guion 3: 4 cifras, máximo 3",
+          "truncated": false,
+          "usage": {
+            "inputTokens": 9911,
+            "outputTokens": 559
+          },
+          "retryAfterMs": 0,
+          "latencyMs": 1935
+        },
+        {
+          "provider": "MISTRAL",
+          "model": "ministral-8b-2512",
+          "kind": "transport",
+          "reason": "HTTP 429",
+          "truncated": false,
+          "usage": null,
+          "retryAfterMs": 0,
+          "latencyMs": 477
+        },
+        {
+          "provider": "WORKERS_AI",
+          "model": "@cf/zai-org/glm-4.7-flash",
+          "kind": "transport",
+          "reason": "HTTP 408",
+          "truncated": false,
+          "usage": null,
+          "retryAfterMs": 0,
+          "latencyMs": 235204
+        },
+        {
+          "provider": "AGNES",
+          "model": "agnes-3.0-flash",
+          "kind": "validation",
+          "reason": "guion 1: falta Nottingham Forest FC; guion 3: falta Nottingham Forest FC; guion 3: 4 cifras, máximo 3; guion 6: 4 cifras, máximo 3; guion 8: falta Nottingham Forest FC; guion 9: falta Nottingham Forest FC; guion 10: falta Nottingham Forest FC",
+          "truncated": false,
+          "usage": {
+            "inputTokens": 7950,
+            "outputTokens": 2391
+          },
+          "retryAfterMs": 0,
+          "latencyMs": 7308
+        },
+        {
+          "provider": "AGNES",
+          "model": "agnes-3.0-flash",
+          "kind": "validation",
+          "reason": "guion 1: falta Nottingham Forest FC; guion 3: 4 cifras, máximo 3; guion 8: falta Nottingham Forest FC",
+          "truncated": false,
+          "usage": {
+            "inputTokens": 10151,
+            "outputTokens": 1722
+          },
+          "retryAfterMs": 0,
+          "latencyMs": 4229
+        }
+      ],
+      "ok": {
+        "provider": "AGNES",
+        "model": "agnes-3.0-flash",
+        "latencyMs": 2126
+      },
+      "usage": {
+        "inputTokens": 10041,
+        "outputTokens": 745
+      },
+      "truncated": false,
+      "maxTokens": 131072,
+      "batchSize": 1,
+      "callId": "5c3ed2d9-dfa5-41e7-955d-31b6c5e432e6"
+    },
+    {
+      "at": "2026-12-01T02:09:00.211Z",
+      "task": "image-prompts",
+      "matchId": "hull-city-vs-nottingham-forest-2026-12-02",
+      "instructionVersion": "12ad6002325eda4f8bc9df218cfac46afb8d94724c8d16596a588a4e395327f9",
+      "ok": {
+        "provider": "AGNES",
+        "model": "agnes-3.0-flash"
+      },
+      "failures": [],
+      "usage": {
+        "inputTokens": 2941,
+        "outputTokens": 2150
+      }
     }
   ]
 }
