@@ -1,6 +1,6 @@
 ---
 import Icon from './Icon.astro';
-import { editorialPath } from '../lib/editorial.js';
+import { editorialPath, editorialSilhouette } from '../lib/editorial.js';
 import { editorialImage } from '../lib/editorial-media.js';
 const { articles, related = false } = Astro.props;
 ---
@@ -8,7 +8,9 @@ const { articles, related = false } = Astro.props;
   {articles.map(article => <li>
     <article class="editorial-card">
       <a href={editorialPath(article.slug)}>
-        {editorialImage(article.cover) && <img class="editorial-card-image" src={article.cover.url} alt={article.cover.alt} width={article.cover.width} height={article.cover.height} loading="lazy" decoding="async"/>}
+        {editorialImage(article.cover)
+          ? <img class="editorial-card-image" src={article.cover.url} alt={article.cover.alt} width={article.cover.width} height={article.cover.height} loading="lazy" decoding="async"/>
+          : <img class="editorial-card-image editorial-card-silhouette" src={editorialSilhouette(article.category)} alt="" width="480" height="360" loading="lazy" decoding="async"/>}
         <span class="editorial-category">{article.category}</span>
         <h3>{article.title}</h3>
         <p>{article.description}</p>

@@ -9,7 +9,7 @@ import EditorialCards from '../../components/EditorialCards.astro';
 import EditorialSources from '../../components/EditorialSources.astro';
 import MatchNotice from '../../components/MatchNotice.astro';
 import { getEditorial, listEditorials } from '../../lib/editorial-store.js';
-import { relatedEditorials } from '../../lib/editorial.js';
+import { annotateEditorialProse, editorialSilhouette, relatedEditorials } from '../../lib/editorial.js';
 import '../../styles/editorial.css';
 
 export const prerender = false;
@@ -31,6 +31,10 @@ if (unavailable) {
 Astro.response.headers.set('Cache-Control', 'no-store');
 const sections = article?.bodyHtml ? [...article.bodyHtml.matchAll(/<h2\b/g)] : [];
 const split = sections[Math.floor(sections.length / 2)]?.index ?? article?.bodyHtml?.length ?? 0;
+const [lead, firstHalf, secondHalf, extra] = annotateEditorialProse([
+  article?.leadHtml ?? '', article?.bodyHtml?.slice(0, split) ?? '',
+  article?.bodyHtml?.slice(split) ?? '', article?.extraHtml ?? '',
+], article?.glossary, article?.category);
 const dateFormat = new Intl.DateTimeFormat('es-PE', { dateStyle: 'long', timeZone: 'UTC' });
 ---
 {unavailable ? <MatchNotice title={failed ? 'El artículo no está disponible' : article?.retired_at ? 'Este artículo se retiró' : 'Artículo no encontrado'} message="Puedes volver al listado de Datos jugados desde el menú."/> :
@@ -48,18 +52,19 @@ const dateFormat = new Intl.DateTimeFormat('es-PE', { dateStyle: 'long', timeZon
       <EditorialImage image={article.media?.cover} cover/>
       <div class="editorial-prose">
         {article.figure ? <>
-          <Fragment set:html={article.leadHtml}/>
+          <Fragment set:html={lead}/>
           <EditorialFigure kind={article.figure}>{article.mapCaption}</EditorialFigure>
         </> : <>
           <EditorialDiagram visual={article.visual}/>
-          <Fragment set:html={article.leadHtml}/>
+          <Fragment set:html={lead}/>
         </>}
-        <Fragment set:html={article.bodyHtml.slice(0, split)}/>
+        <Fragment set:html={firstHalf}/>
         <AdSlot variant="horizontal" slotKey="editorialArticle" preview/>
         <EditorialImage image={article.media?.detail}/>
-        <Fragment set:html={article.bodyHtml.slice(split)}/>
+        <img class="editorial-silhouette" src={editorialSilhouette(article.category)} alt="" width="480" height="360" loading="lazy" decoding="async"/>
+        <Fragment set:html={secondHalf}/>
         {article.updateHtml && <Fragment set:html={article.updateHtml}/>}
-        {article.visual && article.figure && <div class="editorial-extra"><EditorialDiagram visual={article.visual}/><Fragment set:html={article.extraHtml}/></div>}
+        {article.visual && article.figure && <div class="editorial-extra"><EditorialDiagram visual={article.visual}/><Fragment set:html={extra}/></div>}
         <EditorialSources sources={article.sources}/>
       </div>
     </article>
@@ -70,3 +75,23 @@ const dateFormat = new Intl.DateTimeFormat('es-PE', { dateStyle: 'long', timeZon
     <AdSlot variant="horizontal" slotKey="editorialClose" preview/>
   </main>
 </Layout>}
+<script>
+  const term = document.querySelector<HTMLButtonElement>('.editorial-term button');
+  if (term) {
+    term.addEventListener('click', () => {
+      term.removeAttribute('data-dismissed');
+      term.setAttribute('aria-expanded', String(term.getAttribute('aria-expanded') !== 'true'));
+    });
+    term.addEventListener('keydown', event => {
+      if (event.key === 'Escape') {
+        term.setAttribute('aria-expanded', 'false');
+        term.setAttribute('data-dismissed', '');
+      }
+    });
+    term.addEventListener('blur', () => {
+      term.setAttribute('aria-expanded', 'false');
+      term.removeAttribute('data-dismissed');
+    });
+    term.addEventListener('pointerleave', () => term.removeAttribute('data-dismissed'));
+  }
+</script>

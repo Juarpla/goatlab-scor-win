@@ -1,7 +1,7 @@
 import { execFileSync } from 'node:child_process';
 import { createHash } from 'node:crypto';
 import { mkdir, readFile, writeFile } from 'node:fs/promises';
-import { EDITORIAL_LIMIT, isEditorialSlug, safeEditorialLink } from '../../src/lib/editorial.js';
+import { EDITORIAL_LIMIT, EDITORIAL_MIN_WORDS, editorialWordCount, isEditorialSlug, safeEditorialLink } from '../../src/lib/editorial.js';
 import { extractJson, withFailover } from '../../src/lib/llm.js';
 import { queryD1 } from '../../scripts/d1-query.mjs';
 
@@ -108,8 +108,17 @@ function validate(raw) {
   if (!Array.isArray(value.lead) || value.lead.length < 1 || value.lead.length > 3
     || !value.lead.every(text => textField(text, 80, 1300))) return invalid('lead');
   if (!textField(value.description, 45, 300)) return invalid('description');
-  const words = [...value.lead, ...value.sections.flatMap(section => section.paragraphs)].join(' ').split(/\s+/).length;
-  if (words < 500 || words > 1600) return invalid(`article length (${words} words)`);
+  const paragraphs = [...value.lead, ...value.sections.flatMap(section => section.paragraphs)];
+  const words = editorialWordCount(paragraphs.join(' '));
+  if (words < EDITORIAL_MIN_WORDS || words > 1700) return invalid(`article length (${words} words)`);
+  if (!paragraphs.some(text => /\*\*[^*]+\*\*/.test(text))) return invalid('missing emphasis');
+  const { term, definition } = value.glossary ?? {};
+  if (!textField(term, 3, 50) || !textField(definition, 20, 200)
+    || !paragraphs.some(text => text.toLowerCase().includes(term.toLowerCase()))) return invalid('glossary');
+  const { caption, headers, rows } = value.table ?? {};
+  if (!textField(caption, 8, 140) || !Array.isArray(headers) || headers.length < 2 || headers.length > 4
+    || !headers.every(cell => textField(cell, 2, 45)) || !Array.isArray(rows) || rows.length < 2 || rows.length > 5
+    || !rows.every(cells => Array.isArray(cells) && cells.length === headers.length && cells.every(cell => textField(cell, 1, 135)))) return invalid('comparison table');
   if (discover && (!textField(value.title, 18, 105) || !isEditorialSlug(slugify(value.title))
     || known.has(slugify(value.title)) || usedTitles.some(title => slugify(title) === slugify(value.title)))) return invalid('new title');
 
@@ -122,6 +131,7 @@ const paragraph = text => {
   return `<p>${escape(emphasized).replace(/\*\*([^*]+)\*\*/g, '<strong>$1</strong>')}</p>`;
 };
 const sectionsHtml = sections => sections.map(section => `<h2>${escape(section.heading)}</h2>${section.paragraphs.map(paragraph).join('')}`).join('');
+const tableHtml = ({ caption, headers, rows }) => `<div class="table-wrap"><table><caption>${escape(caption)}</caption><thead><tr>${headers.map(cell => `<th scope="col">${escape(cell)}</th>`).join('')}</tr></thead><tbody>${rows.map(cells => `<tr>${cells.map(cell => `<td>${escape(cell)}</td>`).join('')}</tr>`).join('')}</tbody></table></div>`;
 const touch = async () => {
   if (!preview && row) await queryD1({ sql: 'UPDATE editorials SET checked_at = ? WHERE slug = ? AND retired_at IS NULL', params: [now, row.slug] });
 };
@@ -164,8 +174,9 @@ const sourceRows = [...new Set(draft.evidence.map(item => item.source))].map(i =
 });
 const payload = candidate ? {
   title: discover ? draft.title : topic.title, description: draft.description.length > 180 ? draft.description.slice(0, 177).replace(/\s+\S*$/, '') + '…' : draft.description, category: 'Dinero y fútbol',
-  leadHtml: draft.lead.map(paragraph).join(''), bodyHtml: sectionsHtml(draft.sections),
-  visual: topic.visual, sources: sourceRows,
+  leadHtml: draft.lead.map(paragraph).join(''),
+  bodyHtml: sectionsHtml(draft.sections.slice(0, 2)) + tableHtml(draft.table) + sectionsHtml(draft.sections.slice(2)),
+  glossary: draft.glossary, visual: topic.visual, sources: sourceRows,
 } : {
   ...old, updateHtml: [...(old.revisions ?? []).slice(-2), sectionsHtml(draft.sections)].join(''), revised_at: now,
   revisions: [...(old.revisions ?? []).slice(-2), sectionsHtml(draft.sections)],

@@ -3,25 +3,33 @@ import Layout from '../layouts/Layout.astro';
 import AdSlot from './AdSlot.astro';
 import EditorialCards from './EditorialCards.astro';
 import EditorialCalendarLink from './EditorialCalendarLink.astro';
-import { EDITORIAL_PAGE_SIZE, pagePath } from '../lib/editorial.js';
+import { EDITORIAL_TOPICS, pagePath, topicPath } from '../lib/editorial.js';
 import '../styles/editorial.css';
 
-const { page, pages, visible } = Astro.props;
-const title = page === 1 ? 'Datos jugados' : `Datos jugados · Página ${page}`;
+const { page, pages, visible, topic, total } = Astro.props;
+const section = topic?.name ?? 'Datos jugados';
+const title = page === 1 ? section : `${section} · Página ${page}`;
+const description = topic?.description ?? 'Rankings, historias y guías para entender cuánto dinero mueve el fútbol y qué nos cuentan los números sobre la cancha.';
+const linkToPage = number => topic ? topicPath(topic, number) : pagePath(number);
 ---
-<Layout title={`${title} — GoatLab`} description={`Rankings, historias y guías sobre el dinero y las estadísticas del fútbol mundial.${page > 1 ? ` Página ${page}.` : ''}`} allowAds={visible.length > 0}>
+<Layout title={`${title} — GoatLab`} description={`${description}${page > 1 ? ` Página ${page}.` : ''}`} allowAds={visible.length > 0}>
   <main class="wrap editorial-index" id="main">
     <header class="editorial-intro">
-      <h1>Datos <em>jugados.</em></h1>
-      <p>Rankings, historias y guías para entender cuánto dinero mueve el fútbol y qué nos cuentan los números sobre la cancha.</p>
+      <h1>{topic ? <>{topic.name}<em>.</em></> : <>Datos <em>jugados.</em></>}</h1>
+      <p>{description}</p>
     </header>
-    <section class="editorial-shelf" aria-label="Artículos de Datos jugados">
+    <nav class="editorial-topics" aria-label="Temas de Datos jugados">
+      <a href={pagePath(1)} aria-current={!topic ? 'true' : undefined}>Todas las guías</a>
+      {EDITORIAL_TOPICS.map(item => <a href={topicPath(item)} aria-current={item.slug === topic?.slug ? 'true' : undefined}>{item.name}</a>)}
+    </nav>
+    <section class="editorial-shelf editorial-listing" aria-labelledby="editorial-listing-title">
+      <h2 id="editorial-listing-title" class="editorial-listing-count">{total} guías{pages > 1 && ` · Página ${page} de ${pages}`}</h2>
       <EditorialCards articles={visible.slice(0, 4)}/>
       {visible.length > 0 && <AdSlot variant="horizontal" slotKey="editorialList" preview/>}
       {visible.length > 4 && <EditorialCards articles={visible.slice(4)}/>}
       {pages > 1 && <nav class="editorial-pagination" aria-label="Páginas de artículos">
         {Array.from({ length: pages }, (_, index) => index + 1).map(number =>
-          <a href={pagePath(number)} aria-label={`Página ${number}`} aria-current={number === page ? 'page' : undefined}>{number}</a>
+          <a href={linkToPage(number)} aria-label={`Página ${number}`} aria-current={number === page ? 'page' : undefined}>{number}</a>
         )}
       </nav>}
     </section>

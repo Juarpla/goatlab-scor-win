@@ -5,7 +5,7 @@ import { promisify } from 'node:util';
 import { queryD1 } from '../../scripts/d1-query.mjs';
 import { exists, get, put, publicUrl } from '../../scripts/r2-media.mjs';
 import { editorialImage } from '../../src/lib/editorial-media.js';
-import { isEditorialSlug } from '../../src/lib/editorial.js';
+import { EDITORIAL_LIMIT, isEditorialSlug } from '../../src/lib/editorial.js';
 
 const run = promisify(execFile);
 const root = '.cache/editorial-media';
@@ -15,7 +15,10 @@ const requestedSlug = process.argv.find(arg => arg.startsWith('--slug='))?.slice
 const requestedRole = process.argv.find(arg => arg.startsWith('--role='))?.slice(7);
 if (requestedSlug && !isEditorialSlug(requestedSlug) || requestedRole && !['cover', 'detail'].includes(requestedRole)) throw new Error('Invalid media selection');
 await mkdir(root, { recursive: true });
-const [catalog] = await queryD1({ sql: 'SELECT slug FROM editorials WHERE retired_at IS NULL ORDER BY position, slug LIMIT 20' });
+const [catalog] = await queryD1({
+  sql: 'SELECT slug FROM editorials WHERE retired_at IS NULL ORDER BY position, slug LIMIT ?',
+  params: [EDITORIAL_LIMIT],
+});
 for (const { slug } of catalog.results) {
   if (requestedSlug && slug !== requestedSlug) continue;
   if (!isEditorialSlug(slug)) throw new Error('Invalid editorial slug');

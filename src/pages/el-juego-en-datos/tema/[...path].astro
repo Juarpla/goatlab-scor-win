@@ -1,0 +1,16 @@
+---
+import { env } from 'cloudflare:workers';
+import EditorialList from '../../../components/EditorialList.astro';
+import MatchNotice from '../../../components/MatchNotice.astro';
+import { EDITORIAL_TOPICS, topicPath } from '../../../lib/editorial.js';
+import { editorialPage } from '../../../lib/editorial-store.js';
+
+export const prerender = false;
+const match = Astro.params.path?.match(/^([a-z-]+)(?:\/pagina\/([1-9]\d*))?$/);
+const topic = EDITORIAL_TOPICS.find(item => item.slug === match?.[1]);
+if (topic && match?.[2] === '1') return Astro.redirect(topicPath(topic), 301);
+if (!topic) Astro.response.status = 404;
+const listing = topic ? await editorialPage(env.GOATLAB_DB, Number(match?.[2] ?? 1), Astro.response, topic) : null;
+---
+{listing ? <EditorialList {...listing}/> :
+  <MatchNotice title={Astro.response.status === 503 ? 'Datos jugados no está disponible' : 'Tema o página no encontrado'} message="Puedes volver al listado de Datos jugados desde el menú."/>}

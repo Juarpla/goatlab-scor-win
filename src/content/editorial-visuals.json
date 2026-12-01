@@ -1,12 +1,336 @@
 {
-  "futbolistas-mejor-pagados": {"title":"Cómo se componen los ingresos","labels":["Ronaldo · club","Ronaldo · fuera","Messi · club","Messi · fuera"],"values":[250,50,70,75],"unit":"M USD","caption":"Forbes 2026 estima US$250 millones vinculados al fútbol y US$50 millones fuera de la cancha para Ronaldo. Para Messi, estima US$70 y US$75 millones, respectivamente."},
-  "traspasos-mas-caros": {"title":"La escalada de tres récords","labels":["Bale · 2013","Pogba · 2016","Neymar · 2017"],"values":[99.95,105,222],"unit":"M €","caption":"Los tres importes corresponden a operaciones distintas. Neymar superó en €117 millones el importe fijo anunciado para Pogba."},
-  "ingresos-clubes-futbol": {"title":"De dónde viene la facturación","labels":["Comercial","Televisión*","Estadio"],"values":[5.3,4.7,2.4],"unit":"mil M €","caption":"Veinte clubes, 2024/25. Comercial y estadio provienen de Deloitte. Televisión es la diferencia aproximada entre el total y los otros dos rubros publicados."},
-  "mercado-mundial-traspasos": {"title":"El saldo de Inglaterra en 2025","labels":["Gasto","Cobros"],"values":[3820,1770],"unit":"M USD","caption":"FIFA registra US$3.820 millones de gasto y US$1.770 millones de ingresos por traspasos internacionales en el fútbol profesional masculino inglés."},
-  "premios-mundial-de-clubes": {"title":"Los dos pilares del premio","labels":["Participación","Rendimiento"],"values":[525,475],"unit":"M USD","caption":"La FIFA repartió US$525 millones por participación y US$475 millones por rendimiento en el Mundial de Clubes de 2025."},
-  "solidaridad-traspasos": {"title":"Valor de un año de formación","labels":["Edades 12–15","Edades 16–23"],"values":[25,50],"unit":"mil €","caption":"En un traspaso hipotético de €10 millones, un año completo a los 12–15 años vale €25.000 y uno a los 16–23 vale €50.000."},
-  "que-es-xg": {"title":"Probabilidad de marcar al menos una vez","labels":["Un tiro","Seis tiros"],"values":[60,46.9],"unit":"%","caption":"Dos secuencias con 0,60 xG acumulado. Bajo independencia, el equipo con seis tiros de 0,10 tiene un 46,9% de marcar al menos una vez."},
-  "poisson-marcadores": {"title":"Escenarios con tasas 1,5 y 0,9","labels":["0–0","1–0","1–1","2–0"],"values":[9.1,13.6,12.2,10.2],"unit":"%","caption":"Probabilidades ilustrativas calculadas con Poisson independiente para el equipo local y el visitante."},
-  "evaluar-pronosticos-futbol": {"title":"Error de dos pronósticos","labels":["Modelo A","Modelo B"],"values":[0.945,0.665],"unit":"","caption":"El mismo empate observado produce 0,945 puntos de error en el modelo A y 0,665 en el B. En esta escala, cuanto menor la puntuación, menor el error."},
-  "forma-tres-cinco-partidos": {"title":"Error de las dos ventanas","labels":["Tres partidos","Cinco partidos"],"values":[1.37,1.34],"unit":"goles","caption":"Error absoluto medio al estimar la diferencia de goles en los mismos 126 partidos examinados por GoatLab."}
+  "futbolistas-mejor-pagados": {
+    "title": "Cómo se componen los ingresos",
+    "labels": [
+      "Ronaldo · club",
+      "Ronaldo · fuera",
+      "Messi · club",
+      "Messi · fuera"
+    ],
+    "values": [
+      250,
+      50,
+      70,
+      75
+    ],
+    "unit": "M USD",
+    "caption": "Forbes 2026 estima US$250 millones vinculados al fútbol y US$50 millones fuera de la cancha para Ronaldo. Para Messi, estima US$70 y US$75 millones, respectivamente."
+  },
+  "traspasos-mas-caros": {
+    "title": "La escalada de tres récords",
+    "labels": [
+      "Bale · 2013",
+      "Pogba · 2016",
+      "Neymar · 2017"
+    ],
+    "values": [
+      99.95,
+      105,
+      222
+    ],
+    "unit": "M €",
+    "caption": "Los tres importes corresponden a operaciones distintas. Neymar superó en €117 millones el importe fijo anunciado para Pogba."
+  },
+  "ingresos-clubes-futbol": {
+    "title": "De dónde viene la facturación",
+    "labels": [
+      "Comercial",
+      "Televisión*",
+      "Estadio"
+    ],
+    "values": [
+      5.3,
+      4.7,
+      2.4
+    ],
+    "unit": "mil M €",
+    "caption": "Veinte clubes, 2024/25. Comercial y estadio provienen de Deloitte. Televisión es la diferencia aproximada entre el total y los otros dos rubros publicados."
+  },
+  "mercado-mundial-traspasos": {
+    "title": "El saldo de Inglaterra en 2025",
+    "labels": [
+      "Gasto",
+      "Cobros"
+    ],
+    "values": [
+      3820,
+      1770
+    ],
+    "unit": "M USD",
+    "caption": "FIFA registra US$3.820 millones de gasto y US$1.770 millones de ingresos por traspasos internacionales en el fútbol profesional masculino inglés."
+  },
+  "premios-mundial-de-clubes": {
+    "title": "Los dos pilares del premio",
+    "labels": [
+      "Participación",
+      "Rendimiento"
+    ],
+    "values": [
+      525,
+      475
+    ],
+    "unit": "M USD",
+    "caption": "La FIFA repartió US$525 millones por participación y US$475 millones por rendimiento en el Mundial de Clubes de 2025."
+  },
+  "solidaridad-traspasos": {
+    "title": "Valor de un año de formación",
+    "labels": [
+      "Edades 12–15",
+      "Edades 16–23"
+    ],
+    "values": [
+      25,
+      50
+    ],
+    "unit": "mil €",
+    "caption": "En un traspaso hipotético de €10 millones, un año completo a los 12–15 años vale €25.000 y uno a los 16–23 vale €50.000."
+  },
+  "que-es-xg": {
+    "title": "Probabilidad de marcar al menos una vez",
+    "labels": [
+      "Un tiro",
+      "Seis tiros"
+    ],
+    "values": [
+      60,
+      46.9
+    ],
+    "unit": "%",
+    "caption": "Dos secuencias con 0,60 xG acumulado. Bajo independencia, el equipo con seis tiros de 0,10 tiene un 46,9% de marcar al menos una vez."
+  },
+  "poisson-marcadores": {
+    "title": "Escenarios con tasas 1,5 y 0,9",
+    "labels": [
+      "0–0",
+      "1–0",
+      "1–1",
+      "2–0"
+    ],
+    "values": [
+      9.1,
+      13.6,
+      12.2,
+      10.2
+    ],
+    "unit": "%",
+    "caption": "Probabilidades ilustrativas calculadas con Poisson independiente para el equipo local y el visitante."
+  },
+  "evaluar-pronosticos-futbol": {
+    "title": "Error de dos pronósticos",
+    "labels": [
+      "Modelo A",
+      "Modelo B"
+    ],
+    "values": [
+      0.945,
+      0.665
+    ],
+    "unit": "",
+    "caption": "El mismo empate observado produce 0,945 puntos de error en el modelo A y 0,665 en el B. En esta escala, cuanto menor la puntuación, menor el error."
+  },
+  "forma-tres-cinco-partidos": {
+    "title": "Error de las dos ventanas",
+    "labels": [
+      "Tres partidos",
+      "Cinco partidos"
+    ],
+    "values": [
+      1.37,
+      1.34
+    ],
+    "unit": "goles",
+    "caption": "Error absoluto medio al estimar la diferencia de goles en los mismos 126 partidos examinados por GoatLab."
+  },
+  "limite-coste-plantilla-uefa": {
+    "title": "Cómo se calcula el ratio",
+    "labels": [
+      "Coste elegible",
+      "Ingresos elegibles",
+      "Límite del 70%"
+    ],
+    "values": [],
+    "unit": "",
+    "caption": "La UEFA compara los costes de plantilla elegibles con los ingresos definidos en el reglamento y fija un máximo del 70%."
+  },
+  "compensacion-clubes-mundial-selecciones": {
+    "title": "Dos ediciones del Mundial",
+    "labels": [
+      "2022 · repartido",
+      "2026 · anunciado"
+    ],
+    "values": [
+      209,
+      355
+    ],
+    "unit": "M USD",
+    "caption": "La dotación anunciada de 2026 incorpora eliminatorias. Las magnitudes corresponden a estados distintos del reparto."
+  },
+  "limite-coste-plantilla-laliga": {
+    "title": "Límite y coste de dos clubes",
+    "labels": [
+      "A · límite",
+      "A · coste",
+      "B · límite",
+      "B · coste"
+    ],
+    "values": [
+      100,
+      85,
+      140,
+      139
+    ],
+    "unit": "M €",
+    "caption": "Importes del ejemplo hipotético. La diferencia aritmética no determina el margen real de inscripción."
+  },
+  "solidaridad-uefa-clubes-sin-torneo": {
+    "title": "Mismo fondo, distinta media",
+    "labels": [
+      "Asociación A",
+      "Asociación B"
+    ],
+    "values": [
+      2,
+      1
+    ],
+    "unit": "M €",
+    "caption": "Si se dividieran €12 millones entre seis o doce clubes en un ejemplo hipotético, la media sería de €2 millones y €1 millón, respectivamente."
+  },
+  "premios-mundial-femenino": {
+    "title": "Asignación individual en 2023",
+    "labels": [
+      "Grupos",
+      "Octavos",
+      "Campeona"
+    ],
+    "values": [
+      30,
+      60,
+      270
+    ],
+    "unit": "mil USD",
+    "caption": "Montos de FIFA por jugadora según la fase final alcanzada en el Mundial femenino de 2023."
+  },
+  "premios-champions-league": {
+    "title": "Tres pilares · Champions 2025/26",
+    "labels": [
+      "Entrada",
+      "Rendimiento",
+      "Valor"
+    ],
+    "values": [
+      670,
+      914,
+      853
+    ],
+    "unit": "M €",
+    "caption": "Importes previstos desde la fase de liga en la circular 32/2025 de la UEFA."
+  },
+  "amortizacion-fichajes-futbol": {
+    "title": "Valor contable al cierre",
+    "labels": [
+      "Año 1",
+      "Año 2",
+      "Año 3"
+    ],
+    "values": [
+      24,
+      12,
+      0
+    ],
+    "unit": "M €",
+    "caption": "Caso hipotético: coste capitalizado de €36 millones y amortización de €12 millones anuales."
+  },
+  "traspasos-internacionales-futbol-femenino": {
+    "title": "Gasto a mitad de año",
+    "labels": [
+      "2025",
+      "2026"
+    ],
+    "values": [
+      12.3,
+      28.6
+    ],
+    "unit": "M USD",
+    "caption": "Importes reportados por FIFA para traspasos internacionales del fútbol femenino profesional en ambos cortes."
+  },
+  "xgot-porterias-futbol": {
+    "title": "El tiro libre de Sterling",
+    "labels": [
+      "xG",
+      "xGOT"
+    ],
+    "values": [
+      0.1,
+      0.81
+    ],
+    "unit": "",
+    "caption": "El ejemplo de Opta compara la calidad previa de la ocasión y la estimación que incorpora la colocación del remate."
+  },
+  "calibracion-probabilidades-futbol": {
+    "title": "El grupo del 60%",
+    "labels": [
+      "Pronosticado",
+      "Observado"
+    ],
+    "values": [
+      60,
+      48
+    ],
+    "unit": "%",
+    "caption": "En la muestra hipotética, 48 de 100 locales ganaron frente a 60 victorias esperadas."
+  },
+  "estadisticas-por-90-minutos": {
+    "title": "Remates por 90 minutos",
+    "labels": [
+      "Jugador A",
+      "Jugador B"
+    ],
+    "values": [
+      3,
+      2
+    ],
+    "unit": "",
+    "caption": "Ejemplo hipotético con 180 minutos para A y 900 para B."
+  },
+  "comisiones-agentes-traspasos": {
+    "title": "Honorarios registrados",
+    "labels": [
+      "Informe 2024",
+      "Informe 2025"
+    ],
+    "values": [
+      709.6,
+      1370
+    ],
+    "unit": "M USD",
+    "caption": "Cifras redondeadas de FIFA para honorarios de agentes de clubes en operaciones internacionales del fútbol profesional masculino."
+  },
+  "ventaja-local-futbol": {
+    "title": "Una liga ficticia",
+    "labels": [
+      "Victoria local",
+      "Empate",
+      "Victoria visita"
+    ],
+    "values": [
+      46,
+      27,
+      27
+    ],
+    "unit": "%",
+    "caption": "Distribución de resultados de una competición ficticia con 100 partidos."
+  },
+  "efecto-marcador-estadisticas": {
+    "title": "Tiros por 90 según marcador",
+    "labels": [
+      "Empatando",
+      "Perdiendo"
+    ],
+    "values": [
+      9,
+      18
+    ],
+    "unit": "",
+    "caption": "Ejemplo hipotético. Los ritmos usan 30 minutos en empate y 60 en desventaja."
+  }
 }

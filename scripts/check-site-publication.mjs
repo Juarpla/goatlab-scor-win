@@ -2,7 +2,7 @@ import assert from 'node:assert/strict';
 import { readFileSync, readdirSync } from 'node:fs';
 import { join, relative } from 'node:path';
 import { runInNewContext } from 'node:vm';
-import { EDITORIAL_ROOT as editorialRoot } from '../src/lib/editorial.js';
+import { EDITORIAL_LIMIT, EDITORIAL_MIN_WORDS, EDITORIAL_ROOT as editorialRoot, annotateEditorialProse, editorialProseWords } from '../src/lib/editorial.js';
 import { isAdvertisingPage, isIndexablePage, isProductionPage, robotsDirective } from '../src/lib/page-policy.js';
 
 const root = 'dist/client';
@@ -93,10 +93,16 @@ assert.deepEqual(readFileSync(join(root, '_redirects'), 'utf8').trim().split(/\r
   '/fuentes /metodologia/ 301', '/fuentes/ /metodologia/ 301',
 ]);
 const articles = JSON.parse(readFileSync(join(root, 'editorial-seed.json'), 'utf8'));
-assert.equal(articles.length, 10);
+assert.equal(articles.length, EDITORIAL_LIMIT);
+assert.equal(new Set(articles.map(article => article.slug)).size, EDITORIAL_LIMIT);
 for (const article of articles) {
   assert.ok(article.sources.length > 1 && article.visual?.caption, article.slug);
-  assert.match(article.leadHtml + article.bodyHtml + article.extraHtml, /<strong>/, article.slug);
+  const prose = article.leadHtml + article.bodyHtml + article.extraHtml;
+  const words = editorialProseWords(prose);
+  assert.ok(words >= EDITORIAL_MIN_WORDS, `${article.slug}: ${words} prose words`);
+  assert.match(prose, /<strong>/, article.slug);
+  assert.match(prose, /<table\b/, article.slug);
+  assert.match(annotateEditorialProse([prose], article.glossary, article.category)[0], /class="editorial-term"/, article.slug);
 }
 const methodology = readFileSync(join(root, 'metodologia/index.html'), 'utf8');
 const footer = methodology.match(/<footer\b[^>]*class="site-footer[^"\n]*"[^>]*>[\s\S]*?<\/footer>/i)?.[0] ?? '';

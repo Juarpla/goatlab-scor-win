@@ -1,39 +1,42 @@
 ---
-title: Los traspasos más caros de la historia del fútbol
-description: Neymar y los fichajes de cifra pública más alta, ordenados por importe base documentado, con los bonus y las cláusulas explicados por separado.
-category: Dinero y fútbol
+title: "Los traspasos más caros de la historia del fútbol"
+description: "Neymar y los fichajes de cifra pública más alta, ordenados por importe base documentado, con los bonus y las cláusulas explicados por separado."
+category: "Mercado y fichajes"
 date: 2026-11-14
 order: 2
 figure: transfers
+glossary:
+  term: "cláusula"
+  definition: "Importe pactado para que se pueda extinguir el contrato en los términos aplicables. En una tabla de fichajes conviene identificarla por separado."
 sources:
-  - name: FC Barcelona · Cláusula de Neymar
-    url: https://www.fcbarcelona.com/en/news/748497/fc-barcelona-communique-on-neymar-jr
-  - name: Guinness World Records · Récord de Neymar
-    url: https://www.guinnessworldrecords.com/world-records/most-expensive-football-player-soccer-player-single-transfer
-  - name: FIFA · Traspaso de Mbappé
-    url: https://inside.fifa.com/tournaments/mens/worldcup/2018russia/news/kylian-mbappe-all-by-the-age-of-20
-  - name: Benfica · Comunicación a mercado sobre João Félix
-    url: https://www.slbenfica.pt/es-es/agora/noticias/2019/07/03/futebol-benfica-comunicado-cmvm-joao-felix-atletico-de-madrid
-  - name: Benfica · Comunicación a mercado sobre Enzo Fernández
-    url: https://www.slbenfica.pt/es-es/agora/noticias/2023/01/31/futebol-benfica-enzo-transferencia-chelsea
-  - name: FC Barcelona · Griezmann
-    url: https://www.fcbarcelona.com/en/news/1277948/barca-sign-griezmann
-  - name: FC Barcelona · Dembélé
-    url: https://www.fcbarcelona.com/en/football/first-team/news/748453/ousmane-dembele-pleasure-to-play-with-best-ever-messi
-  - name: Juventus · Pogba
-    url: https://www.juventus.com/en/news/articles/paul-pogba-joins-manchester-united
-  - name: Borussia Dortmund · Bellingham
-    url: https://aktie.bvb.de/en/news/jude-bellingham-vor-wechsel-zu-real-madrid/c4ab8fb5-f463-400f-abbe-9dff8628a6b7
-  - name: Juventus · Cristiano Ronaldo
-    url: https://www.juventus.com/it/news/articoli/welcometoju-cristiano
-  - name: UEFA · Ronaldo y el récord de 2009
-    url: https://es.uefa.com/news-media/news/01da-0f85c350f497-d1ed163e9afc-1000--el-madrid-oficializa-el-fichaje-de-ronaldo/
-  - name: Guinness World Records · Bale y Pogba
-    url: https://www.guinnessworldrecords.com/news/2017/6/european-football-from-ronaldo-goals-to-pogbas-millions-a-record-breaking-round-up-478715
-  - name: Newcastle United · Comunicado del traspaso de Isak
-    url: https://www.newcastleunited.com/en/news/newcastle-united-sell-alexander-isak
-  - name: Resolución laboral de París de diciembre de 2025 · pág. 7
-    url: https://media.psg.fr/image/upload/v1771575276/De%CC%81cision_CPH_16_de%CC%81cembre_2025_jolc91.pdf
+  - name: "FC Barcelona · Cláusula de Neymar"
+    url: "https://www.fcbarcelona.com/en/news/748497/fc-barcelona-communique-on-neymar-jr"
+  - name: "Guinness World Records · Récord de Neymar"
+    url: "https://www.guinnessworldrecords.com/world-records/most-expensive-football-player-soccer-player-single-transfer"
+  - name: "FIFA · Traspaso de Mbappé"
+    url: "https://inside.fifa.com/tournaments/mens/worldcup/2018russia/news/kylian-mbappe-all-by-the-age-of-20"
+  - name: "Benfica · Comunicación a mercado sobre João Félix"
+    url: "https://www.slbenfica.pt/es-es/agora/noticias/2019/07/03/futebol-benfica-comunicado-cmvm-joao-felix-atletico-de-madrid"
+  - name: "Benfica · Comunicación a mercado sobre Enzo Fernández"
+    url: "https://www.slbenfica.pt/es-es/agora/noticias/2023/01/31/futebol-benfica-enzo-transferencia-chelsea"
+  - name: "FC Barcelona · Griezmann"
+    url: "https://www.fcbarcelona.com/en/news/1277948/barca-sign-griezmann"
+  - name: "FC Barcelona · Dembélé"
+    url: "https://www.fcbarcelona.com/en/football/first-team/news/748453/ousmane-dembele-pleasure-to-play-with-best-ever-messi"
+  - name: "Juventus · Pogba"
+    url: "https://www.juventus.com/en/news/articles/paul-pogba-joins-manchester-united"
+  - name: "Borussia Dortmund · Bellingham"
+    url: "https://aktie.bvb.de/en/news/jude-bellingham-vor-wechsel-zu-real-madrid/c4ab8fb5-f463-400f-abbe-9dff8628a6b7"
+  - name: "Juventus · Cristiano Ronaldo"
+    url: "https://www.juventus.com/it/news/articoli/welcometoju-cristiano"
+  - name: "UEFA · Ronaldo y el récord de 2009"
+    url: "https://es.uefa.com/news-media/news/01da-0f85c350f497-d1ed163e9afc-1000--el-madrid-oficializa-el-fichaje-de-ronaldo/"
+  - name: "Guinness World Records · Bale y Pogba"
+    url: "https://www.guinnessworldrecords.com/news/2017/6/european-football-from-ronaldo-goals-to-pogbas-millions-a-record-breaking-round-up-478715"
+  - name: "Newcastle United · Comunicado del traspaso de Isak"
+    url: "https://www.newcastleunited.com/en/news/newcastle-united-sell-alexander-isak"
+  - name: "Resolución laboral de París de diciembre de 2025 · pág. 7"
+    url: "https://media.psg.fr/image/upload/v1771575276/De%CC%81cision_CPH_16_de%CC%81cembre_2025_jolc91.pdf"
 ---
 
 En agosto de 2017, los representantes de Neymar abonaron **€222 millones** en su nombre para rescindir el contrato con el FC Barcelona. El brasileño fichó por el Paris Saint-Germain. Fue un salto de €117 millones sobre el récord de Paul Pogba del año anterior.
@@ -67,6 +70,31 @@ Selección ordenada por importe inicial o fijo publicado, en millones de euros n
 El detalle de Mbappé muestra cómo cambian los rankings. La FIFA reportó €145 millones iniciales y un techo de €180 millones. Una resolución laboral de París, publicada por el PSG, recoge €180 millones como valor del traspaso en sus antecedentes. Aquí usamos el importe inicial para comparar con otros contratos que también divulgaron variables.
 
 Alexander Isak es otro caso. Newcastle confirmó en 2025 que su venta a Liverpool batió el récord británico y dejó sin publicar el precio. Una cifra sin desglose de las partes queda fuera de esta selección. En un [traspaso con solidaridad](/el-juego-en-datos/solidaridad-traspasos/), también importa distinguir el precio del dinero que acaba recibiendo el club vendedor.
+
+
+## Fijo y variables separados
+
+Al analizar un traspaso, el fijo y las variables son conceptos contables distintos. En el ejemplo de **80 millones de fijo**, el importe confirmado no se altera por las metas posteriores. El tope de **20 millones** en variables es un escenario máximo hipotético que no debe mezclarse con la base. Mantener esta distinción evita inflar artificialmente el valor inicial en las comparativas de mercado, donde solo el dinero pactado al cierre cuenta como recibido o comprometido de forma inmediata.
+
+Si el fijo se divide en **dos cuotas de 40 millones**, el calendario de caja del comprador se dilata. La primera cuota puede abonarse al firmar, mientras la segunda se difiera meses. Este retraso altera el coste financiero para el club comprador si debe solicitar financiamiento externo. Para el vendedor, el riesgo de impago aumenta con el tiempo transcurrido. El diseño de las cuotas determina quién asume el riesgo de liquidez y de mercado durante el periodo de espera.
+
+## Techo y columna confirmada
+
+En la tabla de importes, el fijo de **80 millones** es la cifra que debe entrar en la columna confirmada. El tope total, que incluiría las variables, podría rondar los **100 millones**, pero ese valor no es un hecho contractual fijo. Incluir el tope en la columna de fijo distorsiona la realidad: las variables dependen de rendimiento futuro incierto. Un ranking basado en importes nominales debe usar la base sólida para ser comparable con otros contratos que también divulgan solo su componente fijo, asegurando la homogeneidad de los datos presentados.
+
+Un lector debe verificar si el comunicado cita un "importe inicial" o un "techo máximo". En el caso hipotético, si un medio reporta 100 millones, es necesario preguntar si es la suma de fijo y variables o solo el fijo. Si el contrato fija 80 y añade hasta 20 por objetivos, la cifra de **80** es el valor de mercado inmediato. La cifra de **100** es un potencial futuro. Confundir ambos términos lleva a sobrestimar el récord actual y a cometer errores al comparar con traspasos que no tenían componentes variables publicados o que eran de menor cuantía relativa.
+
+## Inflación y moneda extranjera
+
+Los importes nominales cambian de valor con el tiempo debido a la inflación. Un fijo de 80 millones en euros de 2023 no tiene el mismo poder adquisitivo que los 73 millones de 2001. Para comparar correctamente, se debe ajustar por el índice de precios. Sin embargo, no se deben inventar series de inflación ficticias. El análisis debe indicar claramente que los valores están en moneda nominal y que la comparabilidad temporal es limitada. El lector debe entender que un récord actual puede ser menor en términos reales que uno histórico si la economía ha crecido de forma constante.
+
+El cambio de moneda añade otra capa de complejidad. Si un contrato se pacta en libras o dólares, su equivalencia en euros fluctúa con el mercado cambiario. El artículo cita que los 80 millones de libras de Ronaldo equivalían a 94 millones de euros en 2009. Hoy, esa conversión sería distinta. Al analizar un fichaje reciente, no basta con el número local. Debe especificarse la moneda de referencia y el tipo de cambio utilizado. Ignorar esto provoca que un traspaso parezca más caro o barato dependiendo de cuándo se realice la conversión contable.
+
+## Conciliar comunicados contradictorios
+
+A veces, dos comunicados de un mismo traspaso presentan cifras distintas. En el ejemplo hipotético, si el comprador anuncia **100 millones** y el vendedor confirma solo **80 millones**, hay una discrepancia de 20. No se asume automáticamente que las cláusulas son iguales. Puede haber confidencialidad en las variables. El conciliador debe buscar el documento contractual o la revelación de la FIFA. Si no existe, se registra la cifra conservadora del vendedor. Asumir que el comprador exagera o el vendedor oculta datos es una especulación. El método riguroso es identificar qué parte del acuerdo está cubierta por confidencialidad y limitarse a los hechos públicos verificables.
+
+El ejemplo interpretativo muestra un escenario donde el comunicado de prensa del club A dice "100 millones" y el club B dice "80 fijos más variables". La interpretación correcta es que el fijo es 80. El "100" del club A es probablemente la suma del fijo y el techo de variables. No son cifras contradictorias si se entiende la composición. El lector debe desglosar el total anunciado. Si el comunicado no desglosa, se marca como "no transparente". La tarea es mapear cada cifra a su componente contractual: base, prima, solidaridad. Sin este mapa, la comparación con el ranking histórico es inválida.
 
 ## Cómo se lee el precio de un fichaje
 

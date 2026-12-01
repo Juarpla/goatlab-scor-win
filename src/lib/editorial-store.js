@@ -16,20 +16,21 @@ export async function getEditorial(db, slug) {
   return { ...JSON.parse(row.payload), slug: row.slug, published_at: row.published_at, updated_at: row.updated_at };
 }
 
-export async function editorialPage(db, page, response) {
+export async function editorialPage(db, page, response, topic = null) {
   response.headers.set('Cache-Control', 'no-store');
   if (!Number.isSafeInteger(page) || page < 1) {
     response.status = 404;
     return null;
   }
   try {
-    const articles = await listEditorials(db);
+    const catalog = await listEditorials(db);
+    const articles = topic ? catalog.filter(article => article.category === topic.name) : catalog;
     const pages = Math.max(1, Math.ceil(articles.length / EDITORIAL_PAGE_SIZE));
-    if (page > pages) {
+    if (page > pages || topic && !articles.length) {
       response.status = 404;
       return null;
     }
-    return { page, pages, visible: articles.slice((page - 1) * EDITORIAL_PAGE_SIZE, page * EDITORIAL_PAGE_SIZE) };
+    return { page, pages, topic, total: articles.length, visible: articles.slice((page - 1) * EDITORIAL_PAGE_SIZE, page * EDITORIAL_PAGE_SIZE) };
   } catch (error) {
     console.error('Editorial listing unavailable', error);
     response.status = 503;

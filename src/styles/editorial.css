@@ -107,3 +107,20 @@
 @supports(animation-timeline:view()){
   .editorial-figure .editorial-route,.editorial-calendar .editorial-route,.diagram-bar{animation-timeline:view();animation-range:entry 0% cover 32%}
 }
+
+.editorial-topics{display:flex;flex-wrap:wrap;gap:8px;padding:22px 0 0}
+.editorial-topics a{display:inline-flex;align-items:center;min-height:44px;padding:5px 14px;border:1px solid var(--line);border-radius:7px;color:var(--muted)}
+.editorial-topics a:hover,.editorial-topics a:focus-visible{border-color:var(--accent);color:var(--text)}
+.editorial-topics a[aria-current]{background:var(--accent);border-color:var(--accent);color:var(--bg)}
+.editorial-listing{padding-top:20px}
+.editorial-listing-count{margin:0 0 14px;font:600 .85rem var(--body);color:var(--muted)}
+.editorial-card-silhouette{object-fit:contain}
+.editorial-prose{position:relative}
+.editorial-prose table caption{margin-bottom:8px;color:var(--muted);text-align:left}
+.editorial-silhouette{float:right;width:min(38%,285px);height:auto;margin:8px 0 10px 22px;shape-outside:ellipse(49% 46%)}
+.editorial-term button{font:inherit;font-weight:700;color:var(--accent);border:0;padding:0;background:transparent;text-decoration:underline dotted;text-underline-offset:.24em;cursor:help}
+.editorial-term-note{position:absolute;z-index:3;left:50%;transform:translateX(-50%);display:flex;gap:10px;align-items:center;width:min(340px,94%);padding:9px 14px;border:1px solid var(--line);border-radius:10px;background:var(--surface);color:var(--text);box-shadow:0 8px 24px #0007;font-size:.85rem;line-height:1.45;visibility:hidden}
+.editorial-term-note img{flex:none;width:64px;height:auto}
+.editorial-term button:focus-visible:not([data-dismissed]) + .editorial-term-note,.editorial-term button[aria-expanded="true"] + .editorial-term-note{visibility:visible}
+@media(hover:hover){.editorial-term button:hover:not([data-dismissed]) + .editorial-term-note{visibility:visible}}
+@media(max-width:650px){.editorial-silhouette{float:none;display:block;width:min(65%,240px);margin:5px auto 16px}}
