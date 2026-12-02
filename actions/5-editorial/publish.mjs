@@ -114,7 +114,7 @@ function validate(raw) {
   if (!paragraphs.some(text => /\*\*[^*]+\*\*/.test(text))) return invalid('missing emphasis');
   const { term, definition } = value.glossary ?? {};
   if (!textField(term, 3, 50) || !textField(definition, 20, 200)
-    || !annotateEditorialProse([paragraphs.map(paragraph).join('')], value.glossary)[0].includes('class="editorial-term"')) return invalid('glossary');
+    || !annotateEditorialProse([paragraphs.map(paragraph).join('')], value.glossary)[0].includes(' data-editorial-glossary')) return invalid('glossary');
   const { caption, headers, rows } = value.table ?? {};
   if (!textField(caption, 8, 140) || !Array.isArray(headers) || headers.length < 2 || headers.length > 4
     || !headers.every(cell => textField(cell, 2, 45)) || !Array.isArray(rows) || rows.length < 2 || rows.length > 5

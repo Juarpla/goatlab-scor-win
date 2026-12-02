@@ -7,6 +7,13 @@ order: 23
 glossary:
   term: "estado del marcador"
   definition: "Situación de un equipo en el momento de cada acción: empate, ventaja o desventaja."
+highlights:
+  - term: "marcador inmediatamente anterior al evento"
+    definition: "Regla de asignación: un tiro que rompe el empate se registra como intento mientras se empataba."
+  - term: "doce por 90 dividido entre 60"
+    definition: "Convierte doce tiros en 60 minutos de desventaja en un ritmo de 18 tiros por 90."
+  - term: "calidad media"
+    definition: "xG total del tramo dividido por número de remates. Varios tiros adicionales pueden aumentar la suma sin mejorar la calidad por intento."
 sources:
   - name: "StatsBomb · Análisis original de los efectos del marcador"
     url: "https://blogarchive.statsbomb.com/articles/soccer/score-effects/"
@@ -20,7 +27,7 @@ StatsBomb ha publicado un análisis que encuentra una mayor proporción de tiros
 
 ## Reconstruir el resultado en el momento del evento
 
-Empieza con los marcadores y las marcas de tiempo de los goles válidos. Divide el encuentro en tramos en los que se mantiene el mismo resultado parcial. A cada tiro le corresponde el marcador inmediatamente anterior al evento. Si un remate rompe el empate, ese remate pertenece al estado de empate. Las acciones siguientes entran en un estado de ventaja para el equipo que marcó y de desventaja para el rival.
+Empieza con los marcadores y las marcas de tiempo de los goles válidos. Divide el encuentro en tramos en los que se mantiene el mismo resultado parcial. A cada tiro le corresponde el **marcador inmediatamente anterior al evento**. Si un remate rompe el empate, ese remate pertenece al estado de empate. Las acciones siguientes entran en un estado de ventaja para el equipo que marcó y de desventaja para el rival.
 
 Esta convención también aclara cómo tratar correcciones. Si un gol se anula, el estado oficial del partido no cambió a raíz de esa acción. Una fuente puede conservar el remate en su registro aunque cambie el resultado del evento. Antes de combinar el marcador con un archivo de tiros, comprueba cómo codifica el proveedor esos casos. Si hay dos eventos con la misma marca en minutos, el orden registrado de las acciones es más informativo que el minuto redondeado.
 
@@ -28,9 +35,9 @@ Registra también cuánto tiempo estuvo el equipo en cada situación. Un club pu
 
 ## El ejemplo de quince tiros
 
-Imagina que nuestro equipo estuvo 30 minutos empatando y 60 en desventaja, con tres y doce tiros en cada tramo. Para convertir el primer conteo a una tasa, multiplica tres por 90 y divide entre 30. Resultan **nueve tiros por 90 minutos** al estar empatado. El segundo tramo, doce por 90 dividido entre 60, equivale a 18. El total es 15 tiros en 90 minutos, que es el promedio de los dos ritmos ponderado por el tiempo de cada tramo.
+Imagina que nuestro equipo estuvo 30 minutos empatando y 60 en desventaja, con tres y doce tiros en cada tramo. Para convertir el primer conteo a una tasa, multiplica tres por 90 y divide entre 30. Resultan **nueve tiros por 90 minutos** al estar empatado. El segundo tramo, **doce por 90 dividido entre 60**, equivale a 18. El total es 15 tiros en 90 minutos, que es el promedio de los dos ritmos ponderado por el tiempo de cada tramo.
 
-El equipo remató el doble de rápido durante los minutos que estuvo perdiendo. Eso permite preguntar qué opciones generó y qué cambió en el rival. Si varios intentos son desde ángulos cerrados, el aumento de volumen puede ir acompañado de una caída de calidad media. Si el equipo que gana crea poco en ataque, la menor frecuencia de tiros puede coincidir con un repliegue voluntario o con incapacidad para progresar. Identificar el estado prepara la revisión de vídeo, mientras deja abiertas ambas explicaciones.
+El equipo remató el doble de rápido durante los minutos que estuvo perdiendo. Eso permite preguntar qué opciones generó y qué cambió en el rival. Si varios intentos son desde ángulos cerrados, el aumento de volumen puede ir acompañado de una caída de **calidad media**. Si el equipo que gana crea poco en ataque, la menor frecuencia de tiros puede coincidir con un repliegue voluntario o con incapacidad para progresar. Identificar el estado prepara la revisión de vídeo, mientras deja abiertas ambas explicaciones.
 
 <div class="table-wrap"><table><caption>Ejemplo hipotético · Tiros del mismo equipo por estado del marcador</caption><thead><tr><th scope="col">Estado</th><th scope="col">Minutos</th><th scope="col">Tiros</th><th scope="col">Tiros por 90</th></tr></thead><tbody><tr><td>Empate</td><td>30</td><td>3</td><td>9</td></tr><tr><td>Desventaja</td><td>60</td><td>12</td><td>18</td></tr></tbody></table></div>
 

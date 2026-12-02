@@ -7,6 +7,13 @@ order: 8
 glossary:
   term: "tasa esperada"
   definition: "Promedio de goles que el modelo estima para un equipo. La distribución de Poisson reparte ese promedio entre posibles conteos."
+highlights:
+  - term: "probabilidades para cero, uno, dos o más goles"
+    definition: "Poisson distribuye entre posibles conteos la tasa media de cada equipo. La tasa no es un pronóstico de marcador exacto."
+  - term: "independientes"
+    definition: "Bajo este supuesto, se multiplican las probabilidades de los goles de los dos equipos para obtener la de una celda."
+  - term: "victoria local"
+    definition: "Suma todas las celdas en que el local marca más que el visitante. Incluso el resultado exacto más probable representa solo una celda."
 sources:
   - name: "NIST · Distribución de Poisson"
     url: "https://www.itl.nist.gov/div898/handbook/eda/section3/eda366j.htm"
@@ -14,11 +21,11 @@ sources:
     url: "https://goatlab.win/metodologia/#datos-historicos"
 ---
 
-Si un modelo espera 1,5 goles del local y 0,9 del visitante, la distribución de Poisson convierte esas tasas en probabilidades para cero, uno, dos o más goles. Para cada equipo, `P(k) = e^(−λ) · λ^k / k!`, donde λ es su tasa esperada y k el número de goles. El caso de cero se resume en `e^(−λ)`.
+Si un modelo espera 1,5 goles del local y 0,9 del visitante, la distribución de Poisson convierte esas tasas en **probabilidades para cero, uno, dos o más goles**. Para cada equipo, `P(k) = e^(−λ) · λ^k / k!`, donde λ es su tasa esperada y k el número de goles. El caso de cero se resume en `e^(−λ)`.
 
 ## Un cálculo desde cero
 
-En el ejemplo, la probabilidad de que el local se quede a cero es 22,3%; para el visitante es 40,7%. Si los goles de ambos se tratan como independientes, el 0–0 tiene un 9,1% de probabilidad, el producto de esos valores. Para el 1–0 se multiplica 33,5%, el valor de un gol local, por el mismo 40,7%.
+En el ejemplo, la probabilidad de que el local se quede a cero es 22,3%; para el visitante es 40,7%. Si los goles de ambos se tratan como **independientes**, el 0–0 tiene un 9,1% de probabilidad, el producto de esos valores. Para el 1–0 se multiplica 33,5%, el valor de un gol local, por el mismo 40,7%.
 
 | Marcador | Probabilidad del ejemplo |
 | --- | ---: |
@@ -27,7 +34,7 @@ En el ejemplo, la probabilidad de que el local se quede a cero es 22,3%; para el
 | 1–1 | 12,2% |
 | 2–0 | 10,2% |
 
-Para calcular la victoria local se suman todos los resultados en los que los goles del local superan a los del visitante. Conviene conservar suficientes celdas para que los marcadores altos omitidos apenas afecten a la suma.
+Para calcular la **victoria local** se suman todos los resultados en los que los goles del local superan a los del visitante. Conviene conservar suficientes celdas para que los marcadores altos omitidos apenas afecten a la suma.
 
 ## Dónde puede fallar
 

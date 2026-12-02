@@ -7,6 +7,13 @@ order: 19
 glossary:
   term: "honorarios"
   definition: "Pagos por el servicio de representación o intermediación que el informe delimita para su muestra."
+highlights:
+  - term: "tarifa del fichaje"
+    definition: "Precio pactado entre clubes por la transferencia. Los honorarios de intermediación se registran como concepto distinto."
+  - term: "1 de enero al 1 de diciembre de 2025"
+    definition: "Fechas que delimitan las operaciones recogidas por la FIFA en ese informe de agentes."
+  - term: "93%"
+    definition: "Variación aproximada calculada a partir de los importes redondeados de los dos informes, no un aumento de cada honorario individual."
 sources:
   - name: "FIFA, informe sobre agentes de fútbol de 2025"
     url: "https://inside.fifa.com/transfer-system/agents/news/club-agent-service-fees-reach-new-heights-2025"
@@ -20,7 +27,7 @@ Un fichaje puede reunir varias relaciones en una sola noticia. El club comprador
 
 ## Cómo leer la cifra de FIFA
 
-El informe de 2025 presenta **honorarios** por servicios de agentes de clubes en operaciones internacionales. El corte que indica FIFA va del 1 de enero al 1 de diciembre de 2025. Repite esa etiqueta junto a la cifra. Si el título de una noticia dice solo «en 2025», podría parecer que incluye cualquier operación doméstica o el último mes natural. La definición del informe permite ver dónde acaba su cobertura.
+El informe de 2025 presenta **honorarios** por servicios de agentes de clubes en operaciones internacionales. El corte que indica FIFA va del **1 de enero al 1 de diciembre de 2025**. Repite esa etiqueta junto a la cifra. Si el título de una noticia dice solo «en 2025», podría parecer que incluye cualquier operación doméstica o el último mes natural. La definición del informe permite ver dónde acaba su cobertura.
 
 En el sistema de traspasos, las operaciones internacionales relacionan clubes de asociaciones diferentes. El registro sirve para ordenar la información entre partes y deja una base sobre la que la FIFA prepara sus informes. El hecho de que en una operación intervenga un agente del jugador no basta para clasificar cualquier pago como honorario de un agente de club. Cada comparativa debe usar la categoría del pagador y del servicio que identifica la fuente.
 
@@ -28,7 +35,7 @@ El informe también describe el fútbol femenino profesional. Si tomas de su sec
 
 ## Qué representa el aumento entre informes
 
-Tomando 1.370 y 709,6 millones como importes publicados, la diferencia aproximada es de **660,4 millones de dólares**. La división de 660,4 entre 709,6 arroja cerca de 0,93. Por eso puede describirse como un aumento de alrededor del 93% sobre el nivel anterior con los importes redondeados. La FIFA lo comunicó como un crecimiento superior al 90%. El decimal del cálculo hereda el redondeo de los datos de entrada.
+Tomando 1.370 y 709,6 millones como importes publicados, la diferencia aproximada es de **660,4 millones de dólares**. La división de 660,4 entre 709,6 arroja cerca de 0,93. Por eso puede describirse como un aumento de alrededor del **93%** sobre el nivel anterior con los importes redondeados. La FIFA lo comunicó como un crecimiento superior al 90%. El decimal del cálculo hereda el redondeo de los datos de entrada.
 
 Esa variación señala un cambio en el agregado comunicado. Puede coincidir con cambios de volumen, precios y composición del conjunto de traspasos, aunque el total por sí solo no permite distribuir su influencia. Para distinguirlos, necesitamos identificar las operaciones que informaron honorarios, el número de agentes o servicios que se contabilizan y el importe de cada tramo. El incremento de la bolsa total no indica que cada intermediario haya cobrado un 93% más.
 
@@ -48,7 +55,7 @@ Ahora imagina que el jugador llega tras finalizar su contrato. El pago entre clu
 
 Si una asociación aparece entre las que más gastan, comprueba si el informe ordena a sus clubes según honorarios pagados o según el número de operaciones con intervención de un agente. Para estimar el gasto medio por transacción con un honorario declarado, divide entre esas transacciones concretas. Cambiar el denominador por todo el mercado produciría otra medida. La primera explica la escala del gasto en operaciones cubiertas. La segunda reparte ese gasto sobre un conjunto más amplio.
 
-Un registro con tres piezas facilita la comprobación. Escribe la tarifa del fichaje con su moneda, el honorario con el pagador identificado y el periodo al que pertenece el registro. Deja la remuneración contractual del jugador como columna independiente si consta. Cuando el documento no publica el reparto entre agentes, conserva el agregado que sí puedes sustentar. Ese método permite localizar qué ha cambiado entre dos ventanas sin confundir un precio anunciado, un compromiso salarial y una prestación de servicios.
+Un registro con tres piezas facilita la comprobación. Escribe la **tarifa del fichaje** con su moneda, el honorario con el pagador identificado y el periodo al que pertenece el registro. Deja la remuneración contractual del jugador como columna independiente si consta. Cuando el documento no publica el reparto entre agentes, conserva el agregado que sí puedes sustentar. Ese método permite localizar qué ha cambiado entre dos ventanas sin confundir un precio anunciado, un compromiso salarial y una prestación de servicios.
 
 ## Valores pactados, pagados y registrados
 

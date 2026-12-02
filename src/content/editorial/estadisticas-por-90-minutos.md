@@ -7,6 +7,13 @@ order: 24
 glossary:
   term: "por 90 minutos"
   definition: "Tasa que expresa cuántas acciones corresponderían a 90 minutos al ritmo observado."
+highlights:
+  - term: "minutos jugados"
+    definition: "Denominador de la tasa. Cuenta el tiempo observado bajo la misma convención para los jugadores que comparas."
+  - term: "2,1 tiros por 90 minutos"
+    definition: "Tasa del jugador B si pasa de 20 a 21 tiros y conserva sus 900 minutos en el ejemplo."
+  - term: "5,625 tiros por 90 minutos"
+    definition: "Media simple de dos tasas parciales, una de nueve y otra de 2,25. Ponderar por tiempo produce tres tiros por 90."
 sources:
   - name: "StatsBomb · Ajuste por cada 90 minutos"
     url: "https://blogarchive.statsbomb.com/es/articulos/futbol/ajuste-por-cada-90-minutos/"
@@ -20,7 +27,7 @@ Esta guía desglosa la fórmula de StatsBomb para convertir totales absolutos en
 
 ## La fórmula base
 
-Para normalizar cualquier estadística de fútbol, divide el total acumulado por el número de minutos jugados y multiplica el resultado por noventa. Esta operación convierte cifras brutas en una tasa por noventa minutos, eliminando la variable del tiempo. Por ejemplo, si un jugador suma seis tiros en ciento ochenta minutos, el cálculo directo es 6 dividido entre 180, es decir, 0,0333 remates por minuto.
+Para normalizar cualquier estadística de fútbol, divide el total acumulado por el número de **minutos jugados** y multiplica el resultado por noventa. Esta operación convierte cifras brutas en una tasa por noventa minutos, eliminando la variable del tiempo. Por ejemplo, si un jugador suma seis tiros en ciento ochenta minutos, el cálculo directo es 6 dividido entre 180, es decir, 0,0333 remates por minuto.
 
 Multiplica la fracción exacta 6/180 por 90 para obtener **3 tiros por 90 minutos**. El resultado proyecta a 90 minutos el ritmo que se observó en esa muestra. La fórmula es universal para asistencias, tiros o duelos, pero exige que el denominador sea el minutaje real, no el número de partidos ni la participación teórica.
 
@@ -30,7 +37,7 @@ Evita usar promedios simples si el minutaje varía. Un jugador que jugó noventa
 
 Consideremos dos delanteros: el Jugador A registró seis tiros en ciento ochenta minutos, mientras el Jugador B sumó veinte en novecientos. Al aplicar la fórmula, A produce tres tiros por noventa minutos. B, en cambio, genera dos por noventa minutos (veinte dividido por novecientos, multiplicado por noventa). La diferencia numérica es clara: A remató a un ritmo mayor, aunque B haya disparado más en términos absolutos.
 
-Si A anota un tiro adicional manteniendo sus ciento ochenta minutos, su nueva tasa sube a tres punto cinco por noventa. El incremento es de cero punto cinco unidades. Si B logra un tiro extra en sus novecientos minutos, su tasa solo mejora a 2,1 tiros por 90 minutos. El salto es apenas de cero punto uno. Esto demuestra que los jugadores con menos minutaje tienen tasas más volátiles ante variaciones pequeñas.
+Si A anota un tiro adicional manteniendo sus ciento ochenta minutos, su nueva tasa sube a tres punto cinco por noventa. El incremento es de cero punto cinco unidades. Si B logra un tiro extra en sus novecientos minutos, su tasa solo mejora a **2,1 tiros por 90 minutos**. El salto es apenas de cero punto uno. Esto demuestra que los jugadores con menos minutaje tienen tasas más volátiles ante variaciones pequeñas.
 
 El sesgo de suplentes es crucial aquí. Un jugador que juega quince minutos y anota un gol parece devastador si promedias por partido. Pero al normalizar por noventa, esa tasa puede ser desproporcionada si no se pondera el volumen. El ejemplo anterior valida que B necesita volúmenes altos para estabilizar su tasa. A, con menos minutos, experimenta cambios más bruscos en su rendimiento por noventa.
 
@@ -46,7 +53,7 @@ Un error común es tratar la media de los promedios como si fuera el promedio de
 
 ## Errores de agregación
 
-Analizamos un caso límite: un jugador marca un gol en diez minutos y dos goles en ochenta minutos. Sus tasas parciales son nueve por noventa en el primer tramo y dos punto dos cinco en el segundo. Si promedias ambas tasas, obtienes 5,625 tiros por 90 minutos, un dato ficticio que no representa su rendimiento real. El cálculo correcto suma los tres goles y divide por los noventa minutos totales, resultando en tres por noventa. La media simple de tasas infla la cifra.
+Analizamos un caso límite: un jugador marca un gol en diez minutos y dos goles en ochenta minutos. Sus tasas parciales son nueve por noventa en el primer tramo y dos punto dos cinco en el segundo. Si promedias ambas tasas, obtienes **5,625 tiros por 90 minutos**, un dato ficticio que no representa su rendimiento real. El cálculo correcto suma los tres goles y divide por los noventa minutos totales, resultando en tres por noventa. La media simple de tasas infla la cifra.
 
 La razón es que la primera tasa tiene menos peso por volumen. El tramo de diez minutos influye desproporcionadamente en la media simple porque cada tramo pesa lo mismo en la media simple, aunque uno tenga ocho veces más minutos. Al agregar totales y minutos antes de normalizar, respetas la proporción real del tiempo. Este error es frecuente en resúmenes de prensa que citan medias de partidos sin considerar el minutaje desigual de cada encuentro.
 

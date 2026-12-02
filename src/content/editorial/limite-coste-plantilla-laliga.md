@@ -7,6 +7,13 @@ order: 15
 glossary:
   term: "límite de coste de plantilla"
   definition: "Tope aprobado para el coste de la plantilla que incluye varias partidas además del sueldo."
+highlights:
+  - term: "salarios fijos y variables"
+    definition: "Componente del límite junto a cotizaciones, primas y otros gastos que LaLiga enumera en su definición."
+  - term: "coste ejecutado"
+    definition: "Gasto observado en un ejercicio cerrado. Para compararlo con un límite aprobado verifica el periodo y el perímetro."
+  - term: "gastos de adquisición"
+    definition: "Entre las partidas que identifica LaLiga están las comisiones y amortizaciones. Examina el tratamiento contable antes de sumar el coste."
 sources:
   - name: "LaLiga, límites de coste de plantilla por club"
     url: "https://www.laliga.com/transparencia/gestion-economica/limite-coste-plantilla"
@@ -16,7 +23,7 @@ sources:
 
 LaLiga publica el **límite de coste de plantilla** de cada club después de su validación. El nombre de la cifra indica que cubre más partidas que los sueldos. Su lectura ayuda a saber cuál es el tope aprobado para el conjunto de costes con el perímetro que explica la liga. La fecha de publicación importa, igual que la división y la temporada a la que corresponde.
 
-El cálculo del techo abarca salarios fijos y variables, así como las cuotas de la seguridad social y las primas colectivas. Además, se incluyen los gastos de adquisición de jugadores, desglosados en comisiones y amortizaciones, cubriendo tanto a la plantilla que está en el campo como a la que no lo está. Entender la composición de este límite es esencial para cualquier analista que quiera evaluar la salud financiera de un equipo sin caer en simplificaciones erróneas.
+El cálculo del techo abarca **salarios fijos y variables**, así como las cuotas de la seguridad social y las primas colectivas. Además, se incluyen los **gastos de adquisición** de jugadores, desglosados en comisiones y amortizaciones, cubriendo tanto a la plantilla que está en el campo como a la que no lo está. Entender la composición de este límite es esencial para cualquier analista que quiera evaluar la salud financiera de un equipo sin caer en simplificaciones erróneas.
 
 ## Componentes del cálculo
 
@@ -32,7 +39,7 @@ Para ilustrar la diferencia entre el límite y el coste real, analicemos dos eje
 
 En el caso del club B, la diferencia entre 140 y 139 es de un millón. La capacidad aritmética del ejemplo es menor aunque el límite publicado sea mayor. Para pasar de esta operación a una inscripción real, haría falta saber qué compromisos están computados, cómo se valora la nueva incorporación y qué reglas se aplican al club en la fecha efectiva. El cuadro sirve para comparar dos magnitudes, sin responder por sí mismo a esa decisión.
 
-El informe económico agregado de un ejercicio cerrado cubre la actividad observada en todo el periodo. Una cifra de coste ejecutado extraída de ese informe pertenece a otro tipo de dato. El límite aprobado se utiliza durante la temporada correspondiente y puede publicarse en más de una fecha. Compararlos exige comprobar que ambos comparten periodo, definición y conjunto de clubes.
+El informe económico agregado de un ejercicio cerrado cubre la actividad observada en todo el periodo. Una cifra de **coste ejecutado** extraída de ese informe pertenece a otro tipo de dato. El límite aprobado se utiliza durante la temporada correspondiente y puede publicarse en más de una fecha. Compararlos exige comprobar que ambos comparten periodo, definición y conjunto de clubes.
 
 <div class="table-wrap"><table><caption>Ejemplo hipotético · Límite y gasto en millones de euros</caption><thead><tr><th scope="col">Club</th><th scope="col">Límite publicado</th><th scope="col">Coste del ejemplo</th><th scope="col">Diferencia aritmética</th></tr></thead><tbody><tr><td>A</td><td>100</td><td>85</td><td>15</td></tr><tr><td>B</td><td>140</td><td>139</td><td>1</td></tr></tbody></table></div>
 

@@ -7,6 +7,13 @@ order: 10
 glossary:
   term: "ventana"
   definition: "Número de partidos recientes que entra en el cálculo. Cuando llega uno nuevo, sale el más antiguo de esa ventana."
+highlights:
+  - term: "4 de 9 puntos"
+    definition: "Ejemplo después de que entra una derrota en la ventana de tres: queda una victoria, un empate y una derrota."
+  - term: "diferencia de goles"
+    definition: "Resultado del análisis: goles a favor menos goles en contra. Permite medir cuánto se equivoca una ventana en promedio."
+  - term: "rivales"
+    definition: "Una racha depende también del calendario. Comparar oponentes parecidos ayuda a distinguir forma y dificultad."
 sources:
   - name: "GoatLab · Datos históricos, ventanas y contexto"
     url: "https://goatlab.win/metodologia/#datos-historicos"
@@ -18,11 +25,11 @@ Imagina un club que, del partido más antiguo al más nuevo, pierde dos veces, g
 
 ## El coste de una jornada atípica
 
-Si el siguiente partido es una derrota, la ventana de tres pasa a victoria, empate y derrota, es decir, 4 de 9 puntos. La de cinco queda en derrota, victoria, victoria, empate y derrota, todavía 7 de 15. Antes de interpretar la caída, mira contra quién jugó, dónde y qué pasó en el encuentro. Una expulsión temprana o un calendario excepcional pueden producir un salto en una muestra corta.
+Si el siguiente partido es una derrota, la ventana de tres pasa a victoria, empate y derrota, es decir, **4 de 9 puntos**. La de cinco queda en derrota, victoria, victoria, empate y derrota, todavía 7 de 15. Antes de interpretar la caída, mira contra quién jugó, dónde y qué pasó en el encuentro. Una expulsión temprana o un calendario excepcional pueden producir un salto en una muestra corta.
 
 ## Qué mostró una primera prueba
 
-GoatLab comparó ambas ventanas sobre **126 partidos** de su base en un corte de noviembre de 2026. Para estimar la diferencia de goles del siguiente partido, promedió el margen de cada equipo en la misma competición y tomó la mitad de la diferencia entre los dos promedios. Cada equipo debía tener al menos cinco partidos anteriores en esa competición.
+GoatLab comparó ambas ventanas sobre **126 partidos** de su base en un corte de noviembre de 2026. Para estimar la **diferencia de goles** del siguiente partido, promedió el margen de cada equipo en la misma competición y tomó la mitad de la diferencia entre los dos promedios. Cada equipo debía tener al menos cinco partidos anteriores en esa competición.
 
 | Ventana | Error absoluto medio en diferencia de goles |
 | --- | ---: |
@@ -39,7 +46,7 @@ También se puede evaluar una media ponderada donde los últimos partidos pesan 
 
 ## El efecto de quién estaba enfrente
 
-Dos equipos pueden lograr **siete puntos en cinco partidos** con rivales completamente distintos. Si uno acumuló esos puntos contra equipos del fondo y el otro afrontó dos partidos de visitante ante líderes, la cifra bruta describe dos muestras con distinta dificultad. Para comparar la forma en serio, hay que mostrar rivales, fecha, competición y localía. Un ajuste por fuerza del contrincante necesita una referencia disponible antes del partido.
+Dos equipos pueden lograr **siete puntos en cinco partidos** con **rivales** completamente distintos. Si uno acumuló esos puntos contra equipos del fondo y el otro afrontó dos partidos de visitante ante líderes, la cifra bruta describe dos muestras con distinta dificultad. Para comparar la forma en serio, hay que mostrar rivales, fecha, competición y localía. Un ajuste por fuerza del contrincante necesita una referencia disponible antes del partido.
 
 En el ejemplo de GoatLab, el margen medio usa la diferencia de goles, así que una goleada aislada pesa más que un triunfo ajustado. Una variante robusta podría limitar el efecto de una diferencia extrema o combinar el margen con goles esperados si están disponibles de forma comparable. Es una propuesta para otra prueba. Para medir su efecto habría que enfrentar ambas fórmulas sobre los mismos 126 partidos o una muestra posterior equivalente.
 

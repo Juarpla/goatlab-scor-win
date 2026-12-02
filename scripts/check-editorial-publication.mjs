@@ -19,7 +19,8 @@ assert.deepEqual(pages, pages.map((_, index) => pagePath(index + 1)));
 const listings = [];
 for (const path of pages) {
   const html = await read(path);
-  assert.match(html, /Datos <em>jugados\./);
+  assert.match(html, /Posts<em>\./);
+  assert.match(html, />Todos los posts<\/a>/);
   assert.equal((html.match(adSlots) ?? []).length, 1, path);
   assert.match(html, /¿Qué se juega hoy\?/);
   assert.ok((html.match(/class="editorial-card"/g) ?? []).length <= EDITORIAL_PAGE_SIZE, path);
@@ -33,10 +34,14 @@ for (const path of articles) {
   assert.match(html, /<dialog[^>]+id="editorial-sources"/, path);
   assert.match(html, /editorial-(diagram|figure)/, path);
   assert.match(html, /<table\b/, path);
-  assert.match(html, /class="editorial-term"><button[^>]+><strong>[^<]+<\/strong><\/button><span[^>]+><svg class="editorial-term-art"[^>]*>[\s\S]*?<\/svg>/, path);
+  assert.match(html, /<span id="editorial-term-note"[^>]+>[\s\S]*?<svg class="editorial-term-art"[^>]*>[\s\S]*?<\/svg>/, path);
   assert.match(html, /class="editorial-silhouette"[^>]*\.webp"/, path);
   const prose = html.match(/<div class="editorial-prose">([\s\S]*?)<div class="editorial-sources"/)?.[1] ?? '';
-  assert.ok(editorialProseWords(prose.replace(/<span id="editorial-term-note"[\s\S]*?<\/span>/, '')) >= EDITORIAL_MIN_WORDS, path);
+  assert.ok(editorialProseWords(prose) >= EDITORIAL_MIN_WORDS, path);
+  const terms = [...prose.matchAll(/<button class="editorial-term"[^>]+data-editorial-note="([^"]+)"[^>]*><strong>/g)];
+  assert.ok(terms.length >= 4, path);
+  assert.equal(terms.length, [...prose.matchAll(/<strong\b/g)].length, path);
+  assert.equal(new Set(terms.map(term => term[0].match(/id="([^"]+)"/)?.[1])).size, terms.length, path);
   assert.match(html, /<strong>/, path);
   assert.equal((html.match(/class="editorial-card"/g) ?? []).length, 3, path);
   assert.equal((html.match(adSlots) ?? []).length, 2, path);

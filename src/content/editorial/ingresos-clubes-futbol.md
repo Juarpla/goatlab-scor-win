@@ -7,6 +7,13 @@ order: 3
 glossary:
   term: "facturación"
   definition: "Ingresos generados en un periodo antes de descontar gastos. El perímetro depende de qué actividades incluya el informe."
+highlights:
+  - term: "facturación comercial"
+    definition: "Ingresos por acuerdos comerciales como patrocinios. La cifra se lee aparte de televisión y día de partido."
+  - term: "excluye ingresos de traspasos"
+    definition: "El ranking de Deloitte compara la actividad ordinaria. Un resultado de venta de jugadores puede aparecer en las cuentas del club sin entrar en su posición en ese ranking."
+  - term: "temporada y las partidas"
+    definition: "Dos importes solo permiten una comparación directa si cubren periodos y conceptos equivalentes."
 sources:
   - name: "Deloitte · Football Money League 2026"
     url: "https://www.deloitte.com/uk/en/services/financial-advisory/analysis/deloitte-football-money-league.html"
@@ -28,15 +35,15 @@ Los veinte clubes masculinos del ranking Deloitte 2026 generaron **€12.400 mil
 
 ## Qué hace crecer la factura
 
-La facturación comercial, que incluye patrocinios y otros acuerdos, sumó €5.300 millones entre los veinte clubes, alrededor del 43% del total. Los días de partido aportaron €2.400 millones, cerca del 19%. El resto corresponde principalmente al reparto televisivo. La mezcla varía según el club. Un estadio con aforo, localidades premium y actividades durante más días puede cambiar el peso de esa partida; la televisión responde al reparto de cada competición.
+La **facturación comercial**, que incluye patrocinios y otros acuerdos, sumó €5.300 millones entre los veinte clubes, alrededor del 43% del total. Los días de partido aportaron €2.400 millones, cerca del 19%. El resto corresponde principalmente al reparto televisivo. La mezcla varía según el club. Un estadio con aforo, localidades premium y actividades durante más días puede cambiar el peso de esa partida; la televisión responde al reparto de cada competición.
 
-La clasificación excluye ingresos de traspasos. Una venta extraordinaria puede transformar las cuentas de un año, mientras que un nuevo contrato comercial puede aumentar los ingresos durante varias temporadas.
+La clasificación **excluye ingresos de traspasos**. Una venta extraordinaria puede transformar las cuentas de un año, mientras que un nuevo contrato comercial puede aumentar los ingresos durante varias temporadas.
 
 ## Dos cuentas, dos resultados
 
 En el ejercicio siguiente, el Madrid declaró **€1.221,3 millones** antes de enajenaciones de jugadores y **€26,3 millones de beneficio después de impuestos**. Con esas cifras, el beneficio equivale a cerca del 2,2% de los ingresos indicados. El Barcelona informó **€1.060 millones de ingresos ordinarios** y **€18 millones de pérdida neta**, tras partidas extraordinarias e impuestos. Sus cifras tienen perímetros propios y corresponden a 2025/26, un periodo posterior al de la tabla.
 
-Para comparar clubes, conviene mirar primero la temporada y las partidas que incluye cada fuente. Para evaluar su salud financiera hacen falta además salarios, amortización, deuda y liquidez. Un ranking de ventas responde solo a la primera pregunta.
+Para comparar clubes, conviene mirar primero la **temporada y las partidas** que incluye cada fuente. Para evaluar su salud financiera hacen falta además salarios, amortización, deuda y liquidez. Un ranking de ventas responde solo a la primera pregunta.
 
 ## Cómo comparar estadios y televisión
 

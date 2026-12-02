@@ -7,6 +7,13 @@ order: 5
 glossary:
   term: "participación"
   definition: "Componente de la bolsa asignado por acudir al torneo; FIFA publica el rendimiento deportivo en otro bloque."
+highlights:
+  - term: "US$525 millones"
+    definition: "Parte de la bolsa del Mundial de Clubes de 2025 repartida por participación. Los resultados deportivos alimentan el segundo bloque."
+  - term: "US$475 millones"
+    definition: "Bloque de rendimiento: corresponde al recorrido deportivo de los equipos dentro del torneo."
+  - term: "programa de solidaridad"
+    definition: "Programa distinto de los premios a los participantes. Consulta la memoria de FIFA para distinguir lo anunciado de lo liquidado."
 sources:
   - name: "FIFA · Modelo de distribución de premios"
     url: "https://inside.fifa.com/es/organisation/news/mundial-clubes-fifa-2025-premios-record-programa-solidaridad-sin-precedentes"
@@ -16,7 +23,7 @@ sources:
     url: "https://vod.fifa.com/official-documents/annual-report/2025/financials/2025-financial-statements/notes/30-reserves"
 ---
 
-El Mundial de Clubes de 2025 repartió **US$1.000 millones** entre 32 participantes. La FIFA destinó US$525 millones a la participación y US$475 millones al rendimiento. El primer componente dependía del origen del club y, en el caso europeo, de un criterio deportivo y comercial. El segundo premiaba el resultado de cada partido de grupo y el avance en las eliminatorias.
+El Mundial de Clubes de 2025 repartió **US$1.000 millones** entre 32 participantes. La FIFA destinó **US$525 millones** a la participación y **US$475 millones** al rendimiento. El primer componente dependía del origen del club y, en el caso europeo, de un criterio deportivo y comercial. El segundo premiaba el resultado de cada partido de grupo y el avance en las eliminatorias.
 
 ## Cuánto valía cada paso
 
@@ -36,7 +43,7 @@ La última partida es de US$40 millones para el campeón o US$30 millones para e
 
 ## El premio y el dinero para otros clubes
 
-El total distribuido a quienes jugaron el torneo se puede verificar en las cuentas anuales de la FIFA. La FIFA también anunció un programa de solidaridad para clubes no participantes con un tope de US$250 millones. Su informe de cierre recoge el avance de la implementación. Para evaluar el alcance de esa ayuda, la cifra a seguir es cuánto se termina distribuyendo, junto con los criterios de acceso.
+El total distribuido a quienes jugaron el torneo se puede verificar en las cuentas anuales de la FIFA. La FIFA también anunció un **programa de solidaridad** para clubes no participantes con un tope de US$250 millones. Su informe de cierre recoge el avance de la implementación. Para evaluar el alcance de esa ayuda, la cifra a seguir es cuánto se termina distribuyendo, junto con los criterios de acceso.
 
 ## La participación cambia el punto de partida
 

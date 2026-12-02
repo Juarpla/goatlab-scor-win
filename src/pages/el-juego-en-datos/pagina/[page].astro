@@ -12,4 +12,4 @@ const pageNumber = /^[1-9]\d*$/.test(raw) ? Number(raw) : NaN;
 const page = await editorialPage(env.GOATLAB_DB, pageNumber, Astro.response);
 ---
 {page ? <EditorialList {...page}/> :
-  <MatchNotice title={Astro.response.status === 503 ? 'Datos jugados no está disponible' : 'Página editorial no encontrada'} message="Puedes volver al listado de Datos jugados desde el menú."/>}
+  <MatchNotice title={Astro.response.status === 503 ? 'Posts no está disponible' : 'Página editorial no encontrada'} message="Puedes volver al listado de Posts desde el menú."/>}

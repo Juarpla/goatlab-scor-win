@@ -7,6 +7,13 @@ order: 14
 glossary:
   term: "amortización"
   definition: "Distribución del coste registrado de un activo durante los ejercicios en los que se consume."
+highlights:
+  - term: "inmovilizado intangible deportivo"
+    definition: "En este ejemplo, registro contable del derecho adquirido por el club. Su saldo cambia con amortizaciones, bajas y ajustes."
+  - term: "24 millones de valor contable"
+    definition: "Resultado al cerrar el primer año: 36 millones iniciales menos 12 millones de amortización."
+  - term: "calendario de pagos"
+    definition: "Indica cuándo sale el efectivo. En el ejemplo, los 28 y 8 millones siguen un calendario distinto de los cargos anuales de 12 millones."
 sources:
   - name: "UEFA, reglamento de sostenibilidad 2026, anexo G.3"
     url: "https://documents.uefa.com/api/khub/maps/N_SrSLk1~YFaXcjvn3uSCw/topics/mbp0thahzVgyytKVZPxyiQ/content"
@@ -20,15 +27,15 @@ La **amortización** explica cómo se consume el valor contable de un fichaje. S
 
 ## El registro inicial y la duración del contrato
 
-En las cuentas del club comprador, la adquisición de una inscripción con coste puede producir un alta en el inmovilizado intangible deportivo. La denominación describe un derecho vinculado al registro del jugador. Para leerlo en un informe anual, busca el cuadro de movimientos de activos y localiza las altas. El gasto de amortización suele aparecer en otra línea y el saldo al cierre responde también a bajas y otros ajustes del conjunto de inscripciones.
+En las cuentas del club comprador, la adquisición de una inscripción con coste puede producir un alta en el **inmovilizado intangible deportivo**. La denominación describe un derecho vinculado al registro del jugador. Para leerlo en un informe anual, busca el cuadro de movimientos de activos y localiza las altas. El gasto de amortización suele aparecer en otra línea y el saldo al cierre responde también a bajas y otros ajustes del conjunto de inscripciones.
 
 El anexo G.3 del reglamento UEFA de sostenibilidad de 2026 explica el tratamiento del registro permanente para los clubes sujetos a esa edición. La duración relevante, la fecha desde la que se reconoce el coste y el tratamiento de una extensión contractual requieren consultar las reglas aplicables y la política contable de la entidad. La división de 36 entre tres presentada aquí utiliza tres ejercicios completos, con un contrato que comienza al inicio del primero.
 
-La inscripción se trata en el ejemplo como un activo por 36 millones, aunque haya una parte por pagar. Si el club desembolsa 28 millones al comienzo, queda una obligación de ocho millones con el vendedor. La cuantía pendiente pertenece al calendario de pagos. El valor del activo al cierre depende del tiempo transcurrido y de los ajustes contables pertinentes. Anotar cada elemento en su columna evita tratar un saldo de deuda como si fuera valor deportivo.
+La inscripción se trata en el ejemplo como un activo por 36 millones, aunque haya una parte por pagar. Si el club desembolsa 28 millones al comienzo, queda una obligación de ocho millones con el vendedor. La cuantía pendiente pertenece al **calendario de pagos**. El valor del activo al cierre depende del tiempo transcurrido y de los ajustes contables pertinentes. Anotar cada elemento en su columna evita tratar un saldo de deuda como si fuera valor deportivo.
 
 ## Tres ejercicios, dos calendarios
 
-Al final del primer ejercicio el club lleva 12 millones de amortización a la cuenta de resultados y conserva 24 millones de valor contable. Su caja ya soportó un pago de 28 millones. La diferencia de 16 millones entre desembolso y amortización de ese ejercicio no se vuelve una pérdida adicional por sí misma. Refleja que se adelantó parte del pago del derecho que se utilizará durante la vigencia del contrato.
+Al final del primer ejercicio el club lleva 12 millones de amortización a la cuenta de resultados y conserva **24 millones de valor contable**. Su caja ya soportó un pago de 28 millones. La diferencia de 16 millones entre desembolso y amortización de ese ejercicio no se vuelve una pérdida adicional por sí misma. Refleja que se adelantó parte del pago del derecho que se utilizará durante la vigencia del contrato.
 
 En el segundo ejercicio sale de caja la cuota final de ocho millones y el coste de amortización vuelve a ser 12. El club ya pagó la totalidad del precio al vendedor. Como quedan doce meses de vida útil en el ejemplo, registra todavía 12 millones de valor contable al cierre. En el tercer ejercicio vence ese tramo final, de modo que el cargo es de 12 millones sin una nueva transferencia de efectivo al vendedor.
 

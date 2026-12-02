@@ -8,6 +8,15 @@ figure: earnings
 glossary:
   term: "ingresos fuera de la cancha"
   definition: "Estimación de patrocinios, apariciones y negocios personales. Forbes la publica aparte de la actividad deportiva."
+highlights:
+  - term: "US$300 millones"
+    definition: "Estimación total de Forbes para Cristiano Ronaldo en 2026: US$250 millones por actividad futbolística y US$50 millones fuera de la cancha."
+  - term: "US$250 millones"
+    definition: "Componente deportivo estimado de Ronaldo. Representa cinco sextos de su ingreso total en la edición de Forbes de 2026."
+  - term: "patrocinios, apariciones y otros negocios personales"
+    definition: "La columna «Fuera» agrupa estas actividades. Compárala por separado con el componente deportivo de la misma edición."
+  - term: "estimaciones brutas"
+    definition: "Cifras previas a impuestos y comisiones. Sirven para comparar ingresos estimados, mientras que el dinero neto requiere datos adicionales."
 sources:
   - name: "Forbes · Ranking y metodología de 2026"
     url: "https://www.forbes.com/sites/hanktucker/2026/10/17/the-worlds-highest-paid-soccer-players-2026/"
@@ -21,11 +30,11 @@ sources:
     url: "https://www.forbes.com/sites/justinbirnbaum/2022/10/07/the-worlds-highest-paid-soccer-players-2022-kylian-mbappe-claims-no-1-while-erling-haaland-debuts/"
 ---
 
-Forbes estima que Cristiano Ronaldo ganará **US$300 millones** en su edición 2026. Los US$250 millones vinculados a su actividad futbolística en Al Nassr superan los ingresos combinados de Lionel Messi y Kylian Mbappé, segundo y tercero de la lista. Messi, por su parte, encabeza la columna de ingresos fuera de la cancha.
+Forbes estima que Cristiano Ronaldo ganará **US$300 millones** en su edición 2026. Los **US$250 millones** vinculados a su actividad futbolística en Al Nassr superan los ingresos combinados de Lionel Messi y Kylian Mbappé, segundo y tercero de la lista. Messi, por su parte, encabeza la columna de ingresos fuera de la cancha.
 
 ## El ranking de 2026
 
-Cifras en millones de dólares. Los clubes corresponden al momento de publicación del ranking. La columna «Fútbol» incluye bonos y ciertos acuerdos de imagen; «Fuera» recoge patrocinios, apariciones y otros negocios personales.
+Cifras en millones de dólares. Los clubes corresponden al momento de publicación del ranking. La columna «Fútbol» incluye bonos y ciertos acuerdos de imagen; «Fuera» recoge **patrocinios, apariciones y otros negocios personales**.
 
 | # | Futbolista | Club | Fútbol | Fuera | Total |
 | ---: | --- | --- | ---: | ---: | ---: |
@@ -60,7 +69,7 @@ Ronaldo y Messi concentran **US$445 millones**, el 47,2% de los US$942 millones 
 
 La brecha entre Ronaldo y Messi es de US$155 millones. Para acortarla, tendría que cambiar mucho el ingreso futbolístico del líder, subir de manera extraordinaria el de otro jugador o darse ambas cosas. La cifra de Lamine Yamal muestra otra dinámica. Sus US$20 millones comerciales ya representan el 36% de su total. En futuras ediciones podrá verse si el crecimiento llega por el contrato del club, por patrocinios o por ambos.
 
-Forbes publica estimaciones brutas antes de impuestos y comisiones. El periodo deportivo de 2026 es la temporada 2026/27 salvo Messi, cuya proyección usa el año natural 2026. La serie permite seguir el liderazgo entre ediciones. Los US$300 millones son el máximo de este tramo comparado y el máximo de la edición de 2026.
+Forbes publica **estimaciones brutas** antes de impuestos y comisiones. El periodo deportivo de 2026 es la temporada 2026/27 salvo Messi, cuya proyección usa el año natural 2026. La serie permite seguir el liderazgo entre ediciones. Los US$300 millones son el máximo de este tramo comparado y el máximo de la edición de 2026.
 
 
 ## Cinco preguntas distintas

@@ -29,28 +29,88 @@ const glossaryIllustrations = {
   'el-juego-y-sus-numeros': '<path d="M38 12h25v29H38m6-29v29m7-29v29m6-29v29M38 22h25M38 32h25"/><path d="M11 39Q24 12 56 17m-7-5 7 5-8 4" pathLength="1"/><circle cx="10" cy="40" r="4"/>',
 };
 
-export function annotateEditorialProse(parts, glossary, category) {
-  const { term, definition } = glossary ?? {};
-  if (!term || !definition) return parts;
-  const escape = value => value.replace(/[&<>"']/g, char =>
-    ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' })[char]);
-  const phrase = new RegExp(`(?<![\\p{L}\\p{N}])${term.replace(/[.*+?^${}()|[\]\\]/g, '\\$&')}(?![\\p{L}\\p{N}])`, 'iu');
-  const illustration = `<svg class="editorial-term-art" viewBox="0 0 74 56" width="74" height="56" aria-hidden="true" focusable="false">${glossaryIllustrations[editorialTopic(category).slug]}</svg>`;
-  let annotated = false;
-  return parts.map(html => html.replace(/<p\b[^>]*>[\s\S]*?<\/p>/gi, paragraph => {
-    if (annotated) return paragraph;
-    return paragraph.replace(/<a\b[^>]*>[\s\S]*?<\/a>|<code\b[^>]*>[\s\S]*?<\/code>|<strong>([^<]+)<\/strong>|<[^>]+>|[^<]+/gi, (chunk, emphasized) => {
-      if (annotated || (!emphasized && chunk.startsWith('<'))) return chunk;
-      const text = emphasized ?? chunk;
-      const match = text.match(phrase);
-      if (!match) return chunk;
-      annotated = true;
-      const preserveEmphasis = value => emphasized && value ? `<strong>${value}</strong>` : value;
-      const before = preserveEmphasis(text.slice(0, match.index));
-      const after = preserveEmphasis(text.slice(match.index + match[0].length));
-      return `${before}<span class="editorial-term"><button type="button" aria-describedby="editorial-term-note" aria-expanded="false"><strong>${match[0]}</strong></button><span id="editorial-term-note" class="editorial-term-note" role="tooltip">${illustration}${escape(definition)}</span></span>${after}`;
+export function editorialGlossarySvg(category) {
+  return `<svg class="editorial-term-art" viewBox="0 0 74 56" width="74" height="56" aria-hidden="true" focusable="false">${glossaryIllustrations[editorialTopic(category).slug]}</svg>`;
+}
+
+const escapeHtml = value => value.replace(/[&<>"']/g, char =>
+  ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' })[char]);
+
+function plainText(html) {
+  return html.replace(/<[^>]*>/g, '').replace(/&(amp|lt|gt|quot|apos|nbsp|#39|#x27);/gi,
+    (entity, key) => ({ amp: '&', lt: '<', gt: '>', quot: '"', apos: "'", nbsp: ' ', '#39': "'", '#x27': "'" })[key.toLowerCase()])
+    .replace(/\s+/g, ' ').trim();
+}
+const noteKey = value => value.trim().toLocaleLowerCase('es');
+const strongText = /<strong(?:\s[^>]*)?>([\s\S]*?)<\/strong>/gi;
+const inlineText = /<a\b[^>]*>[\s\S]*?<\/a>|<code\b[^>]*>[\s\S]*?<\/code>|<strong\b[^>]*>[\s\S]*?<\/strong>|<[^>]+>|[^<]+/gi;
+const sentences = new Intl.Segmenter('es', { granularity: 'sentence' });
+
+function surroundingText(block, term) {
+  const text = plainText(block);
+  const segments = [...sentences.segment(text)].map(({ segment }) => segment.trim());
+  const index = segments.findIndex(segment => noteKey(segment).includes(noteKey(term)));
+  const sentence = index < 0 ? text : noteKey(segments[index]) === noteKey(term) && segments[index + 1]
+    ? segments.slice(index, index + 2).join(' ') : segments[index];
+  return sentence.length > 225 ? sentence.slice(0, 222).replace(/\s+\S*$/, '') + '…' : sentence;
+}
+
+export function annotateEditorialProse(parts, glossary, notes = []) {
+  const definitions = new Map(notes.map(({ term, definition }) => [noteKey(term), definition]));
+  const mainTerm = glossary?.term?.trim();
+  const mainKey = mainTerm ? noteKey(mainTerm) : null;
+  const mainDefinition = glossary?.definition?.trim();
+  if (mainKey && mainDefinition) definitions.set(mainKey, mainDefinition);
+  const phrase = mainKey && mainDefinition
+    ? new RegExp(`(?<![\\p{L}\\p{N}])${mainTerm.replace(/[.*+?^${}()|[\]\\]/g, '\\$&')}(?![\\p{L}\\p{N}])`, 'iu')
+    : null;
+  let mainMarked = !phrase || parts.some(html => [...html.matchAll(strongText)]
+    .some(([, label]) => phrase.test(plainText(label))));
+  let helpIndex = 0;
+
+  const annotate = (block, context) => block.replace(
+    /<a\b[^>]*>[\s\S]*?<\/a>|<code\b[^>]*>[\s\S]*?<\/code>|<strong\b[^>]*>([\s\S]*?)<\/strong>/gi,
+    (token, label) => {
+      if (!label) return token;
+      const text = plainText(label);
+      if (!text) return token;
+      const key = noteKey(text);
+      const isGlossary = phrase?.test(text);
+      const definition = definitions.get(key) || (isGlossary && mainDefinition) || context?.(text) || surroundingText(block, text);
+      const id = `editorial-term-${++helpIndex}`;
+      return `<button class="editorial-term" id="${id}" type="button" aria-controls="editorial-term-note" aria-expanded="false" data-editorial-note="${escapeHtml(definition)}"${isGlossary ? ' data-editorial-glossary' : ''}><strong>${label}</strong></button>`;
+    },
+  );
+
+  const table = html => {
+    const header = html.match(/<thead\b[^>]*>[\s\S]*?<\/thead>/i)?.[0] ?? '';
+    const columns = Array.from(header.matchAll(/<th\b[^>]*>([\s\S]*?)<\/th>/gi), match => plainText(match[1]));
+    const caption = plainText(html.match(/<caption\b[^>]*>([\s\S]*?)<\/caption>/i)?.[1] ?? '');
+    return html.replace(/<tr\b[^>]*>[\s\S]*?<\/tr>/gi, row => {
+      const cells = Array.from(row.matchAll(/<t[dh]\b[^>]*>([\s\S]*?)<\/t[dh]>/gi), match => plainText(match[1]));
+      const rowLabel = cells.find((cell, i) => columns[i] && /[\p{L}]/u.test(cell) && i < 2);
+      let column = 0;
+      return row.replace(/<t[dh]\b[^>]*>[\s\S]*?<\/t[dh]>/gi, cell => {
+        const heading = columns[column++];
+        return annotate(cell, label => [rowLabel !== label && rowLabel, heading && heading !== label && `${heading}: ${label}`, caption]
+          .filter(Boolean).join(' · ') || label);
+      });
     });
-  }));
+  };
+
+  return parts.map(html => {
+    if (!mainMarked) {
+      html = html.replace(/<p\b[^>]*>[\s\S]*?<\/p>/gi, block => block.replace(inlineText, token => {
+        if (mainMarked || token.startsWith('<')) return token;
+        return token.replace(phrase, label => {
+          mainMarked = true;
+          return `<strong>${label}</strong>`;
+        });
+      }));
+    }
+    return html.replace(/<table\b[^>]*>[\s\S]*?<\/table>|<(p|li|figcaption|h[2-6])\b[^>]*>[\s\S]*?<\/\1>|<strong\b[^>]*>[\s\S]*?<\/strong>/gi,
+      block => /^<table\b/i.test(block) ? table(block) : annotate(block));
+  });
 }
 
 export function safeEditorialLink(value) {

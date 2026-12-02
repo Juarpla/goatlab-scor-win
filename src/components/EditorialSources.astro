@@ -15,7 +15,7 @@ const { sources } = Astro.props;
     <ul role="list">
       {sources.filter(({ url }) => safeEditorialLink(url)).map(({ name, url }) => <li><a href={url}>
         <svg viewBox="0 0 38 38" width="38" height="38" aria-hidden="true"><rect x="8" y="5" width="22" height="28" rx="3"/><path d="M13 13h12" pathLength="1"/><path d="M13 19h12" pathLength="1"/><path d="M13 25h8" pathLength="1"/></svg>
-        <span>{name}<small>{new URL(url).hostname.replace(/^www\./, '')}</small></span>
+        <span><span class="editorial-source-name">{name}</span><small>{new URL(url).hostname.replace(/^www\./, '')}</small></span>
         <Icon size={18}/>
       </a></li>)}
     </ul>

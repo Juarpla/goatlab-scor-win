@@ -7,6 +7,13 @@ order: 22
 glossary:
   term: "ventaja local"
   definition: "Diferencia observada o estimada asociada a jugar en casa, según la métrica y la muestra elegidas."
+highlights:
+  - term: "0,57 puntos por encuentro"
+    definition: "Diferencia entre 1,65 puntos del local y 1,08 del visitante en la liga ficticia, con tres puntos por victoria y uno por empate."
+  - term: "encuentros de ida y vuelta"
+    definition: "Comparar ambos partidos del mismo cruce ayuda a controlar el nombre del rival. Entre fechas aún pueden cambiar forma y plantillas."
+  - term: "sede neutral"
+    definition: "Puede constar un equipo como local en el calendario aunque ninguno juegue en su estadio habitual."
 sources:
   - name: "Fischer y Haucap · Localía y público"
     url: "https://doi.org/10.1111/kykl.12291"
@@ -22,7 +29,7 @@ El indicador cambia cuando cambias la pregunta. Una clasificación te deja compa
 
 En la muestra ficticia, asigna a cada partido un único desenlace: victoria local, empate o victoria visitante. Los tres conteos suman el tamaño de muestra. Si divides 46 y 27 por cien, obtienes 46% y 27%. Al restarlos aparece una brecha de **19 puntos porcentuales**. Si alguien prefiere la proporción de triunfos locales entre partidos con ganador, el denominador es 73 y el resultado ronda el 63%. Explica cuál usas porque ambos porcentajes salen de los mismos partidos.
 
-También puedes medir puntos por equipo. Con el sistema habitual de tres puntos por victoria y uno por empate, los locales de la muestra suman 165 puntos y los visitantes, 108. El cálculo divide ambas sumas por cien y da 1,65 puntos por partido en casa frente a 1,08 fuera. La brecha es de 0,57 puntos por encuentro para cada lado. Este indicador conserva el empate y asigna el peso indicado por la tabla de la competición.
+También puedes medir puntos por equipo. Con el sistema habitual de tres puntos por victoria y uno por empate, los locales de la muestra suman 165 puntos y los visitantes, 108. El cálculo divide ambas sumas por cien y da 1,65 puntos por partido en casa frente a 1,08 fuera. La brecha es de **0,57 puntos por encuentro** para cada lado. Este indicador conserva el empate y asigna el peso indicado por la tabla de la competición.
 
 El promedio de diferencia de goles introduce información que los resultados por sí solos omiten. Para calcularlo, resta al marcador local los goles visitantes de cada encuentro y promedia esas diferencias. Un 4–0 y un 1–0 cuentan igual como victorias, aunque pesan distinto en la media de goles. Mostrar ambas medidas permite detectar que el patrón de una muestra depende de resultados ajustados o de algunas goleadas.
 
@@ -30,7 +37,7 @@ El promedio de diferencia de goles introduce información que los resultados por
 
 Un calendario incompleto puede enfrentar a un club contra varios equipos de la parte alta fuera de casa y contra otros con menor rendimiento como local. La diferencia bruta combina el lugar y la dificultad de la oposición. Decir cuánto influye el estadio exige comparar partidos lo bastante parecidos, o usar un modelo que incluya una medida de fuerza del equipo y del rival.
 
-Un punto de partida reproducible consiste en emparejar los dos encuentros de ida y vuelta del mismo cruce. En una liga regular, ese enfoque devuelve una comparación contra rivales comunes. Al revisar los pares, anota cuándo se celebraron los encuentros. Entre el primero y el segundo pueden cambiar la plantilla, el estado de forma o el entrenador. Eso mantiene visible una limitación que el emparejamiento por nombre del oponente no resuelve.
+Un punto de partida reproducible consiste en emparejar los dos **encuentros de ida y vuelta** del mismo cruce. En una liga regular, ese enfoque devuelve una comparación contra rivales comunes. Al revisar los pares, anota cuándo se celebraron los encuentros. Entre el primero y el segundo pueden cambiar la plantilla, el estado de forma o el entrenador. Eso mantiene visible una limitación que el emparejamiento por nombre del oponente no resuelve.
 
 También se puede ajustar con un modelo de marcadores. El trabajo de Dixon y Coles es una referencia para entender cómo se construyen estimaciones a partir de los resultados del fútbol. En una evaluación temporal, calcula las medidas de fuerza con información disponible antes de cada partido. Usar resultados de semanas siguientes durante el entrenamiento de una predicción previa produciría una estimación que el analista no habría podido reproducir en su fecha.
 
@@ -38,7 +45,7 @@ También se puede ajustar con un modelo de marcadores. El trabajo de Dixon y Col
 
 ## Público, sedes neutrales y diferencias entre ligas
 
-El partido puede tener un local administrativo aun cuando se juegue en una sede neutral. Etiqueta esa condición en el conjunto de datos. Si la pregunta se refiere a jugar en el estadio habitual, una final asignada a un campo neutral pertenece a otra categoría. Incluso dentro de la misma liga pueden darse traslados temporales. Una comprobación de sede ayuda a interpretar correctamente la variable antes de calcular su efecto.
+El partido puede tener un local administrativo aun cuando se juegue en una **sede neutral**. Etiqueta esa condición en el conjunto de datos. Si la pregunta se refiere a jugar en el estadio habitual, una final asignada a un campo neutral pertenece a otra categoría. Incluso dentro de la misma liga pueden darse traslados temporales. Una comprobación de sede ayuda a interpretar correctamente la variable antes de calcular su efecto.
 
 Fischer y Haucap estudiaron los efectos de cambios en la asistencia durante la pandemia en el fútbol alemán. Detectaron una reducción inicial de la ventaja local sin público en la primera categoría, mientras que el cambio equivalente no apareció en el segundo nivel de su estudio. Esa diferencia enseña por qué conviene conservar el contexto: el resultado atañe a las categorías y al periodo investigados. El estudio permite formular preguntas para otras ligas que deben examinarse con sus propios datos.
 

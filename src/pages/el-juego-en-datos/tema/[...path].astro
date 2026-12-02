@@ -13,4 +13,4 @@ if (!topic) Astro.response.status = 404;
 const listing = topic ? await editorialPage(env.GOATLAB_DB, Number(match?.[2] ?? 1), Astro.response, topic) : null;
 ---
 {listing ? <EditorialList {...listing}/> :
-  <MatchNotice title={Astro.response.status === 503 ? 'Datos jugados no está disponible' : 'Tema o página no encontrado'} message="Puedes volver al listado de Datos jugados desde el menú."/>}
+  <MatchNotice title={Astro.response.status === 503 ? 'Posts no está disponible' : 'Tema o página no encontrado'} message="Puedes volver al listado de Posts desde el menú."/>}

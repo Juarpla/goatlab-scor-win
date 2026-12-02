@@ -7,6 +7,13 @@ order: 11
 glossary:
   term: "coste de plantilla"
   definition: "Numerador del ratio UEFA. Agrupa partidas como retribuciones elegibles, amortización de registros y ciertos costes de intermediación."
+highlights:
+  - term: "Primera Sala del CFCB"
+    definition: "Instancia de la UEFA que anunció las decisiones de supervisión mencionadas en este análisis."
+  - term: "amortización de costes de registro"
+    definition: "Cargo contable por distribuir el coste de la inscripción del futbolista a lo largo del plazo que corresponda."
+  - term: "12 meses hasta el 31 de diciembre"
+    definition: "Ventana de referencia citada para las partidas anuales. Comprueba el periodo de cada partida antes de reproducir el ratio."
 sources:
   - name: "UEFA, reglamento de sostenibilidad 2026, artículo 94"
     url: "https://documents.uefa.com/r/UEFA-Club-Licensing-and-Financial-Sustainability-Regulations-2026/Article-94-Squad-cost-rule-Online?contentId=ECUHs41EOPHcoQeGRa3OSA"
@@ -16,13 +23,13 @@ sources:
     url: "https://www.uefa.com/news-media/news/02a6-20fe598acc34-5b167fbb1b19-1000--finalisation-of-club-monitoring-for-the-2025-26-season/"
 ---
 
-<p>El 30 de junio de 2026, la Primera Sala del CFCB cerró la supervisión financiera de la temporada 2025/26 y anunció medidas por incumplimientos de diferentes requisitos de sostenibilidad. Nueve clubes recibieron multas por exceder el <strong>límite del 70%</strong> de coste de plantilla en el año natural 2025.</p>
+<p>El 30 de junio de 2026, la <strong>Primera Sala del CFCB</strong> cerró la supervisión financiera de la temporada 2025/26 y anunció medidas por incumplimientos de diferentes requisitos de sostenibilidad. Nueve clubes recibieron multas por exceder el <strong>límite del 70%</strong> de coste de plantilla en el año natural 2025.</p>
 
 <p>Este mecanismo obliga a cada club a que la suma de sus <strong>costes elegibles de plantilla</strong> no supere el <strong>70% de sus ingresos ajustados</strong>, y las decisiones publicadas combinan multas cuantitativas con restricciones condicionales para futuras campañas.</p>
 
 <h2>Definición del numerador: qué gasta el club</h2>
 
-<p>El artículo 93 del reglamento de sostenibilidad de la UEFA de 2026 establece que el numerador del ratio es la suma de los <strong>gastos por beneficios a empleados</strong> vinculados a jugadores relevantes, la amortización de costes de registro, los ingresos o gastos por cesión y los costes de agentes si no están incluidos en las partidas anteriores. Esta definición delimita los costes que hay que contar para aplicar el límite de forma comparable.</p>
+<p>El artículo 93 del reglamento de sostenibilidad de la UEFA de 2026 establece que el numerador del ratio es la suma de los <strong>gastos por beneficios a empleados</strong> vinculados a jugadores relevantes, la <strong>amortización de costes de registro</strong>, los ingresos o gastos por cesión y los costes de agentes si no están incluidos en las partidas anteriores. Esta definición delimita los costes que hay que contar para aplicar el límite de forma comparable.</p>
 
 <p>En la práctica, el club debe presentar estos datos al organismo; si un gasto no se ajusta a la definición, no entra en el numerador y el ratio baja. <strong>Los costes elegibles</strong> son la base sobre la que se mide la sostenibilidad real de la política deportiva y de fichajes del club.</p>
 
@@ -30,7 +37,7 @@ sources:
 
 <p>El denominador del ratio incluye los <strong>ingresos operativos ajustados</strong>, la ganancia o pérdida neta por enajenación de registros, la depreciación de costes de registro y otros ingresos por transferencias. Esta estructura permite que la UEFA compare la plantilla no solo con la taquilla, sino con el resultado contable de las operaciones de traspaso.</p>
 
-<p>Los artículos 93 y 94 indican que las partidas (e) a (h) se evalúan sobre un <strong>horizonte de 36 meses prorrateado a 12</strong>, mientras que el numerador y los ingresos operativos usan 12 meses hasta el 31 de diciembre. Esta diferencia temporal suaviza las variaciones estacionales y da una imagen más estable del <strong>denominador elegible</strong>.</p>
+<p>Los artículos 93 y 94 indican que las partidas (e) a (h) se evalúan sobre un <strong>horizonte de 36 meses prorrateado a 12</strong>, mientras que el numerador y los ingresos operativos usan <strong>12 meses hasta el 31 de diciembre</strong>. Esta diferencia temporal suaviza las variaciones estacionales y da una imagen más estable del <strong>denominador elegible</strong>.</p>
 
 <h2>Aplicación del límite del 70% en la temporada 2025/26</h2>
 

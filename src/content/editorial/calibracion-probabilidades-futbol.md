@@ -7,6 +7,13 @@ order: 21
 glossary:
   term: "calibración"
   definition: "Relación entre probabilidades anunciadas y frecuencias observadas en pronósticos comparables."
+highlights:
+  - term: "frecuencia observada"
+    definition: "Victorias reales divididas entre los partidos del grupo. Se compara con lo que anunció el modelo para ese mismo grupo."
+  - term: "puntos porcentuales"
+    definition: "Unidad para la resta entre dos porcentajes. En la fila del 60%, observar 48% supone una brecha de doce puntos."
+  - term: "25 partidos"
+    definition: "Es el grupo más pequeño del ejemplo. Que observe exactamente 80% aporta evidencia limitada sobre el ajuste futuro."
 sources:
   - name: "Gneiting, Balabdaoui y Raftery · Calibration and sharpness"
     url: "https://academic.oup.com/jrsssb/article/69/2/243/7109375"
@@ -14,7 +21,7 @@ sources:
     url: "https://doi.org/10.1175/1520-0493(1950)078%3C0001:VOFEIT%3E2.0.CO;2"
 ---
 
-Evaluar la calidad de las probabilidades de fútbol exige ir más allá de la precisión inmediata de un partido. La métrica central es la **calibración**, que mide si la frecuencia observada de eventos coincide con la probabilidad anunciada por el modelo. Si un sistema predice victoria local con un 30% de probabilidad, en el largo plazo debe ocurrir aproximadamente en 3 de cada 10 casos similares.
+Evaluar la calidad de las probabilidades de fútbol exige ir más allá de la precisión inmediata de un partido. La métrica central es la **calibración**, que mide si la **frecuencia observada** de eventos coincide con la probabilidad anunciada por el modelo. Si un sistema predice victoria local con un 30% de probabilidad, en el largo plazo debe ocurrir aproximadamente en 3 de cada 10 casos similares.
 
 Esta guía explica cómo construir una **tabla de confiabilidad** para auditar ese ajuste. Analizaremos tres niveles de probabilidad exacta (30%, 60% y 80%) con volúmenes de datos concretos. Aprenderemos a calcular la diferencia entre lo observado y lo pronosticado, identificando qué filas presentan mayor incertidumbre y distinguimos la calibración de otras métricas como la resolución.
 
@@ -30,9 +37,9 @@ Asumimos que en el nivel del 30% de probabilidad de victoria local, el modelo em
 
 Un lector debe poder reproducir los cálculos básicos para verificar la calibración. Tomemos el nivel del 30%. Cada uno de los 100 partidos del grupo recibió una probabilidad de victoria local del 30%. En nuestra muestra, **31** de esos 100 partidos terminaron con victoria del local. Calculamos la frecuencia observada dividiendo los éxitos por el total: 31 dividido 100 es 31%. La diferencia es la observada menos la pronosticada: 31% menos 30% igual a **+1** punto porcentual. El modelo estuvo ligeramente conservador.
 
-Ahora aplicamos la lógica al nivel del 60%. A cada uno de los 100 partidos de esa fila le correspondía una probabilidad de victoria local del 60%. En nuestra muestra, **48** de esos 100 partidos terminaron con victoria del local. La frecuencia observada es 48 dividido 100, o 48%. La diferencia es 48% menos 60%, lo que resulta en **-12** puntos porcentuales. Aquí el modelo sobreestimó la probabilidad de victoria local en relación con la realidad observada en este bloque.
+Ahora aplicamos la lógica al nivel del 60%. A cada uno de los 100 partidos de esa fila le correspondía una probabilidad de victoria local del 60%. En nuestra muestra, **48** de esos 100 partidos terminaron con victoria del local. La frecuencia observada es 48 dividido 100, o 48%. La diferencia es 48% menos 60%, lo que resulta en **-12** **puntos porcentuales**. Aquí el modelo sobreestimó la probabilidad de victoria local en relación con la realidad observada en este bloque.
 
-Finalizamos con el nivel del 80%. Aquí el modelo asignó 80% de probabilidad de victoria local a cada uno de los 25 partidos. En nuestra muestra, **20** de esos 25 partidos terminaron con victoria del local. La frecuencia observada es 20 dividido 25. Para facilitar la comparación, convertimos esto en porcentajes: 20 entre 25 es igual a 0,80, que es **80%**. La diferencia es 80% menos 80%, igual a **0** puntos porcentuales. En esta fila específica, la calibración es perfecta, aunque el tamaño muestral es pequeño.
+Finalizamos con el nivel del 80%. Aquí el modelo asignó 80% de probabilidad de victoria local a cada uno de los **25 partidos**. En nuestra muestra, **20** de esos 25 partidos terminaron con victoria del local. La frecuencia observada es 20 dividido 25. Para facilitar la comparación, convertimos esto en porcentajes: 20 entre 25 es igual a 0,80, que es **80%**. La diferencia es 80% menos 80%, igual a **0** puntos porcentuales. En esta fila específica, la calibración es perfecta, aunque el tamaño muestral es pequeño.
 
 <div class="table-wrap"><table><caption>Ejemplo hipotético · Pronósticos de victoria local agrupados por probabilidad</caption><thead><tr><th scope="col">Probabilidad</th><th scope="col">Partidos</th><th scope="col">Victorias</th><th scope="col">Frecuencia</th></tr></thead><tbody><tr><td>30%</td><td>100</td><td>31</td><td>31%</td></tr><tr><td>60%</td><td>100</td><td>48</td><td>48%</td></tr><tr><td>80%</td><td>25</td><td>20</td><td>80%</td></tr></tbody></table></div>
 

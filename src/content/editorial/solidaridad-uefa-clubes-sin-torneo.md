@@ -7,6 +7,13 @@ order: 16
 glossary:
   term: "solidaridad"
   definition: "Distribución de parte de los ingresos de una competición para apoyar a clubes fuera de sus fases principales."
+highlights:
+  - term: "180,6 millones"
+    definition: "Parte distribuida a las asociaciones fuera del top cinco en función de su posición en la lista de acceso de 2025/26."
+  - term: "77,4 millones"
+    definition: "Componente de equilibrio competitivo dentro de la bolsa destinada a asociaciones fuera del top cinco."
+  - term: "clubes elegibles"
+    definition: "El reparto doméstico se calcula después de determinar qué clubes cumplen las condiciones de esa edición."
 sources:
   - name: "UEFA, reparto de solidaridad a clubes sin competición"
     url: "https://www.uefa.com/news-media/news/02a7-212bf41887e6-459c11329667-1000--solidarity-payments-to-non-competing-clubs-strengthening-com/"
@@ -20,9 +27,9 @@ El propósito publicado por UEFA es apoyar al fútbol doméstico, impulsar la fo
 
 ## Cómo se reparte entre asociaciones
 
-En 2025/26, **las cinco asociaciones mejor ubicadas** por el coeficiente de cinco años recibieron una asignación fija de diez millones de euros cada una. El comunicado enumera Inglaterra, Italia, España, Alemania y Francia. Son 50 millones entre las cinco. Los 258 millones restantes correspondieron a las demás asociaciones. Esta primera división identifica a quién se le asigna el fondo, con independencia del número de clubes elegibles en cada liga.
+En 2025/26, **las cinco asociaciones mejor ubicadas** por el coeficiente de cinco años recibieron una asignación fija de diez millones de euros cada una. El comunicado enumera Inglaterra, Italia, España, Alemania y Francia. Son 50 millones entre las cinco. Los 258 millones restantes correspondieron a las demás asociaciones. Esta primera división identifica a quién se le asigna el fondo, con independencia del número de **clubes elegibles** en cada liga.
 
-Para las asociaciones fuera de las cinco primeras, la UEFA repartió 180,6 millones según la posición en la lista de acceso de 2025/26. El organismo reservó otros 77,4 millones para el componente de equilibrio competitivo. Ambas cantidades suman **258 millones**. La distribución europea usa esos criterios primero. Dividir toda la bolsa global por el número de clubes de una sola liga saltaría este paso y daría una estimación sin relación con lo que publicó el organismo.
+Para las asociaciones fuera de las cinco primeras, la UEFA repartió **180,6 millones** según la posición en la lista de acceso de 2025/26. El organismo reservó otros **77,4 millones** para el componente de equilibrio competitivo. Ambas cantidades suman **258 millones**. La distribución europea usa esos criterios primero. Dividir toda la bolsa global por el número de clubes de una sola liga saltaría este paso y daría una estimación sin relación con lo que publicó el organismo.
 
 El componente de equilibrio competitivo se construye a partir del ingreso europeo del club que más obtuvo en cada asociación. La UEFA coloca esas cifras en un fondo virtual y asigna la parte de cada asociación en proporción a su contribución a ese fondo de referencia. Es un criterio para distribuir una bolsa entre asociaciones. Después se aplica el procedimiento doméstico para identificar a los clubes destinatarios.
 

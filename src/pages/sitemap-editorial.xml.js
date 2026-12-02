@@ -18,6 +18,6 @@ export async function GET() {
     });
   } catch (error) {
     console.error('Editorial sitemap unavailable', error);
-    return new Response('Datos jugados temporalmente no disponible', { status: 503, headers: { 'Retry-After': '300', 'Cache-Control': 'no-store' } });
+    return new Response('Posts temporalmente no disponible', { status: 503, headers: { 'Retry-After': '300', 'Cache-Control': 'no-store' } });
   }
 }

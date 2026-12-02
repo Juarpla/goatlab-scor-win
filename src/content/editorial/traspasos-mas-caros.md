@@ -8,6 +8,13 @@ figure: transfers
 glossary:
   term: "cláusula"
   definition: "Importe pactado para que se pueda extinguir el contrato en los términos aplicables. En una tabla de fichajes conviene identificarla por separado."
+highlights:
+  - term: "importe inicial o fijo publicado"
+    definition: "Cantidad documentada que permite ordenar los fichajes. Los pagos que dependen de objetivos se presentan aparte."
+  - term: "millones de euros nominales"
+    definition: "Importes en euros de la época de cada traspaso. Una comparación de poder adquisitivo requeriría convertirlos al mismo año."
+  - term: "cláusulas activadas"
+    definition: "En el caso de Neymar, los representantes abonaron al Barcelona la cláusula necesaria para rescindir el contrato."
 sources:
   - name: "FC Barcelona · Cláusula de Neymar"
     url: "https://www.fcbarcelona.com/en/news/748497/fc-barcelona-communique-on-neymar-jr"
@@ -43,7 +50,7 @@ En agosto de 2017, los representantes de Neymar abonaron **€222 millones** en 
 
 ## Los importes más altos documentados
 
-Selección ordenada por importe inicial o fijo publicado, en millones de euros nominales. Incluye cláusulas activadas. La posición en la tabla depende de qué contratos divulgaron el importe y de la moneda en que lo divulgaron.
+Selección ordenada por **importe inicial o fijo publicado**, en **millones de euros nominales**. Incluye **cláusulas activadas**. La posición en la tabla depende de qué contratos divulgaron el importe y de la moneda en que lo divulgaron.
 
 | Futbolista | Ruta | Año | Importe | Condiciones publicadas |
 | --- | --- | --- | ---: | --- |

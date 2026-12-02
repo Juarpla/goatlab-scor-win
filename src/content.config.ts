@@ -11,6 +11,7 @@ const editorial = defineCollection({
     order: z.number().int().positive(),
     figure: z.enum(['earnings', 'transfers']).optional(),
     glossary: z.object({ term: z.string(), definition: z.string() }).optional(),
+    highlights: z.array(z.object({ term: z.string().min(1), definition: z.string().min(1) })).optional(),
     sources: z.array(z.object({ name: z.string(), url: z.url() })).min(1),
   }),
 });

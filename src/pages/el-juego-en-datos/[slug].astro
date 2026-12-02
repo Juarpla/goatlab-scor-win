@@ -9,7 +9,7 @@ import EditorialCards from '../../components/EditorialCards.astro';
 import EditorialSources from '../../components/EditorialSources.astro';
 import MatchNotice from '../../components/MatchNotice.astro';
 import { getEditorial, listEditorials } from '../../lib/editorial-store.js';
-import { annotateEditorialProse, editorialSilhouette, relatedEditorials } from '../../lib/editorial.js';
+import { annotateEditorialProse, editorialGlossarySvg, editorialSilhouette, relatedEditorials } from '../../lib/editorial.js';
 import '../../styles/editorial.css';
 
 export const prerender = false;
@@ -31,13 +31,13 @@ if (unavailable) {
 Astro.response.headers.set('Cache-Control', 'no-store');
 const sections = article?.bodyHtml ? [...article.bodyHtml.matchAll(/<h2\b/g)] : [];
 const split = sections[Math.floor(sections.length / 2)]?.index ?? article?.bodyHtml?.length ?? 0;
-const [lead, firstHalf, secondHalf, extra] = annotateEditorialProse([
+const [lead, firstHalf, secondHalf, update, extra] = annotateEditorialProse([
   article?.leadHtml ?? '', article?.bodyHtml?.slice(0, split) ?? '',
-  article?.bodyHtml?.slice(split) ?? '', article?.extraHtml ?? '',
-], article?.glossary, article?.category);
+  article?.bodyHtml?.slice(split) ?? '', article?.updateHtml ?? '', article?.extraHtml ?? '',
+], article?.glossary, article?.highlights);
 const dateFormat = new Intl.DateTimeFormat('es-PE', { dateStyle: 'long', timeZone: 'UTC' });
 ---
-{unavailable ? <MatchNotice title={failed ? 'El artículo no está disponible' : article?.retired_at ? 'Este artículo se retiró' : 'Artículo no encontrado'} message="Puedes volver al listado de Datos jugados desde el menú."/> :
+{unavailable ? <MatchNotice title={failed ? 'El artículo no está disponible' : article?.retired_at ? 'Este artículo se retiró' : 'Artículo no encontrado'} message="Puedes volver al listado de Posts desde el menú."/> :
 <Layout title={`${article.title} — GoatLab`} description={article.description}>
   <main class="wrap editorial-article" id="main">
     <article>
@@ -63,29 +63,37 @@ const dateFormat = new Intl.DateTimeFormat('es-PE', { dateStyle: 'long', timeZon
         <EditorialImage image={article.media?.detail}/>
         <img class="editorial-silhouette" src={editorialSilhouette(article.category)} alt="" width="480" height="360" loading="lazy" decoding="async"/>
         <Fragment set:html={secondHalf}/>
-        {article.updateHtml && <Fragment set:html={article.updateHtml}/>}
+        {update && <Fragment set:html={update}/>}
         {article.visual && article.figure && <div class="editorial-extra"><EditorialDiagram visual={article.visual}/><Fragment set:html={extra}/></div>}
+        <span id="editorial-term-note" class="editorial-term-note" role="tooltip" hidden>
+          <Fragment set:html={editorialGlossarySvg(article.category)}/>
+          <span data-editorial-definition></span>
+        </span>
         <EditorialSources sources={article.sources}/>
       </div>
     </article>
     {related.length > 0 && <aside class="editorial-related" aria-labelledby="related-title">
-      <h2 id="related-title">También en Datos jugados</h2>
+      <h2 id="related-title">También en Posts</h2>
       <EditorialCards articles={related} related/>
     </aside>}
     <AdSlot variant="horizontal" slotKey="editorialClose" preview/>
   </main>
 </Layout>}
 <script>
-  const glossary = document.querySelector('.editorial-term');
-  const term = glossary?.querySelector('button');
-  const note = glossary?.querySelector<HTMLElement>('.editorial-term-note');
-  const prose = glossary?.closest('.editorial-prose');
-  if (glossary && term && note && prose) {
+  const note = document.querySelector<HTMLElement>('.editorial-term-note');
+  const definition = note?.querySelector('[data-editorial-definition]');
+  const prose = note?.closest('.editorial-prose');
+
+  if (prose && note && definition) {
+    let active: HTMLButtonElement | null = null;
     let pinned = false;
+    let closeTimer: ReturnType<typeof setTimeout> | undefined;
     const gap = 8;
+
     const position = () => {
+      if (!active) return;
       const column = prose.getBoundingClientRect();
-      const trigger = term.getBoundingClientRect();
+      const trigger = active.getBoundingClientRect();
       const center = (trigger.left + trigger.right) / 2 - column.left;
       const left = Math.max(0, Math.min(center - note.offsetWidth / 2, column.width - note.offsetWidth));
       const above = trigger.bottom + gap + note.offsetHeight > window.innerHeight && trigger.top > note.offsetHeight + gap;
@@ -94,39 +102,69 @@ const dateFormat = new Intl.DateTimeFormat('es-PE', { dateStyle: 'long', timeZon
       note.style.top = `${(above ? trigger.top - gap - note.offsetHeight : trigger.bottom + gap) - column.top}px`;
       note.style.setProperty('--term-anchor', `${Math.max(12, Math.min(center - left, note.offsetWidth - 12))}px`);
     };
-    const show = () => {
-      position();
-      term.setAttribute('aria-expanded', 'true');
-    };
+
     const hide = () => {
+      clearTimeout(closeTimer);
+      active?.setAttribute('aria-expanded', 'false');
+      active?.removeAttribute('aria-describedby');
+      active = null;
       pinned = false;
-      term.setAttribute('aria-expanded', 'false');
+      note.hidden = true;
     };
-    glossary.addEventListener('pointerenter', event => {
-      if (event instanceof PointerEvent && event.pointerType === 'mouse') show();
-    });
-    glossary.addEventListener('pointerleave', () => {
-      if (!pinned && !term.matches(':focus-visible')) hide();
-    });
-    term.addEventListener('focus', () => {
-      if (term.matches(':focus-visible')) show();
-    });
-    term.addEventListener('blur', hide);
-    term.addEventListener('click', () => {
-      if (pinned) hide();
-      else {
-        pinned = true;
-        show();
+
+    const show = (button: HTMLButtonElement, pin = false) => {
+      clearTimeout(closeTimer);
+      if (active === button) {
+        pinned ||= pin;
+        return;
       }
-    });
+      const switching = active !== null;
+      hide();
+      active = button;
+      pinned = pin;
+      definition.textContent = button.dataset.editorialNote ?? '';
+      note.hidden = false;
+      position();
+      if (switching) {
+        for (const animation of note.getAnimations({ subtree: true })) animation.currentTime = 0;
+      }
+      button.setAttribute('aria-expanded', 'true');
+      button.setAttribute('aria-describedby', note.id);
+    };
+
+    const deferClose = () => {
+      clearTimeout(closeTimer);
+      if (!pinned && !active?.matches(':focus-visible')) closeTimer = setTimeout(hide, 180);
+    };
+
+    for (const button of prose.querySelectorAll<HTMLButtonElement>('button.editorial-term')) {
+      button.addEventListener('pointerenter', event => {
+        if (event.pointerType === 'mouse') show(button);
+      });
+      button.addEventListener('pointerleave', () => {
+        if (active === button) deferClose();
+      });
+      button.addEventListener('focus', () => {
+        if (button.matches(':focus-visible')) show(button);
+      });
+      button.addEventListener('blur', () => {
+        if (active === button) hide();
+      });
+      button.addEventListener('click', () => {
+        if (active === button && pinned) hide();
+        else show(button, true);
+      });
+    }
+
+    note.addEventListener('pointerenter', () => clearTimeout(closeTimer));
+    note.addEventListener('pointerleave', deferClose);
     document.addEventListener('keydown', event => {
       if (event.key === 'Escape') hide();
     });
     document.addEventListener('pointerdown', event => {
-      if (event.target instanceof Node && !glossary.contains(event.target)) hide();
+      if (event.target instanceof Node && !active?.contains(event.target) && !note.contains(event.target)) hide();
     });
-    window.addEventListener('resize', () => {
-      if (term.getAttribute('aria-expanded') === 'true') position();
-    });
+    window.addEventListener('resize', position);
+    window.addEventListener('scroll', position, { capture: true, passive: true });
   }
 </script>

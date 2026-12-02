@@ -7,6 +7,13 @@ order: 12
 glossary:
   term: "pilar de valor"
   definition: "Componente del reparto centralizado que combina clasificaciones definidas por el valor de los derechos y los coeficientes."
+highlights:
+  - term: "participaciones iguales"
+    definition: "Parte fija de la fase de liga: la estimación por club se divide en anticipo y saldo."
+  - term: "666 participaciones"
+    definition: "Unidades del bono de clasificación. El último equipo recibe una, el primero 36 y cada posición intermedia la cantidad correspondiente."
+  - term: "26,32 millones"
+    definition: "Subtotal hipotético de entrada y resultados. Quedan por calcular el valor, la posición final y las eliminatorias."
 sources:
   - name: "UEFA, circular 32/2025 sobre el reparto 2025/26"
     url: "https://editorial.uefa.com/resources/029a-1e0b5460b86d-31e6cad26358-1000/20250616_circular_2025_32_en.pdf"
@@ -20,15 +27,15 @@ Los **914 millones** que aparecen en la circular corresponden al pilar de rendim
 
 ## El dinero por entrar en la fase de liga
 
-La UEFA presupuestó 670 millones para las participaciones iguales. La circular estimó que cada uno de los 36 clasificados podía recibir **18,62 millones de euros**, con un primer pago de 17,87 millones y un saldo de 750.000 euros. Son dos tramos del mismo concepto. En una hoja de cálculo, registra el importe de participación una sola vez. Si también quieres seguir la caja, abre una columna para cada momento del calendario de pago.
+La UEFA presupuestó 670 millones para las **participaciones iguales**. La circular estimó que cada uno de los 36 clasificados podía recibir **18,62 millones de euros**, con un primer pago de 17,87 millones y un saldo de 750.000 euros. Son dos tramos del mismo concepto. En una hoja de cálculo, registra el importe de participación una sola vez. Si también quieres seguir la caja, abre una columna para cada momento del calendario de pago.
 
 Esta es la parte más fácil de incluir en un escenario una vez conocida la clasificación. Si elaboras el presupuesto antes del partido decisivo, crea un escenario alternativo sin entrada a la fase de liga. En particular, la UEFA identificó un pago a los clubes eliminados en los *play-offs* de clasificación de la Champions. El ingreso previsto para ese desenlace tiene su propia línea. Sumárselo al importe de entrada del club que gana esa eliminatoria infla el subtotal.
 
 ## Qué paga una victoria y qué paga la clasificación
 
-En la fase de liga de la Champions 2025/26, una victoria aportaba **2,1 millones de euros** en la previsión y un empate, 700.000 euros. Un club ficticio con tres victorias y dos empates acumularía 6,3 millones por sus triunfos y 1,4 millones por los empates. El resultado, 7,7 millones, es la partida de resultados de esos encuentros. Con la entrada de 18,62 millones, el subtotal de los dos conceptos sería 26,32 millones.
+En la fase de liga de la Champions 2025/26, una victoria aportaba **2,1 millones de euros** en la previsión y un empate, 700.000 euros. Un club ficticio con tres victorias y dos empates acumularía 6,3 millones por sus triunfos y 1,4 millones por los empates. El resultado, 7,7 millones, es la partida de resultados de esos encuentros. Con la entrada de 18,62 millones, el subtotal de los dos conceptos sería **26,32 millones**.
 
-El rendimiento tiene otra capa. La UEFA divide el bono de clasificación de la fase de liga en 666 participaciones. El último de los 36 equipos recibe una, el siguiente dos y el primero 36. A la valoración inicial de 275.000 euros por participación, el primer puesto partiría de 9,9 millones en ese concepto. El dinero que queda sin adjudicar por los empates eleva el valor de las participaciones. Por eso el importe inicial sirve para reconstruir un escenario provisional.
+El rendimiento tiene otra capa. La UEFA divide el bono de clasificación de la fase de liga en **666 participaciones**. El último de los 36 equipos recibe una, el siguiente dos y el primero 36. A la valoración inicial de 275.000 euros por participación, el primer puesto partiría de 9,9 millones en ese concepto. El dinero que queda sin adjudicar por los empates eleva el valor de las participaciones. Por eso el importe inicial sirve para reconstruir un escenario provisional.
 
 Los equipos del primero al octavo puesto tenían previstos dos millones adicionales. Del noveno al decimosexto, un millón. Registra ese bono aparte de las participaciones por posición. Si comparas a dos clubes con el mismo número de victorias y empates, sus ingresos de fase de liga aún pueden diferir porque la posición final determina cuántas participaciones reciben y si obtienen ese complemento.
 

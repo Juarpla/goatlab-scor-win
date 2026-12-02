@@ -7,6 +7,13 @@ order: 9
 glossary:
   term: "Brier"
   definition: "Puntuación que compara las probabilidades pronosticadas con el desenlace observado. Un valor menor indica menor error cuadrático."
+highlights:
+  - term: "capturas fechadas antes del saque"
+    definition: "Permiten comprobar qué sabía el pronosticador en el momento de la estimación y detectar información que llegó después."
+  - term: "frecuencias históricas"
+    definition: "Sirven como referencia sencilla. Compáralas con el modelo sobre el mismo conjunto de partidos y desenlaces."
+  - term: "distancia cuadrática"
+    definition: "Se eleva al cuadrado la diferencia entre probabilidad y resultado observado. Los errores confiados pesan más en el promedio."
 sources:
   - name: "Glenn W. Brier · Artículo original en Monthly Weather Review"
     url: "https://doi.org/10.1175/1520-0493(1950)078%3C0001:VOFEIT%3E2.0.CO;2"
@@ -22,11 +29,11 @@ Escribamos local, empate y visitante en ese orden. Si el partido empata, los val
 
 ## La prueba empieza antes del saque
 
-Guarda el pronóstico, la hora efectiva de cálculo y el inicio del encuentro. Evalúa únicamente capturas fechadas antes del saque. Si el partido se reprograma y cambia de contexto, vincula cada captura al horario y a la versión de datos correspondientes. Une después el marcador oficial y conserva los partidos ausentes en el recuento de cobertura.
+Guarda el pronóstico, la hora efectiva de cálculo y el inicio del encuentro. Evalúa únicamente **capturas fechadas antes del saque**. Si el partido se reprograma y cambia de contexto, vincula cada captura al horario y a la versión de datos correspondientes. Une después el marcador oficial y conserva los partidos ausentes en el recuento de cobertura.
 
 En el primer corte que aplicó este requisito, GoatLab encontró 337 registros de encuentros en su archivo de capturas y ninguno contaba con una marca de cálculo verificable bajo la nueva regla. La evaluación de la serie empezará con las capturas que registren la hora efectiva de cálculo y cuenten con marcador final.
 
-Para que la mejora sea interpretable, compara en la misma muestra con una referencia, por ejemplo las frecuencias históricas de local, empate y visitante que estaban disponibles en cada corte. Mide además calibración por intervalos. Si la categoría que recibe alrededor de 60% ocurre mucho menos que seis veces de cada diez en una muestra amplia, hay indicios de exceso de confianza. Para una competición con pocos casos, conviene mostrar el tamaño de la muestra antes de sacar una conclusión.
+Para que la mejora sea interpretable, compara en la misma muestra con una referencia, por ejemplo las **frecuencias históricas** de local, empate y visitante que estaban disponibles en cada corte. Mide además calibración por intervalos. Si la categoría que recibe alrededor de 60% ocurre mucho menos que seis veces de cada diez en una muestra amplia, hay indicios de exceso de confianza. Para una competición con pocos casos, conviene mostrar el tamaño de la muestra antes de sacar una conclusión.
 
 ## Cómo montar una tabla de calibración
 
@@ -44,7 +51,7 @@ El Brier general resume el resultado, pero una mejora pequeña puede depender de
 
 Dos modelos pueden señalar al mismo equipo favorito con probabilidades distintas. El top-1 premia solo la dirección del acierto, no la magnitud del error. Si ambos adivinan al ganador, obtienen una unidad idéntica en esa métrica. El ranking por acierto oculta la distancia numérica entre la certeza declarada y la realidad observada en el marcador final del encuentro.
 
-La puntuación Brier mide la distancia cuadrática entre las probabilidades y el resultado observado. Dos modelos pueden elegir al mismo favorito, aunque uno le asigne 50% y el otro 90%. Al evaluar una serie de partidos, esas diferencias de confianza afectan a la puntuación incluso cuando el acierto del favorito coincide. Harían falta muchos pronósticos para apreciar cómo se comporta cada modelo.
+La puntuación Brier mide la **distancia cuadrática** entre las probabilidades y el resultado observado. Dos modelos pueden elegir al mismo favorito, aunque uno le asigne 50% y el otro 90%. Al evaluar una serie de partidos, esas diferencias de confianza afectan a la puntuación incluso cuando el acierto del favorito coincide. Harían falta muchos pronósticos para apreciar cómo se comporta cada modelo.
 
 Publica la escala empleada. Algunas implementaciones suman las diferencias cuadráticas de todas las categorías y otras dividen esa suma por el número de categorías. En un caso binario se suele usar el error de la probabilidad del evento de interés. Una puntuación menor significa una distancia cuadrática media menor en el mismo conjunto de pronósticos y con la misma convención.
 

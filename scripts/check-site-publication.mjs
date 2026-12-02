@@ -102,8 +102,11 @@ for (const article of articles) {
   assert.ok(words >= EDITORIAL_MIN_WORDS, `${article.slug}: ${words} prose words`);
   assert.match(prose, /<strong>/, article.slug);
   assert.match(prose, /<table\b/, article.slug);
-  const annotated = annotateEditorialProse([prose], article.glossary, article.category)[0];
-  assert.match(annotated, /class="editorial-term"><button[^>]+><strong>[^<]+<\/strong><\/button><span[^>]+><svg class="editorial-term-art"/, article.slug);
+  const annotated = annotateEditorialProse([prose], article.glossary, article.highlights)[0];
+  const notes = [...annotated.matchAll(/<button class="editorial-term"[^>]+data-editorial-note="([^"]+)"[^>]*><strong>/g)];
+  assert.ok(notes.length >= 4, article.slug);
+  assert.equal(notes.length, [...annotated.matchAll(/<strong\b/g)].length, article.slug);
+  assert.match(annotated, / data-editorial-glossary/, article.slug);
 }
 const methodology = readFileSync(join(root, 'metodologia/index.html'), 'utf8');
 const footer = methodology.match(/<footer\b[^>]*class="site-footer[^"\n]*"[^>]*>[\s\S]*?<\/footer>/i)?.[0] ?? '';

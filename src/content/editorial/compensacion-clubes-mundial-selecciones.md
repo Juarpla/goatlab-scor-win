@@ -7,6 +7,13 @@ order: 13
 glossary:
   term: "programa de beneficios"
   definition: "Esquema de la FIFA para distribuir a clubes parte de los ingresos del Mundial en relación con sus jugadores seleccionados."
+highlights:
+  - term: "209 millones de dólares"
+    definition: "Distribución reportada por FIFA tras Catar 2022. Compárala con el fondo anunciado de 2026 indicando el estado de cada cifra."
+  - term: "355 millones de dólares"
+    definition: "Dotación anunciada para 2026. Incluye una partida de eliminatorias y otra para la fase final."
+  - term: "días de presencia computables"
+    definition: "El cálculo de Catar toma días según las reglas del programa. Dos compañeros con los mismos días pueden haber jugado minutos diferentes."
 sources:
   - name: "FIFA, modelo de distribución para el Mundial 2026"
     url: "https://inside.fifa.com/organisation/media-releases/landmark-club-benefits-programme-world-cup-2026"
@@ -22,9 +29,9 @@ La comparación empieza en Catar 2022, donde hay un reparto documentado, y pasa 
 
 ## Origen y estructura del fondo
 
-En Catar 2022, el **programa de beneficios** distribuyó 209 millones de dólares a 440 clubes de 51 asociaciones, según FIFA. La competición reunió a 837 jugadores que dieron lugar a ese reparto. Son tres denominadores para tres preguntas: el alcance geográfico, cuántos clubes se beneficiaron y a cuántos futbolistas se vinculó el cálculo. Ninguno basta por sí solo para medir el cobro de un club.
+En Catar 2022, el **programa de beneficios** distribuyó **209 millones de dólares** a 440 clubes de 51 asociaciones, según FIFA. La competición reunió a 837 jugadores que dieron lugar a ese reparto. Son tres denominadores para tres preguntas: el alcance geográfico, cuántos clubes se beneficiaron y a cuántos futbolistas se vinculó el cálculo. Ninguno basta por sí solo para medir el cobro de un club.
 
-La FIFA anunció para 2026 un fondo de 355 millones de dólares. Su comunicado identifica 100 millones para los 905 encuentros clasificatorios y 250 millones para la fase final. También contempla un remanente para fines relacionados con el fútbol de clubes tras los costes. La diferencia de 146 millones respecto a Catar equivale a cerca de un 70% del fondo anterior. En la tabla, ese porcentaje compara una distribución documentada con una dotación anunciada.
+La FIFA anunció para 2026 un fondo de **355 millones de dólares**. Su comunicado identifica 100 millones para los 905 encuentros clasificatorios y 250 millones para la fase final. También contempla un remanente para fines relacionados con el fútbol de clubes tras los costes. La diferencia de 146 millones respecto a Catar equivale a cerca de un 70% del fondo anterior. En la tabla, ese porcentaje compara una distribución documentada con una dotación anunciada.
 
 Es un error común asumir que este fondo es un premio por victoria o por participación directa. En realidad, es una compensación por la cesión del jugador, un reconocimiento al costo de oportunidad que asume el club al liberar a su plantilla. Los fondos de 2022 ya se distribuyeron, mientras que los de 2026 son cifras de anuncio y no de liquidación. Hasta que la FIFA publique los estados finales, estos montos deben tratar como presupuestos teóricos, no como ingresos confirmados para ningún club específico.
 
@@ -42,7 +49,7 @@ Las dos operaciones ayudan a comparar las unidades de cada tramo. El primer cál
 
 Para Catar 2022, FIFA describe un importe global por jugador que luego se reparte entre los clubes donde estuvo inscrito en el periodo elegible. Si un jugador cambió de equipo, conocer solo su club actual deja fuera parte de su trayectoria. Al estudiar 2026, revisa las condiciones de cada bloque por separado. La incorporación de partidos clasificatorios amplía los casos que deben consultarse en el esquema de esa edición.
 
-El cálculo diario de Catar toma días de presencia computables. Si una selección permanece el mismo tiempo en el torneo, la referencia diaria del jugador titular y la del suplente no cambia por los minutos que disputaron. El día de incorporación y el final de la participación delimitan los días que deben revisarse. Esa diferencia explica por qué una tabla de minutos en cancha no permite reconstruir el reparto.
+El cálculo diario de Catar toma **días de presencia computables**. Si una selección permanece el mismo tiempo en el torneo, la referencia diaria del jugador titular y la del suplente no cambia por los minutos que disputaron. El día de incorporación y el final de la participación delimitan los días que deben revisarse. Esa diferencia explica por qué una tabla de minutos en cancha no permite reconstruir el reparto.
 
 Un promedio aproximado de 209 millones dividido entre 440 clubes sería de unos 475.000 dólares por club. Su interés es puramente descriptivo: si divides la bolsa en partes iguales, esa sería la medida. FIFA publicó el número total de receptores de 51 asociaciones, y el cálculo real a partir de cada jugador y sus inscripciones puede generar importes por club muy distintos de esa media.
 
