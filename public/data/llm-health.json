@@ -1,25 +1,6 @@
 {
-  "updatedAt": "2026-12-02T03:26:02.802Z",
+  "updatedAt": "2026-12-02T03:36:23.743Z",
   "runs": [
-    {
-      "at": "2026-11-23T17:55:16.206Z",
-      "matchId": "fd-575400",
-      "attempts": 1,
-      "failures": [],
-      "ok": {
-        "provider": "AGNES",
-        "model": "agnes-3.0-flash"
-      },
-      "usage": {
-        "inputTokens": 1716,
-        "outputTokens": 2102
-      },
-      "charged": true,
-      "truncated": false,
-      "maxTokens": 40000,
-      "batchSize": 2,
-      "callId": "b6151b2a-5d35-4d55-9e2a-38d418a1fd93"
-    },
     {
       "at": "2026-11-23T17:55:16.206Z",
       "matchId": "fd-575401",
@@ -6924,6 +6905,121 @@
       "maxTokens": 15000,
       "batchSize": 1,
       "callId": "dbf7893d-e6fb-49e4-bb1b-c1ba0b8b0e3c"
+    },
+    {
+      "at": "2026-12-02T03:36:23.740Z",
+      "task": "shorts",
+      "matchId": "liverpool-vs-sunderland-2026-12-02",
+      "attempts": 2,
+      "failures": [
+        {
+          "provider": "AGNES",
+          "model": "agnes-3.0-flash",
+          "kind": "validation",
+          "reason": "guion 1: 4 cifras, máximo 3; guion 2: 4 cifras, máximo 3; guion 3: falta Liverpool FC; guion 3: 4 cifras, máximo 3; guion 4: proyección fuera de rango; guion 4: 4 cifras, máximo 3; guion 5: 54 palabras, mínimo 55; guion 6: 4 cifras, máximo 3",
+          "truncated": false,
+          "usage": {
+            "inputTokens": 7872,
+            "outputTokens": 2801
+          },
+          "retryAfterMs": 0,
+          "latencyMs": 9288
+        },
+        {
+          "provider": "AGNES",
+          "model": "agnes-3.0-flash",
+          "kind": "validation",
+          "reason": "guion 1: 4 cifras, máximo 3; guion 2: 4 cifras, máximo 3; guion 4: proyección fuera de rango; guion 4: 4 cifras, máximo 3; guion 6: 4 cifras, máximo 3; guion 8: proyección fuera de rango; guion 8: proyección fuera de rango; guion 8: 4 cifras, máximo 3",
+          "truncated": false,
+          "usage": {
+            "inputTokens": 10472,
+            "outputTokens": 2484
+          },
+          "retryAfterMs": 0,
+          "latencyMs": 6604
+        },
+        {
+          "provider": "AGNES",
+          "model": "agnes-3.0-flash",
+          "kind": "validation",
+          "reason": "guion 1: 4 cifras, máximo 3; guion 2: 4 cifras, máximo 3; guion 4: proyección fuera de rango; guion 4: 4 cifras, máximo 3; guion 6: 4 cifras, máximo 3; guion 8: proyección fuera de rango; guion 8: proyección fuera de rango; guion 8: 4 cifras, máximo 3",
+          "truncated": false,
+          "usage": {
+            "inputTokens": 10385,
+            "outputTokens": 1311
+          },
+          "retryAfterMs": 0,
+          "latencyMs": 4408
+        },
+        {
+          "provider": "MISTRAL",
+          "model": "ministral-8b-2512",
+          "kind": "validation",
+          "reason": "guion 1: 6 cifras, máximo 3; guion 2: 5 cifras, máximo 3; guion 4: 5 cifras, máximo 3; guion 5: Brian Brobbey va en un guion de jugadores; guion 5: proyección fuera de rango; guion 5: 5 cifras, máximo 3; guion 6: 5 cifras, máximo 3; guion 8: Enzo Le Fée va en un guion de jugadores",
+          "truncated": false,
+          "usage": {
+            "inputTokens": 8030,
+            "outputTokens": 2595
+          },
+          "retryAfterMs": 0,
+          "latencyMs": 16774
+        },
+        {
+          "provider": "MISTRAL",
+          "model": "ministral-8b-2512",
+          "kind": "validation",
+          "reason": "guion 1: 6 cifras, máximo 3; guion 2: 4 cifras, máximo 3; guion 5: proyección fuera de rango; guion 5: 5 cifras, máximo 3; guion 6: 4 cifras, máximo 3; guion 9: 4 cifras, máximo 3",
+          "truncated": false,
+          "usage": {
+            "inputTokens": 10990,
+            "outputTokens": 1710
+          },
+          "retryAfterMs": 0,
+          "latencyMs": 11302
+        },
+        {
+          "provider": "MISTRAL",
+          "model": "ministral-8b-2512",
+          "kind": "transport",
+          "reason": "HTTP 429",
+          "truncated": false,
+          "usage": null,
+          "retryAfterMs": 0,
+          "latencyMs": 192
+        },
+        {
+          "provider": "WORKERS_AI",
+          "model": "@cf/zai-org/glm-4.7-flash",
+          "kind": "transport",
+          "reason": "HTTP 408",
+          "truncated": false,
+          "usage": null,
+          "retryAfterMs": 0,
+          "latencyMs": 235165
+        },
+        {
+          "provider": "AGNES",
+          "model": "agnes-3.0-flash",
+          "kind": "validation",
+          "reason": "guion 3: 5 cifras, máximo 3; guion 4: 4 cifras, máximo 3; guion 5: 4 cifras, máximo 3; guion 6: falta Sunderland AFC; guion 6: proyección fuera de rango; guion 6: 4 cifras, máximo 3; guion 7: falta Sunderland AFC; guion 8: proyección fuera de rango",
+          "truncated": false,
+          "usage": {
+            "inputTokens": 7872,
+            "outputTokens": 1857
+          },
+          "retryAfterMs": 0,
+          "latencyMs": 6570
+        }
+      ],
+      "ok": null,
+      "usage": {
+        "inputTokens": 10954,
+        "outputTokens": 1635
+      },
+      "truncated": false,
+      "maxTokens": 131072,
+      "batchSize": 1,
+      "callId": null
     }
   ]
 }
