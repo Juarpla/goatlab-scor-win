@@ -23,21 +23,32 @@ export function editorialProseWords(html) {
   return editorialWordCount(paragraphs.join(' ').replace(/<[^>]*>|&(?:#x?[\da-f]+|\w+);/gi, ' '));
 }
 
+const glossaryIllustrations = {
+  'dinero-y-futbol': '<ellipse cx="21" cy="29" rx="12" ry="4"/><path d="M9 29v14c0 5 24 5 24 0V29M9 36c0 5 24 5 24 0M37 27l8-8 6 3 10-12m-9 0h9v9" pathLength="1"/>',
+  'mercado-y-fichajes': '<path d="M22 8h20l8 8v27H22zM42 8v9h8M29 23h12m-12 6h14"/><path d="M4 34h13m-5-5 5 5-5 5m43-21h13m-5-5 5 5-5 5" pathLength="1"/>',
+  'el-juego-y-sus-numeros': '<path d="M38 12h25v29H38m6-29v29m7-29v29m6-29v29M38 22h25M38 32h25"/><path d="M11 39Q24 12 56 17m-7-5 7 5-8 4" pathLength="1"/><circle cx="10" cy="40" r="4"/>',
+};
+
 export function annotateEditorialProse(parts, glossary, category) {
   const { term, definition } = glossary ?? {};
   if (!term || !definition) return parts;
   const escape = value => value.replace(/[&<>"']/g, char =>
     ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' })[char]);
   const phrase = new RegExp(`(?<![\\p{L}\\p{N}])${term.replace(/[.*+?^${}()|[\]\\]/g, '\\$&')}(?![\\p{L}\\p{N}])`, 'iu');
+  const illustration = `<svg class="editorial-term-art" viewBox="0 0 74 56" width="74" height="56" aria-hidden="true" focusable="false">${glossaryIllustrations[editorialTopic(category).slug]}</svg>`;
   let annotated = false;
   return parts.map(html => html.replace(/<p\b[^>]*>[\s\S]*?<\/p>/gi, paragraph => {
     if (annotated) return paragraph;
-    return paragraph.replace(/<a\b[^>]*>[\s\S]*?<\/a>|<code\b[^>]*>[\s\S]*?<\/code>|<[^>]+>|[^<]+/gi, chunk => {
-      if (annotated || chunk.startsWith('<')) return chunk;
-      return chunk.replace(phrase, label => {
-        annotated = true;
-        return `<span class="editorial-term"><button type="button" aria-describedby="editorial-term-note" aria-expanded="false">${label}</button><span id="editorial-term-note" class="editorial-term-note" role="tooltip"><img src="${editorialSilhouette(category)}" alt="" width="72" height="54" loading="lazy">${escape(definition)}</span></span>`;
-      });
+    return paragraph.replace(/<a\b[^>]*>[\s\S]*?<\/a>|<code\b[^>]*>[\s\S]*?<\/code>|<strong>([^<]+)<\/strong>|<[^>]+>|[^<]+/gi, (chunk, emphasized) => {
+      if (annotated || (!emphasized && chunk.startsWith('<'))) return chunk;
+      const text = emphasized ?? chunk;
+      const match = text.match(phrase);
+      if (!match) return chunk;
+      annotated = true;
+      const preserveEmphasis = value => emphasized && value ? `<strong>${value}</strong>` : value;
+      const before = preserveEmphasis(text.slice(0, match.index));
+      const after = preserveEmphasis(text.slice(match.index + match[0].length));
+      return `${before}<span class="editorial-term"><button type="button" aria-describedby="editorial-term-note" aria-expanded="false"><strong>${match[0]}</strong></button><span id="editorial-term-note" class="editorial-term-note" role="tooltip">${illustration}${escape(definition)}</span></span>${after}`;
     });
   }));
 }

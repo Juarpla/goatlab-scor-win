@@ -33,7 +33,7 @@ for (const path of articles) {
   assert.match(html, /<dialog[^>]+id="editorial-sources"/, path);
   assert.match(html, /editorial-(diagram|figure)/, path);
   assert.match(html, /<table\b/, path);
-  assert.match(html, /class="editorial-term"/, path);
+  assert.match(html, /class="editorial-term"><button[^>]+><strong>[^<]+<\/strong><\/button><span[^>]+><svg class="editorial-term-art"[^>]*>[\s\S]*?<\/svg>/, path);
   assert.match(html, /class="editorial-silhouette"[^>]*\.webp"/, path);
   const prose = html.match(/<div class="editorial-prose">([\s\S]*?)<div class="editorial-sources"/)?.[1] ?? '';
   assert.ok(editorialProseWords(prose.replace(/<span id="editorial-term-note"[\s\S]*?<\/span>/, '')) >= EDITORIAL_MIN_WORDS, path);

@@ -76,22 +76,57 @@ const dateFormat = new Intl.DateTimeFormat('es-PE', { dateStyle: 'long', timeZon
   </main>
 </Layout>}
 <script>
-  const term = document.querySelector<HTMLButtonElement>('.editorial-term button');
-  if (term) {
-    term.addEventListener('click', () => {
-      term.removeAttribute('data-dismissed');
-      term.setAttribute('aria-expanded', String(term.getAttribute('aria-expanded') !== 'true'));
+  const glossary = document.querySelector('.editorial-term');
+  const term = glossary?.querySelector('button');
+  const note = glossary?.querySelector<HTMLElement>('.editorial-term-note');
+  const prose = glossary?.closest('.editorial-prose');
+  if (glossary && term && note && prose) {
+    let pinned = false;
+    const gap = 8;
+    const position = () => {
+      const column = prose.getBoundingClientRect();
+      const trigger = term.getBoundingClientRect();
+      const center = (trigger.left + trigger.right) / 2 - column.left;
+      const left = Math.max(0, Math.min(center - note.offsetWidth / 2, column.width - note.offsetWidth));
+      const above = trigger.bottom + gap + note.offsetHeight > window.innerHeight && trigger.top > note.offsetHeight + gap;
+      note.dataset.side = above ? 'above' : 'below';
+      note.style.left = `${left}px`;
+      note.style.top = `${(above ? trigger.top - gap - note.offsetHeight : trigger.bottom + gap) - column.top}px`;
+      note.style.setProperty('--term-anchor', `${Math.max(12, Math.min(center - left, note.offsetWidth - 12))}px`);
+    };
+    const show = () => {
+      position();
+      term.setAttribute('aria-expanded', 'true');
+    };
+    const hide = () => {
+      pinned = false;
+      term.setAttribute('aria-expanded', 'false');
+    };
+    glossary.addEventListener('pointerenter', event => {
+      if (event instanceof PointerEvent && event.pointerType === 'mouse') show();
     });
-    term.addEventListener('keydown', event => {
-      if (event.key === 'Escape') {
-        term.setAttribute('aria-expanded', 'false');
-        term.setAttribute('data-dismissed', '');
+    glossary.addEventListener('pointerleave', () => {
+      if (!pinned && !term.matches(':focus-visible')) hide();
+    });
+    term.addEventListener('focus', () => {
+      if (term.matches(':focus-visible')) show();
+    });
+    term.addEventListener('blur', hide);
+    term.addEventListener('click', () => {
+      if (pinned) hide();
+      else {
+        pinned = true;
+        show();
       }
     });
-    term.addEventListener('blur', () => {
-      term.setAttribute('aria-expanded', 'false');
-      term.removeAttribute('data-dismissed');
+    document.addEventListener('keydown', event => {
+      if (event.key === 'Escape') hide();
     });
-    term.addEventListener('pointerleave', () => term.removeAttribute('data-dismissed'));
+    document.addEventListener('pointerdown', event => {
+      if (event.target instanceof Node && !glossary.contains(event.target)) hide();
+    });
+    window.addEventListener('resize', () => {
+      if (term.getAttribute('aria-expanded') === 'true') position();
+    });
   }
 </script>
