@@ -4,7 +4,7 @@
   "away": "Real Sociedad de Fútbol",
   "competition": "laliga",
   "kickoff": "2026-12-05T17:30:00Z",
-  "updatedAt": "2026-12-03T06:52:12.082Z",
+  "updatedAt": "2026-12-03T18:30:30.428Z",
   "schemaVersion": 5,
   "inputs": {
     "lambdas": {
@@ -50,7 +50,7 @@
       }
     },
     "scorers": {
-      "updatedAt": "2026-12-03T06:51:44.680Z",
+      "updatedAt": "2026-12-03T18:29:57.587Z",
       "provider": "Bzzoiro + Football-Data.org",
       "fallbackSource": null,
       "scorerSource": "leaderboard"
@@ -61,7 +61,7 @@
       "source": "bzzoiro"
     },
     "discipline": {
-      "updatedAt": "2026-12-03T06:51:44.680Z",
+      "updatedAt": "2026-12-03T18:29:57.587Z",
       "provider": "Bzzoiro + Football-Data.org"
     },
     "history": {
@@ -233,9 +233,9 @@
   "method": "poisson-blend-v1",
   "provider": {
     "oneX2": {
-      "home": 0.539,
-      "draw": 0.223,
-      "away": 0.23800000000000002,
+      "home": 0.542,
+      "draw": 0.222,
+      "away": 0.23600000000000002,
       "predicted": "H"
     },
     "xg": {
@@ -245,18 +245,18 @@
     "over15": 0.848,
     "over25": 0.672,
     "over35": 0.455,
-    "btts": 0.6559999999999999,
+    "btts": 0.655,
     "score": "1-1",
     "cornersOver95": 0.575,
     "recommendations": {
       "favorite": "H",
-      "favoriteProb": 0.539,
+      "favoriteProb": 0.542,
       "over25": false,
       "btts": false
     },
-    "confidence": 0.5394,
+    "confidence": 0.5418,
     "model": "dc-blend-v1",
-    "capturedAt": "2026-12-03T06:52:01.246Z",
+    "capturedAt": "2026-12-03T18:30:21.582Z",
     "source": "Bzzoiro"
   },
   "afPrediction": null,
@@ -644,5 +644,11 @@
       }
     }
   },
-  "llmReview": null
+  "llmReview": {
+    "flag": true,
+    "note": "En el bloque B, los campos 6 y 7 ('0.672|0.655') suman 1.327. En el modelo Bzzoiro Bzzoiro, la probabilidad de ambos anoten y la de ninguno anoten deben sumar 1, por lo que existe una desviación grave de 0.327 respecto a la suma de probabilidad esperada.",
+    "provider": "AGNES",
+    "model": "agnes-3.0-flash",
+    "generatedAt": "2026-12-03T18:36:13.510Z"
+  }
 }

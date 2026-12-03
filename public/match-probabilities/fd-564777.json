@@ -4,7 +4,7 @@
   "away": "Levante UD",
   "competition": "laliga",
   "kickoff": "2026-12-05T15:15:00Z",
-  "updatedAt": "2026-12-03T06:52:12.082Z",
+  "updatedAt": "2026-12-03T18:30:30.428Z",
   "schemaVersion": 5,
   "inputs": {
     "lambdas": {
@@ -50,7 +50,7 @@
       }
     },
     "scorers": {
-      "updatedAt": "2026-12-03T06:51:44.680Z",
+      "updatedAt": "2026-12-03T18:29:57.587Z",
       "provider": "Bzzoiro + Football-Data.org",
       "fallbackSource": null,
       "scorerSource": "leaderboard"
@@ -61,7 +61,7 @@
       "source": "bzzoiro"
     },
     "discipline": {
-      "updatedAt": "2026-12-03T06:51:44.680Z",
+      "updatedAt": "2026-12-03T18:29:57.587Z",
       "provider": "Bzzoiro + Football-Data.org"
     },
     "history": {
@@ -233,9 +233,9 @@
   "method": "poisson-blend-v1",
   "provider": {
     "oneX2": {
-      "home": 0.528,
-      "draw": 0.248,
-      "away": 0.22399999999999998,
+      "home": 0.525,
+      "draw": 0.249,
+      "away": 0.225,
       "predicted": "H"
     },
     "xg": {
@@ -245,18 +245,18 @@
     "over15": 0.77,
     "over25": 0.5489999999999999,
     "over35": 0.335,
-    "btts": 0.5579999999999999,
+    "btts": 0.56,
     "score": "1-1",
     "cornersOver95": 0.519,
     "recommendations": {
       "favorite": "H",
-      "favoriteProb": 0.528,
+      "favoriteProb": 0.525,
       "over25": false,
       "btts": false
     },
-    "confidence": 0.5275,
+    "confidence": 0.5252,
     "model": "dc-blend-v1",
-    "capturedAt": "2026-12-03T06:52:01.155Z",
+    "capturedAt": "2026-12-03T18:30:21.562Z",
     "source": "Bzzoiro"
   },
   "afPrediction": null,
@@ -641,5 +641,11 @@
       }
     }
   },
-  "llmReview": null
+  "llmReview": {
+    "flag": true,
+    "note": "En el bloque B, los valores '0.549|0.56' suman 1.109 en los campos 6 y 7. Dado que la probabilidad de ambos anoten y la no anotación de ambos deben sumar 1 en una distribución binaria, este desajuste numérico de 0.109 marca una inconsistencia en la estimación declarada del proveedor Bzzoiro.",
+    "provider": "AGNES",
+    "model": "agnes-3.0-flash",
+    "generatedAt": "2026-12-03T18:36:13.501Z"
+  }
 }
