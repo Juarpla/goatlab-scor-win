@@ -1,43 +1,6 @@
 {
-  "updatedAt": "2026-12-03T18:36:27.058Z",
+  "updatedAt": "2026-12-03T18:50:11.636Z",
   "runs": [
-    {
-      "at": "2026-11-24T17:31:10.740Z",
-      "matchId": "fd-575404",
-      "attempts": 1,
-      "failures": [],
-      "ok": {
-        "provider": "AGNES",
-        "model": "agnes-3.0-flash"
-      },
-      "usage": {
-        "inputTokens": 1190,
-        "outputTokens": 978
-      },
-      "truncated": false,
-      "maxTokens": 15000,
-      "batchSize": 1,
-      "callId": "b96ac399-397f-46ec-a953-6396710a2d26"
-    },
-    {
-      "at": "2026-11-24T17:31:17.947Z",
-      "matchId": "fd-575399",
-      "attempts": 1,
-      "failures": [],
-      "ok": {
-        "provider": "MISTRAL",
-        "model": "codestral-2508"
-      },
-      "usage": {
-        "inputTokens": 1680,
-        "outputTokens": 1627
-      },
-      "charged": true,
-      "truncated": false,
-      "maxTokens": 40000,
-      "batchSize": 2,
-      "callId": "941f3728-4ba1-490d-8b86-7c7042c0ae47"
-    },
     {
       "at": "2026-11-24T17:31:17.947Z",
       "matchId": "fd-575404",
@@ -6999,6 +6962,171 @@
       "maxTokens": 40000,
       "batchSize": 2,
       "callId": "b39a8bea-fab6-4659-9bd4-ca63bb546908"
+    },
+    {
+      "at": "2026-12-03T18:37:29.987Z",
+      "task": "shorts",
+      "matchId": "athletic-club-vs-real-madrid-2026-12-06",
+      "attempts": 1,
+      "failures": [
+        {
+          "provider": "AGNES",
+          "model": "agnes-3.0-flash",
+          "kind": "validation",
+          "reason": "guion 2: falta Athletic Club; guion 3: falta Real Madrid CF; guion 4: falta Athletic Club; guion 5: falta Athletic Club; guion 5: falta Real Madrid CF; guion 6: falta Athletic Club; guion 7: falta Real Madrid CF; guion 7: 54 palabras, mínimo 55",
+          "truncated": false,
+          "usage": {
+            "inputTokens": 7896,
+            "outputTokens": 2745
+          },
+          "retryAfterMs": 0,
+          "latencyMs": 8025
+        },
+        {
+          "provider": "AGNES",
+          "model": "agnes-3.0-flash",
+          "kind": "validation",
+          "reason": "guion 5: falta Real Madrid CF; guion 7: 52 palabras, mínimo 55",
+          "truncated": false,
+          "usage": {
+            "inputTokens": 9935,
+            "outputTokens": 1441
+          },
+          "retryAfterMs": 0,
+          "latencyMs": 4129
+        }
+      ],
+      "ok": {
+        "provider": "AGNES",
+        "model": "agnes-3.0-flash",
+        "latencyMs": 1864
+      },
+      "usage": {
+        "inputTokens": 9794,
+        "outputTokens": 605
+      },
+      "truncated": false,
+      "maxTokens": 131072,
+      "batchSize": 1,
+      "callId": "fb83d099-ee26-4d8d-9fd2-219a332c66e8"
+    },
+    {
+      "at": "2026-12-03T18:50:11.634Z",
+      "task": "shorts",
+      "matchId": "chelsea-vs-liverpool-2026-12-05",
+      "attempts": 2,
+      "failures": [
+        {
+          "provider": "AGNES",
+          "model": "agnes-3.0-flash",
+          "kind": "validation",
+          "reason": "guion 2: falta Chelsea FC; guion 2: falta Liverpool FC; guion 3: 4 cifras, máximo 3; guion 5: 4 cifras, máximo 3; guion 5: 53 palabras, mínimo 55; guion 6: falta Chelsea FC; guion 6: falta Liverpool FC; guion 7: 4 cifras, máximo 3",
+          "truncated": false,
+          "usage": {
+            "inputTokens": 7866,
+            "outputTokens": 2761
+          },
+          "retryAfterMs": 0,
+          "latencyMs": 7896
+        },
+        {
+          "provider": "AGNES",
+          "model": "agnes-3.0-flash",
+          "kind": "validation",
+          "reason": "guion 5: 4 cifras, máximo 3; guion 9: 4 cifras, máximo 3; guion 10: 4 cifras, máximo 3",
+          "truncated": false,
+          "usage": {
+            "inputTokens": 10276,
+            "outputTokens": 2221
+          },
+          "retryAfterMs": 0,
+          "latencyMs": 5899
+        },
+        {
+          "provider": "AGNES",
+          "model": "agnes-3.0-flash",
+          "kind": "validation",
+          "reason": "guion 5: 54 palabras, mínimo 55",
+          "truncated": false,
+          "usage": {
+            "inputTokens": 10091,
+            "outputTokens": 824
+          },
+          "retryAfterMs": 0,
+          "latencyMs": 2405
+        },
+        {
+          "provider": "MISTRAL",
+          "model": "ministral-8b-2512",
+          "kind": "validation",
+          "reason": "guion 1: 4 cifras, máximo 3; guion 3: 5 cifras, máximo 3; guion 5: Alexander Isak va en un guion de jugadores; guion 5: 7 cifras, máximo 3; guion 7: 4 cifras, máximo 3; guion 9: falta Chelsea FC; guion 9: 7 cifras, máximo 3; guion 10: 4 cifras, máximo 3",
+          "truncated": false,
+          "usage": {
+            "inputTokens": 8048,
+            "outputTokens": 2351
+          },
+          "retryAfterMs": 0,
+          "latencyMs": 14488
+        },
+        {
+          "provider": "MISTRAL",
+          "model": "ministral-8b-2512",
+          "kind": "validation",
+          "reason": "guion 5: 5 cifras, máximo 3; guion 7: 4 cifras, máximo 3; guion 9: 5 cifras, máximo 3; guion 10: 4 cifras, máximo 3",
+          "truncated": false,
+          "usage": {
+            "inputTokens": 10743,
+            "outputTokens": 1396
+          },
+          "retryAfterMs": 0,
+          "latencyMs": 12136
+        },
+        {
+          "provider": "MISTRAL",
+          "model": "ministral-8b-2512",
+          "kind": "validation",
+          "reason": "guion 5: 4 cifras, máximo 3; guion 7: 4 cifras, máximo 3; guion 9: 5 cifras, máximo 3",
+          "truncated": false,
+          "usage": {
+            "inputTokens": 10520,
+            "outputTokens": 1036
+          },
+          "retryAfterMs": 0,
+          "latencyMs": 8282
+        },
+        {
+          "provider": "WORKERS_AI",
+          "model": "@cf/zai-org/glm-4.7-flash",
+          "kind": "validation",
+          "reason": "guion 1: 5 cifras, máximo 3; guion 2: falta Chelsea FC; guion 2: 6 cifras, máximo 3; guion 3: falta Chelsea FC; guion 3: 7 cifras, máximo 3; guion 4: proyección fuera de rango; guion 4: 5 cifras, máximo 3; guion 6: falta Chelsea FC",
+          "truncated": false,
+          "usage": {
+            "inputTokens": 7344,
+            "outputTokens": 8045
+          },
+          "retryAfterMs": 0,
+          "latencyMs": 193712
+        },
+        {
+          "provider": "WORKERS_AI",
+          "model": "@cf/zai-org/glm-4.7-flash",
+          "kind": "transport",
+          "reason": "HTTP 408",
+          "truncated": false,
+          "usage": null,
+          "retryAfterMs": 0,
+          "latencyMs": 235179
+        }
+      ],
+      "ok": null,
+      "usage": {
+        "inputTokens": 10348,
+        "outputTokens": 763
+      },
+      "truncated": false,
+      "maxTokens": 131072,
+      "batchSize": 1,
+      "callId": null
     }
   ]
 }
