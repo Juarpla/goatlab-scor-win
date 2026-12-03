@@ -1,0 +1,591 @@
+{
+  "id": "fd-575422",
+  "home": "Real Betis Balompié",
+  "away": "Como 1907",
+  "competition": "champions",
+  "kickoff": "2026-12-09T17:45:00Z",
+  "updatedAt": "2026-12-03T06:52:12.082Z",
+  "schemaVersion": 5,
+  "inputs": {
+    "lambdas": {
+      "home": 1.368,
+      "away": 2.223
+    },
+    "lambdaSource": "Poisson",
+    "lambdasBlend": {
+      "home": 1.494,
+      "away": 1.947
+    },
+    "firstGoalSource": "Blend Poisson+xG",
+    "sample": {
+      "home": 6,
+      "away": 5
+    },
+    "standings": {
+      "Real Betis Balompié": {
+        "position": 6,
+        "team": "Real Betis",
+        "teamId": 56,
+        "played": 5,
+        "won": 4,
+        "drawn": 0,
+        "lost": 1,
+        "goalsFor": null,
+        "goalsAgainst": null,
+        "goalDifference": null,
+        "points": 12,
+        "zone": {
+          "key": "playoff",
+          "label": "Playoffs",
+          "type": "playoff"
+        },
+        "form": null
+      },
+      "Como 1907": {
+        "position": 3,
+        "team": "Como",
+        "teamId": 69,
+        "played": 5,
+        "won": 4,
+        "drawn": 0,
+        "lost": 1,
+        "goalsFor": null,
+        "goalsAgainst": null,
+        "goalDifference": null,
+        "points": 12,
+        "zone": {
+          "key": "playoff",
+          "label": "Playoffs",
+          "type": "playoff"
+        },
+        "form": null
+      }
+    },
+    "scorers": {
+      "updatedAt": "2026-12-03T06:51:17.961Z",
+      "provider": "Bzzoiro + Football-Data.org",
+      "fallbackSource": null,
+      "scorerSource": "leaderboard"
+    },
+    "resultsWindowDays": 180,
+    "weather": {
+      "sampledAt": "2026-12-09T17:45:00Z",
+      "source": "bzzoiro"
+    },
+    "discipline": {
+      "updatedAt": "2026-12-03T06:51:17.961Z",
+      "provider": "Bzzoiro + Football-Data.org"
+    },
+    "history": {
+      "rows": 521
+    },
+    "venue": {
+      "city": "Sevilla",
+      "tz": "Europe/Madrid"
+    }
+  },
+  "markets": {
+    "oneX2": {
+      "home": 0.222,
+      "draw": 0.218,
+      "away": 0.56
+    },
+    "doubleChance": {
+      "12": 0.782,
+      "1X": 0.44,
+      "X2": 0.778
+    },
+    "dnb": {
+      "home": 0.284,
+      "away": 0.716
+    },
+    "totals": {
+      "over15": 0.882,
+      "under15": 0.118,
+      "over25": 0.695,
+      "under25": 0.305,
+      "over35": 0.483,
+      "under35": 0.517
+    },
+    "btts": {
+      "yes": 0.673,
+      "no": 0.327
+    },
+    "cleanSheet": {
+      "home": 0.108,
+      "away": 0.255
+    },
+    "exactScores": [
+      {
+        "home": 1,
+        "away": 2,
+        "p": 0.093
+      },
+      {
+        "home": 1,
+        "away": 1,
+        "p": 0.092
+      },
+      {
+        "home": 1,
+        "away": 3,
+        "p": 0.069
+      },
+      {
+        "home": 0,
+        "away": 2,
+        "p": 0.068
+      },
+      {
+        "home": 2,
+        "away": 2,
+        "p": 0.064
+      }
+    ]
+  },
+  "firstGoal": {
+    "lambdaTotal": 3.44,
+    "noGoal": 0.032,
+    "bands": [
+      {
+        "from": 0,
+        "to": 15,
+        "p": 0.436
+      },
+      {
+        "from": 15,
+        "to": 30,
+        "p": 0.246
+      },
+      {
+        "from": 30,
+        "to": 45,
+        "p": 0.139
+      },
+      {
+        "from": 45,
+        "to": 60,
+        "p": 0.078
+      },
+      {
+        "from": 60,
+        "to": 75,
+        "p": 0.044
+      },
+      {
+        "from": 75,
+        "to": 90,
+        "p": 0.025
+      }
+    ],
+    "firstHome": 0.42,
+    "firstAway": 0.548
+  },
+  "scorers": {
+    "home": [
+      {
+        "player": "Cucho Hernández",
+        "goals": 3,
+        "matches": 3,
+        "share": 0.9,
+        "rate": 1.34,
+        "anytime": 0.739,
+        "first": 0.391
+      }
+    ],
+    "away": [
+      {
+        "player": "Anastasios Douvikas",
+        "goals": 6,
+        "matches": 5,
+        "share": 0.545,
+        "rate": 1.06,
+        "anytime": 0.654,
+        "first": 0.308
+      },
+      {
+        "player": "Nico Paz",
+        "goals": 3,
+        "matches": 5,
+        "share": 0.273,
+        "rate": 0.53,
+        "anytime": 0.412,
+        "first": 0.155
+      },
+      {
+        "player": "Assane Diao",
+        "goals": 2,
+        "matches": 2,
+        "share": 0.182,
+        "rate": 0.35,
+        "anytime": 0.298,
+        "first": 0.103
+      }
+    ]
+  },
+  "hasScorers": true,
+  "method": "poisson-blend-v1",
+  "provider": {
+    "oneX2": {
+      "home": 0.365,
+      "draw": 0.23800000000000002,
+      "away": 0.397,
+      "predicted": "A"
+    },
+    "xg": {
+      "home": 1.62,
+      "away": 1.67
+    },
+    "over15": 0.8270000000000001,
+    "over25": 0.625,
+    "over35": 0.40299999999999997,
+    "btts": 0.617,
+    "score": "1-1",
+    "cornersOver95": 0.47200000000000003,
+    "recommendations": {
+      "favorite": "A",
+      "favoriteProb": 0.397,
+      "over25": false,
+      "btts": false
+    },
+    "confidence": 0.3968,
+    "model": "dc-blend-v1",
+    "capturedAt": "2026-12-03T06:52:03.901Z",
+    "source": "Bzzoiro"
+  },
+  "afPrediction": null,
+  "afOdds": null,
+  "xgMarkets": {
+    "oneX2": {
+      "home": 0.364,
+      "draw": 0.251,
+      "away": 0.385
+    },
+    "doubleChance": {
+      "12": 0.749,
+      "1X": 0.615,
+      "X2": 0.636
+    },
+    "dnb": {
+      "home": 0.486,
+      "away": 0.514
+    },
+    "totals": {
+      "over15": 0.85,
+      "under15": 0.15,
+      "over25": 0.639,
+      "under25": 0.361,
+      "over35": 0.417,
+      "under35": 0.583
+    },
+    "btts": {
+      "yes": 0.661,
+      "no": 0.339
+    },
+    "cleanSheet": {
+      "home": 0.188,
+      "away": 0.198
+    },
+    "exactScores": [
+      {
+        "home": 1,
+        "away": 1,
+        "p": 0.105,
+        "share": 0.268542199488491
+      },
+      {
+        "home": 1,
+        "away": 2,
+        "p": 0.084,
+        "share": 0.21483375959079284
+      },
+      {
+        "home": 2,
+        "away": 1,
+        "p": 0.082,
+        "share": 0.20971867007672634
+      },
+      {
+        "home": 2,
+        "away": 2,
+        "p": 0.068,
+        "share": 0.17391304347826086
+      },
+      {
+        "home": 0,
+        "away": 1,
+        "p": 0.052,
+        "share": 0.13299232736572889
+      }
+    ],
+    "providerPick": {
+      "home": 1,
+      "away": 1
+    },
+    "method": "poisson-xg-bzzoiro-v1",
+    "source": "derivado-xG-Bzzoiro"
+  },
+  "market": null,
+  "h2h": {
+    "totalMatches": 0,
+    "homeWins": null,
+    "draws": null,
+    "awayWins": null,
+    "avgTotalGoals": null,
+    "recent": [],
+    "source": "Bzzoiro"
+  },
+  "discipline": {
+    "method": "stats-ratings-v1",
+    "home": {
+      "yellowOver35": null,
+      "redAnytime": null,
+      "foulsAvg": null
+    },
+    "away": {
+      "yellowOver35": null,
+      "redAnytime": null,
+      "foulsAvg": null
+    },
+    "sample": {
+      "scorers": 52,
+      "historyRows": 521
+    },
+    "source": "GoatLab",
+    "expectedTotal": 3.9
+  },
+  "setPieces": {
+    "method": "stats-ratings-v1",
+    "cornersOver95": null,
+    "shots": null,
+    "xgTotal": null,
+    "sample": {
+      "historyRows": 521
+    },
+    "source": "GoatLab",
+    "expectedTotal": 9.1
+  },
+  "statsForecast": {
+    "method": "stats-ratings-v2",
+    "home": {
+      "shots": 14.44,
+      "shotsOnTarget": 5.03,
+      "xg": 1.62,
+      "corners": 4.84,
+      "fouls": 11.48,
+      "yellowCards": 1.88,
+      "redCards": 0.12,
+      "offsides": 2.36,
+      "possession": 49.34
+    },
+    "away": {
+      "shots": 14.08,
+      "shotsOnTarget": 4.76,
+      "xg": 1.67,
+      "corners": 4.24,
+      "fouls": 11.69,
+      "yellowCards": 2.01,
+      "redCards": 0.06,
+      "offsides": 2.33,
+      "possession": 50.66
+    },
+    "sample": {
+      "home": 10,
+      "away": 8
+    },
+    "coverage": {
+      "home": {
+        "possession": 10,
+        "shots": 10,
+        "shotsOnTarget": 10,
+        "xg": 10,
+        "corners": 10,
+        "fouls": 10,
+        "yellowCards": 10,
+        "redCards": 10,
+        "offsides": 10
+      },
+      "away": {
+        "possession": 8,
+        "shots": 8,
+        "shotsOnTarget": 8,
+        "xg": 8,
+        "corners": 8,
+        "fouls": 8,
+        "yellowCards": 8,
+        "redCards": 6,
+        "offsides": 8
+      }
+    },
+    "league": {
+      "possession": 50,
+      "shots": 14.65,
+      "shotsOnTarget": 5.29,
+      "xg": 1.69,
+      "corners": 4.77,
+      "fouls": 11.08,
+      "yellowCards": 1.76,
+      "redCards": 0.11,
+      "offsides": 2.18
+    },
+    "sources": {
+      "home": {
+        "shots": "Bzzoiro",
+        "shotsOnTarget": "Bzzoiro",
+        "xg": "Bzzoiro",
+        "corners": "Bzzoiro",
+        "fouls": "Bzzoiro",
+        "yellowCards": "Bzzoiro",
+        "redCards": "Bzzoiro",
+        "offsides": "Bzzoiro",
+        "possession": "Bzzoiro"
+      },
+      "away": {
+        "shots": "Bzzoiro",
+        "shotsOnTarget": "Bzzoiro",
+        "xg": "Bzzoiro",
+        "corners": "Bzzoiro",
+        "fouls": "Bzzoiro",
+        "yellowCards": "Bzzoiro",
+        "redCards": "Bzzoiro",
+        "offsides": "Bzzoiro",
+        "possession": "Bzzoiro"
+      }
+    },
+    "origins": [
+      "Bzzoiro"
+    ],
+    "xgSource": "Bzzoiro",
+    "shortSample": false,
+    "source": "Bzzoiro"
+  },
+  "dominance": {
+    "method": "dominance-v1",
+    "cornersDuel": {
+      "home": 0.512,
+      "draw": 0.132,
+      "away": 0.356
+    },
+    "cardsDuel": {
+      "home": 0.37,
+      "draw": 0.21,
+      "away": 0.42
+    },
+    "lastGoal": {
+      "home": 0.42,
+      "away": 0.548,
+      "noGoal": 0.032
+    },
+    "cornerRace": {
+      "3": {
+        "home": 0.562,
+        "away": 0.438
+      },
+      "5": {
+        "home": 0.581,
+        "away": 0.419
+      },
+      "7": {
+        "home": 0.596,
+        "away": 0.404
+      }
+    },
+    "cornerMargin": {
+      "home3plus": 0.26,
+      "home12": 0.252,
+      "level": 0.132,
+      "away12": 0.208,
+      "away3plus": 0.148
+    },
+    "source": "GoatLab"
+  },
+  "weatherVenue": {
+    "weather": {
+      "temp": null,
+      "precipitation": null,
+      "weathercode": null,
+      "wind": 12.7,
+      "condition": null,
+      "sampledAt": "2026-12-09T17:45:00Z",
+      "source": "bzzoiro"
+    },
+    "venue": {
+      "stadium": "Benito Villamarín",
+      "city": "Sevilla",
+      "capacity": 60721,
+      "tz": "Europe/Madrid"
+    },
+    "referee": null,
+    "pitch": null,
+    "attendance": null,
+    "derby": null,
+    "neutral": null,
+    "travelKm": null
+  },
+  "availability": {
+    "status": null,
+    "unavailablePlayers": null,
+    "source": null
+  },
+  "context": {
+    "home": {
+      "team": "Real Betis Balompié",
+      "recentSample": 5,
+      "debut": false,
+      "cleanSheets": {
+        "value": 2,
+        "sample": 5
+      },
+      "biggestWin": {
+        "value": 2,
+        "sample": 5
+      },
+      "unbeaten": {
+        "value": 0,
+        "sample": 5
+      },
+      "season": {
+        "position": 4,
+        "played": 14,
+        "gf": 21,
+        "ga": 17,
+        "provider": null
+      },
+      "player": {
+        "name": "Abdessamad Ezzalzouli",
+        "detail": "3 goles en 11 partidos",
+        "source": "líder del equipo en la temporada"
+      }
+    },
+    "away": {
+      "team": "Como 1907",
+      "recentSample": 5,
+      "debut": false,
+      "cleanSheets": {
+        "value": 1,
+        "sample": 5
+      },
+      "biggestWin": {
+        "value": 8,
+        "sample": 5
+      },
+      "unbeaten": {
+        "value": 3,
+        "sample": 5
+      },
+      "season": {
+        "position": 3,
+        "played": 5,
+        "gf": null,
+        "ga": null,
+        "provider": null
+      },
+      "player": {
+        "name": "Anastasios Douvikas",
+        "detail": "6 goles en 5 partidos",
+        "source": "líder del equipo en la temporada"
+      }
+    }
+  },
+  "llmReview": null
+}

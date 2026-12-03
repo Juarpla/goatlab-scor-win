@@ -1,0 +1,613 @@
+{
+  "id": "fd-575280",
+  "home": "Arsenal FC",
+  "away": "Real Madrid CF",
+  "competition": "champions",
+  "kickoff": "2026-12-09T20:00:00Z",
+  "updatedAt": "2026-12-03T06:52:12.082Z",
+  "schemaVersion": 5,
+  "inputs": {
+    "lambdas": {
+      "home": 1.35,
+      "away": 1.917
+    },
+    "lambdaSource": "Poisson",
+    "lambdasBlend": {
+      "home": 1.635,
+      "away": 1.629
+    },
+    "firstGoalSource": "Blend Poisson+xG",
+    "sample": {
+      "home": 6,
+      "away": 6
+    },
+    "standings": {
+      "Arsenal FC": {
+        "position": 7,
+        "team": "Arsenal",
+        "teamId": 18,
+        "played": 5,
+        "won": 3,
+        "drawn": 2,
+        "lost": 0,
+        "goalsFor": null,
+        "goalsAgainst": null,
+        "goalDifference": null,
+        "points": 11,
+        "zone": {
+          "key": "playoff",
+          "label": "Playoffs",
+          "type": "playoff"
+        },
+        "form": null
+      },
+      "Real Madrid CF": {
+        "position": 1,
+        "team": "Real Madrid",
+        "teamId": 57,
+        "played": 5,
+        "won": 5,
+        "drawn": 0,
+        "lost": 0,
+        "goalsFor": null,
+        "goalsAgainst": null,
+        "goalDifference": null,
+        "points": 15,
+        "zone": {
+          "key": "playoff",
+          "label": "Playoffs",
+          "type": "playoff"
+        },
+        "form": null
+      }
+    },
+    "scorers": {
+      "updatedAt": "2026-12-03T06:51:17.961Z",
+      "provider": "Bzzoiro + Football-Data.org",
+      "fallbackSource": null,
+      "scorerSource": "leaderboard"
+    },
+    "resultsWindowDays": 180,
+    "weather": {
+      "sampledAt": "2026-12-09T20:00:00Z",
+      "source": "bzzoiro"
+    },
+    "discipline": {
+      "updatedAt": "2026-12-03T06:51:17.961Z",
+      "provider": "Bzzoiro + Football-Data.org"
+    },
+    "history": {
+      "rows": 521
+    },
+    "venue": {
+      "city": "Londres",
+      "tz": "Europe/London"
+    }
+  },
+  "markets": {
+    "oneX2": {
+      "home": 0.26,
+      "draw": 0.242,
+      "away": 0.498
+    },
+    "doubleChance": {
+      "12": 0.758,
+      "1X": 0.502,
+      "X2": 0.74
+    },
+    "dnb": {
+      "home": 0.344,
+      "away": 0.656
+    },
+    "totals": {
+      "over15": 0.847,
+      "under15": 0.153,
+      "over25": 0.634,
+      "under25": 0.366,
+      "over35": 0.412,
+      "under35": 0.588
+    },
+    "btts": {
+      "yes": 0.642,
+      "no": 0.358
+    },
+    "cleanSheet": {
+      "home": 0.147,
+      "away": 0.259
+    },
+    "exactScores": [
+      {
+        "home": 1,
+        "away": 1,
+        "p": 0.109
+      },
+      {
+        "home": 1,
+        "away": 2,
+        "p": 0.095
+      },
+      {
+        "home": 0,
+        "away": 2,
+        "p": 0.07
+      },
+      {
+        "home": 2,
+        "away": 1,
+        "p": 0.067
+      },
+      {
+        "home": 2,
+        "away": 2,
+        "p": 0.064
+      }
+    ]
+  },
+  "firstGoal": {
+    "lambdaTotal": 3.26,
+    "noGoal": 0.038,
+    "bands": [
+      {
+        "from": 0,
+        "to": 15,
+        "p": 0.42
+      },
+      {
+        "from": 15,
+        "to": 30,
+        "p": 0.244
+      },
+      {
+        "from": 30,
+        "to": 45,
+        "p": 0.141
+      },
+      {
+        "from": 45,
+        "to": 60,
+        "p": 0.082
+      },
+      {
+        "from": 60,
+        "to": 75,
+        "p": 0.048
+      },
+      {
+        "from": 75,
+        "to": 90,
+        "p": 0.028
+      }
+    ],
+    "firstHome": 0.482,
+    "firstAway": 0.48
+  },
+  "scorers": {
+    "home": null,
+    "away": [
+      {
+        "player": "Kylian Mbappé",
+        "goals": 6,
+        "matches": 5,
+        "share": 0.667,
+        "rate": 1.09,
+        "anytime": 0.663,
+        "first": 0.333
+      },
+      {
+        "player": "Federico Valverde",
+        "goals": 3,
+        "matches": 5,
+        "share": 0.333,
+        "rate": 0.54,
+        "anytime": 0.419,
+        "first": 0.166
+      }
+    ]
+  },
+  "hasScorers": true,
+  "method": "poisson-blend-v1",
+  "provider": {
+    "oneX2": {
+      "home": 0.522,
+      "draw": 0.228,
+      "away": 0.251,
+      "predicted": "H"
+    },
+    "xg": {
+      "home": 1.92,
+      "away": 1.34
+    },
+    "over15": 0.823,
+    "over25": 0.618,
+    "over35": 0.396,
+    "btts": 0.6,
+    "score": "1-1",
+    "cornersOver95": 0.474,
+    "recommendations": {
+      "favorite": "H",
+      "favoriteProb": 0.522,
+      "over25": false,
+      "btts": false
+    },
+    "confidence": 0.5218,
+    "model": "dc-blend-v1",
+    "capturedAt": "2026-12-03T06:52:04.450Z",
+    "source": "Bzzoiro"
+  },
+  "afPrediction": null,
+  "afOdds": null,
+  "xgMarkets": {
+    "oneX2": {
+      "home": 0.5,
+      "draw": 0.242,
+      "away": 0.258
+    },
+    "doubleChance": {
+      "12": 0.758,
+      "1X": 0.742,
+      "X2": 0.5
+    },
+    "dnb": {
+      "home": 0.66,
+      "away": 0.34
+    },
+    "totals": {
+      "over15": 0.846,
+      "under15": 0.154,
+      "over25": 0.632,
+      "under25": 0.368,
+      "over35": 0.411,
+      "under35": 0.589
+    },
+    "btts": {
+      "yes": 0.64,
+      "no": 0.36
+    },
+    "cleanSheet": {
+      "home": 0.262,
+      "away": 0.147
+    },
+    "exactScores": [
+      {
+        "home": 1,
+        "away": 1,
+        "p": 0.119,
+        "share": 0.28674698795180725
+      },
+      {
+        "home": 2,
+        "away": 1,
+        "p": 0.095,
+        "share": 0.22891566265060243
+      },
+      {
+        "home": 2,
+        "away": 0,
+        "p": 0.071,
+        "share": 0.1710843373493976
+      },
+      {
+        "home": 1,
+        "away": 2,
+        "p": 0.066,
+        "share": 0.15903614457831328
+      },
+      {
+        "home": 1,
+        "away": 0,
+        "p": 0.064,
+        "share": 0.15421686746987953
+      }
+    ],
+    "providerPick": {
+      "home": 1,
+      "away": 1
+    },
+    "method": "poisson-xg-bzzoiro-v1",
+    "source": "derivado-xG-Bzzoiro"
+  },
+  "market": null,
+  "h2h": {
+    "totalMatches": 4,
+    "homeWins": 3,
+    "draws": 1,
+    "awayWins": 0,
+    "avgTotalGoals": 1.75,
+    "recent": [
+      {
+        "eventId": 304604,
+        "date": "2025-04-16T19:00:00+00:00",
+        "home": "Real Madrid",
+        "away": "Arsenal",
+        "homeTeamId": 57,
+        "awayTeamId": 18,
+        "homeScore": 1,
+        "awayScore": 2
+      },
+      {
+        "eventId": 304598,
+        "date": "2025-04-08T19:00:00+00:00",
+        "home": "Arsenal",
+        "away": "Real Madrid",
+        "homeTeamId": 18,
+        "awayTeamId": 57,
+        "homeScore": 3,
+        "awayScore": 0
+      },
+      {
+        "eventId": 493204,
+        "date": "2006-03-08T19:45:00+00:00",
+        "home": "Arsenal",
+        "away": "Real Madrid",
+        "homeTeamId": 18,
+        "awayTeamId": 57,
+        "homeScore": 0,
+        "awayScore": 0
+      },
+      {
+        "eventId": 493193,
+        "date": "2006-02-21T19:45:00+00:00",
+        "home": "Real Madrid",
+        "away": "Arsenal",
+        "homeTeamId": 57,
+        "awayTeamId": 18,
+        "homeScore": 0,
+        "awayScore": 1
+      }
+    ],
+    "source": "Bzzoiro"
+  },
+  "discipline": {
+    "method": "stats-ratings-v1",
+    "home": {
+      "yellowOver35": null,
+      "redAnytime": null,
+      "foulsAvg": null
+    },
+    "away": {
+      "yellowOver35": null,
+      "redAnytime": null,
+      "foulsAvg": null
+    },
+    "sample": {
+      "scorers": 52,
+      "historyRows": 521
+    },
+    "source": "GoatLab",
+    "expectedTotal": 3.9
+  },
+  "setPieces": {
+    "method": "stats-ratings-v1",
+    "cornersOver95": null,
+    "shots": null,
+    "xgTotal": null,
+    "sample": {
+      "historyRows": 521
+    },
+    "source": "GoatLab",
+    "expectedTotal": 9.7
+  },
+  "statsForecast": {
+    "method": "stats-ratings-v2",
+    "home": {
+      "shots": 13.48,
+      "shotsOnTarget": 4.57,
+      "xg": 1.92,
+      "corners": 4.29,
+      "fouls": 11.17,
+      "yellowCards": 1.96,
+      "redCards": 0.1,
+      "offsides": 1.82,
+      "possession": 49.25
+    },
+    "away": {
+      "shots": 15.67,
+      "shotsOnTarget": 5.67,
+      "xg": 1.34,
+      "corners": 5.38,
+      "fouls": 11.54,
+      "yellowCards": 1.96,
+      "redCards": 0.07,
+      "offsides": 2.38,
+      "possession": 50.75
+    },
+    "sample": {
+      "home": 10,
+      "away": 10
+    },
+    "coverage": {
+      "home": {
+        "possession": 10,
+        "shots": 10,
+        "shotsOnTarget": 10,
+        "xg": 10,
+        "corners": 10,
+        "fouls": 10,
+        "yellowCards": 10,
+        "redCards": 10,
+        "offsides": 10
+      },
+      "away": {
+        "possession": 10,
+        "shots": 10,
+        "shotsOnTarget": 10,
+        "xg": 10,
+        "corners": 10,
+        "fouls": 10,
+        "yellowCards": 10,
+        "redCards": 10,
+        "offsides": 10
+      }
+    },
+    "league": {
+      "possession": 50,
+      "shots": 14.62,
+      "shotsOnTarget": 5.36,
+      "xg": 1.7,
+      "corners": 4.76,
+      "fouls": 11.04,
+      "yellowCards": 1.82,
+      "redCards": 0.11,
+      "offsides": 2.18
+    },
+    "sources": {
+      "home": {
+        "shots": "Bzzoiro",
+        "shotsOnTarget": "Bzzoiro",
+        "xg": "Bzzoiro",
+        "corners": "Bzzoiro",
+        "fouls": "Bzzoiro",
+        "yellowCards": "Bzzoiro",
+        "redCards": "Bzzoiro",
+        "offsides": "Bzzoiro",
+        "possession": "Bzzoiro"
+      },
+      "away": {
+        "shots": "Bzzoiro",
+        "shotsOnTarget": "Bzzoiro",
+        "xg": "Bzzoiro",
+        "corners": "Bzzoiro",
+        "fouls": "Bzzoiro",
+        "yellowCards": "Bzzoiro",
+        "redCards": "Bzzoiro",
+        "offsides": "Bzzoiro",
+        "possession": "Bzzoiro"
+      }
+    },
+    "origins": [
+      "Bzzoiro"
+    ],
+    "xgSource": "Bzzoiro",
+    "shortSample": false,
+    "source": "Bzzoiro"
+  },
+  "dominance": {
+    "method": "dominance-v1",
+    "cornersDuel": {
+      "home": 0.303,
+      "draw": 0.123,
+      "away": 0.574
+    },
+    "cardsDuel": {
+      "home": 0.395,
+      "draw": 0.209,
+      "away": 0.395
+    },
+    "lastGoal": {
+      "home": 0.482,
+      "away": 0.48,
+      "noGoal": 0.038
+    },
+    "cornerRace": {
+      "3": {
+        "home": 0.395,
+        "away": 0.605
+      },
+      "5": {
+        "home": 0.364,
+        "away": 0.636
+      },
+      "7": {
+        "home": 0.339,
+        "away": 0.661
+      }
+    },
+    "cornerMargin": {
+      "home3plus": 0.121,
+      "home12": 0.182,
+      "level": 0.123,
+      "away12": 0.254,
+      "away3plus": 0.321
+    },
+    "source": "GoatLab"
+  },
+  "weatherVenue": {
+    "weather": {
+      "temp": null,
+      "precipitation": null,
+      "weathercode": null,
+      "wind": 17.9,
+      "condition": "clear",
+      "sampledAt": "2026-12-09T20:00:00Z",
+      "source": "bzzoiro"
+    },
+    "venue": {
+      "stadium": "Emirates Stadium",
+      "city": "Londres",
+      "capacity": 60704,
+      "tz": "Europe/London"
+    },
+    "referee": null,
+    "pitch": null,
+    "attendance": null,
+    "derby": null,
+    "neutral": null,
+    "travelKm": null
+  },
+  "availability": {
+    "status": null,
+    "unavailablePlayers": null,
+    "source": null
+  },
+  "context": {
+    "home": {
+      "team": "Arsenal FC",
+      "recentSample": 5,
+      "debut": false,
+      "cleanSheets": {
+        "value": 2,
+        "sample": 5
+      },
+      "biggestWin": {
+        "value": 1,
+        "sample": 5
+      },
+      "unbeaten": {
+        "value": 5,
+        "sample": 5
+      },
+      "season": {
+        "position": 1,
+        "played": 13,
+        "gf": 20,
+        "ga": 10,
+        "provider": null
+      },
+      "player": {
+        "name": "Kai Havertz",
+        "detail": "4 goles en 13 partidos",
+        "source": "líder del equipo en la temporada"
+      }
+    },
+    "away": {
+      "team": "Real Madrid CF",
+      "recentSample": 5,
+      "debut": false,
+      "cleanSheets": {
+        "value": 3,
+        "sample": 5
+      },
+      "biggestWin": {
+        "value": 4,
+        "sample": 5
+      },
+      "unbeaten": {
+        "value": 1,
+        "sample": 5
+      },
+      "season": {
+        "position": 2,
+        "played": 15,
+        "gf": 38,
+        "ga": 13,
+        "provider": null
+      },
+      "player": {
+        "name": "Kylian Mbappé",
+        "detail": "14 goles en 15 partidos",
+        "source": "líder del equipo en la temporada"
+      }
+    }
+  },
+  "llmReview": null
+}

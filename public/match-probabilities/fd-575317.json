@@ -1,0 +1,593 @@
+{
+  "id": "fd-575317",
+  "home": "LASK Linz",
+  "away": "Fenerbahçe SK",
+  "competition": "champions",
+  "kickoff": "2026-12-09T20:00:00Z",
+  "updatedAt": "2026-12-03T06:52:12.082Z",
+  "schemaVersion": 5,
+  "inputs": {
+    "lambdas": {
+      "home": 2.268,
+      "away": 1.564
+    },
+    "lambdaSource": "Poisson",
+    "lambdasBlend": {
+      "home": 2.079,
+      "away": 1.627
+    },
+    "firstGoalSource": "Blend Poisson+xG",
+    "sample": {
+      "home": 5,
+      "away": 5
+    },
+    "standings": {
+      "LASK Linz": null,
+      "Fenerbahçe SK": {
+        "position": 16,
+        "team": "Fenerbahçe",
+        "teamId": 134,
+        "played": 5,
+        "won": 2,
+        "drawn": 2,
+        "lost": 1,
+        "goalsFor": null,
+        "goalsAgainst": null,
+        "goalDifference": null,
+        "points": 8,
+        "zone": {
+          "key": "playoff",
+          "label": "Qualification Playoffs",
+          "type": "playoff"
+        },
+        "form": null
+      }
+    },
+    "scorers": {
+      "updatedAt": "2026-12-03T06:51:17.961Z",
+      "provider": "Bzzoiro + Football-Data.org",
+      "fallbackSource": null,
+      "scorerSource": "leaderboard"
+    },
+    "resultsWindowDays": 180,
+    "weather": {
+      "sampledAt": "2026-12-09T20:00:00Z",
+      "source": "bzzoiro"
+    },
+    "discipline": {
+      "updatedAt": "2026-12-03T06:51:17.961Z",
+      "provider": "Bzzoiro + Football-Data.org"
+    },
+    "history": {
+      "rows": 521
+    },
+    "venue": null
+  },
+  "markets": {
+    "oneX2": {
+      "home": 0.528,
+      "draw": 0.216,
+      "away": 0.256
+    },
+    "doubleChance": {
+      "12": 0.784,
+      "1X": 0.744,
+      "X2": 0.472
+    },
+    "dnb": {
+      "home": 0.674,
+      "away": 0.326
+    },
+    "totals": {
+      "over15": 0.903,
+      "under15": 0.097,
+      "over25": 0.736,
+      "under25": 0.264,
+      "over35": 0.533,
+      "under35": 0.467
+    },
+    "btts": {
+      "yes": 0.716,
+      "no": 0.284
+    },
+    "cleanSheet": {
+      "home": 0.209,
+      "away": 0.104
+    },
+    "exactScores": [
+      {
+        "home": 2,
+        "away": 1,
+        "p": 0.087
+      },
+      {
+        "home": 1,
+        "away": 1,
+        "p": 0.085
+      },
+      {
+        "home": 2,
+        "away": 2,
+        "p": 0.068
+      },
+      {
+        "home": 3,
+        "away": 1,
+        "p": 0.066
+      },
+      {
+        "home": 1,
+        "away": 2,
+        "p": 0.06
+      }
+    ]
+  },
+  "firstGoal": {
+    "lambdaTotal": 3.71,
+    "noGoal": 0.025,
+    "bands": [
+      {
+        "from": 0,
+        "to": 15,
+        "p": 0.461
+      },
+      {
+        "from": 15,
+        "to": 30,
+        "p": 0.248
+      },
+      {
+        "from": 30,
+        "to": 45,
+        "p": 0.134
+      },
+      {
+        "from": 45,
+        "to": 60,
+        "p": 0.072
+      },
+      {
+        "from": 60,
+        "to": 75,
+        "p": 0.039
+      },
+      {
+        "from": 75,
+        "to": 90,
+        "p": 0.021
+      }
+    ],
+    "firstHome": 0.547,
+    "firstAway": 0.428
+  },
+  "scorers": {
+    "home": [
+      {
+        "player": "Florian Flecker",
+        "goals": 3,
+        "matches": 6,
+        "share": 0.333,
+        "rate": 0.69,
+        "anytime": 0.5,
+        "first": 0.187
+      },
+      {
+        "player": "Robert Ljubičić",
+        "goals": 3,
+        "matches": 7,
+        "share": 0.333,
+        "rate": 0.69,
+        "anytime": 0.5,
+        "first": 0.187
+      },
+      {
+        "player": "Samuel Adeniran",
+        "goals": 3,
+        "matches": 6,
+        "share": 0.333,
+        "rate": 0.69,
+        "anytime": 0.5,
+        "first": 0.187
+      }
+    ],
+    "away": [
+      {
+        "player": "Mason Greenwood",
+        "goals": 4,
+        "matches": 11,
+        "share": 0.286,
+        "rate": 0.47,
+        "anytime": 0.372,
+        "first": 0.125
+      },
+      {
+        "player": "Talisca",
+        "goals": 4,
+        "matches": 6,
+        "share": 0.286,
+        "rate": 0.47,
+        "anytime": 0.372,
+        "first": 0.125
+      },
+      {
+        "player": "Archie Brown",
+        "goals": 3,
+        "matches": 11,
+        "share": 0.214,
+        "rate": 0.35,
+        "anytime": 0.294,
+        "first": 0.094
+      }
+    ]
+  },
+  "hasScorers": true,
+  "method": "poisson-blend-v1",
+  "provider": {
+    "oneX2": {
+      "home": 0.43200000000000005,
+      "draw": 0.223,
+      "away": 0.345,
+      "predicted": "H"
+    },
+    "xg": {
+      "home": 1.89,
+      "away": 1.69
+    },
+    "over15": 0.857,
+    "over25": 0.675,
+    "over35": 0.462,
+    "btts": 0.649,
+    "score": "1-1",
+    "cornersOver95": 0.5429999999999999,
+    "recommendations": {
+      "favorite": "H",
+      "favoriteProb": 0.432,
+      "over25": false,
+      "btts": false
+    },
+    "confidence": 0.4319,
+    "model": "dc-blend-v1",
+    "capturedAt": "2026-12-03T06:52:04.587Z",
+    "source": "Bzzoiro"
+  },
+  "afPrediction": null,
+  "afOdds": null,
+  "xgMarkets": {
+    "oneX2": {
+      "home": 0.422,
+      "draw": 0.237,
+      "away": 0.341
+    },
+    "doubleChance": {
+      "12": 0.763,
+      "1X": 0.659,
+      "X2": 0.578
+    },
+    "dnb": {
+      "home": 0.553,
+      "away": 0.447
+    },
+    "totals": {
+      "over15": 0.881,
+      "under15": 0.119,
+      "over25": 0.694,
+      "under25": 0.306,
+      "over35": 0.48,
+      "under35": 0.52
+    },
+    "btts": {
+      "yes": 0.701,
+      "no": 0.299
+    },
+    "cleanSheet": {
+      "home": 0.185,
+      "away": 0.151
+    },
+    "exactScores": [
+      {
+        "home": 1,
+        "away": 1,
+        "p": 0.105,
+        "share": 0.2706185567010309
+      },
+      {
+        "home": 2,
+        "away": 1,
+        "p": 0.084,
+        "share": 0.21649484536082475
+      },
+      {
+        "home": 1,
+        "away": 2,
+        "p": 0.075,
+        "share": 0.19329896907216493
+      },
+      {
+        "home": 2,
+        "away": 2,
+        "p": 0.071,
+        "share": 0.18298969072164947
+      },
+      {
+        "home": 3,
+        "away": 1,
+        "p": 0.053,
+        "share": 0.13659793814432988
+      }
+    ],
+    "providerPick": {
+      "home": 1,
+      "away": 1
+    },
+    "method": "poisson-xg-bzzoiro-v1",
+    "source": "derivado-xG-Bzzoiro"
+  },
+  "market": null,
+  "h2h": {
+    "totalMatches": 1,
+    "homeWins": 0,
+    "draws": 0,
+    "awayWins": 1,
+    "avgTotalGoals": 3,
+    "recent": [
+      {
+        "eventId": 216643,
+        "date": "2026-07-14T17:30:00+00:00",
+        "home": "LASK",
+        "away": "Fenerbahçe",
+        "homeTeamId": 1404,
+        "awayTeamId": 134,
+        "homeScore": 1,
+        "awayScore": 2
+      }
+    ],
+    "source": "Bzzoiro"
+  },
+  "discipline": {
+    "method": "stats-ratings-v1",
+    "home": {
+      "yellowOver35": null,
+      "redAnytime": null,
+      "foulsAvg": null
+    },
+    "away": {
+      "yellowOver35": null,
+      "redAnytime": null,
+      "foulsAvg": null
+    },
+    "sample": {
+      "scorers": 52,
+      "historyRows": 521
+    },
+    "source": "GoatLab",
+    "expectedTotal": 3.2
+  },
+  "setPieces": {
+    "method": "stats-ratings-v1",
+    "cornersOver95": null,
+    "shots": null,
+    "xgTotal": null,
+    "sample": {
+      "historyRows": 521
+    },
+    "source": "GoatLab",
+    "expectedTotal": 10
+  },
+  "statsForecast": {
+    "method": "stats-ratings-v2",
+    "home": {
+      "shots": 15.41,
+      "shotsOnTarget": 5.38,
+      "xg": 1.89,
+      "corners": 5.11,
+      "fouls": 11.59,
+      "yellowCards": 1.53,
+      "redCards": 0.05,
+      "offsides": 1.95,
+      "possession": 48.74
+    },
+    "away": {
+      "shots": 14.22,
+      "shotsOnTarget": 5.3,
+      "xg": 1.69,
+      "corners": 4.92,
+      "fouls": 10.99,
+      "yellowCards": 1.68,
+      "redCards": 0.05,
+      "offsides": 1.96,
+      "possession": 51.26
+    },
+    "sample": {
+      "home": 6,
+      "away": 8
+    },
+    "coverage": {
+      "home": {
+        "possession": 6,
+        "shots": 6,
+        "shotsOnTarget": 6,
+        "xg": 6,
+        "corners": 6,
+        "fouls": 6,
+        "yellowCards": 6,
+        "redCards": 5,
+        "offsides": 6
+      },
+      "away": {
+        "possession": 8,
+        "shots": 8,
+        "shotsOnTarget": 8,
+        "xg": 8,
+        "corners": 8,
+        "fouls": 8,
+        "yellowCards": 8,
+        "redCards": 6,
+        "offsides": 8
+      }
+    },
+    "league": {
+      "possession": 50,
+      "shots": 14.74,
+      "shotsOnTarget": 5.4,
+      "xg": 1.7,
+      "corners": 4.78,
+      "fouls": 11.11,
+      "yellowCards": 1.73,
+      "redCards": 0.1,
+      "offsides": 2.1
+    },
+    "sources": {
+      "home": {
+        "shots": "Bzzoiro",
+        "shotsOnTarget": "Bzzoiro",
+        "xg": "Bzzoiro",
+        "corners": "Bzzoiro",
+        "fouls": "Bzzoiro",
+        "yellowCards": "Bzzoiro",
+        "redCards": "Bzzoiro",
+        "offsides": "Bzzoiro",
+        "possession": "Bzzoiro"
+      },
+      "away": {
+        "shots": "Bzzoiro",
+        "shotsOnTarget": "Bzzoiro",
+        "xg": "Bzzoiro",
+        "corners": "Bzzoiro",
+        "fouls": "Bzzoiro",
+        "yellowCards": "Bzzoiro",
+        "redCards": "Bzzoiro",
+        "offsides": "Bzzoiro",
+        "possession": "Bzzoiro"
+      }
+    },
+    "origins": [
+      "Bzzoiro"
+    ],
+    "xgSource": "Bzzoiro",
+    "shortSample": false,
+    "source": "Bzzoiro"
+  },
+  "dominance": {
+    "method": "dominance-v1",
+    "cornersDuel": {
+      "home": 0.46,
+      "draw": 0.127,
+      "away": 0.413
+    },
+    "cardsDuel": {
+      "home": 0.351,
+      "draw": 0.233,
+      "away": 0.415
+    },
+    "lastGoal": {
+      "home": 0.547,
+      "away": 0.428,
+      "noGoal": 0.025
+    },
+    "cornerRace": {
+      "3": {
+        "home": 0.518,
+        "away": 0.482
+      },
+      "5": {
+        "home": 0.523,
+        "away": 0.477
+      },
+      "7": {
+        "home": 0.528,
+        "away": 0.472
+      }
+    },
+    "cornerMargin": {
+      "home3plus": 0.229,
+      "home12": 0.23,
+      "level": 0.127,
+      "away12": 0.218,
+      "away3plus": 0.195
+    },
+    "source": "GoatLab"
+  },
+  "weatherVenue": {
+    "weather": {
+      "temp": null,
+      "precipitation": null,
+      "weathercode": null,
+      "wind": 4,
+      "condition": "cloudy",
+      "sampledAt": "2026-12-09T20:00:00Z",
+      "source": "bzzoiro"
+    },
+    "venue": {
+      "stadium": null,
+      "city": null,
+      "capacity": null,
+      "tz": null
+    },
+    "referee": null,
+    "pitch": null,
+    "attendance": null,
+    "derby": null,
+    "neutral": null,
+    "travelKm": null
+  },
+  "availability": {
+    "status": null,
+    "unavailablePlayers": null,
+    "source": null
+  },
+  "context": {
+    "home": {
+      "team": "LASK Linz",
+      "recentSample": 5,
+      "debut": false,
+      "cleanSheets": {
+        "value": 1,
+        "sample": 5
+      },
+      "biggestWin": {
+        "value": 4,
+        "sample": 5
+      },
+      "unbeaten": {
+        "value": 0,
+        "sample": 5
+      },
+      "season": null,
+      "player": {
+        "name": "Florian Flecker",
+        "detail": "3 goles en 6 partidos",
+        "source": "líder del equipo en la temporada"
+      }
+    },
+    "away": {
+      "team": "Fenerbahçe SK",
+      "recentSample": 5,
+      "debut": false,
+      "cleanSheets": {
+        "value": 1,
+        "sample": 5
+      },
+      "biggestWin": {
+        "value": 1,
+        "sample": 5
+      },
+      "unbeaten": {
+        "value": 3,
+        "sample": 5
+      },
+      "season": {
+        "position": 16,
+        "played": 5,
+        "gf": null,
+        "ga": null,
+        "provider": null
+      },
+      "player": {
+        "name": "Mason Greenwood",
+        "detail": "4 goles en 11 partidos",
+        "source": "líder del equipo en la temporada"
+      }
+    }
+  },
+  "llmReview": null
+}
