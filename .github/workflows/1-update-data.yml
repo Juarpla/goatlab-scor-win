@@ -20,6 +20,7 @@ jobs:
     steps:
       - uses: actions/checkout@v7
         with:
+          ref: ${{ github.ref }} # resolve the branch after waiting for the pipeline
           fetch-depth: 0 # full history: the bot commit rebases before push
       - uses: pnpm/action-setup@v6
       - uses: actions/setup-node@v7
@@ -92,6 +93,7 @@ jobs:
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git config --local merge.llm-health.driver 'node scripts/merge-llm-health.mjs "%A" "%B"'
           git add public/data public/match-probabilities public/ads.txt
           if git diff --cached --quiet; then
             echo "No data changes to commit"
