@@ -1,0 +1,567 @@
+{
+  "id": "bz-601192",
+  "home": "Benfica",
+  "away": "OFI Crete",
+  "competition": "europa",
+  "kickoff": "2026-12-10T20:00:00+00:00",
+  "updatedAt": "2026-12-04T14:39:38.367Z",
+  "schemaVersion": 5,
+  "inputs": {
+    "lambdas": {
+      "home": 2.16,
+      "away": 1.196
+    },
+    "lambdaSource": "Poisson",
+    "lambdasBlend": {
+      "home": 2.385,
+      "away": 0.993
+    },
+    "firstGoalSource": "Blend Poisson+xG",
+    "sample": {
+      "home": 5,
+      "away": 5
+    },
+    "standings": {
+      "Benfica": {
+        "position": 5,
+        "team": "Benfica",
+        "teamId": 37,
+        "played": 5,
+        "won": 4,
+        "drawn": 0,
+        "lost": 1,
+        "goalsFor": null,
+        "goalsAgainst": null,
+        "goalDifference": null,
+        "points": 12,
+        "zone": {
+          "key": "playoff",
+          "label": "Playoffs",
+          "type": "playoff"
+        },
+        "form": null
+      },
+      "OFI Crete": null
+    },
+    "scorers": {
+      "updatedAt": "2026-12-04T14:38:39.275Z",
+      "provider": "Bzzoiro + Football-Data.org",
+      "fallbackSource": null,
+      "scorerSource": "leaderboard"
+    },
+    "resultsWindowDays": 180,
+    "weather": {
+      "sampledAt": "2026-12-10T20:00:00+00:00",
+      "source": "bzzoiro"
+    },
+    "discipline": {
+      "updatedAt": "2026-12-04T14:38:39.275Z",
+      "provider": "Bzzoiro + Football-Data.org"
+    },
+    "history": {
+      "rows": 522
+    },
+    "venue": {
+      "city": "Lisboa",
+      "tz": "Europe/Lisbon"
+    }
+  },
+  "markets": {
+    "oneX2": {
+      "home": 0.584,
+      "draw": 0.221,
+      "away": 0.195
+    },
+    "doubleChance": {
+      "12": 0.779,
+      "1X": 0.805,
+      "X2": 0.416
+    },
+    "dnb": {
+      "home": 0.75,
+      "away": 0.25
+    },
+    "totals": {
+      "over15": 0.857,
+      "under15": 0.143,
+      "over25": 0.652,
+      "under25": 0.348,
+      "over35": 0.432,
+      "under35": 0.568
+    },
+    "btts": {
+      "yes": 0.626,
+      "no": 0.374
+    },
+    "cleanSheet": {
+      "home": 0.302,
+      "away": 0.115
+    },
+    "exactScores": [
+      {
+        "home": 1,
+        "away": 1,
+        "p": 0.099
+      },
+      {
+        "home": 2,
+        "away": 1,
+        "p": 0.097
+      },
+      {
+        "home": 2,
+        "away": 0,
+        "p": 0.081
+      },
+      {
+        "home": 3,
+        "away": 1,
+        "p": 0.07
+      },
+      {
+        "home": 1,
+        "away": 0,
+        "p": 0.066
+      }
+    ]
+  },
+  "firstGoal": {
+    "lambdaTotal": 3.38,
+    "noGoal": 0.034,
+    "bands": [
+      {
+        "from": 0,
+        "to": 15,
+        "p": 0.431
+      },
+      {
+        "from": 15,
+        "to": 30,
+        "p": 0.245
+      },
+      {
+        "from": 30,
+        "to": 45,
+        "p": 0.14
+      },
+      {
+        "from": 45,
+        "to": 60,
+        "p": 0.08
+      },
+      {
+        "from": 60,
+        "to": 75,
+        "p": 0.045
+      },
+      {
+        "from": 75,
+        "to": 90,
+        "p": 0.026
+      }
+    ],
+    "firstHome": 0.682,
+    "firstAway": 0.284
+  },
+  "scorers": {
+    "home": [
+      {
+        "player": "Vangelis Pavlidis",
+        "goals": 8,
+        "matches": 11,
+        "share": 0.381,
+        "rate": 0.91,
+        "anytime": 0.597,
+        "first": 0.269
+      },
+      {
+        "player": "Gianluca Prestianni",
+        "goals": 5,
+        "matches": 8,
+        "share": 0.238,
+        "rate": 0.57,
+        "anytime": 0.433,
+        "first": 0.168
+      },
+      {
+        "player": "Rafa Silva",
+        "goals": 5,
+        "matches": 11,
+        "share": 0.238,
+        "rate": 0.57,
+        "anytime": 0.433,
+        "first": 0.168
+      }
+    ],
+    "away": [
+      {
+        "player": "Taxiarchis Fountas",
+        "goals": 5,
+        "matches": 7,
+        "share": 0.9,
+        "rate": 0.89,
+        "anytime": 0.591,
+        "first": 0.264
+      }
+    ]
+  },
+  "hasScorers": true,
+  "method": "poisson-blend-v1",
+  "provider": {
+    "oneX2": {
+      "home": 0.799,
+      "draw": 0.133,
+      "away": 0.068,
+      "predicted": "H"
+    },
+    "xg": {
+      "home": 2.61,
+      "away": 0.79
+    },
+    "over15": 0.8370000000000001,
+    "over25": 0.643,
+    "over35": 0.424,
+    "btts": 0.505,
+    "score": "2-0",
+    "cornersOver95": 0.621,
+    "recommendations": {
+      "favorite": "H",
+      "favoriteProb": 0.799,
+      "over25": false,
+      "btts": false
+    },
+    "confidence": 0.7993,
+    "model": "dc-blend-v1",
+    "capturedAt": "2026-12-04T14:39:30.841Z",
+    "source": "Bzzoiro"
+  },
+  "afPrediction": null,
+  "afOdds": null,
+  "xgMarkets": {
+    "oneX2": {
+      "home": 0.756,
+      "draw": 0.161,
+      "away": 0.083
+    },
+    "doubleChance": {
+      "12": 0.839,
+      "1X": 0.917,
+      "X2": 0.244
+    },
+    "dnb": {
+      "home": 0.901,
+      "away": 0.099
+    },
+    "totals": {
+      "over15": 0.86,
+      "under15": 0.14,
+      "over25": 0.66,
+      "under25": 0.34,
+      "over35": 0.441,
+      "under35": 0.559
+    },
+    "btts": {
+      "yes": 0.513,
+      "no": 0.487
+    },
+    "cleanSheet": {
+      "home": 0.454,
+      "away": 0.074
+    },
+    "exactScores": [
+      {
+        "home": 2,
+        "away": 0,
+        "p": 0.124,
+        "share": 0.2632696390658174
+      },
+      {
+        "home": 3,
+        "away": 0,
+        "p": 0.099,
+        "share": 0.21019108280254778
+      },
+      {
+        "home": 2,
+        "away": 1,
+        "p": 0.09,
+        "share": 0.19108280254777069
+      },
+      {
+        "home": 1,
+        "away": 0,
+        "p": 0.08,
+        "share": 0.16985138004246284
+      },
+      {
+        "home": 3,
+        "away": 1,
+        "p": 0.078,
+        "share": 0.16560509554140126
+      }
+    ],
+    "providerPick": {
+      "home": 2,
+      "away": 0
+    },
+    "method": "poisson-xg-bzzoiro-v1",
+    "source": "derivado-xG-Bzzoiro"
+  },
+  "market": null,
+  "h2h": {
+    "totalMatches": 0,
+    "homeWins": null,
+    "draws": null,
+    "awayWins": null,
+    "avgTotalGoals": null,
+    "recent": [],
+    "source": "Bzzoiro"
+  },
+  "discipline": {
+    "method": "stats-ratings-v1",
+    "home": {
+      "yellowOver35": null,
+      "redAnytime": null,
+      "foulsAvg": null
+    },
+    "away": {
+      "yellowOver35": null,
+      "redAnytime": null,
+      "foulsAvg": null
+    },
+    "sample": {
+      "scorers": 50,
+      "historyRows": 522
+    },
+    "source": "GoatLab",
+    "expectedTotal": 4.3
+  },
+  "setPieces": {
+    "method": "stats-ratings-v1",
+    "cornersOver95": null,
+    "shots": null,
+    "xgTotal": null,
+    "sample": {
+      "historyRows": 522
+    },
+    "source": "GoatLab",
+    "expectedTotal": 10.5
+  },
+  "statsForecast": {
+    "method": "stats-ratings-v2",
+    "home": {
+      "shots": 16.78,
+      "shotsOnTarget": 5.91,
+      "xg": 2.61,
+      "corners": 5.98,
+      "fouls": 13.64,
+      "yellowCards": 2.32,
+      "redCards": 0.04,
+      "offsides": 1.86,
+      "possession": 53.4
+    },
+    "away": {
+      "shots": 11.13,
+      "shotsOnTarget": 4.19,
+      "xg": 0.79,
+      "corners": 4.48,
+      "fouls": 12.45,
+      "yellowCards": 2.02,
+      "redCards": 0.04,
+      "offsides": 1.45,
+      "possession": 46.6
+    },
+    "sample": {
+      "home": 8,
+      "away": 7
+    },
+    "coverage": {
+      "home": {
+        "possession": 8,
+        "shots": 8,
+        "shotsOnTarget": 8,
+        "xg": 8,
+        "corners": 8,
+        "fouls": 8,
+        "yellowCards": 8,
+        "redCards": 6,
+        "offsides": 8
+      },
+      "away": {
+        "possession": 7,
+        "shots": 7,
+        "shotsOnTarget": 7,
+        "xg": 7,
+        "corners": 7,
+        "fouls": 7,
+        "yellowCards": 7,
+        "redCards": 6,
+        "offsides": 7
+      }
+    },
+    "league": {
+      "possession": 50,
+      "shots": 13.97,
+      "shotsOnTarget": 4.97,
+      "xg": 1.53,
+      "corners": 4.78,
+      "fouls": 12.72,
+      "yellowCards": 2.11,
+      "redCards": 0.09,
+      "offsides": 1.56
+    },
+    "sources": {
+      "home": {
+        "shots": "Bzzoiro",
+        "shotsOnTarget": "Bzzoiro",
+        "xg": "Bzzoiro",
+        "corners": "Bzzoiro",
+        "fouls": "Bzzoiro",
+        "yellowCards": "Bzzoiro",
+        "redCards": "Bzzoiro",
+        "offsides": "Bzzoiro",
+        "possession": "Bzzoiro"
+      },
+      "away": {
+        "shots": "Bzzoiro",
+        "shotsOnTarget": "Bzzoiro",
+        "xg": "Bzzoiro",
+        "corners": "Bzzoiro",
+        "fouls": "Bzzoiro",
+        "yellowCards": "Bzzoiro",
+        "redCards": "Bzzoiro",
+        "offsides": "Bzzoiro",
+        "possession": "Bzzoiro"
+      }
+    },
+    "origins": [
+      "Bzzoiro"
+    ],
+    "xgSource": "Bzzoiro",
+    "shortSample": false,
+    "source": "Bzzoiro"
+  },
+  "dominance": {
+    "method": "dominance-v1",
+    "cornersDuel": {
+      "home": 0.621,
+      "draw": 0.113,
+      "away": 0.267
+    },
+    "cardsDuel": {
+      "home": 0.457,
+      "draw": 0.196,
+      "away": 0.346
+    },
+    "lastGoal": {
+      "home": 0.682,
+      "away": 0.284,
+      "noGoal": 0.034
+    },
+    "cornerRace": {
+      "3": {
+        "home": 0.633,
+        "away": 0.367
+      },
+      "5": {
+        "home": 0.672,
+        "away": 0.328
+      },
+      "7": {
+        "home": 0.702,
+        "away": 0.298
+      }
+    },
+    "cornerMargin": {
+      "home3plus": 0.374,
+      "home12": 0.247,
+      "level": 0.113,
+      "away12": 0.162,
+      "away3plus": 0.105
+    },
+    "source": "GoatLab"
+  },
+  "weatherVenue": {
+    "weather": {
+      "temp": null,
+      "precipitation": null,
+      "weathercode": null,
+      "wind": 3.5,
+      "condition": "clear",
+      "sampledAt": "2026-12-10T20:00:00+00:00",
+      "source": "bzzoiro"
+    },
+    "venue": {
+      "stadium": "Estádio da Luz",
+      "city": "Lisboa",
+      "capacity": 64642,
+      "tz": "Europe/Lisbon"
+    },
+    "referee": null,
+    "pitch": null,
+    "attendance": null,
+    "derby": null,
+    "neutral": null,
+    "travelKm": null
+  },
+  "availability": {
+    "status": null,
+    "unavailablePlayers": null,
+    "source": null
+  },
+  "context": {
+    "home": {
+      "team": "Benfica",
+      "recentSample": 5,
+      "debut": false,
+      "cleanSheets": {
+        "value": 1,
+        "sample": 5
+      },
+      "biggestWin": {
+        "value": 3,
+        "sample": 5
+      },
+      "unbeaten": {
+        "value": 0,
+        "sample": 5
+      },
+      "season": {
+        "position": 5,
+        "played": 5,
+        "gf": null,
+        "ga": null,
+        "provider": null
+      },
+      "player": {
+        "name": "Vangelis Pavlidis",
+        "detail": "8 goles en 11 partidos",
+        "source": "líder del equipo en la temporada"
+      }
+    },
+    "away": {
+      "team": "OFI Crete",
+      "recentSample": 5,
+      "debut": false,
+      "cleanSheets": {
+        "value": 2,
+        "sample": 5
+      },
+      "biggestWin": {
+        "value": 2,
+        "sample": 5
+      },
+      "unbeaten": {
+        "value": 0,
+        "sample": 5
+      },
+      "season": null,
+      "player": {
+        "name": "Taxiarchis Fountas",
+        "detail": "5 goles en 7 partidos",
+        "source": "líder del equipo en la temporada"
+      }
+    }
+  },
+  "llmReview": null
+}

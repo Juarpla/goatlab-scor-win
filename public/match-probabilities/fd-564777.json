@@ -4,7 +4,7 @@
   "away": "Levante UD",
   "competition": "laliga",
   "kickoff": "2026-12-05T15:15:00Z",
-  "updatedAt": "2026-12-03T18:30:30.428Z",
+  "updatedAt": "2026-12-04T14:39:38.367Z",
   "schemaVersion": 5,
   "inputs": {
     "lambdas": {
@@ -50,7 +50,7 @@
       }
     },
     "scorers": {
-      "updatedAt": "2026-12-03T18:29:57.587Z",
+      "updatedAt": "2026-12-04T14:39:10.777Z",
       "provider": "Bzzoiro + Football-Data.org",
       "fallbackSource": null,
       "scorerSource": "leaderboard"
@@ -61,11 +61,11 @@
       "source": "bzzoiro"
     },
     "discipline": {
-      "updatedAt": "2026-12-03T18:29:57.587Z",
+      "updatedAt": "2026-12-04T14:39:10.777Z",
       "provider": "Bzzoiro + Football-Data.org"
     },
     "history": {
-      "rows": 521
+      "rows": 522
     },
     "venue": {
       "city": "Madrid",
@@ -174,7 +174,7 @@
       {
         "player": "Sergio Camello",
         "goals": 7,
-        "matches": 14,
+        "matches": 13,
         "share": 0.438,
         "rate": 0.66,
         "anytime": 0.482,
@@ -233,30 +233,30 @@
   "method": "poisson-blend-v1",
   "provider": {
     "oneX2": {
-      "home": 0.525,
+      "home": 0.527,
       "draw": 0.249,
-      "away": 0.225,
+      "away": 0.22399999999999998,
       "predicted": "H"
     },
     "xg": {
       "home": 1.74,
       "away": 1.2
     },
-    "over15": 0.77,
-    "over25": 0.5489999999999999,
-    "over35": 0.335,
-    "btts": 0.56,
+    "over15": 0.772,
+    "over25": 0.551,
+    "over35": 0.33899999999999997,
+    "btts": 0.561,
     "score": "1-1",
-    "cornersOver95": 0.519,
+    "cornersOver95": 0.518,
     "recommendations": {
       "favorite": "H",
-      "favoriteProb": 0.525,
+      "favoriteProb": 0.527,
       "over25": false,
       "btts": false
     },
-    "confidence": 0.5252,
+    "confidence": 0.5267,
     "model": "dc-blend-v1",
-    "capturedAt": "2026-12-03T18:30:21.562Z",
+    "capturedAt": "2026-12-04T14:39:23.866Z",
     "source": "Bzzoiro"
   },
   "afPrediction": null,
@@ -405,8 +405,8 @@
       "foulsAvg": null
     },
     "sample": {
-      "scorers": 51,
-      "historyRows": 521
+      "scorers": 50,
+      "historyRows": 522
     },
     "source": "GoatLab",
     "expectedTotal": 4.4
@@ -417,7 +417,7 @@
     "shots": null,
     "xgTotal": null,
     "sample": {
-      "historyRows": 521
+      "historyRows": 522
     },
     "source": "GoatLab",
     "expectedTotal": 9.6
@@ -610,7 +610,7 @@
       },
       "player": {
         "name": "Sergio Camello",
-        "detail": "7 goles en 14 partidos",
+        "detail": "7 goles en 13 partidos",
         "source": "líder del equipo en la temporada"
       }
     },
@@ -643,9 +643,9 @@
   },
   "llmReview": {
     "flag": true,
-    "note": "En el bloque B, los valores '0.549|0.56' suman 1.109 en los campos 6 y 7. Dado que la probabilidad de ambos anoten y la no anotación de ambos deben sumar 1 en una distribución binaria, este desajuste numérico de 0.109 marca una inconsistencia en la estimación declarada del proveedor Bzzoiro.",
+    "note": "El historial H indica 24 victorias de Levante en 9 partidos, lo cual es lógicamente imposible (las victorias no pueden superar el total de partidos). Además, la probabilidad del modelo B para Rayo (52.7%) es alta a pesar de que el historial favorece ampliamente a Levante y Rayo está en peor posición",
     "provider": "AGNES",
     "model": "agnes-3.0-flash",
-    "generatedAt": "2026-12-03T18:36:13.501Z"
+    "generatedAt": "2026-12-04T14:41:21.515Z"
   }
 }
