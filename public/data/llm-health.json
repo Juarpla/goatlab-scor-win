@@ -1,24 +1,6 @@
 {
-  "updatedAt": "2026-12-04T14:41:56.330Z",
+  "updatedAt": "2026-12-04T14:43:35.305Z",
   "runs": [
-    {
-      "at": "2026-11-25T21:43:13.394Z",
-      "matchId": "fd-575412",
-      "attempts": 1,
-      "failures": [],
-      "ok": {
-        "provider": "AGNES",
-        "model": "agnes-3.0-flash"
-      },
-      "usage": {
-        "inputTokens": 1201,
-        "outputTokens": 835
-      },
-      "truncated": false,
-      "maxTokens": 15000,
-      "batchSize": 1,
-      "callId": "efd39642-bd6c-421b-acd8-fd2345094fdc"
-    },
     {
       "at": "2026-11-25T21:44:38.908Z",
       "task": "shorts",
@@ -7086,6 +7068,53 @@
       "maxTokens": 40000,
       "batchSize": 2,
       "callId": "7e3d0b11-67ab-4d21-819c-ffbbac2e9aba"
+    },
+    {
+      "at": "2026-12-04T14:43:35.301Z",
+      "task": "shorts",
+      "matchId": "brentford-vs-manchester-city-2026-12-05",
+      "attempts": 1,
+      "failures": [
+        {
+          "provider": "AGNES",
+          "model": "agnes-3.0-flash",
+          "kind": "validation",
+          "reason": "guion 1: 4 cifras, máximo 3; guion 2: falta Brentford FC; guion 3: 4 cifras, máximo 3; guion 6: el cero no se escribe en dígitos; guion 7: 4 cifras, máximo 3; guion 8: falta Manchester City FC; guion 9: falta Manchester City FC",
+          "truncated": false,
+          "usage": {
+            "inputTokens": 7938,
+            "outputTokens": 2842
+          },
+          "retryAfterMs": 0,
+          "latencyMs": 8023
+        },
+        {
+          "provider": "AGNES",
+          "model": "agnes-3.0-flash",
+          "kind": "validation",
+          "reason": "guion 6: el cero no se escribe en dígitos",
+          "truncated": false,
+          "usage": {
+            "inputTokens": 10240,
+            "outputTokens": 1931
+          },
+          "retryAfterMs": 0,
+          "latencyMs": 6204
+        }
+      ],
+      "ok": {
+        "provider": "AGNES",
+        "model": "agnes-3.0-flash",
+        "latencyMs": 1057
+      },
+      "usage": {
+        "inputTokens": 9951,
+        "outputTokens": 232
+      },
+      "truncated": false,
+      "maxTokens": 131072,
+      "batchSize": 1,
+      "callId": "bd5f6f43-e59c-4cc3-b8f0-6ca4f17b17dd"
     }
   ]
 }
