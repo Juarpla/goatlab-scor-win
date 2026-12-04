@@ -1,147 +1,6 @@
 {
-  "updatedAt": "2026-12-03T18:50:11.636Z",
+  "updatedAt": "2026-12-04T08:15:27.992Z",
   "runs": [
-    {
-      "at": "2026-11-24T17:31:17.947Z",
-      "matchId": "fd-575404",
-      "attempts": 1,
-      "failures": [],
-      "ok": {
-        "provider": "MISTRAL",
-        "model": "codestral-2508"
-      },
-      "usage": null,
-      "charged": false,
-      "truncated": false,
-      "maxTokens": 40000,
-      "batchSize": 2,
-      "callId": "941f3728-4ba1-490d-8b86-7c7042c0ae47"
-    },
-    {
-      "at": "2026-11-24T22:27:04.479Z",
-      "matchId": "fd-575405",
-      "attempts": 1,
-      "failures": [],
-      "ok": {
-        "provider": "AGNES",
-        "model": "agnes-3.0-flash"
-      },
-      "usage": {
-        "inputTokens": 1216,
-        "outputTokens": 1213
-      },
-      "truncated": false,
-      "maxTokens": 15000,
-      "batchSize": 1,
-      "callId": "bb59eb3a-deeb-4c98-82a0-9a9b8a43403c"
-    },
-    {
-      "at": "2026-11-24T22:27:20.399Z",
-      "matchId": "fd-575410",
-      "attempts": 1,
-      "failures": [],
-      "ok": {
-        "provider": "MISTRAL",
-        "model": "codestral-2508"
-      },
-      "usage": {
-        "inputTokens": 1010,
-        "outputTokens": 754
-      },
-      "truncated": false,
-      "maxTokens": 15000,
-      "batchSize": 1,
-      "callId": "4ab48f19-f48d-4702-abf8-edcac8199fae"
-    },
-    {
-      "at": "2026-11-24T22:28:32.768Z",
-      "matchId": "fd-575406",
-      "attempts": 1,
-      "failures": [
-        {
-          "provider": "AGNES",
-          "model": "agnes-3.0-flash",
-          "kind": "validation",
-          "reason": "Análisis inválido",
-          "truncated": false,
-          "usage": {
-            "inputTokens": 1112,
-            "outputTokens": 793
-          },
-          "retryAfterMs": 0,
-          "latencyMs": 3146
-        },
-        {
-          "provider": "MISTRAL",
-          "model": "codestral-2508",
-          "kind": "validation",
-          "reason": "Análisis inválido",
-          "truncated": false,
-          "usage": {
-            "inputTokens": 1077,
-            "outputTokens": 1516
-          },
-          "retryAfterMs": 0,
-          "latencyMs": 7316
-        },
-        {
-          "provider": "WORKERS_AI",
-          "model": "@cf/zai-org/glm-4.7-flash",
-          "kind": "validation",
-          "reason": "Análisis inválido",
-          "truncated": false,
-          "usage": {
-            "inputTokens": 1037,
-            "outputTokens": 3739
-          },
-          "retryAfterMs": 0,
-          "latencyMs": 56543
-        }
-      ],
-      "ok": null,
-      "usage": {
-        "inputTokens": 1037,
-        "outputTokens": 3739
-      },
-      "truncated": false,
-      "maxTokens": 15000,
-      "batchSize": 1,
-      "callId": null
-    },
-    {
-      "at": "2026-11-24T22:35:30.994Z",
-      "task": "shorts",
-      "matchId": "brugge-kv-vs-liverpool-2026-11-25",
-      "attempts": 1,
-      "failures": [
-        {
-          "provider": "AGNES",
-          "model": "agnes-3.0-flash",
-          "kind": "validation",
-          "reason": "guion 3: 4 cifras, máximo 3; guion 4: falta Club Brugge KV; guion 7: falta Liverpool FC; guion 7: 4 cifras, máximo 3; guion 8: falta Liverpool FC; guion 8: 6 cifras, máximo 3; guion 9: falta Liverpool FC; guion 9: 4 cifras, máximo 3",
-          "truncated": false,
-          "usage": {
-            "inputTokens": 7411,
-            "outputTokens": 1760
-          },
-          "retryAfterMs": 0,
-          "latencyMs": 6047
-        }
-      ],
-      "ok": {
-        "provider": "AGNES",
-        "model": "agnes-3.0-flash",
-        "latencyMs": 3962
-      },
-      "usage": {
-        "inputTokens": 9799,
-        "outputTokens": 1479
-      },
-      "truncated": false,
-      "maxTokens": 131072,
-      "batchSize": 1,
-      "callId": "1c6645b0-abdd-43e0-b459-f165912fc3db"
-    },
     {
       "at": "2026-11-24T22:35:41.366Z",
       "task": "shorts",
@@ -7127,6 +6986,346 @@
       "maxTokens": 131072,
       "batchSize": 1,
       "callId": null
+    },
+    {
+      "at": "2026-12-04T07:57:49.412Z",
+      "task": "shorts",
+      "matchId": "chelsea-vs-liverpool-2026-12-05",
+      "attempts": 1,
+      "failures": [
+        {
+          "provider": "AGNES",
+          "model": "agnes-3.0-flash",
+          "kind": "validation",
+          "reason": "guion 2: 5 cifras, máximo 3; guion 3: 4 cifras, máximo 3; guion 5: 4 cifras, máximo 3; guion 6: falta Chelsea FC; guion 6: falta Liverpool FC; guion 6: 4 cifras, máximo 3; guion 7: 4 cifras, máximo 3; guion 8: gancho repetido",
+          "truncated": false,
+          "usage": {
+            "inputTokens": 7866,
+            "outputTokens": 1838
+          },
+          "retryAfterMs": 0,
+          "latencyMs": 7418
+        },
+        {
+          "provider": "AGNES",
+          "model": "agnes-3.0-flash",
+          "kind": "validation",
+          "reason": "guion 2: 5 cifras, máximo 3; guion 3: 4 cifras, máximo 3; guion 8: falta Chelsea FC; descripción: 46 palabras superan el techo de 45",
+          "truncated": false,
+          "usage": {
+            "inputTokens": 10371,
+            "outputTokens": 2257
+          },
+          "retryAfterMs": 0,
+          "latencyMs": 7273
+        },
+        {
+          "provider": "AGNES",
+          "model": "agnes-3.0-flash",
+          "kind": "validation",
+          "reason": "guion 3: 4 cifras, máximo 3",
+          "truncated": false,
+          "usage": {
+            "inputTokens": 10023,
+            "outputTokens": 894
+          },
+          "retryAfterMs": 0,
+          "latencyMs": 2594
+        },
+        {
+          "provider": "MISTRAL",
+          "model": "ministral-8b-2512",
+          "kind": "validation",
+          "reason": "guion 3: 4 cifras, máximo 3; guion 6: falta Chelsea FC; guion 9: falta Chelsea FC; guion 10: 4 cifras, máximo 3",
+          "truncated": false,
+          "usage": {
+            "inputTokens": 8048,
+            "outputTokens": 2332
+          },
+          "retryAfterMs": 0,
+          "latencyMs": 13745
+        }
+      ],
+      "ok": {
+        "provider": "MISTRAL",
+        "model": "ministral-8b-2512",
+        "latencyMs": 6335
+      },
+      "usage": {
+        "inputTokens": 10379,
+        "outputTokens": 1070
+      },
+      "truncated": false,
+      "maxTokens": 131072,
+      "batchSize": 1,
+      "callId": "9228551f-a6b2-456b-a439-189139539284"
+    },
+    {
+      "at": "2026-12-04T08:07:59.108Z",
+      "task": "shorts",
+      "matchId": "manchester-united-vs-coventry-city-2026-12-05",
+      "attempts": 2,
+      "failures": [
+        {
+          "provider": "AGNES",
+          "model": "agnes-3.0-flash",
+          "kind": "validation",
+          "reason": "guion 1: 4 cifras, máximo 3; guion 2: falta Coventry City FC; guion 2: proyección fuera de rango; guion 2: 4 cifras, máximo 3; guion 3: 5 cifras, máximo 3; guion 4: falta Manchester United FC; guion 4: 54 palabras, mínimo 55; guion 5: 51 palabras, mínimo 55",
+          "truncated": false,
+          "usage": {
+            "inputTokens": 7924,
+            "outputTokens": 2754
+          },
+          "retryAfterMs": 0,
+          "latencyMs": 20502
+        },
+        {
+          "provider": "AGNES",
+          "model": "agnes-3.0-flash",
+          "kind": "validation",
+          "reason": "guion 2: proyección fuera de rango; guion 2: 52 palabras, mínimo 55; guion 5: 54 palabras, mínimo 55; guion 6: 4 cifras, máximo 3; guion 6: 51 palabras, mínimo 55; guion 8: 49 palabras, mínimo 55; guion 9: 52 palabras, mínimo 55",
+          "truncated": false,
+          "usage": {
+            "inputTokens": 10509,
+            "outputTokens": 2668
+          },
+          "retryAfterMs": 0,
+          "latencyMs": 8018
+        },
+        {
+          "provider": "AGNES",
+          "model": "agnes-3.0-flash",
+          "kind": "validation",
+          "reason": "guion 2: proyección fuera de rango; guion 2: 53 palabras, mínimo 55; guion 5: 54 palabras, mínimo 55; guion 6: 52 palabras, mínimo 55; guion 8: 49 palabras, mínimo 55; guion 9: 52 palabras, mínimo 55",
+          "truncated": false,
+          "usage": {
+            "inputTokens": 9942,
+            "outputTokens": 1304
+          },
+          "retryAfterMs": 0,
+          "latencyMs": 3096
+        },
+        {
+          "provider": "MISTRAL",
+          "model": "ministral-8b-2512",
+          "kind": "validation",
+          "reason": "guion 1: el cero no se escribe en dígitos; guion 1: 5 cifras, máximo 3; guion 3: 4 cifras, máximo 3; guion 7: 5 cifras, máximo 3; guion 9: falta Manchester United FC; guion 9: 5 cifras, máximo 3; guion 10: 4 cifras, máximo 3",
+          "truncated": false,
+          "usage": {
+            "inputTokens": 8042,
+            "outputTokens": 2552
+          },
+          "retryAfterMs": 0,
+          "latencyMs": 17192
+        },
+        {
+          "provider": "MISTRAL",
+          "model": "ministral-8b-2512",
+          "kind": "validation",
+          "reason": "guion 1: 4 cifras, máximo 3; guion 7: 5 cifras, máximo 3; guion 10: 4 cifras, máximo 3",
+          "truncated": false,
+          "usage": {
+            "inputTokens": 10847,
+            "outputTokens": 1275
+          },
+          "retryAfterMs": 0,
+          "latencyMs": 8595
+        },
+        {
+          "provider": "MISTRAL",
+          "model": "ministral-8b-2512",
+          "kind": "transport",
+          "reason": "HTTP 429",
+          "truncated": false,
+          "usage": null,
+          "retryAfterMs": 0,
+          "latencyMs": 768
+        },
+        {
+          "provider": "WORKERS_AI",
+          "model": "@cf/zai-org/glm-4.7-flash",
+          "kind": "transport",
+          "reason": "HTTP 408",
+          "truncated": false,
+          "usage": null,
+          "retryAfterMs": 0,
+          "latencyMs": 235267
+        },
+        {
+          "provider": "AGNES",
+          "model": "agnes-3.0-flash",
+          "kind": "validation",
+          "reason": "guion 4: falta Manchester United FC; guion 6: falta Manchester United FC; guion 6: falta Coventry City FC; guion 8: falta Coventry City FC; guion 8: 52 palabras, mínimo 55; guion 9: falta Manchester United FC; guion 9: 4 cifras, máximo 3; guion 10: cifra 23 no está en los hechos",
+          "truncated": false,
+          "usage": {
+            "inputTokens": 7924,
+            "outputTokens": 2333
+          },
+          "retryAfterMs": 0,
+          "latencyMs": 8094
+        }
+      ],
+      "ok": {
+        "provider": "AGNES",
+        "model": "agnes-3.0-flash",
+        "latencyMs": 2318
+      },
+      "usage": {
+        "inputTokens": 10190,
+        "outputTokens": 657
+      },
+      "truncated": false,
+      "maxTokens": 131072,
+      "batchSize": 1,
+      "callId": "dd272c89-b989-4d3e-bd6c-a59423436a1a"
+    },
+    {
+      "at": "2026-12-04T08:15:12.111Z",
+      "task": "shorts",
+      "matchId": "brentford-vs-manchester-city-2026-12-05",
+      "attempts": 2,
+      "failures": [
+        {
+          "provider": "AGNES",
+          "model": "agnes-3.0-flash",
+          "kind": "validation",
+          "reason": "guion 3: falta Manchester City FC; guion 3: 4 cifras, máximo 3; guion 3: 53 palabras, mínimo 55; guion 4: falta Manchester City FC; guion 4: 54 palabras, mínimo 55; guion 6: el cero no se escribe en dígitos; guion 7: 4 cifras, máximo 3; guion 8: falta Manchester City FC",
+          "truncated": false,
+          "usage": {
+            "inputTokens": 7903,
+            "outputTokens": 2718
+          },
+          "retryAfterMs": 0,
+          "latencyMs": 7577
+        },
+        {
+          "provider": "AGNES",
+          "model": "agnes-3.0-flash",
+          "kind": "validation",
+          "reason": "guion 3: 4 cifras, máximo 3; guion 6: 54 palabras, mínimo 55; guion 8: 53 palabras, mínimo 55; guion 9: 4 cifras, máximo 3",
+          "truncated": false,
+          "usage": {
+            "inputTokens": 10150,
+            "outputTokens": 1874
+          },
+          "retryAfterMs": 0,
+          "latencyMs": 4691
+        },
+        {
+          "provider": "AGNES",
+          "model": "agnes-3.0-flash",
+          "kind": "validation",
+          "reason": "guion 3: 4 cifras, máximo 3; guion 3: 54 palabras, mínimo 55; guion 6: 54 palabras, mínimo 55; guion 8: falta Manchester City FC; guion 8: 51 palabras, mínimo 55; guion 9: 4 cifras, máximo 3; guion 9: 54 palabras, mínimo 55",
+          "truncated": false,
+          "usage": {
+            "inputTokens": 9977,
+            "outputTokens": 1055
+          },
+          "retryAfterMs": 0,
+          "latencyMs": 2795
+        },
+        {
+          "provider": "MISTRAL",
+          "model": "ministral-8b-2512",
+          "kind": "validation",
+          "reason": "guion 1: 4 cifras, máximo 3; guion 2: el gancho no lleva cifras; guion 2: 4 cifras, máximo 3; guion 3: 5 cifras, máximo 3; guion 4: falta Manchester City FC; guion 4: proyección fuera de rango; guion 4: 4 cifras, máximo 3; guion 5: proyección fuera de rango",
+          "truncated": false,
+          "usage": {
+            "inputTokens": 8042,
+            "outputTokens": 2516
+          },
+          "retryAfterMs": 0,
+          "latencyMs": 17211
+        },
+        {
+          "provider": "MISTRAL",
+          "model": "ministral-8b-2512",
+          "kind": "validation",
+          "reason": "guion 1: 4 cifras, máximo 3; guion 2: proyección fuera de rango; guion 2: el gancho no lleva cifras; guion 2: 5 cifras, máximo 3; guion 3: 5 cifras, máximo 3; guion 4: falta Manchester City FC; guion 4: proyección fuera de rango; guion 4: 4 cifras, máximo 3",
+          "truncated": false,
+          "usage": {
+            "inputTokens": 11369,
+            "outputTokens": 2361
+          },
+          "retryAfterMs": 0,
+          "latencyMs": 17129
+        },
+        {
+          "provider": "MISTRAL",
+          "model": "ministral-8b-2512",
+          "kind": "validation",
+          "reason": "guion 1: 4 cifras, máximo 3; guion 2: el gancho no lleva cifras; guion 2: 5 cifras, máximo 3; guion 3: proyección fuera de rango; guion 4: proyección fuera de rango; guion 4: 4 cifras, máximo 3; guion 5: proyección fuera de rango; guion 6: proyección fuera de rango",
+          "truncated": false,
+          "usage": {
+            "inputTokens": 11103,
+            "outputTokens": 2294
+          },
+          "retryAfterMs": 0,
+          "latencyMs": 16630
+        },
+        {
+          "provider": "WORKERS_AI",
+          "model": "@cf/zai-org/glm-4.7-flash",
+          "kind": "transport",
+          "reason": "HTTP 408",
+          "truncated": false,
+          "usage": null,
+          "retryAfterMs": 0,
+          "latencyMs": 235270
+        },
+        {
+          "provider": "AGNES",
+          "model": "agnes-3.0-flash",
+          "kind": "validation",
+          "reason": "guion 1: 5 cifras, máximo 3; guion 3: falta Manchester City FC; guion 6: falta Brentford FC; guion 6: el cero no se escribe en dígitos; guion 7: falta Manchester City FC; guion 7: cifra 40 no está en los hechos; guion 7: porcentajes bloqueados: evaluation.published es false; guion 8: falta Manchester City FC",
+          "truncated": false,
+          "usage": {
+            "inputTokens": 7903,
+            "outputTokens": 2363
+          },
+          "retryAfterMs": 0,
+          "latencyMs": 7293
+        }
+      ],
+      "ok": null,
+      "usage": {
+        "inputTokens": 7362,
+        "outputTokens": 9592
+      },
+      "truncated": false,
+      "maxTokens": 131072,
+      "batchSize": 1,
+      "callId": null
+    },
+    {
+      "at": "2026-12-04T08:15:21.412Z",
+      "task": "image-prompts",
+      "matchId": "manchester-united-vs-coventry-city-2026-12-05",
+      "instructionVersion": "12ad6002325eda4f8bc9df218cfac46afb8d94724c8d16596a588a4e395327f9",
+      "ok": {
+        "provider": "AGNES",
+        "model": "agnes-3.0-flash"
+      },
+      "failures": [],
+      "usage": {
+        "inputTokens": 2975,
+        "outputTokens": 2239
+      }
+    },
+    {
+      "at": "2026-12-04T08:15:27.992Z",
+      "task": "image-prompts",
+      "matchId": "brentford-vs-manchester-city-2026-12-05",
+      "instructionVersion": "12ad6002325eda4f8bc9df218cfac46afb8d94724c8d16596a588a4e395327f9",
+      "ok": {
+        "provider": "AGNES",
+        "model": "agnes-3.0-flash"
+      },
+      "failures": [],
+      "usage": {
+        "inputTokens": 2933,
+        "outputTokens": 1762
+      }
     }
   ]
 }
