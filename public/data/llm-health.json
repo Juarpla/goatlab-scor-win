@@ -1,150 +1,6 @@
 {
-  "updatedAt": "2026-12-06T20:32:55.705Z",
+  "updatedAt": "2026-12-06T20:44:35.155Z",
   "runs": [
-    {
-      "at": "2026-11-28T15:23:48.656Z",
-      "matchId": "fd-560653",
-      "attempts": 1,
-      "failures": [],
-      "ok": {
-        "provider": "AGNES",
-        "model": "agnes-3.0-flash"
-      },
-      "usage": {
-        "inputTokens": 2056,
-        "outputTokens": 1613
-      },
-      "charged": true,
-      "truncated": false,
-      "maxTokens": 40000,
-      "batchSize": 2,
-      "callId": "68928da2-6ef6-449e-be1f-53c63a842c5e"
-    },
-    {
-      "at": "2026-11-28T15:23:48.656Z",
-      "matchId": "bz-643013",
-      "attempts": 1,
-      "failures": [],
-      "ok": {
-        "provider": "AGNES",
-        "model": "agnes-3.0-flash"
-      },
-      "usage": null,
-      "charged": false,
-      "truncated": false,
-      "maxTokens": 40000,
-      "batchSize": 2,
-      "callId": "68928da2-6ef6-449e-be1f-53c63a842c5e"
-    },
-    {
-      "at": "2026-11-28T15:24:05.366Z",
-      "matchId": "fd-576807",
-      "attempts": 1,
-      "failures": [],
-      "ok": {
-        "provider": "AGNES",
-        "model": "agnes-3.0-flash"
-      },
-      "usage": {
-        "inputTokens": 2110,
-        "outputTokens": 1793
-      },
-      "charged": true,
-      "truncated": false,
-      "maxTokens": 40000,
-      "batchSize": 2,
-      "callId": "479575ea-ed17-4206-abcb-682a92e3f5da"
-    },
-    {
-      "at": "2026-11-28T15:24:05.366Z",
-      "matchId": "fd-564762",
-      "attempts": 1,
-      "failures": [],
-      "ok": {
-        "provider": "AGNES",
-        "model": "agnes-3.0-flash"
-      },
-      "usage": null,
-      "charged": false,
-      "truncated": false,
-      "maxTokens": 40000,
-      "batchSize": 2,
-      "callId": "479575ea-ed17-4206-abcb-682a92e3f5da"
-    },
-    {
-      "at": "2026-11-28T15:26:04.799Z",
-      "matchId": "fd-560656",
-      "attempts": 2,
-      "failures": [
-        {
-          "provider": "AGNES",
-          "model": "agnes-3.0-flash",
-          "kind": "validation",
-          "reason": "Análisis inválido",
-          "truncated": false,
-          "usage": {
-            "inputTokens": 1422,
-            "outputTokens": 1227
-          },
-          "retryAfterMs": 0,
-          "latencyMs": 4263
-        },
-        {
-          "provider": "MISTRAL",
-          "model": "codestral-2508",
-          "kind": "transport",
-          "reason": "HTTP 402",
-          "truncated": false,
-          "usage": null,
-          "retryAfterMs": 0,
-          "latencyMs": 244
-        },
-        {
-          "provider": "WORKERS_AI",
-          "model": "@cf/zai-org/glm-4.7-flash",
-          "kind": "validation",
-          "reason": "Análisis inválido",
-          "truncated": false,
-          "usage": {
-            "inputTokens": 1287,
-            "outputTokens": 5158
-          },
-          "retryAfterMs": 0,
-          "latencyMs": 54818
-        }
-      ],
-      "ok": {
-        "provider": "AGNES",
-        "model": "agnes-3.0-flash"
-      },
-      "usage": {
-        "inputTokens": 1422,
-        "outputTokens": 1058
-      },
-      "truncated": false,
-      "maxTokens": 15000,
-      "batchSize": 1,
-      "callId": "f329f881-9c8a-43a4-a619-b01d8f65befa"
-    },
-    {
-      "at": "2026-11-28T15:26:10.204Z",
-      "matchId": "fd-560656",
-      "attempts": 1,
-      "failures": [],
-      "ok": {
-        "provider": "AGNES",
-        "model": "agnes-3.0-flash"
-      },
-      "usage": {
-        "inputTokens": 2189,
-        "outputTokens": 2277
-      },
-      "charged": true,
-      "truncated": false,
-      "maxTokens": 40000,
-      "batchSize": 2,
-      "callId": "b34eb17a-1703-41b6-9349-08868e3912f2"
-    },
     {
       "at": "2026-11-28T15:26:10.204Z",
       "matchId": "fd-564761",
@@ -6691,6 +6547,350 @@
       "maxTokens": 15000,
       "batchSize": 1,
       "callId": null
+    },
+    {
+      "at": "2026-12-06T20:38:51.195Z",
+      "task": "shorts",
+      "matchId": "viking-fk-vs-feyenoord-2026-12-08",
+      "attempts": 1,
+      "failures": [
+        {
+          "provider": "AGNES",
+          "model": "agnes-3.0-flash",
+          "kind": "validation",
+          "reason": "guion 3: 5 cifras, máximo 3; guion 7: falta Feyenoord Rotterdam; guion 9: falta Feyenoord Rotterdam; guion 9: 4 cifras, máximo 3",
+          "truncated": false,
+          "usage": {
+            "inputTokens": 7080,
+            "outputTokens": 2944
+          },
+          "retryAfterMs": 0,
+          "latencyMs": 8398
+        },
+        {
+          "provider": "AGNES",
+          "model": "agnes-3.0-flash",
+          "kind": "validation",
+          "reason": "guion 3: 4 cifras, máximo 3",
+          "truncated": false,
+          "usage": {
+            "inputTokens": 9378,
+            "outputTokens": 746
+          },
+          "retryAfterMs": 0,
+          "latencyMs": 2224
+        }
+      ],
+      "ok": {
+        "provider": "AGNES",
+        "model": "agnes-3.0-flash",
+        "latencyMs": 1314
+      },
+      "usage": {
+        "inputTokens": 9268,
+        "outputTokens": 310
+      },
+      "truncated": false,
+      "maxTokens": 131072,
+      "batchSize": 1,
+      "callId": "3317244e-1be7-4a08-b5b2-0de2e98dabd9"
+    },
+    {
+      "at": "2026-12-06T20:43:44.326Z",
+      "task": "shorts",
+      "matchId": "sevilla-vs-malaga-2026-12-07",
+      "attempts": 2,
+      "failures": [
+        {
+          "provider": "AGNES",
+          "model": "agnes-3.0-flash",
+          "kind": "validation",
+          "reason": "guion 2: falta Sevilla FC; guion 3: falta Sevilla FC; guion 3: falta una proyección marcada como opinión; guion 4: falta Málaga CF; guion 6: falta Málaga CF; guion 6: el cero no se escribe en dígitos; guion 7: 4 cifras, máximo 3; guion 8: falta Málaga CF",
+          "truncated": false,
+          "usage": {
+            "inputTokens": 7764,
+            "outputTokens": 1882
+          },
+          "retryAfterMs": 0,
+          "latencyMs": 6982
+        },
+        {
+          "provider": "AGNES",
+          "model": "agnes-3.0-flash",
+          "kind": "validation",
+          "reason": "guion 3: falta una proyección marcada como opinión; guion 3: cifra 2.5 no está en los hechos; guion 9: 4 cifras, máximo 3",
+          "truncated": false,
+          "usage": {
+            "inputTokens": 10112,
+            "outputTokens": 1491
+          },
+          "retryAfterMs": 0,
+          "latencyMs": 4486
+        },
+        {
+          "provider": "AGNES",
+          "model": "agnes-3.0-flash",
+          "kind": "validation",
+          "reason": "guion 3: cifra 2.5 no está en los hechos",
+          "truncated": false,
+          "usage": {
+            "inputTokens": 9962,
+            "outputTokens": 369
+          },
+          "retryAfterMs": 0,
+          "latencyMs": 1596
+        },
+        {
+          "provider": "MISTRAL",
+          "model": "ministral-8b-2512",
+          "kind": "validation",
+          "reason": "guion 3: 4 cifras, máximo 3; guion 6: el cero no se escribe en dígitos; guion 8: 53 palabras, mínimo 55",
+          "truncated": false,
+          "usage": {
+            "inputTokens": 7918,
+            "outputTokens": 2376
+          },
+          "retryAfterMs": 0,
+          "latencyMs": 17080
+        },
+        {
+          "provider": "MISTRAL",
+          "model": "ministral-8b-2512",
+          "kind": "validation",
+          "reason": "guion 3: cifra 2.5 no está en los hechos; guion 6: el cero no se escribe en dígitos",
+          "truncated": false,
+          "usage": {
+            "inputTokens": 10219,
+            "outputTokens": 833
+          },
+          "retryAfterMs": 0,
+          "latencyMs": 8025
+        },
+        {
+          "provider": "MISTRAL",
+          "model": "ministral-8b-2512",
+          "kind": "transport",
+          "reason": "HTTP 429",
+          "truncated": false,
+          "usage": null,
+          "retryAfterMs": 0,
+          "latencyMs": 254
+        },
+        {
+          "provider": "WORKERS_AI",
+          "model": "@cf/zai-org/glm-4.7-flash",
+          "kind": "transport",
+          "reason": "HTTP 408",
+          "truncated": false,
+          "usage": null,
+          "retryAfterMs": 0,
+          "latencyMs": 235292
+        },
+        {
+          "provider": "AGNES",
+          "model": "agnes-3.0-flash",
+          "kind": "validation",
+          "reason": "guion 2: falta Sevilla FC; guion 5: falta Málaga CF; guion 6: falta Málaga CF; guion 8: falta Málaga CF; guion 9: falta Málaga CF; guion 10: falta Sevilla FC; guion 10: falta Málaga CF",
+          "truncated": false,
+          "usage": {
+            "inputTokens": 7764,
+            "outputTokens": 2805
+          },
+          "retryAfterMs": 0,
+          "latencyMs": 8497
+        }
+      ],
+      "ok": {
+        "provider": "AGNES",
+        "model": "agnes-3.0-flash",
+        "latencyMs": 2948
+      },
+      "usage": {
+        "inputTokens": 9742,
+        "outputTokens": 1124
+      },
+      "truncated": false,
+      "maxTokens": 131072,
+      "batchSize": 1,
+      "callId": "4a61eafc-de78-4178-9da3-963b3403fdae"
+    },
+    {
+      "at": "2026-12-06T20:43:59.948Z",
+      "task": "shorts",
+      "matchId": "villarreal-vs-sabah-fk-2026-12-08",
+      "attempts": 2,
+      "failures": [
+        {
+          "provider": "AGNES",
+          "model": "agnes-3.0-flash",
+          "kind": "validation",
+          "reason": "hacen falta 10 guiones; falta la entrada de la descripción",
+          "truncated": false,
+          "usage": {
+            "inputTokens": 7286,
+            "outputTokens": 2734
+          },
+          "retryAfterMs": 0,
+          "latencyMs": 8016
+        },
+        {
+          "provider": "AGNES",
+          "model": "agnes-3.0-flash",
+          "kind": "validation",
+          "reason": "guion 3: 5 cifras, máximo 3; guion 4: falta Villarreal CF; guion 4: 52 palabras, mínimo 55; guion 6: 53 palabras, mínimo 55; guion 7: 53 palabras, mínimo 55; guion 8: falta Villarreal CF; guion 8: falta Sabah FK; guion 9: falta Sabah FK",
+          "truncated": false,
+          "usage": {
+            "inputTokens": 7616,
+            "outputTokens": 2711
+          },
+          "retryAfterMs": 0,
+          "latencyMs": 6968
+        },
+        {
+          "provider": "AGNES",
+          "model": "agnes-3.0-flash",
+          "kind": "validation",
+          "reason": "guion 3: 5 cifras, máximo 3; guion 4: 53 palabras, mínimo 55; guion 6: 54 palabras, mínimo 55; guion 9: 4 cifras, máximo 3",
+          "truncated": false,
+          "usage": {
+            "inputTokens": 9426,
+            "outputTokens": 1872
+          },
+          "retryAfterMs": 0,
+          "latencyMs": 4172
+        },
+        {
+          "provider": "MISTRAL",
+          "model": "ministral-8b-2512",
+          "kind": "validation",
+          "reason": "guion 1: 5 cifras, máximo 3; guion 2: Joy Lance Mickels va en un guion de jugadores; guion 2: 5 cifras, máximo 3; guion 3: 4 cifras, máximo 3; guion 6: 4 cifras, máximo 3; guion 7: 4 cifras, máximo 3; guion 9: 4 cifras, máximo 3; guion 10: 4 cifras, máximo 3",
+          "truncated": false,
+          "usage": {
+            "inputTokens": 7401,
+            "outputTokens": 2614
+          },
+          "retryAfterMs": 0,
+          "latencyMs": 16092
+        },
+        {
+          "provider": "MISTRAL",
+          "model": "ministral-8b-2512",
+          "kind": "validation",
+          "reason": "guion 1: 4 cifras, máximo 3; guion 2: 5 cifras, máximo 3; guion 3: 4 cifras, máximo 3; guion 7: 4 cifras, máximo 3; guion 9: 4 cifras, máximo 3; guion 10: 4 cifras, máximo 3",
+          "truncated": false,
+          "usage": {
+            "inputTokens": 10444,
+            "outputTokens": 1703
+          },
+          "retryAfterMs": 0,
+          "latencyMs": 10979
+        },
+        {
+          "provider": "MISTRAL",
+          "model": "ministral-8b-2512",
+          "kind": "transport",
+          "reason": "HTTP 429",
+          "truncated": false,
+          "usage": null,
+          "retryAfterMs": 0,
+          "latencyMs": 326
+        },
+        {
+          "provider": "WORKERS_AI",
+          "model": "@cf/zai-org/glm-4.7-flash",
+          "kind": "transport",
+          "reason": "HTTP 408",
+          "truncated": false,
+          "usage": null,
+          "retryAfterMs": 0,
+          "latencyMs": 235130
+        },
+        {
+          "provider": "AGNES",
+          "model": "agnes-3.0-flash",
+          "kind": "validation",
+          "reason": "hacen falta 10 guiones; falta la entrada de la descripción",
+          "truncated": false,
+          "usage": {
+            "inputTokens": 7286,
+            "outputTokens": 1779
+          },
+          "retryAfterMs": 0,
+          "latencyMs": 5823
+        }
+      ],
+      "ok": {
+        "provider": "AGNES",
+        "model": "agnes-3.0-flash",
+        "latencyMs": 2184
+      },
+      "usage": {
+        "inputTokens": 9270,
+        "outputTokens": 884
+      },
+      "truncated": false,
+      "maxTokens": 131072,
+      "batchSize": 1,
+      "callId": "f4968996-c0a2-4fb4-8d75-7154a92e9994"
+    },
+    {
+      "at": "2026-12-06T20:44:06.328Z",
+      "task": "image-prompts",
+      "matchId": "sevilla-vs-malaga-2026-12-07",
+      "instructionVersion": "12ad6002325eda4f8bc9df218cfac46afb8d94724c8d16596a588a4e395327f9",
+      "ok": {
+        "provider": "AGNES",
+        "model": "agnes-3.0-flash"
+      },
+      "failures": [],
+      "usage": {
+        "inputTokens": 2849,
+        "outputTokens": 1951
+      }
+    },
+    {
+      "at": "2026-12-06T20:44:27.662Z",
+      "task": "image-prompts",
+      "matchId": "viking-fk-vs-feyenoord-2026-12-08",
+      "instructionVersion": "12ad6002325eda4f8bc9df218cfac46afb8d94724c8d16596a588a4e395327f9",
+      "ok": {
+        "provider": "MISTRAL",
+        "model": "codestral-2508"
+      },
+      "failures": [
+        {
+          "provider": "AGNES",
+          "model": "agnes-3.0-flash",
+          "kind": "validation",
+          "reason": "Se requieren 12 prompts",
+          "truncated": false,
+          "usage": {
+            "inputTokens": 2578,
+            "outputTokens": 2571
+          },
+          "retryAfterMs": 0,
+          "latencyMs": 10588
+        }
+      ],
+      "usage": {
+        "inputTokens": 2570,
+        "outputTokens": 2044
+      }
+    },
+    {
+      "at": "2026-12-06T20:44:35.155Z",
+      "task": "image-prompts",
+      "matchId": "villarreal-vs-sabah-fk-2026-12-08",
+      "instructionVersion": "12ad6002325eda4f8bc9df218cfac46afb8d94724c8d16596a588a4e395327f9",
+      "ok": {
+        "provider": "AGNES",
+        "model": "agnes-3.0-flash"
+      },
+      "failures": [],
+      "usage": {
+        "inputTokens": 2554,
+        "outputTokens": 2071
+      }
     }
   ]
 }
