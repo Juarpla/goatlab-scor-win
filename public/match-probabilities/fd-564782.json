@@ -1,0 +1,636 @@
+{
+  "id": "fd-564782",
+  "home": "Levante UD",
+  "away": "Deportivo Alavés",
+  "competition": "laliga",
+  "kickoff": "2026-12-12T13:00:00Z",
+  "updatedAt": "2026-12-06T15:31:33.695Z",
+  "schemaVersion": 5,
+  "inputs": {
+    "lambdas": {
+      "home": 1.35,
+      "away": 1.457
+    },
+    "lambdaSource": "Poisson",
+    "lambdasBlend": {
+      "home": 1.395,
+      "away": 1.459
+    },
+    "firstGoalSource": "Blend Poisson+xG",
+    "sample": {
+      "home": 6,
+      "away": 6
+    },
+    "standings": {
+      "Levante UD": {
+        "position": 18,
+        "team": "Levante UD",
+        "played": 15,
+        "won": 2,
+        "drawn": 6,
+        "lost": 7,
+        "goalsFor": 19,
+        "goalsAgainst": 27,
+        "goalDifference": -8,
+        "points": 12,
+        "form": null
+      },
+      "Deportivo Alavés": {
+        "position": 8,
+        "team": "Deportivo Alavés",
+        "played": 15,
+        "won": 5,
+        "drawn": 5,
+        "lost": 5,
+        "goalsFor": 22,
+        "goalsAgainst": 21,
+        "goalDifference": 1,
+        "points": 20,
+        "form": null
+      }
+    },
+    "scorers": {
+      "updatedAt": "2026-12-06T15:30:56.085Z",
+      "provider": "Bzzoiro + Football-Data.org",
+      "fallbackSource": null,
+      "scorerSource": "leaderboard"
+    },
+    "resultsWindowDays": 180,
+    "weather": {
+      "sampledAt": "2026-12-12T13:00:00Z",
+      "source": "bzzoiro"
+    },
+    "discipline": {
+      "updatedAt": "2026-12-06T15:30:56.085Z",
+      "provider": "Bzzoiro + Football-Data.org"
+    },
+    "history": {
+      "rows": 533
+    },
+    "venue": {
+      "city": "Valencia",
+      "tz": "Europe/Madrid"
+    }
+  },
+  "markets": {
+    "oneX2": {
+      "home": 0.338,
+      "draw": 0.276,
+      "away": 0.386
+    },
+    "doubleChance": {
+      "12": 0.724,
+      "1X": 0.614,
+      "X2": 0.662
+    },
+    "dnb": {
+      "home": 0.467,
+      "away": 0.533
+    },
+    "totals": {
+      "over15": 0.782,
+      "under15": 0.218,
+      "over25": 0.532,
+      "under25": 0.468,
+      "over35": 0.31,
+      "under35": 0.69
+    },
+    "btts": {
+      "yes": 0.58,
+      "no": 0.42
+    },
+    "cleanSheet": {
+      "home": 0.233,
+      "away": 0.259
+    },
+    "exactScores": [
+      {
+        "home": 1,
+        "away": 1,
+        "p": 0.131
+      },
+      {
+        "home": 1,
+        "away": 2,
+        "p": 0.087
+      },
+      {
+        "home": 2,
+        "away": 1,
+        "p": 0.08
+      },
+      {
+        "home": 0,
+        "away": 1,
+        "p": 0.076
+      },
+      {
+        "home": 0,
+        "away": 0,
+        "p": 0.072
+      }
+    ]
+  },
+  "firstGoal": {
+    "lambdaTotal": 2.85,
+    "noGoal": 0.058,
+    "bands": [
+      {
+        "from": 0,
+        "to": 15,
+        "p": 0.379
+      },
+      {
+        "from": 15,
+        "to": 30,
+        "p": 0.235
+      },
+      {
+        "from": 30,
+        "to": 45,
+        "p": 0.146
+      },
+      {
+        "from": 45,
+        "to": 60,
+        "p": 0.091
+      },
+      {
+        "from": 60,
+        "to": 75,
+        "p": 0.056
+      },
+      {
+        "from": 75,
+        "to": 90,
+        "p": 0.035
+      }
+    ],
+    "firstHome": 0.461,
+    "firstAway": 0.482
+  },
+  "scorers": {
+    "home": [
+      {
+        "player": "Roger Brugué",
+        "goals": 5,
+        "matches": 14,
+        "share": 0.263,
+        "rate": 0.37,
+        "anytime": 0.307,
+        "first": 0.129
+      },
+      {
+        "player": "Iván Romero",
+        "goals": 4,
+        "matches": 15,
+        "share": 0.211,
+        "rate": 0.29,
+        "anytime": 0.255,
+        "first": 0.103
+      },
+      {
+        "player": "Adrián de la Fuente",
+        "goals": 2,
+        "matches": 13,
+        "share": 0.105,
+        "rate": 0.15,
+        "anytime": 0.136,
+        "first": 0.051
+      }
+    ],
+    "away": [
+      {
+        "player": "Lucas Boyé",
+        "goals": 7,
+        "matches": 14,
+        "share": 0.318,
+        "rate": 0.46,
+        "anytime": 0.371,
+        "first": 0.163
+      },
+      {
+        "player": "Mariano Díaz",
+        "goals": 4,
+        "matches": 15,
+        "share": 0.182,
+        "rate": 0.27,
+        "anytime": 0.233,
+        "first": 0.093
+      }
+    ]
+  },
+  "hasScorers": true,
+  "method": "poisson-blend-v1",
+  "provider": {
+    "oneX2": {
+      "home": 0.37,
+      "draw": 0.28,
+      "away": 0.349,
+      "predicted": "H"
+    },
+    "xg": {
+      "home": 1.44,
+      "away": 1.46
+    },
+    "over15": 0.741,
+    "over25": 0.508,
+    "over35": 0.306,
+    "btts": 0.5579999999999999,
+    "score": "1-1",
+    "cornersOver95": 0.504,
+    "recommendations": {
+      "favorite": "H",
+      "favoriteProb": 0.37,
+      "over25": false,
+      "btts": false
+    },
+    "confidence": 0.3703,
+    "model": "dc-blend-v1",
+    "capturedAt": "2026-12-06T15:31:22.084Z",
+    "source": "Bzzoiro"
+  },
+  "afPrediction": null,
+  "afOdds": null,
+  "xgMarkets": {
+    "oneX2": {
+      "home": 0.36,
+      "draw": 0.271,
+      "away": 0.369
+    },
+    "doubleChance": {
+      "12": 0.729,
+      "1X": 0.631,
+      "X2": 0.64
+    },
+    "dnb": {
+      "home": 0.494,
+      "away": 0.506
+    },
+    "totals": {
+      "over15": 0.797,
+      "under15": 0.203,
+      "over25": 0.554,
+      "under25": 0.446,
+      "over35": 0.33,
+      "under35": 0.67
+    },
+    "btts": {
+      "yes": 0.597,
+      "no": 0.403
+    },
+    "cleanSheet": {
+      "home": 0.232,
+      "away": 0.237
+    },
+    "exactScores": [
+      {
+        "home": 1,
+        "away": 1,
+        "p": 0.105,
+        "share": 0.25672371638141805
+      },
+      {
+        "home": 1,
+        "away": 2,
+        "p": 0.084,
+        "share": 0.20537897310513448
+      },
+      {
+        "home": 2,
+        "away": 1,
+        "p": 0.083,
+        "share": 0.20293398533007334
+      },
+      {
+        "home": 0,
+        "away": 1,
+        "p": 0.069,
+        "share": 0.1687041564792176
+      },
+      {
+        "home": 1,
+        "away": 0,
+        "p": 0.068,
+        "share": 0.16625916870415647
+      }
+    ],
+    "providerPick": {
+      "home": 1,
+      "away": 1
+    },
+    "method": "poisson-xg-bzzoiro-v1",
+    "source": "derivado-xG-Bzzoiro"
+  },
+  "market": null,
+  "h2h": {
+    "totalMatches": 18,
+    "homeWins": 5,
+    "draws": 4,
+    "awayWins": 9,
+    "avgTotalGoals": 2.3333333333333335,
+    "recent": [
+      {
+        "eventId": 944,
+        "date": "2026-02-27T20:00:00+00:00",
+        "home": "Levante UD",
+        "away": "Deportivo Alavés",
+        "homeTeamId": 46,
+        "awayTeamId": 45,
+        "homeScore": 2,
+        "awayScore": 0
+      },
+      {
+        "eventId": 693,
+        "date": "2025-08-16T19:30:00+00:00",
+        "home": "Deportivo Alavés",
+        "away": "Levante UD",
+        "homeTeamId": 45,
+        "awayTeamId": 46,
+        "homeScore": 2,
+        "awayScore": 1
+      },
+      {
+        "eventId": 259931,
+        "date": "2023-06-17T19:00:00+00:00",
+        "home": "Levante UD",
+        "away": "Deportivo Alavés",
+        "homeTeamId": 46,
+        "awayTeamId": 45,
+        "homeScore": 0,
+        "awayScore": 1
+      },
+      {
+        "eventId": 259930,
+        "date": "2023-06-11T19:00:00+00:00",
+        "home": "Deportivo Alavés",
+        "away": "Levante UD",
+        "homeTeamId": 45,
+        "awayTeamId": 46,
+        "homeScore": 0,
+        "awayScore": 0
+      },
+      {
+        "eventId": 259872,
+        "date": "2023-04-29T14:15:00+00:00",
+        "home": "Levante UD",
+        "away": "Deportivo Alavés",
+        "homeTeamId": 46,
+        "awayTeamId": 45,
+        "homeScore": 2,
+        "awayScore": 0
+      }
+    ],
+    "source": "Bzzoiro"
+  },
+  "discipline": {
+    "method": "stats-ratings-v1",
+    "home": {
+      "yellowOver35": null,
+      "redAnytime": null,
+      "foulsAvg": null
+    },
+    "away": {
+      "yellowOver35": null,
+      "redAnytime": null,
+      "foulsAvg": null
+    },
+    "sample": {
+      "scorers": 50,
+      "historyRows": 533
+    },
+    "source": "GoatLab",
+    "expectedTotal": 4.3
+  },
+  "setPieces": {
+    "method": "stats-ratings-v1",
+    "cornersOver95": null,
+    "shots": null,
+    "xgTotal": null,
+    "sample": {
+      "historyRows": 533
+    },
+    "source": "GoatLab",
+    "expectedTotal": 9.6
+  },
+  "statsForecast": {
+    "method": "stats-ratings-v2",
+    "home": {
+      "shots": 14.06,
+      "shotsOnTarget": 4.3,
+      "xg": 1.44,
+      "corners": 5.01,
+      "fouls": 12.35,
+      "yellowCards": 2.08,
+      "redCards": 0.15,
+      "offsides": 1.91,
+      "possession": 52.55
+    },
+    "away": {
+      "shots": 14.81,
+      "shotsOnTarget": 4.98,
+      "xg": 1.46,
+      "corners": 4.63,
+      "fouls": 13,
+      "yellowCards": 2.17,
+      "redCards": 0.18,
+      "offsides": 2.39,
+      "possession": 47.45
+    },
+    "sample": {
+      "home": 10,
+      "away": 10
+    },
+    "coverage": {
+      "home": {
+        "possession": 10,
+        "shots": 10,
+        "shotsOnTarget": 10,
+        "xg": 10,
+        "corners": 10,
+        "fouls": 10,
+        "yellowCards": 10,
+        "redCards": 10,
+        "offsides": 8
+      },
+      "away": {
+        "possession": 10,
+        "shots": 10,
+        "shotsOnTarget": 10,
+        "xg": 10,
+        "corners": 10,
+        "fouls": 10,
+        "yellowCards": 10,
+        "redCards": 10,
+        "offsides": 10
+      }
+    },
+    "league": {
+      "possession": 50,
+      "shots": 13.82,
+      "shotsOnTarget": 4.71,
+      "xg": 1.48,
+      "corners": 4.94,
+      "fouls": 12.34,
+      "yellowCards": 2.29,
+      "redCards": 0.22,
+      "offsides": 2.13
+    },
+    "sources": {
+      "home": {
+        "shots": "Bzzoiro",
+        "shotsOnTarget": "Bzzoiro",
+        "xg": "Bzzoiro",
+        "corners": "Bzzoiro",
+        "fouls": "Bzzoiro",
+        "yellowCards": "Bzzoiro",
+        "redCards": "Bzzoiro",
+        "offsides": "Bzzoiro",
+        "possession": "Bzzoiro"
+      },
+      "away": {
+        "shots": "Bzzoiro",
+        "shotsOnTarget": "Bzzoiro",
+        "xg": "Bzzoiro",
+        "corners": "Bzzoiro",
+        "fouls": "Bzzoiro",
+        "yellowCards": "Bzzoiro",
+        "redCards": "Bzzoiro",
+        "offsides": "Bzzoiro",
+        "possession": "Bzzoiro"
+      }
+    },
+    "origins": [
+      "Bzzoiro"
+    ],
+    "xgSource": "Bzzoiro",
+    "shortSample": false,
+    "source": "Bzzoiro"
+  },
+  "dominance": {
+    "method": "dominance-v1",
+    "cornersDuel": {
+      "home": 0.483,
+      "draw": 0.129,
+      "away": 0.387
+    },
+    "cardsDuel": {
+      "home": 0.383,
+      "draw": 0.2,
+      "away": 0.417
+    },
+    "lastGoal": {
+      "home": 0.461,
+      "away": 0.482,
+      "noGoal": 0.058
+    },
+    "cornerRace": {
+      "3": {
+        "home": 0.537,
+        "away": 0.463
+      },
+      "5": {
+        "home": 0.548,
+        "away": 0.452
+      },
+      "7": {
+        "home": 0.558,
+        "away": 0.442
+      }
+    },
+    "cornerMargin": {
+      "home3plus": 0.244,
+      "home12": 0.24,
+      "level": 0.129,
+      "away12": 0.214,
+      "away3plus": 0.174
+    },
+    "source": "GoatLab"
+  },
+  "weatherVenue": {
+    "weather": {
+      "temp": null,
+      "precipitation": null,
+      "weathercode": null,
+      "wind": 18.9,
+      "condition": "unknown",
+      "sampledAt": "2026-12-12T13:00:00Z",
+      "source": "bzzoiro"
+    },
+    "venue": {
+      "stadium": "Ciutat de València",
+      "city": "Valencia",
+      "capacity": 26354,
+      "tz": "Europe/Madrid"
+    },
+    "referee": null,
+    "pitch": null,
+    "attendance": null,
+    "derby": null,
+    "neutral": null,
+    "travelKm": null
+  },
+  "availability": {
+    "status": null,
+    "unavailablePlayers": null,
+    "source": null
+  },
+  "context": {
+    "home": {
+      "team": "Levante UD",
+      "recentSample": 5,
+      "debut": false,
+      "cleanSheets": {
+        "value": 1,
+        "sample": 5
+      },
+      "biggestWin": null,
+      "unbeaten": {
+        "value": 0,
+        "sample": 5
+      },
+      "season": {
+        "position": 18,
+        "played": 15,
+        "gf": 19,
+        "ga": 27,
+        "provider": null
+      },
+      "player": {
+        "name": "Roger Brugué",
+        "detail": "5 goles en 14 partidos",
+        "source": "líder del equipo en la temporada"
+      }
+    },
+    "away": {
+      "team": "Deportivo Alavés",
+      "recentSample": 5,
+      "debut": false,
+      "cleanSheets": {
+        "value": 1,
+        "sample": 5
+      },
+      "biggestWin": {
+        "value": 2,
+        "sample": 5
+      },
+      "unbeaten": {
+        "value": 4,
+        "sample": 5
+      },
+      "season": {
+        "position": 8,
+        "played": 15,
+        "gf": 22,
+        "ga": 21,
+        "provider": null
+      },
+      "player": {
+        "name": "Lucas Boyé",
+        "detail": "7 goles en 14 partidos",
+        "source": "líder del equipo en la temporada"
+      }
+    }
+  },
+  "llmReview": null
+}

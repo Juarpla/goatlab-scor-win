@@ -1,0 +1,627 @@
+{
+  "id": "fd-564779",
+  "home": "Málaga CF",
+  "away": "FC Barcelona",
+  "competition": "laliga",
+  "kickoff": "2026-12-12T17:30:00Z",
+  "updatedAt": "2026-12-06T15:31:33.695Z",
+  "schemaVersion": 5,
+  "inputs": {
+    "lambdas": {
+      "home": 1.35,
+      "away": 2.683
+    },
+    "lambdaSource": "Poisson",
+    "lambdasBlend": {
+      "home": 1.285,
+      "away": 2.452
+    },
+    "firstGoalSource": "Blend Poisson+xG",
+    "sample": {
+      "home": 6,
+      "away": 6
+    },
+    "standings": {
+      "Málaga CF": {
+        "position": 20,
+        "team": "Málaga CF",
+        "played": 14,
+        "won": 0,
+        "drawn": 5,
+        "lost": 9,
+        "goalsFor": 12,
+        "goalsAgainst": 28,
+        "goalDifference": -16,
+        "points": 5,
+        "form": null
+      },
+      "FC Barcelona": {
+        "position": 1,
+        "team": "FC Barcelona",
+        "played": 16,
+        "won": 15,
+        "drawn": 0,
+        "lost": 1,
+        "goalsFor": 62,
+        "goalsAgainst": 18,
+        "goalDifference": 44,
+        "points": 45,
+        "form": null
+      }
+    },
+    "scorers": {
+      "updatedAt": "2026-12-06T15:30:56.085Z",
+      "provider": "Bzzoiro + Football-Data.org",
+      "fallbackSource": null,
+      "scorerSource": "leaderboard"
+    },
+    "resultsWindowDays": 180,
+    "weather": {
+      "sampledAt": "2026-12-12T17:30:00Z",
+      "source": "bzzoiro"
+    },
+    "discipline": {
+      "updatedAt": "2026-12-06T15:30:56.085Z",
+      "provider": "Bzzoiro + Football-Data.org"
+    },
+    "history": {
+      "rows": 533
+    },
+    "venue": {
+      "city": "Málaga",
+      "tz": "Europe/Madrid"
+    }
+  },
+  "markets": {
+    "oneX2": {
+      "home": 0.167,
+      "draw": 0.183,
+      "away": 0.65
+    },
+    "doubleChance": {
+      "12": 0.817,
+      "1X": 0.35,
+      "X2": 0.833
+    },
+    "dnb": {
+      "home": 0.204,
+      "away": 0.796
+    },
+    "totals": {
+      "over15": 0.917,
+      "under15": 0.083,
+      "over25": 0.766,
+      "under25": 0.234,
+      "over35": 0.572,
+      "under35": 0.428
+    },
+    "btts": {
+      "yes": 0.696,
+      "no": 0.304
+    },
+    "cleanSheet": {
+      "home": 0.068,
+      "away": 0.259
+    },
+    "exactScores": [
+      {
+        "home": 1,
+        "away": 2,
+        "p": 0.086
+      },
+      {
+        "home": 1,
+        "away": 3,
+        "p": 0.077
+      },
+      {
+        "home": 1,
+        "away": 1,
+        "p": 0.071
+      },
+      {
+        "home": 0,
+        "away": 2,
+        "p": 0.064
+      },
+      {
+        "home": 2,
+        "away": 2,
+        "p": 0.058
+      }
+    ]
+  },
+  "firstGoal": {
+    "lambdaTotal": 3.74,
+    "noGoal": 0.024,
+    "bands": [
+      {
+        "from": 0,
+        "to": 15,
+        "p": 0.464
+      },
+      {
+        "from": 15,
+        "to": 30,
+        "p": 0.249
+      },
+      {
+        "from": 30,
+        "to": 45,
+        "p": 0.133
+      },
+      {
+        "from": 45,
+        "to": 60,
+        "p": 0.072
+      },
+      {
+        "from": 60,
+        "to": 75,
+        "p": 0.038
+      },
+      {
+        "from": 75,
+        "to": 90,
+        "p": 0.021
+      }
+    ],
+    "firstHome": 0.336,
+    "firstAway": 0.641
+  },
+  "scorers": {
+    "home": [
+      {
+        "player": "Adrián Niño",
+        "goals": 7,
+        "matches": 10,
+        "share": 0.583,
+        "rate": 0.75,
+        "anytime": 0.527,
+        "first": 0.2
+      }
+    ],
+    "away": [
+      {
+        "player": "Raphinha",
+        "goals": 21,
+        "matches": 15,
+        "share": 0.339,
+        "rate": 0.83,
+        "anytime": 0.564,
+        "first": 0.222
+      },
+      {
+        "player": "Lamine Yamal",
+        "goals": 12,
+        "matches": 15,
+        "share": 0.194,
+        "rate": 0.48,
+        "anytime": 0.379,
+        "first": 0.127
+      },
+      {
+        "player": "Fermín López",
+        "goals": 8,
+        "matches": 14,
+        "share": 0.129,
+        "rate": 0.32,
+        "anytime": 0.271,
+        "first": 0.085
+      }
+    ]
+  },
+  "hasScorers": true,
+  "method": "poisson-blend-v1",
+  "provider": {
+    "oneX2": {
+      "home": 0.076,
+      "draw": 0.115,
+      "away": 0.8079999999999999,
+      "predicted": "A"
+    },
+    "xg": {
+      "home": 1.22,
+      "away": 2.22
+    },
+    "over15": 0.892,
+    "over25": 0.763,
+    "over35": 0.5489999999999999,
+    "btts": 0.5670000000000001,
+    "score": "1-2",
+    "cornersOver95": 0.488,
+    "recommendations": {
+      "favorite": "A",
+      "favoriteProb": 0.808,
+      "over25": false,
+      "btts": false
+    },
+    "confidence": 0.8085,
+    "model": "dc-blend-v1",
+    "capturedAt": "2026-12-06T15:31:22.577Z",
+    "source": "Bzzoiro"
+  },
+  "afPrediction": null,
+  "afOdds": null,
+  "xgMarkets": {
+    "oneX2": {
+      "home": 0.192,
+      "draw": 0.216,
+      "away": 0.591
+    },
+    "doubleChance": {
+      "12": 0.784,
+      "1X": 0.409,
+      "X2": 0.808
+    },
+    "dnb": {
+      "home": 0.246,
+      "away": 0.754
+    },
+    "totals": {
+      "over15": 0.866,
+      "under15": 0.134,
+      "over25": 0.668,
+      "under25": 0.332,
+      "over35": 0.45,
+      "under35": 0.55
+    },
+    "btts": {
+      "yes": 0.637,
+      "no": 0.363
+    },
+    "cleanSheet": {
+      "home": 0.109,
+      "away": 0.295
+    },
+    "exactScores": [
+      {
+        "home": 1,
+        "away": 2,
+        "p": 0.12,
+        "share": 0.2803738317757009
+      },
+      {
+        "home": 1,
+        "away": 1,
+        "p": 0.096,
+        "share": 0.22429906542056074
+      },
+      {
+        "home": 0,
+        "away": 2,
+        "p": 0.079,
+        "share": 0.18457943925233644
+      },
+      {
+        "home": 1,
+        "away": 3,
+        "p": 0.071,
+        "share": 0.1658878504672897
+      },
+      {
+        "home": 0,
+        "away": 1,
+        "p": 0.062,
+        "share": 0.14485981308411214
+      }
+    ],
+    "providerPick": {
+      "home": 1,
+      "away": 2
+    },
+    "method": "poisson-xg-bzzoiro-v1",
+    "source": "derivado-xG-Bzzoiro"
+  },
+  "market": null,
+  "h2h": {
+    "totalMatches": 60,
+    "homeWins": 8,
+    "draws": 12,
+    "awayWins": 40,
+    "avgTotalGoals": 2.65,
+    "recent": [
+      {
+        "eventId": 347144,
+        "date": "2018-03-10T19:45:00+00:00",
+        "home": "Málaga CF",
+        "away": "FC Barcelona",
+        "homeTeamId": 1259,
+        "awayTeamId": 44,
+        "homeScore": 0,
+        "awayScore": 2
+      },
+      {
+        "eventId": 346952,
+        "date": "2017-10-21T18:45:00+00:00",
+        "home": "FC Barcelona",
+        "away": "Málaga CF",
+        "homeTeamId": 44,
+        "awayTeamId": 1259,
+        "homeScore": 2,
+        "awayScore": 0
+      },
+      {
+        "eventId": 362212,
+        "date": "2017-04-08T18:45:00+00:00",
+        "home": "Málaga CF",
+        "away": "FC Barcelona",
+        "homeTeamId": 1259,
+        "awayTeamId": 44,
+        "homeScore": 2,
+        "awayScore": 0
+      },
+      {
+        "eventId": 362018,
+        "date": "2016-11-19T15:15:00+00:00",
+        "home": "FC Barcelona",
+        "away": "Málaga CF",
+        "homeTeamId": 44,
+        "awayTeamId": 1259,
+        "homeScore": 0,
+        "awayScore": 0
+      },
+      {
+        "eventId": 381219,
+        "date": "2016-01-23T15:00:00+00:00",
+        "home": "Málaga CF",
+        "away": "FC Barcelona",
+        "homeTeamId": 1259,
+        "awayTeamId": 44,
+        "homeScore": 1,
+        "awayScore": 2
+      }
+    ],
+    "source": "Bzzoiro"
+  },
+  "discipline": {
+    "method": "stats-ratings-v1",
+    "home": {
+      "yellowOver35": null,
+      "redAnytime": null,
+      "foulsAvg": null
+    },
+    "away": {
+      "yellowOver35": null,
+      "redAnytime": null,
+      "foulsAvg": null
+    },
+    "sample": {
+      "scorers": 50,
+      "historyRows": 533
+    },
+    "source": "GoatLab",
+    "expectedTotal": 4.5
+  },
+  "setPieces": {
+    "method": "stats-ratings-v1",
+    "cornersOver95": null,
+    "shots": null,
+    "xgTotal": null,
+    "sample": {
+      "historyRows": 533
+    },
+    "source": "GoatLab",
+    "expectedTotal": 9.7
+  },
+  "statsForecast": {
+    "method": "stats-ratings-v2",
+    "home": {
+      "shots": 11.89,
+      "shotsOnTarget": 4.59,
+      "xg": 1.22,
+      "corners": 4.67,
+      "fouls": 12.17,
+      "yellowCards": 2.35,
+      "redCards": 0.17,
+      "offsides": 2.61,
+      "possession": 45.65
+    },
+    "away": {
+      "shots": 16.36,
+      "shotsOnTarget": 5.97,
+      "xg": 2.22,
+      "corners": 5.04,
+      "fouls": 11.54,
+      "yellowCards": 2.13,
+      "redCards": 0.17,
+      "offsides": 1.89,
+      "possession": 54.35
+    },
+    "sample": {
+      "home": 10,
+      "away": 10
+    },
+    "coverage": {
+      "home": {
+        "possession": 10,
+        "shots": 10,
+        "shotsOnTarget": 10,
+        "xg": 10,
+        "corners": 10,
+        "fouls": 10,
+        "yellowCards": 10,
+        "redCards": 7,
+        "offsides": 10
+      },
+      "away": {
+        "possession": 10,
+        "shots": 10,
+        "shotsOnTarget": 10,
+        "xg": 10,
+        "corners": 10,
+        "fouls": 10,
+        "yellowCards": 10,
+        "redCards": 10,
+        "offsides": 10
+      }
+    },
+    "league": {
+      "possession": 50,
+      "shots": 13.79,
+      "shotsOnTarget": 4.75,
+      "xg": 1.49,
+      "corners": 4.95,
+      "fouls": 12.19,
+      "yellowCards": 2.26,
+      "redCards": 0.23,
+      "offsides": 2.12
+    },
+    "sources": {
+      "home": {
+        "shots": "Bzzoiro",
+        "shotsOnTarget": "Bzzoiro",
+        "xg": "Bzzoiro",
+        "corners": "Bzzoiro",
+        "fouls": "Bzzoiro",
+        "yellowCards": "Bzzoiro",
+        "redCards": "Bzzoiro",
+        "offsides": "Bzzoiro",
+        "possession": "Bzzoiro"
+      },
+      "away": {
+        "shots": "Bzzoiro",
+        "shotsOnTarget": "Bzzoiro",
+        "xg": "Bzzoiro",
+        "corners": "Bzzoiro",
+        "fouls": "Bzzoiro",
+        "yellowCards": "Bzzoiro",
+        "redCards": "Bzzoiro",
+        "offsides": "Bzzoiro",
+        "possession": "Bzzoiro"
+      }
+    },
+    "origins": [
+      "Bzzoiro"
+    ],
+    "xgSource": "Bzzoiro",
+    "shortSample": false,
+    "source": "Bzzoiro"
+  },
+  "dominance": {
+    "method": "dominance-v1",
+    "cornersDuel": {
+      "home": 0.389,
+      "draw": 0.129,
+      "away": 0.482
+    },
+    "cardsDuel": {
+      "home": 0.443,
+      "draw": 0.194,
+      "away": 0.363
+    },
+    "lastGoal": {
+      "home": 0.336,
+      "away": 0.641,
+      "noGoal": 0.024
+    },
+    "cornerRace": {
+      "3": {
+        "home": 0.464,
+        "away": 0.536
+      },
+      "5": {
+        "home": 0.453,
+        "away": 0.547
+      },
+      "7": {
+        "home": 0.444,
+        "away": 0.556
+      }
+    },
+    "cornerMargin": {
+      "home3plus": 0.175,
+      "home12": 0.214,
+      "level": 0.129,
+      "away12": 0.239,
+      "away3plus": 0.243
+    },
+    "source": "GoatLab"
+  },
+  "weatherVenue": {
+    "weather": {
+      "temp": null,
+      "precipitation": null,
+      "weathercode": null,
+      "wind": 12.6,
+      "condition": "cloudy",
+      "sampledAt": "2026-12-12T17:30:00Z",
+      "source": "bzzoiro"
+    },
+    "venue": {
+      "stadium": "La Rosaleda",
+      "city": "Málaga",
+      "capacity": 30044,
+      "tz": "Europe/Madrid"
+    },
+    "referee": null,
+    "pitch": null,
+    "attendance": null,
+    "derby": null,
+    "neutral": null,
+    "travelKm": null
+  },
+  "availability": {
+    "status": null,
+    "unavailablePlayers": null,
+    "source": null
+  },
+  "context": {
+    "home": {
+      "team": "Málaga CF",
+      "recentSample": 5,
+      "debut": false,
+      "cleanSheets": {
+        "value": 0,
+        "sample": 5
+      },
+      "biggestWin": null,
+      "unbeaten": {
+        "value": 0,
+        "sample": 5
+      },
+      "season": {
+        "position": 20,
+        "played": 14,
+        "gf": 12,
+        "ga": 28,
+        "provider": null
+      },
+      "player": {
+        "name": "Adrián Niño",
+        "detail": "7 goles en 10 partidos",
+        "source": "líder del equipo en la temporada"
+      }
+    },
+    "away": {
+      "team": "FC Barcelona",
+      "recentSample": 5,
+      "debut": false,
+      "cleanSheets": {
+        "value": 0,
+        "sample": 5
+      },
+      "biggestWin": {
+        "value": 4,
+        "sample": 5
+      },
+      "unbeaten": {
+        "value": 5,
+        "sample": 5
+      },
+      "season": {
+        "position": 1,
+        "played": 16,
+        "gf": 62,
+        "ga": 18,
+        "provider": null
+      },
+      "player": {
+        "name": "Raphinha",
+        "detail": "21 goles en 15 partidos",
+        "source": "líder del equipo en la temporada"
+      }
+    }
+  },
+  "llmReview": null
+}
