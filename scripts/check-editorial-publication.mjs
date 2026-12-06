@@ -1,5 +1,5 @@
 import assert from 'node:assert/strict';
-import { EDITORIAL_LIMIT, EDITORIAL_MIN_WORDS, EDITORIAL_PAGE_SIZE, EDITORIAL_ROOT, EDITORIAL_TOPICS, editorialProseWords, pagePath, topicPath } from '../src/lib/editorial.js';
+import { EDITORIAL_MIN_WORDS, EDITORIAL_PAGE_SIZE, EDITORIAL_ROOT, EDITORIAL_TOPICS, editorialProseWords, pagePath, topicPath } from '../src/lib/editorial.js';
 
 const origin = process.env.GOATLAB_CHECK_ORIGIN ?? 'http://127.0.0.1:4333';
 const adSlots = /<(?:aside|ins)\b[^>]*(?:\beditorial-ad-preview\b|\bdata-ad-slot=)/g;
@@ -14,7 +14,9 @@ const links = [...sitemap.matchAll(/<loc>https:\/\/goatlab\.win([^<]+)<\/loc>/g)
 const pages = links.filter(path => path === EDITORIAL_ROOT || path.startsWith(`${EDITORIAL_ROOT}pagina/`));
 const topics = links.filter(path => path.startsWith(`${EDITORIAL_ROOT}tema/`));
 const articles = links.filter(path => !pages.includes(path) && !topics.includes(path));
-assert.equal(articles.length, EDITORIAL_LIMIT);
+assert.ok(articles.length > 0);
+assert.equal(new Set(articles).size, articles.length);
+assert.equal(pages.length, Math.ceil(articles.length / EDITORIAL_PAGE_SIZE));
 assert.deepEqual(pages, pages.map((_, index) => pagePath(index + 1)));
 const listings = [];
 for (const path of pages) {

@@ -1,13 +1,17 @@
 name: "5-editorial-research"
 on:
   schedule:
-    - cron: '37 13 * * 1,4'
+    - cron: '37 13 * * 1' # Monday, 08:37 Lima: publish a new guide.
+    - cron: '37 13 * * 4' # Thursday, 08:37 Lima: review an existing guide.
   workflow_dispatch:
     inputs:
       operation:
         type: choice
         options: [preview, publish, refresh-preview, refresh, images]
         default: preview
+      article:
+        description: "Optional article slug for refresh or refresh-preview"
+        type: string
 permissions:
   contents: read
 concurrency:
@@ -26,14 +30,19 @@ jobs:
       - run: sudo apt-get update && sudo apt-get install -y poppler-utils
       - name: Generate or refresh an editorial
         run: |
+          if [[ "$SCHEDULE" == '37 13 * * 4' ]]; then OPERATION=refresh; fi
+          args=()
+          if [[ -n "$ARTICLE" ]]; then args+=("--article=$ARTICLE"); fi
           case "$OPERATION" in
-            preview) node actions/5-editorial/publish.mjs --preview ;;
-            refresh-preview) node actions/5-editorial/publish.mjs --refresh --preview ;;
-            refresh) node actions/5-editorial/publish.mjs --refresh ;;
-            *) node actions/5-editorial/publish.mjs ;;
+            preview) args+=(--preview) ;;
+            refresh-preview) args+=(--refresh --preview) ;;
+            refresh) args+=(--refresh) ;;
           esac
+          node actions/5-editorial/publish.mjs "${args[@]}"
         env:
           OPERATION: ${{ inputs.operation }}
+          SCHEDULE: ${{ github.event.schedule }}
+          ARTICLE: ${{ inputs.article }}
           CLOUDFLARE_ACCOUNT_ID: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
           GOATLAB_D1_API_TOKEN: ${{ secrets.GOATLAB_D1_API_TOKEN }}
           AGNES_API_KEY: ${{ secrets.AGNES_API_KEY }}

@@ -6,7 +6,7 @@ import { setTimeout as delay } from 'node:timers/promises';
 import { queryD1 } from '../../scripts/d1-query.mjs';
 import { exists, get, put, publicUrl } from '../../scripts/r2-media.mjs';
 import { editorialImage } from '../../src/lib/editorial-media.js';
-import { EDITORIAL_LIMIT, isEditorialSlug } from '../../src/lib/editorial.js';
+import { isEditorialSlug } from '../../src/lib/editorial.js';
 import { parseRetryAfter } from '../../src/lib/llm.js';
 
 async function publishObject(key, bytes, type, headers = {}) {
@@ -31,21 +31,18 @@ const requestedRole = process.argv.find(arg => arg.startsWith('--role='))?.slice
 if (requestedSlug && !isEditorialSlug(requestedSlug) || requestedRole && !['cover', 'detail'].includes(requestedRole)) throw new Error('Invalid media selection');
 await mkdir(root, { recursive: true });
 const [catalog] = await queryD1({
-  sql: 'SELECT slug FROM editorials WHERE retired_at IS NULL ORDER BY position, slug LIMIT ?',
-  params: [EDITORIAL_LIMIT],
+  sql: `SELECT slug, json_extract(payload, '$.title') AS title, json_extract(payload, '$.media') AS media
+    FROM editorials WHERE retired_at IS NULL ${requestedSlug ? 'AND slug = ?' : ''} ORDER BY position, slug`,
+  params: requestedSlug ? [requestedSlug] : [],
 });
-for (const { slug } of catalog.results) {
-  if (requestedSlug && slug !== requestedSlug) continue;
+for (const { slug, title, media } of catalog.results) {
   if (!isEditorialSlug(slug)) throw new Error('Invalid editorial slug');
+  const images = JSON.parse(media ?? 'null');
   for (const [index, role] of ['cover', 'detail'].entries()) {
     if (requestedRole && role !== requestedRole) continue;
     try {
-      const [result] = await queryD1({ sql: 'SELECT title, payload FROM (SELECT json_extract(payload, \'$.title\') AS title, payload FROM editorials WHERE slug = ? AND retired_at IS NULL)', params: [slug] });
-      const row = result.results[0];
-      if (!row) break;
-      const article = JSON.parse(row.payload);
-      if (editorialImage(article.media?.[role])) { report.push({ slug, role, status: 'existente' }); continue; }
-      const prompt = `A wordless conceptual still-life illustration about association football (SOCCER). Only spherical soccer balls with pentagonal and hexagonal panels. Never American football, gridiron, rugby, oval balls or helmets. Empty of people: absolutely no humans, faces, athletes, uniforms or jerseys. Absolutely no text, letters, digits, equations, labels, logos, charts, watermarks or written symbols anywhere. ${role === 'cover' ? 'Wide cinematic composition: a beautiful round unbranded soccer ball, sculptural stacks of blank metallic discs, empty soccer stadium architecture and luminous abstract connecting paths.' : 'Macro still-life: tactile round soccer ball leather with pentagonal panels, blank papers without any writing, small abstract soccer stadium sculptures and flowing lime threads. An intimate, detailed composition.'} Visual metaphor for soccer economics, not a representation of real events or quantitative data. Premium magazine illustration, forest green and charcoal, lime highlights, warm ivory, subtle film grain, high contrast, generous negative space, horizontal 16:9 framing. Editorial subject for thematic inspiration only; do not depict or write the title: ${row.title}. Repeat: soccer only, no people, no writing, no charts or mathematical symbols. The image will accompany verified data displayed separately as HTML.`;
+      if (editorialImage(images?.[role])) { report.push({ slug, role, status: 'existente' }); continue; }
+      const prompt = `A wordless conceptual still-life illustration about association football (SOCCER). Only spherical soccer balls with pentagonal and hexagonal panels. Never American football, gridiron, rugby, oval balls or helmets. Empty of people: absolutely no humans, faces, athletes, uniforms or jerseys. Absolutely no text, letters, digits, equations, labels, logos, charts, watermarks or written symbols anywhere. ${role === 'cover' ? 'Wide cinematic composition: a beautiful round unbranded soccer ball, sculptural stacks of blank metallic discs, empty soccer stadium architecture and luminous abstract connecting paths.' : 'Macro still-life: tactile round soccer ball leather with pentagonal panels, blank papers without any writing, small abstract soccer stadium sculptures and flowing lime threads. An intimate, detailed composition.'} Visual metaphor for soccer economics, not a representation of real events or quantitative data. Premium magazine illustration, forest green and charcoal, lime highlights, warm ivory, subtle film grain, high contrast, generous negative space, horizontal 16:9 framing. Editorial subject for thematic inspiration only; do not depict or write the title: ${title}. Repeat: soccer only, no people, no writing, no charts or mathematical symbols. The image will accompany verified data displayed separately as HTML.`;
       const version = createHash('sha256').update(`editorial-v3:${slug}:${role}`).digest('hex').slice(0, 12);
       const id = `editorial-${slug}-${version}`;
       const key = `editoriales/${slug}/${role}-${version}.webp`;
@@ -60,7 +57,7 @@ for (const { slug } of catalog.results) {
         await mkdir(folder, { recursive: true });
         let identity;
         try { identity = JSON.parse(await readFile(`${folder}/identity.json`, 'utf8')); } catch {}
-        identity = { id, slug, index, prompt: identity?.prompt ?? prompt, title: row.title, retired: false, observedAt: Date.now() / 1000,
+        identity = { id, slug, index, prompt: identity?.prompt ?? prompt, title, retired: false, observedAt: Date.now() / 1000,
           expiresAt: identity?.expiresAt ?? Date.now() / 1000 + 6 * 86400 };
         await writeFile(`${folder}/identity.json`, JSON.stringify(identity));
         console.log(`Agnes: ${slug} / ${role}`);
@@ -73,7 +70,7 @@ for (const { slug } of catalog.results) {
         const bytes = await readFile(output);
         if (bytes.length > 1_500_000) throw new Error('Editorial image exceeds size budget');
         image = { source: 'agnes', url: publicUrl(key), width, height,
-          alt: `Ilustración conceptual: ${row.title}`, caption: role === 'detail' ? 'Una mirada visual al contexto del artículo.' : 'Fútbol, cifras y contexto.',
+          alt: `Ilustración conceptual: ${title}`, caption: role === 'detail' ? 'Una mirada visual al contexto del artículo.' : 'Fútbol, cifras y contexto.',
           model: generated.model, generatedAt: generated.at, sha256: createHash('sha256').update(bytes).digest('hex') };
         await publishObject(key, bytes, 'image/webp', { 'cache-control': 'public, max-age=31536000, immutable' });
         await publishObject(metadataKey, Buffer.from(JSON.stringify(image)), 'application/json');

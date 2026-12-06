@@ -3,8 +3,9 @@ import { queryD1 } from './d1-query.mjs';
 
 const articles = JSON.parse(await readFile('dist/client/editorial-seed.json', 'utf8'));
 const now = new Date().toISOString();
-const schema = await readFile('migrations/0002_editorial.sql', 'utf8');
-const capacity = await readFile('migrations/0003_editorial_capacity.sql', 'utf8');
+const migrations = await Promise.all([
+  '0002_editorial.sql', '0003_editorial_capacity.sql', '0004_editorials_without_capacity.sql',
+].map(name => readFile(`migrations/${name}`, 'utf8')));
 
 function entry({ slug, position, published_at, ...payload }) {
   return [slug, position, published_at, now, published_at, JSON.stringify(payload)];
@@ -18,7 +19,7 @@ const insert = `INSERT INTO editorials (slug, position, published_at, updated_at
 if (process.argv.includes('--local')) {
   const { DatabaseSync } = await import('node:sqlite');
   const db = new DatabaseSync(':memory:');
-  const sql = schema + '\n' + capacity;
+  const sql = migrations.join('\n');
   db.exec(sql);
   const seed = db.prepare(insert);
   for (const article of articles) seed.run(...entry(article));
@@ -27,7 +28,7 @@ if (process.argv.includes('--local')) {
     insert.replace('VALUES (?, ?, ?, ?, ?, ?)', () => `VALUES (${entry(article).map(escape).join(', ')})`) + ';',
   ).join('\n'));
 } else {
-  await queryD1({ batch: [{ sql: schema }, { sql: capacity }] });
+  await queryD1({ batch: migrations.map(sql => ({ sql })) });
   const results = await queryD1({ batch: articles.map(article => ({ sql: insert, params: entry(article) })) });
   console.log(`Verified ${articles.length} seed articles, ${results.reduce((sum, result) => sum + result.meta.changes, 0)} written.`);
 }

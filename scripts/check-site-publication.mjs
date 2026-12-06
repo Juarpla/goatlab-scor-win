@@ -2,7 +2,7 @@ import assert from 'node:assert/strict';
 import { readFileSync, readdirSync } from 'node:fs';
 import { join, relative } from 'node:path';
 import { runInNewContext } from 'node:vm';
-import { EDITORIAL_LIMIT, EDITORIAL_MIN_WORDS, EDITORIAL_ROOT as editorialRoot, annotateEditorialProse, editorialProseWords } from '../src/lib/editorial.js';
+import { EDITORIAL_MIN_WORDS, EDITORIAL_ROOT as editorialRoot, annotateEditorialProse, editorialProseWords } from '../src/lib/editorial.js';
 import { isAdvertisingPage, isIndexablePage, isProductionPage, robotsDirective } from '../src/lib/page-policy.js';
 
 const root = 'dist/client';
@@ -93,8 +93,8 @@ assert.deepEqual(readFileSync(join(root, '_redirects'), 'utf8').trim().split(/\r
   '/fuentes /metodologia/ 301', '/fuentes/ /metodologia/ 301',
 ]);
 const articles = JSON.parse(readFileSync(join(root, 'editorial-seed.json'), 'utf8'));
-assert.equal(articles.length, EDITORIAL_LIMIT);
-assert.equal(new Set(articles.map(article => article.slug)).size, EDITORIAL_LIMIT);
+assert.ok(articles.length > 0);
+assert.equal(new Set(articles.map(article => article.slug)).size, articles.length);
 for (const article of articles) {
   assert.ok(article.sources.length > 1 && article.visual?.caption, article.slug);
   const prose = article.leadHtml + article.bodyHtml + article.extraHtml;

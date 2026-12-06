@@ -1,7 +1,7 @@
 import { execFileSync } from 'node:child_process';
 import { createHash } from 'node:crypto';
 import { mkdir, readFile, writeFile } from 'node:fs/promises';
-import { EDITORIAL_LIMIT, EDITORIAL_MIN_WORDS, annotateEditorialProse, editorialWordCount, isEditorialSlug, safeEditorialLink } from '../../src/lib/editorial.js';
+import { EDITORIAL_MIN_WORDS, annotateEditorialProse, editorialWordCount, isEditorialSlug, safeEditorialLink } from '../../src/lib/editorial.js';
 import { extractJson, withFailover } from '../../src/lib/llm.js';
 import { queryD1 } from '../../scripts/d1-query.mjs';
 
@@ -11,29 +11,35 @@ const refresh = process.argv.includes('--refresh');
 const catalog = JSON.parse(await readFile(new URL('./finance-topics.json', import.meta.url), 'utf8'));
 if (!catalog.every(topic => isEditorialSlug(topic.slug))) throw new Error('Invalid editorial slug');
 const template = await readFile(new URL('./TEMPLATE.md', import.meta.url), 'utf8');
-const [state] = await queryD1({ sql: 'SELECT * FROM editorials ORDER BY checked_at, position' });
-const active = state.results.filter(row => !row.retired_at);
+const article = process.argv.find(arg => arg.startsWith('--article='))?.slice('--article='.length);
+if (article !== undefined && (!refresh || !isEditorialSlug(article))) throw new Error('Select a valid article slug in refresh mode');
+const [state] = await queryD1(refresh
+  ? article
+    ? { sql: 'SELECT * FROM editorials WHERE retired_at IS NULL AND slug = ?', params: [article] }
+    : { sql: 'SELECT * FROM editorials WHERE retired_at IS NULL ORDER BY checked_at, position, slug LIMIT 1' }
+  : { sql: "SELECT slug, json_extract(payload, '$.title') AS title FROM editorials" });
 const known = new Set(state.results.map(row => row.slug));
-const remaining = catalog.filter(topic => !known.has(topic.slug));
+const creationTopics = catalog.filter(topic => !topic.refreshOnly);
+const remaining = creationTopics.filter(topic => !known.has(topic.slug));
 // The calendar makes retries deterministic within a day and rotates past unavailable sources.
 const rotation = Math.floor((Date.now() - Date.UTC(2026, 10, 14)) / (3 * 86_400_000));
 const requested = process.argv.find(arg => arg.startsWith('--topic='))?.split('=')[1];
-if (requested && (!preview || !remaining.some(topic => topic.slug === requested))) throw new Error('Topic overrides are for unpublished previews');
-const create = !refresh && active.length < EDITORIAL_LIMIT;
-const pool = remaining.length ? remaining : catalog;
-const candidate = create ? pool.find(topic => topic.slug === requested) ?? pool[((rotation % pool.length) + pool.length) % pool.length] : null;
-const discover = create && !remaining.length;
-const usedTitles = state.results.map(row => JSON.parse(row.payload).title);
-const row = candidate ? null : active[0];
+if (requested && (!preview || refresh || !remaining.some(topic => topic.slug === requested))) throw new Error('Topic overrides are for unpublished previews');
+const pool = remaining.length ? remaining : creationTopics;
+const candidate = refresh ? null : pool.find(topic => topic.slug === requested) ?? pool[((rotation % pool.length) + pool.length) % pool.length];
+const discover = Boolean(candidate && !remaining.length);
+const usedTitles = refresh ? [] : state.results.map(row => row.title);
+const row = refresh ? state.results[0] : null;
 if (!candidate && !row) throw new Error('No active editorial or available topic');
 const old = row ? JSON.parse(row.payload) : null;
+const research = row ? catalog.find(item => item.slug === (old.researchTopic ?? row.slug)) : null;
 const topic = candidate ?? {
   slug: row.slug,
   title: old.title,
-  question: old.nextQuestion ?? `¿Qué análisis nuevo, comprobable con las fuentes, aporta valor al artículo «${old.title}»?`,
-  sources: catalog.find(item => item.slug === (old.researchTopic ?? row.slug))?.sources ?? old.sources,
+  question: research?.refreshQuestion ?? old.nextQuestion ?? `¿Qué análisis nuevo, comprobable con las fuentes, aporta valor al artículo «${old.title}»?`,
+  sources: research?.sources ?? old.sources,
 };
-console.log(`${preview ? 'Preview' : 'Scheduled'} ${candidate ? 'creation' : 'refresh'}: ${topic.slug}; ${active.length} active`);
+console.log(`${preview ? 'Preview' : 'Publication'} ${candidate ? 'creation' : 'refresh'}: ${topic.slug}`);
 
 const slugify = title => title.normalize('NFD').replace(/\p{Mark}/gu, '').toLowerCase()
   .replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '').slice(0, 110).replace(/-$/, '');
@@ -66,7 +72,9 @@ const selections = await Promise.all(topic.sources.slice(0, 8).map(async source 
   try {
     const text = await fetchSource(source);
     if (text.length < 95) return null;
-    return { name: source.name, url: source.url, note: source.note, text: text.slice(0, 18_000) };
+    const focus = source.focus ? text.indexOf(source.focus) : -1;
+    const excerpt = focus > 2_000 ? `${text.slice(0, 2_000)}\n${text.slice(focus - 100, focus + 350)}` : text.slice(0, 18_000);
+    return { name: source.name, url: source.url, note: source.note, text: excerpt };
   } catch (error) {
     console.warn(`Source unavailable: ${source.name} (${error.message})`);
     return null;
@@ -74,7 +82,7 @@ const selections = await Promise.all(topic.sources.slice(0, 8).map(async source 
 }));
 const documents = selections.filter(Boolean).map(doc => ({
   ...doc,
-  passages: doc.text.match(/[^.!?]*(?:[.!?]+(?=\s|$)|$)/g)
+  passages: doc.text.match(/.+?(?:[.!?](?=\s|$)|$)/gm)
     .map(clean).filter(passage => passage.length >= 22).slice(0, 100),
 }));
 const digest = createHash('sha256').update(JSON.stringify(documents.map(({ url, text }) => [url, text]))).digest('hex');
@@ -189,13 +197,17 @@ payload.evidenceHash = digest;
 const publishedSlug = discover ? slugify(draft.title) : topic.slug;
 if (!preview) {
   if (candidate) {
-    const { changes } = (await queryD1({
-      sql: `INSERT INTO editorials (slug, position, published_at, updated_at, checked_at, payload)
-        SELECT ?, (SELECT COALESCE(max(position), 0) + 1 FROM editorials), ?, ?, ?, ?
-        WHERE (SELECT count(*) FROM editorials WHERE retired_at IS NULL) < ?
-        ON CONFLICT(slug) DO NOTHING`,
-      params: [publishedSlug, now, now, now, JSON.stringify(payload), EDITORIAL_LIMIT],
-    }))[0].meta;
+    const migration = await readFile(new URL('../../migrations/0004_editorials_without_capacity.sql', import.meta.url), 'utf8');
+    const [, inserted] = await queryD1({ batch: [
+      { sql: migration },
+      {
+        sql: `INSERT INTO editorials (slug, position, published_at, updated_at, checked_at, payload)
+          VALUES (?, (SELECT COALESCE(max(position), 0) + 1 FROM editorials), ?, ?, ?, ?)
+          ON CONFLICT(slug) DO NOTHING`,
+        params: [publishedSlug, now, now, now, JSON.stringify(payload)],
+      },
+    ] });
+    const { changes } = inserted.meta;
     if (!changes) throw new Error('The editorial catalog changed while the article was prepared');
   } else {
     const { changes } = (await queryD1({

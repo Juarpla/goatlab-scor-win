@@ -1,6 +1,5 @@
 export const EDITORIAL_ROOT = '/el-juego-en-datos/';
 export const EDITORIAL_PAGE_SIZE = 6;
-export const EDITORIAL_LIMIT = 24;
 export const EDITORIAL_MIN_WORDS = 1000;
 export const EDITORIAL_TOPICS = [
   { slug: 'dinero-y-futbol', name: 'Dinero y fútbol', description: 'Ingresos, premios y reglas que explican cómo se financia el fútbol.' },
