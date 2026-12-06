@@ -33,11 +33,11 @@ function mockServices(schema) {
     }
     if (site.hostname === 'mock-model.test') {
       const { messages } = JSON.parse(options.body);
-      const { mode } = JSON.parse(messages.at(-1).content);
+      const sectionCount = messages[0].content.includes('Use four or five sections') ? 4 : 1;
       const paragraph = 'La **compensación garantizada** suma pagos anuales y permite explicar la diferencia entre el registro del club y el presupuesto de la liga. '.repeat(5).trim();
       const draft = {
         nextQuestion: '¿Qué cambia cuando se revisan las condiciones del siguiente contrato?',
-        sections: Array.from({ length: mode === 'refresh' ? 1 : 4 }, () => ({ heading: 'Una comparación útil', paragraphs: [paragraph, paragraph] })),
+        sections: Array.from({ length: sectionCount }, () => ({ heading: 'Una comparación útil', paragraphs: [paragraph, paragraph] })),
         evidence: Array.from({ length: 4 }, (_, i) => ({ source: (i % 2) + 1, passage: 1, claim: 'La fuente distingue dos conceptos distintos.' })),
         lead: [paragraph, paragraph], description: 'Una explicación de la evidencia y sus límites para leer los números del fútbol.',
         glossary: { term: 'compensación garantizada', definition: 'Pago comprometido por contrato y expresado como importe anual.' },
@@ -92,4 +92,13 @@ test('publishing a new guide grows an existing 24-guide catalog and preserves ea
   assert.equal(published[0].slug, 'futbolistas-mejor-pagados');
   assert.equal(published.at(-2).slug, 'guide-24');
   assert.equal(published.at(-1).slug, brief.publishedSlug);
+});
+
+test('a targeted preview requests a short update and leaves the published guide intact', t => {
+  const { brief, published } = runPublisher(t, '--refresh', '--preview', '--article=futbolistas-mejor-pagados');
+  assert.equal(brief.status, 'preview');
+  assert.equal(brief.publishedSlug, 'futbolistas-mejor-pagados');
+  assert.equal(brief.draft.sections.length, 1);
+  assert.equal(JSON.parse(published[0].payload).updateHtml, undefined);
+  assert.equal(published.length, 24);
 });

@@ -10,7 +10,7 @@ const preview = process.argv.includes('--preview');
 const refresh = process.argv.includes('--refresh');
 const catalog = JSON.parse(await readFile(new URL('./finance-topics.json', import.meta.url), 'utf8'));
 if (!catalog.every(topic => isEditorialSlug(topic.slug))) throw new Error('Invalid editorial slug');
-const template = await readFile(new URL('./TEMPLATE.md', import.meta.url), 'utf8');
+const template = await readFile(new URL(refresh ? './REFRESH.md' : './TEMPLATE.md', import.meta.url), 'utf8');
 const article = process.argv.find(arg => arg.startsWith('--article='))?.slice('--article='.length);
 if (article !== undefined && (!refresh || !isEditorialSlug(article))) throw new Error('Select a valid article slug in refresh mode');
 const [state] = await queryD1(refresh
