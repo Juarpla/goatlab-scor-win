@@ -1,12 +1,12 @@
 ---
 import ArchivePitch from './ArchivePitch.astro';
 import Icon from './Icon.astro';
-import ReadingBlock from './ReadingBlock.astro';
+import MatchAnalysis from './MatchAnalysis.astro';
 import TeamLogo from './TeamLogo.astro';
 import { matchDateLabel } from '../lib/match-seo.js';
 import '../styles/match-archive.css';
 
-const { match, home, away, competition } = Astro.props;
+const { match, home, away, competition, now } = Astro.props;
 ---
 <main id="main" class="wrap">
   <header class="archive-header">
@@ -22,5 +22,5 @@ const { match, home, away, competition } = Astro.props;
     </div>
     <ArchivePitch/>
   </header>
-  {match.reading && <ReadingBlock entry={match.reading} archived/>}
+  <MatchAnalysis match={match} phase="final" now={now}/>
 </main>

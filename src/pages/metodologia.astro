@@ -44,26 +44,22 @@ const evaluatedAt = new Intl.DateTimeFormat('es', { dateStyle: 'long' }).format(
     <p>Todos los encuentros provienen de proveedores deportivos: calendario, marcadores, forma reciente, estadísticas completas, historial cara a cara y alineaciones. No publicamos cifras inventadas; cuando un dato no está disponible, lo decimos.</p>
     <h3>Frecuencia no significa probabilidad</h3>
     <p>«Anotó en 7 de 10 partidos» describe una muestra histórica. No equivale a una probabilidad del 70% para el siguiente encuentro: el rival, el periodo y la disponibilidad de jugadores pueden cambiar el contexto.</p>
-    <h3>Predicciones, de forma progresiva</h3>
-     <p>La síntesis GoatLab combina una distribución Poisson calculada con las tasas de goles recientes de cada equipo, el modelo CatBoost de Bzzoiro capturado antes del partido y señales de rendimiento — racha y forma, un índice multi-métrica (tiros a puerta, posesión, córners, faltas, tarjetas y goles esperados de la base histórica) y el historial cara a cara cuando hay tres cruces o más. La localía y las ausencias confirmadas entran como contexto cualitativo: acompañan la lectura, no mueven el número.</p>
-    <p>Cada insumo declara su peso en la página del partido; lo que falta, se dice.</p>
+    <h3>Qué entra en la ficha de partido</h3>
+    <p>Comparamos hasta cinco resultados previos por equipo. Si los registros disponibles discrepan sobre el marcador de un mismo partido, excluimos ese partido de la muestra. Separamos los resultados en casa y fuera. Los promedios de remates, córners y tarjetas muestran cuántos partidos aportan un dato para cada cifra.</p>
     <h3>El mismo xG puede contar dos historias</h3>
     <p>Ejemplo didáctico: un equipo genera un remate de 0,60 xG. Otro genera seis de 0,10 xG cada uno. Ambos suman 0,60 goles esperados, pero sus ocasiones se distribuyen de manera distinta.</p>
     <p>Si tratamos los seis tiros como independientes, la probabilidad de fallarlos todos es 0,90 elevado a seis, cerca del 53%. La de convertir al menos uno es cerca del 47%. El remate único del primer equipo tiene una probabilidad de gol del 60% en este ejemplo. El cálculo simplifica situaciones como un rebote seguido de otro remate, donde las ocasiones pueden depender entre sí.</p>
     <p>Al ver xG en GoatLab, revisa si estás leyendo una cifra estimada antes del partido o datos de un encuentro disputado. En el segundo caso, la cantidad de remates y sus características ayudan a interpretar cómo se acumuló el total.</p>
-    <p>La síntesis puede mostrar porcentajes experimentales mientras continúa su evaluación; en ese caso se etiqueta «Lectura con reserva · evaluación en curso». No se presentan como un modelo validado. La evaluación compara cada estimación con los resultados reales usando únicamente datos anteriores a cada partido y contra la distribución empírica de la muestra. Hoy: {gateLine}{gateTail}.</p>
-     <p>El primer gol (tramos de 15 minutos y goleadores) usa una mezcla a partes iguales entre esa Poisson local y los goles esperados (xG) del proveedor Bzzoiro cuando hay ambos —procedencia «Blend Poisson+xG» declarada en cada partido— para no contradecir al proveedor; sin xG, usa la Poisson local. Los goleadores se muestran como un reparto del 100% entre los 5 con mayor probabilidad estimada de abrir el marcador: si el primer gol lo hace uno de ellos, así se reparten las probabilidades; la nota al pie declara lo que queda fuera de esa fila (cero + resto de plantilla). Sin leaderboard de la liga, los nombres se buscan en la plantilla del proveedor y, como último recurso, el reparto va por equipos con la misma Poisson del partido —nunca se inventan goleadores— y la procedencia lo declara.</p>
-    <p>El motor experimental incluye una Poisson independiente para explorar resultados y goles a partir de tasas esperadas. Supone independencia entre los goles de ambos equipos y no representa por sí solo todas las dinámicas del fútbol. Si no existe evidencia suficiente, no se muestra una estimación.</p>
-     <p>Dentro del capítulo de síntesis, la tabla de esperados estima las 9 cifras del acta (posesión, tiros, xG, córners, faltas, tarjetas y fueras de juego) con los ritmos propios de cada equipo ajustados por el rival. Bzzoiro aporta los ritmos, API-Football rellena los huecos y la media de la competición sostiene lo que falte; la columna de xG sigue el xG del modelo Bzzoiro para no contradecirlo. Con muchas amarillas esperadas y sin dato de rojas, se estima al menos una. Si la muestra es corta, la tabla lo dice. Los duelos en porcentaje (quién saca más córners, la carrera a 3/5/7, el margen y el último gol) se dibujan solo cuando su insumo supera su referencia: muestra de al menos 30 partidos y error menor que la media de su competición.</p>
+    <p>El pronóstico orientativo cruza goles anotados y recibidos antes del encuentro. Da más peso a los partidos jugados en la misma condición de local o visitante y usa la campaña de liga cuando hay datos suficientes. Los cruces recientes aportan contexto secundario. Cuando los dos clubes comparten una tabla comparable, la diferencia de puntos por partido ajusta ligeramente la estimación.</p>
+    <p>Los porcentajes del modelo Poisson independiente usan tasas capturadas antes del inicio. Cada indicador pasa su propia prueba: al menos 200 partidos evaluados y un error Brier inferior al de usar las frecuencias habituales de la muestra. Hoy: {gateLine}{gateTail}.</p>
+    <p>Con los marcadores al descanso y al final podemos contar en cuántos partidos hubo goles en cada tramo. Cuando el registro de eventos concuerda con el marcador, la ficha indica quién abrió el marcador y en qué minuto.</p>
     <span class="chapter-note"><a href="#fuentes">Proveedores y cobertura de cada dato</a>.</span>
    </section>
    <AdSlot variant="horizontal" slotKey="metoCap1"/>
    <section class="story-chapter" id="analisis-ia" data-chapter="ia">
     <h2><span class="chapter-num">2.</span> Análisis con IA</h2>
     <p>La IA prepara explicaciones con los datos proporcionados. No es una fuente de resultados en vivo ni un mecanismo validado de probabilidades.</p>
-     <p>La lectura puede citar la estimación de API-Football (distribución estimada, equipo con mayor probabilidad y umbral de goles) y las estimaciones del modelo Bzzoiro, reformuladas en lenguaje analítico, sin cuotas y siempre atribuidas al proveedor: son lecturas de contexto, no entran en la síntesis GoatLab ni en sus pesos.</p>
-     <p>Sus textos pueden contener errores: se identifican como generados con IA y señalan las limitaciones de los datos disponibles. Una lectura solo se muestra si sus datos de entrada coinciden con la versión actual. Si cambian la tabla, los resultados, las estimaciones o las bajas, se retira hasta que se prepare otra.</p>
-     <p>Cuando falta una lectura de IA vigente, GoatLab cruza la frecuencia con que cada equipo anotó con la frecuencia con que su rival recibió gol. Usa el mismo número de resultados anteriores para ambos y muestra los rivales de cada muestra. Si alguno tiene menos de tres resultados comparables, se omite el cruce.</p>
+    <p>La ficha pública calcula sus números y su lectura breve directamente con los registros anteriores al encuentro. Cruza la frecuencia con que cada equipo anotó con la frecuencia con que su rival recibió gol. Para destacar una señal exige al menos tres resultados por equipo y una diferencia de dos observaciones al cruzar ambas direcciones.</p>
     <span class="chapter-note">Los análisis se preparan por partido y se comparten entre lectores.</span>
    </section>
    <AdSlot variant="rect" slotKey="metoCap2"/>
@@ -77,7 +73,7 @@ const evaluatedAt = new Intl.DateTimeFormat('es', { dateStyle: 'long' }).format(
   </div>
   <div class="story-stage">
    <div class="chapter-tabs" role="group" aria-label="Ilustración del capítulo">
-    <button data-stage="datos" aria-pressed="true">Poisson y pesos</button>
+    <button data-stage="datos" aria-pressed="true">Datos y estimaciones</button>
     <button data-stage="ia" aria-pressed="false">IA y límites</button>
     <button data-stage="editor" aria-pressed="false">Criterio</button>
    </div>

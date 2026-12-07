@@ -1,0 +1,116 @@
+---
+import { editorialGlossarySvg } from '../lib/editorial.js';
+
+const { category, match = false } = Astro.props;
+---
+<span id="editorial-term-note" class="editorial-term-note" role="tooltip" hidden>
+  {match ? <svg class="editorial-term-art match-term-art" viewBox="0 0 74 56" width="74" height="56" aria-hidden="true" focusable="false">
+    <g data-illustration="lectura-rapida"><path d="M12 42h50M16 34l14-12 12 4 15-13m-8 0h8v8" pathLength="1"/></g>
+    <g data-illustration="forma-reciente"><rect x="15" y="14" width="44" height="30" rx="4"/><path d="M15 23h44M26 10v9m22-9v9m-21 14 5 5 10-9" pathLength="1"/></g>
+    <g data-illustration="goles-y-mitades"><circle cx="37" cy="29" r="17"/><path d="M37 16v13l9 5M33 8h8" pathLength="1"/></g>
+    <g data-illustration="ataque-y-control"><path d="M38 12h25v29H38m6-29v29m7-29v29M38 22h25M38 32h25M11 39Q24 12 56 17m-7-5 7 5-8 4" pathLength="1"/><circle cx="10" cy="40" r="4"/></g>
+    <g data-illustration="corners-y-tarjetas"><path d="M15 44h40M25 45V13l16 5-16 6m0 9q12 0 12 11" pathLength="1"/><circle cx="48" cy="37" r="4"/></g>
+    <g data-illustration="historial-y-fuentes"><path d="M22 10h29v36H22zM28 20h16m-16 7h16m-16 7h9m5 3 4 4 10-11" pathLength="1"/></g>
+  </svg> : <Fragment set:html={editorialGlossarySvg(category)}/>}
+  <span data-editorial-definition></span>
+</span>
+<style>
+  .match-term-art { flex: 0 0 64px; }
+  .match-term-art g { display: none; }
+  [data-illustration="lectura-rapida"] g[data-illustration="lectura-rapida"],
+  [data-illustration="forma-reciente"] g[data-illustration="forma-reciente"],
+  [data-illustration="goles-y-mitades"] g[data-illustration="goles-y-mitades"],
+  [data-illustration="ataque-y-control"] g[data-illustration="ataque-y-control"],
+  [data-illustration="corners-y-tarjetas"] g[data-illustration="corners-y-tarjetas"],
+  [data-illustration="historial-y-fuentes"] g[data-illustration="historial-y-fuentes"] { display: block; }
+</style>
+<script>
+  const note = document.querySelector<HTMLElement>('.editorial-term-note');
+  const definition = note?.querySelector('[data-editorial-definition]');
+  const prose = note?.closest('.editorial-prose');
+
+  if (prose && note && definition) {
+    let active: HTMLButtonElement | null = null;
+    let pinned = false;
+    let closeTimer: ReturnType<typeof setTimeout> | undefined;
+    const gap = 8;
+
+    const position = () => {
+      if (!active) return;
+      const column = prose.getBoundingClientRect();
+      const trigger = active.getBoundingClientRect();
+      const center = (trigger.left + trigger.right) / 2 - column.left;
+      const left = Math.max(0, Math.min(center - note.offsetWidth / 2, column.width - note.offsetWidth));
+      const above = trigger.bottom + gap + note.offsetHeight > window.innerHeight && trigger.top > note.offsetHeight + gap;
+      note.dataset.side = above ? 'above' : 'below';
+      note.style.left = `${left}px`;
+      note.style.top = `${(above ? trigger.top - gap - note.offsetHeight : trigger.bottom + gap) - column.top}px`;
+      note.style.setProperty('--term-anchor', `${Math.max(12, Math.min(center - left, note.offsetWidth - 12))}px`);
+    };
+
+    const hide = () => {
+      clearTimeout(closeTimer);
+      active?.setAttribute('aria-expanded', 'false');
+      active?.removeAttribute('aria-describedby');
+      active = null;
+      pinned = false;
+      note.hidden = true;
+    };
+
+    const show = (button: HTMLButtonElement, pin = false) => {
+      clearTimeout(closeTimer);
+      if (active === button) {
+        pinned ||= pin;
+        return;
+      }
+      const switching = active !== null;
+      hide();
+      active = button;
+      pinned = pin;
+      definition.textContent = button.dataset.editorialNote ?? '';
+      note.dataset.illustration = button.closest<HTMLElement>('[data-term-illustration]')?.dataset.termIllustration ?? '';
+      note.hidden = false;
+      position();
+      if (switching) {
+        for (const animation of note.getAnimations({ subtree: true })) animation.currentTime = 0;
+      }
+      button.setAttribute('aria-expanded', 'true');
+      button.setAttribute('aria-describedby', note.id);
+    };
+
+    const deferClose = () => {
+      clearTimeout(closeTimer);
+      if (!pinned && !active?.matches(':focus-visible')) closeTimer = setTimeout(hide, 180);
+    };
+
+    for (const button of prose.querySelectorAll<HTMLButtonElement>('button.editorial-term')) {
+      button.addEventListener('pointerenter', event => {
+        if (event.pointerType === 'mouse') show(button);
+      });
+      button.addEventListener('pointerleave', () => {
+        if (active === button) deferClose();
+      });
+      button.addEventListener('focus', () => {
+        if (button.matches(':focus-visible')) show(button);
+      });
+      button.addEventListener('blur', () => {
+        if (active === button) hide();
+      });
+      button.addEventListener('click', () => {
+        if (active === button && pinned) hide();
+        else show(button, true);
+      });
+    }
+
+    note.addEventListener('pointerenter', () => clearTimeout(closeTimer));
+    note.addEventListener('pointerleave', deferClose);
+    document.addEventListener('keydown', event => {
+      if (event.key === 'Escape') hide();
+    });
+    document.addEventListener('pointerdown', event => {
+      if (event.target instanceof Node && !active?.contains(event.target) && !note.contains(event.target)) hide();
+    });
+    window.addEventListener('resize', position);
+    window.addEventListener('scroll', position, { capture: true, passive: true });
+  }
+</script>

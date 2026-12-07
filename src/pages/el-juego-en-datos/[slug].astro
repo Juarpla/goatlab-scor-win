@@ -6,10 +6,11 @@ import EditorialFigure from '../../components/EditorialFigure.astro';
 import EditorialImage from '../../components/EditorialImage.astro';
 import EditorialDiagram from '../../components/EditorialDiagram.astro';
 import EditorialCards from '../../components/EditorialCards.astro';
+import EditorialTermNote from '../../components/EditorialTermNote.astro';
 import EditorialSources from '../../components/EditorialSources.astro';
 import MatchNotice from '../../components/MatchNotice.astro';
 import { getEditorial, listEditorials } from '../../lib/editorial-store.js';
-import { annotateEditorialProse, editorialGlossarySvg, editorialSilhouette, relatedEditorials } from '../../lib/editorial.js';
+import { annotateEditorialProse, editorialSilhouette, relatedEditorials } from '../../lib/editorial.js';
 import '../../styles/editorial.css';
 
 export const prerender = false;
@@ -65,10 +66,7 @@ const dateFormat = new Intl.DateTimeFormat('es-PE', { dateStyle: 'long', timeZon
         <Fragment set:html={secondHalf}/>
         {update && <Fragment set:html={update}/>}
         {article.visual && article.figure && <div class="editorial-extra"><EditorialDiagram visual={article.visual}/><Fragment set:html={extra}/></div>}
-        <span id="editorial-term-note" class="editorial-term-note" role="tooltip" hidden>
-          <Fragment set:html={editorialGlossarySvg(article.category)}/>
-          <span data-editorial-definition></span>
-        </span>
+        <EditorialTermNote category={article.category}/>
         <EditorialSources sources={article.sources}/>
       </div>
     </article>
@@ -79,92 +77,3 @@ const dateFormat = new Intl.DateTimeFormat('es-PE', { dateStyle: 'long', timeZon
     <AdSlot variant="horizontal" slotKey="editorialClose" preview/>
   </main>
 </Layout>}
-<script>
-  const note = document.querySelector<HTMLElement>('.editorial-term-note');
-  const definition = note?.querySelector('[data-editorial-definition]');
-  const prose = note?.closest('.editorial-prose');
-
-  if (prose && note && definition) {
-    let active: HTMLButtonElement | null = null;
-    let pinned = false;
-    let closeTimer: ReturnType<typeof setTimeout> | undefined;
-    const gap = 8;
-
-    const position = () => {
-      if (!active) return;
-      const column = prose.getBoundingClientRect();
-      const trigger = active.getBoundingClientRect();
-      const center = (trigger.left + trigger.right) / 2 - column.left;
-      const left = Math.max(0, Math.min(center - note.offsetWidth / 2, column.width - note.offsetWidth));
-      const above = trigger.bottom + gap + note.offsetHeight > window.innerHeight && trigger.top > note.offsetHeight + gap;
-      note.dataset.side = above ? 'above' : 'below';
-      note.style.left = `${left}px`;
-      note.style.top = `${(above ? trigger.top - gap - note.offsetHeight : trigger.bottom + gap) - column.top}px`;
-      note.style.setProperty('--term-anchor', `${Math.max(12, Math.min(center - left, note.offsetWidth - 12))}px`);
-    };
-
-    const hide = () => {
-      clearTimeout(closeTimer);
-      active?.setAttribute('aria-expanded', 'false');
-      active?.removeAttribute('aria-describedby');
-      active = null;
-      pinned = false;
-      note.hidden = true;
-    };
-
-    const show = (button: HTMLButtonElement, pin = false) => {
-      clearTimeout(closeTimer);
-      if (active === button) {
-        pinned ||= pin;
-        return;
-      }
-      const switching = active !== null;
-      hide();
-      active = button;
-      pinned = pin;
-      definition.textContent = button.dataset.editorialNote ?? '';
-      note.hidden = false;
-      position();
-      if (switching) {
-        for (const animation of note.getAnimations({ subtree: true })) animation.currentTime = 0;
-      }
-      button.setAttribute('aria-expanded', 'true');
-      button.setAttribute('aria-describedby', note.id);
-    };
-
-    const deferClose = () => {
-      clearTimeout(closeTimer);
-      if (!pinned && !active?.matches(':focus-visible')) closeTimer = setTimeout(hide, 180);
-    };
-
-    for (const button of prose.querySelectorAll<HTMLButtonElement>('button.editorial-term')) {
-      button.addEventListener('pointerenter', event => {
-        if (event.pointerType === 'mouse') show(button);
-      });
-      button.addEventListener('pointerleave', () => {
-        if (active === button) deferClose();
-      });
-      button.addEventListener('focus', () => {
-        if (button.matches(':focus-visible')) show(button);
-      });
-      button.addEventListener('blur', () => {
-        if (active === button) hide();
-      });
-      button.addEventListener('click', () => {
-        if (active === button && pinned) hide();
-        else show(button, true);
-      });
-    }
-
-    note.addEventListener('pointerenter', () => clearTimeout(closeTimer));
-    note.addEventListener('pointerleave', deferClose);
-    document.addEventListener('keydown', event => {
-      if (event.key === 'Escape') hide();
-    });
-    document.addEventListener('pointerdown', event => {
-      if (event.target instanceof Node && !active?.contains(event.target) && !note.contains(event.target)) hide();
-    });
-    window.addEventListener('resize', position);
-    window.addEventListener('scroll', position, { capture: true, passive: true });
-  }
-</script>

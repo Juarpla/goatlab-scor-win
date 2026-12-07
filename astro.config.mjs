@@ -6,7 +6,7 @@ import sitemap from '@astrojs/sitemap';
 import { isIndexablePage } from './src/lib/page-policy.js';
 
 // The Worker needs only the performance index columns from this large capture.
-const performanceFields = ['shotsOnTarget', 'xg', 'possession', 'corners', 'fouls', 'yellowCards'];
+const performanceFields = ['shots', 'shotsOnTarget', 'xg', 'possession', 'saves', 'corners', 'fouls', 'yellowCards', 'redCards', 'offsides'];
 const selectPerformance = side => Object.fromEntries(performanceFields.map(key => [key, side?.[key] ?? null]));
 const performanceHistory = {
   name: 'goatlab-performance-history',
@@ -18,8 +18,14 @@ const performanceHistory = {
     const path = new URL('./public/data/history-stats.json', import.meta.url);
     this.addWatchFile(path.pathname);
     const { rows } = JSON.parse(await readFile(path, 'utf8'));
-    const history = rows.filter(row => row.statistics).map(({ date, home, away, statistics }) => ({
-      date, home, away, statistics: { home: selectPerformance(statistics.home), away: selectPerformance(statistics.away) },
+    const history = rows.filter(row => row.statistics).map(({ date, home, away, homeScore, awayScore, halfTime, statistics }) => ({
+      date, home, away, homeScore, awayScore, halfTime,
+      statistics: {
+        home: selectPerformance(statistics.home),
+        away: selectPerformance(statistics.away),
+        source: statistics.source,
+        xgEstimated: statistics.xgEstimated,
+      },
     }));
     return `export default ${JSON.stringify(history)};`;
   },

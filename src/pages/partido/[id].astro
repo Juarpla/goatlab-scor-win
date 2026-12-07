@@ -44,6 +44,6 @@ const competition = competitions.find(item => item.id === record?.match?.competi
  status === 404 ? <MatchNotice title="Encuentro no encontrado" message="Consulta la jornada actual y los próximos partidos en el calendario."/> :
  phase === 'cancelled' ? <MatchNotice title={name} message="El proveedor ha comunicado que este encuentro se canceló o se dio por terminado sin disputarse por completo."/> :
  phase === 'final' ? <Layout title={`${name} — GoatLab`} description={describeMatch({ ...record.match, home, away, competition, finalScore: { home: record.match.homeScore, away: record.match.awayScore } })} robots="noindex, follow">
-   <ArchivedMatch match={{ ...record.match, reading: record.reading }} home={home} away={away} competition={competition}/>
+   <ArchivedMatch match={record.match} home={home} away={away} competition={competition} now={now}/>
  </Layout> :
- <MatchDetail match={record.match} reading={record.reading} indexable={indexable} updatedAt={updatedAt}/>}
+ <MatchDetail match={record.match} indexable={indexable} updatedAt={updatedAt} now={now}/>}

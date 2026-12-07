@@ -1,0 +1,217 @@
+---
+import EditorialDiagram from './EditorialDiagram.astro';
+import EditorialTermNote from './EditorialTermNote.astro';
+import TeamLogo from './TeamLogo.astro';
+import { buildMatchAnalysis, matchNumber } from '../lib/match-analysis.js';
+import results from '../../public/data/results.json';
+import evaluation from '../../public/data/evaluation-report.json';
+import standingsData from '../../public/data/standings.json';
+import history from 'virtual:performance-history';
+import '../styles/editorial.css';
+
+const { match, phase, now } = Astro.props;
+const probabilityFiles = import.meta.glob('../../public/match-probabilities/*.json', { eager: true, import: 'default' });
+const snapshot = probabilityFiles[`../../public/match-probabilities/${match.id}.json`];
+const { teams, sections, h2h, metrics, projections, sources, forecast, standings } = buildMatchAnalysis({
+  match, results: results.results, history, snapshot, evaluation, tables: standingsData, now,
+});
+const { home, away } = teams;
+const sides = ['home', 'away'] as const;
+const outlook = forecast?.direction === 'balanced' ? 'Partido parejo' :
+  forecast ? `Ventaja para ${teams[forecast.direction].name}` : 'Muestra insuficiente';
+const seasonRead = sides.flatMap(side => {
+  const standing = standings[side];
+  if (!standing) return [];
+  const points = standing.pointsPerGame == null ? '' : ` · ${matchNumber(standing.pointsPerGame)} puntos por partido`;
+  const sample = forecast?.seasonUsed[side] ? ` · ${standing.played} partidos de liga respaldan su promedio de goles` : '';
+  return [`${teams[side].name}: puesto ${standing.position} en ${standing.league}${points}${sample}`];
+});
+const quickRows = [
+  ['Victorias recientes', ...sides.map(side => teams[side].summary.wins == null ? '—' :
+    `${teams[side].summary.wins} de ${teams[side].summary.count}`)],
+  ['Goles anotados por partido', ...sides.map(side => matchNumber(teams[side].summary.goalsFor))],
+  ['Goles recibidos por partido', ...sides.map(side => matchNumber(teams[side].summary.goalsAgainst))],
+];
+const formRows = [
+  ['Partidos registrados', home.summary.count, away.summary.count],
+  ['Victorias', home.summary.wins, away.summary.wins],
+  ['Empates', home.summary.draws, away.summary.draws],
+  ['Derrotas', home.summary.losses, away.summary.losses],
+  ['Goles anotados por partido', home.summary.goalsFor, away.summary.goalsFor],
+  ['Goles recibidos por partido', home.summary.goalsAgainst, away.summary.goalsAgainst],
+  ['Partidos en la sede correspondiente', home.venue.count, away.venue.count],
+  ['Goles anotados por partido en esa sede', home.venue.goalsFor, away.venue.goalsFor],
+  ['Goles recibidos por partido en esa sede', home.venue.goalsAgainst, away.venue.goalsAgainst],
+];
+const frequency = (value, count) => count && value != null ? `${value} de ${count}` : '—';
+const goalRows = [
+  ...[2, 3, 4].map((limit, index) => [`Con al menos ${limit} goles en total`, ...sides.map(side =>
+    frequency(teams[side].summary.totals[index], teams[side].summary.count))]),
+  ['Marcaron los dos', ...sides.map(side => frequency(teams[side].summary.both, teams[side].summary.count))],
+  ['Dejó su arco en cero', ...sides.map(side => frequency(teams[side].summary.clean, teams[side].summary.count))],
+  ['Con goles antes del descanso', ...sides.map(side => frequency(teams[side].summary.firstHalfGoals, teams[side].summary.halfCount))],
+  ['Con goles después del descanso', ...sides.map(side => frequency(teams[side].summary.secondHalfGoals, teams[side].summary.halfCount))],
+];
+const goalEvents = (match.events ?? []).filter(event =>
+  event.type === 'goal' && !event.rescinded && sides.includes(event.team) && Number.isInteger(event.minute) && event.minute >= 0 &&
+  !/anulad|disallow|cancel|fallado|missed|shoot.?out/i.test(event.detail ?? '')).sort((a, b) => a.minute - b.minute);
+const firstGoal = ['live', 'final'].includes(phase) && match.status !== 'PEN' && goalEvents.length === match.homeScore + match.awayScore
+  && goalEvents.filter(event => event.team === 'home').length === match.homeScore ? goalEvents[0] : null;
+const observed = (row, side) => row[side].count ? `${matchNumber(row[side].value)}${row.suffix ?? ''} (${row[side].count} partidos)` : '—';
+const percent = new Intl.NumberFormat('es-PE', { style: 'percent', maximumFractionDigits: 0 });
+---
+<article class="editorial-prose match-analysis" aria-label="Análisis del encuentro">
+  {sections.map(section => <section class="match-analysis-section" id={section.id} data-term-illustration={section.id}>
+    <h2>{phase === 'final' && section.id === 'forma-reciente' ? 'La forma con la que llegaron' : section.title}</h2>
+    {section.id === 'lectura-rapida' && <aside class="match-outlook" aria-labelledby="match-outlook-title">
+      <header>
+        <div>
+          <p class="match-outlook-label">{forecast?.previous ? 'Lectura con datos previos al inicio' : 'Pronóstico orientativo'}</p>
+          <h3 id="match-outlook-title">{outlook}</h3>
+        </div>
+        {forecast?.score && <div class="match-outlook-score">
+          <span aria-label={`Marcador de referencia: ${home.name} ${forecast.score.home}, ${away.name} ${forecast.score.away}`}>{forecast.score.home}–{forecast.score.away}</span>
+          <small>Marcador de referencia</small>
+        </div>}
+      </header>
+      {forecast ? <>
+        <p>Goles proyectados: {matchNumber(forecast.expected.home)} para {home.name} y {matchNumber(forecast.expected.away)} para {away.name}. La lectura cruza los goles que anota cada equipo con los que concede el rival.</p>
+        <ul>
+          <li>Forma reciente: {forecast.recentCounts.home} partidos del local y {forecast.recentCounts.away} del visitante.
+            {(forecast.venueCounts.home > 0 || forecast.venueCounts.away > 0) && ` Se da más peso a los ${forecast.venueCounts.home} del local en casa y a los ${forecast.venueCounts.away} del visitante fuera.`}
+          </li>
+          <li>{forecast.directCount ? `Cruces directos: ${forecast.directCount} en los últimos dos años, con peso secundario.`
+            : h2h.length ? 'Los cruces directos son escasos o antiguos. La proyección se apoya en los registros recientes de cada equipo.'
+            : 'Sin cruces directos registrados: usamos los partidos de cada equipo ante otros rivales y la tabla cuando está disponible.'}</li>
+          {seasonRead.length > 0 && <li>{seasonRead.join('. ')}.{forecast.sharedTable && ' La diferencia de puntos por partido ajusta ligeramente la proyección.'}</li>}
+        </ul>
+      </> : <p>Se necesitan resultados recientes o registros de liga con goles anotados y recibidos para los dos equipos. La ficha muestra los registros disponibles más abajo.</p>}
+    </aside>}
+    {section.id === 'lectura-rapida' && <div class="table-wrap match-quick-table" tabindex="0" role="region" aria-label="Tres datos para entender el encuentro">
+      <table>
+        <caption>Últimos cinco resultados disponibles por equipo</caption>
+        <thead><tr><th scope="col">Forma previa</th><th scope="col">{home.name}</th><th scope="col">{away.name}</th></tr></thead>
+        <tbody>{quickRows.map(([label, homeValue, awayValue]) => <tr>
+          <th scope="row">{label}</th><td>{homeValue}</td><td>{awayValue}</td>
+        </tr>)}</tbody>
+      </table>
+    </div>}
+    <div class="match-paragraph-pair">
+      <EditorialDiagram visual={section.visual}/>
+      <Fragment set:html={section.html}/>
+    </div>
+    {section.id === 'lectura-rapida' && <nav class="match-analysis-nav" aria-label="Secciones del análisis">
+      {sections.slice(1).map(item => <a href={`#${item.id}`}>{item.title}</a>)}
+    </nav>}
+    {section.id === 'lectura-rapida' && <>
+      {projections.length > 0 && <div class="table-wrap" tabindex="0" role="region" aria-label="Estimaciones previas del modelo">
+        <table>
+          <caption>Modelo de goles GoatLab. Probabilidades calculadas antes del inicio.</caption>
+          <thead><tr><th scope="col">Escenario</th><th scope="col">Estimación</th><th scope="col">Partidos evaluados</th></tr></thead>
+          <tbody>{projections.map(row => <tr>
+            <th scope="row">{row.label}</th><td>{percent.format(row.value)}</td><td>{row.evaluated}</td>
+          </tr>)}</tbody>
+        </table>
+      </div>}
+    </>}
+    {section.id === 'forma-reciente' && <>
+      <div class="table-wrap" tabindex="0" role="region" aria-label="Forma reciente por equipo">
+        <table>
+          <caption>Resultados previos. El rendimiento por sede usa partidos en casa para el local y salidas para el visitante.</caption>
+          <thead><tr><th scope="col">Dato</th><th scope="col">{home.name}</th><th scope="col">{away.name}</th></tr></thead>
+          <tbody>{formRows.map(([label, homeValue, awayValue]) => <tr>
+            <th scope="row">{label}</th><td>{matchNumber(homeValue)}</td><td>{matchNumber(awayValue)}</td>
+          </tr>)}</tbody>
+        </table>
+      </div>
+      <div class="match-result-lists">
+        {sides.map(side => <div>
+          <h3><TeamLogo name={match[side]} size={25}/> {teams[side].name}</h3>
+          {standings[side] && <p class="match-analysis-source">Puesto {standings[side].position} en {standings[side].league} · {standings[side].played} partidos{standings[side].source && ` · ${standings[side].source}`}</p>}
+          {teams[side].recent.length ? <ul>{teams[side].recent.map(row => <li>
+            <time datetime={row.day}>{row.day}</time><span>{row.gf}–{row.ga}</span><span>{row.opponent}</span>
+          </li>)}</ul> : <p>Sin resultados previos registrados.</p>}
+        </div>)}
+      </div>
+    </>}
+    {section.id === 'goles-y-mitades' && <>
+      <div class="table-wrap" tabindex="0" role="region" aria-label="Goles y mitades">
+        <table>
+          <caption>Frecuencias en los encuentros previos de cada equipo. Las dos últimas filas usan solo juegos con marcador al descanso.</caption>
+          <thead><tr><th scope="col">Qué pasó</th><th scope="col">{home.name}</th><th scope="col">{away.name}</th></tr></thead>
+          <tbody>{goalRows.map(([label, homeValue, awayValue]) => <tr>
+            <th scope="row">{label}</th><td>{homeValue}</td><td>{awayValue}</td>
+          </tr>)}</tbody>
+        </table>
+      </div>
+      {firstGoal && <p>Abrió el marcador {teams[firstGoal.team].name} en el minuto {firstGoal.minute}{firstGoal.player ? ` (${firstGoal.player})` : ''}.</p>}
+    </>}
+    {['ataque-y-control', 'corners-y-tarjetas'].includes(section.id) && (() => {
+      const rows = metrics.filter(row => row.group === (section.id === 'ataque-y-control' ? 'ataque' : 'disciplina'));
+      const actual = ['live', 'final'].includes(phase) && rows.some(row => sides.some(side => row.current[side] != null));
+      return <div class="table-wrap" tabindex="0" role="region" aria-label={`Comparación de ${section.title.toLocaleLowerCase('es')}`}>
+        <table>
+          <caption>Promedios de hasta cinco partidos con dato por equipo. El guion señala una cifra sin registrar.</caption>
+          <thead><tr><th scope="col">Métrica</th><th scope="col">{home.name}</th><th scope="col">{away.name}</th>
+            {actual && <><th scope="col">Este partido · local</th><th scope="col">Este partido · visita</th></>}
+          </tr></thead>
+          <tbody>{rows.map(row => <tr>
+            <th scope="row">{row.label}</th><td>{observed(row, 'home')}</td><td>{observed(row, 'away')}</td>
+            {actual && sides.map(side => <td>{row.current[side] == null ? '—' : `${matchNumber(row.current[side])}${row.suffix ?? ''}`}</td>)}
+          </tr>)}</tbody>
+        </table>
+      </div>;
+    })()}
+    {section.id === 'historial-y-fuentes' && <>
+      {h2h.length > 0 && <div class="table-wrap" tabindex="0" role="region" aria-label="Cruces directos">
+        <table>
+          <caption>Últimos cruces registrados. Marcador en orden local–visitante según la sede de cada cruce.</caption>
+          <thead><tr><th scope="col">Fecha</th><th scope="col">Local</th><th scope="col">Marcador</th><th scope="col">Visita</th></tr></thead>
+          <tbody>{h2h.map(row => <tr>
+            <th scope="row"><time datetime={row.day}>{row.day}</time></th>
+            <td>{row.side === 'home' ? home.name : away.name}</td>
+            <td>{row.side === 'home' ? `${row.gf}–${row.ga}` : `${row.ga}–${row.gf}`}</td>
+            <td>{row.side === 'home' ? away.name : home.name}</td>
+          </tr>)}</tbody>
+        </table>
+      </div>}
+      {sources.length > 0 && <p class="match-analysis-source">Fuentes de la muestra: {sources.join(' · ')}.</p>}
+    </>}
+  </section>)}
+  <EditorialTermNote match/>
+</article>
+<style>
+  .match-analysis { max-width: 86ch; margin-inline: auto; }
+  .match-analysis-section { padding-block: clamp(24px, 5vw, 48px); border-bottom: 1px solid var(--line); scroll-margin-top: 90px; }
+  #historial-y-fuentes { border-bottom: 0; padding-bottom: 0; }
+  .match-analysis h2 { margin-top: 0; }
+  .match-outlook { margin-block: 0 24px; padding: clamp(16px, 3vw, 24px); border: 1px solid var(--line); border-inline-start: 3px solid var(--accent); border-radius: 10px; background: var(--surface); }
+  .match-outlook header { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: start; gap: 10px 18px; margin-bottom: 12px; }
+  .match-outlook .match-outlook-label { margin-bottom: 4px; font-size: .84rem; color: var(--accent); }
+  .match-outlook h3 { font: 700 clamp(1.5rem, 4vw, 2.2rem)/1 var(--display); }
+  .match-outlook-score { display: grid; line-height: 1.1; }
+  .match-outlook-score span { font: 700 1.85rem var(--display); color: var(--accent); }
+  .match-outlook-score small, .match-outlook li { color: var(--muted); }
+  .match-outlook p:last-child, .match-outlook ul { margin: 0; }
+  .match-outlook ul { padding-inline-start: 1.25rem; font-size: .9rem; }
+  .match-paragraph-pair { display: flow-root; }
+  .match-paragraph-pair :global(.editorial-diagram) { width: min(43%, 340px); }
+  .match-analysis .table-wrap { margin-bottom: 18px; }
+  .match-analysis table { margin-block: 8px 0; }
+  .match-analysis .match-quick-table { margin-block: 0 22px; border: 1px solid var(--line); border-radius: 10px; padding: 12px; background: var(--surface); }
+  .match-quick-table td { font-weight: 700; color: var(--accent); }
+  .match-quick-table tr:last-child > * { border-bottom: 0; }
+  .match-analysis tbody th { background: transparent; color: var(--text); font-weight: 600; }
+  .match-analysis-nav { display: flex; gap: 8px 18px; flex-wrap: wrap; margin-top: 14px; font-size: .86rem; }
+  .match-analysis-nav a { text-underline-offset: .27em; }
+  .match-result-lists { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 14px; }
+  .match-result-lists > div { background: var(--surface); border-radius: 10px; padding: 15px; }
+  .match-result-lists h3 { display: flex; align-items: center; gap: 8px; margin: 0 0 10px; }
+  .match-result-lists ul { list-style: none; padding: 0; margin: 0; }
+  .match-result-lists li { display: grid; grid-template-columns: auto 2.5rem 1fr; gap: 8px; padding-block: 5px; }
+  .match-result-lists li time, .match-analysis-source { color: var(--muted); font-size: .85em; }
+  @media (max-width: 650px) {
+    .match-paragraph-pair :global(.editorial-diagram) { float: none; width: min(100%, 340px); margin-inline: auto; }
+    .match-result-lists { grid-template-columns: 1fr; }
+  }
+</style>
