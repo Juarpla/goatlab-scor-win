@@ -4,7 +4,7 @@
   "away": "Club Brugge KV",
   "competition": "champions",
   "kickoff": "2026-12-08T20:00:00Z",
-  "updatedAt": "2026-12-07T08:10:11.842Z",
+  "updatedAt": "2026-12-07T18:59:28.801Z",
   "schemaVersion": 5,
   "inputs": {
     "lambdas": {
@@ -44,7 +44,7 @@
       }
     },
     "scorers": {
-      "updatedAt": "2026-12-06T15:30:29.917Z",
+      "updatedAt": "2026-12-07T18:58:22.500Z",
       "provider": "Bzzoiro + Football-Data.org",
       "fallbackSource": null,
       "scorerSource": "leaderboard"
@@ -55,11 +55,11 @@
       "source": "bzzoiro"
     },
     "discipline": {
-      "updatedAt": "2026-12-06T15:30:29.917Z",
+      "updatedAt": "2026-12-07T18:58:22.500Z",
       "provider": "Bzzoiro + Football-Data.org"
     },
     "history": {
-      "rows": 533
+      "rows": 540
     },
     "venue": {
       "city": "Nápoles",
@@ -191,8 +191,8 @@
   "method": "poisson-blend-v1",
   "provider": {
     "oneX2": {
-      "home": 0.536,
-      "draw": 0.225,
+      "home": 0.534,
+      "draw": 0.22699999999999998,
       "away": 0.239,
       "predicted": "H"
     },
@@ -200,21 +200,21 @@
       "home": 1.84,
       "away": 1.76
     },
-    "over15": 0.8420000000000001,
+    "over15": 0.843,
     "over25": 0.667,
-    "over35": 0.467,
+    "over35": 0.46799999999999997,
     "btts": 0.653,
     "score": "1-1",
-    "cornersOver95": 0.552,
+    "cornersOver95": 0.551,
     "recommendations": {
       "favorite": "H",
-      "favoriteProb": 0.536,
+      "favoriteProb": 0.534,
       "over25": false,
       "btts": false
     },
-    "confidence": 0.5359,
+    "confidence": 0.5345,
     "model": "dc-blend-v1",
-    "capturedAt": "2026-12-06T15:31:17.162Z",
+    "capturedAt": "2026-12-07T18:59:13.944Z",
     "source": "Bzzoiro"
   },
   "afPrediction": null,
@@ -334,7 +334,7 @@
     },
     "sample": {
       "scorers": 52,
-      "historyRows": 533
+      "historyRows": 540
     },
     "source": "GoatLab",
     "expectedTotal": 3.5
@@ -345,7 +345,7 @@
     "shots": null,
     "xgTotal": null,
     "sample": {
-      "historyRows": 533
+      "historyRows": 540
     },
     "source": "GoatLab",
     "expectedTotal": 10.3
@@ -567,10 +567,10 @@
     }
   },
   "llmReview": {
-    "flag": false,
-    "note": "Los datos de H y HR se interpretan correctamente. El campo P|1.944|2.208... se alinea con los goles esperados de P. La lectura B2|H|0.536|no|no indica que Bzzoiro prefiere el lado Local (H) con 0.536, pero la línea B|...|1-1|0.552 indica que el resultado más probable es 1-1. Existe una discrepancia ",
+    "flag": true,
+    "note": "Existe una desviación considerable entre los modelos GoatLab y Bzzoiro respecto a la probabilidad de victoria local: 44.2% frente a 53.4%. Bzzoiro favorece claramente al local, mientras que GoatLab muestra un equilibrio más cercano a la igualdad.",
     "provider": "AGNES",
     "model": "agnes-3.0-flash",
-    "generatedAt": "2026-12-06T15:33:35.113Z"
+    "generatedAt": "2026-12-07T19:00:37.451Z"
   }
 }

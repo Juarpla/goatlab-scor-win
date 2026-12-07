@@ -4,7 +4,7 @@
   "away": "SK Slavia Praha",
   "competition": "champions",
   "kickoff": "2026-12-08T20:00:00Z",
-  "updatedAt": "2026-12-07T08:10:11.842Z",
+  "updatedAt": "2026-12-07T18:59:28.801Z",
   "schemaVersion": 5,
   "inputs": {
     "lambdas": {
@@ -44,7 +44,7 @@
       "SK Slavia Praha": null
     },
     "scorers": {
-      "updatedAt": "2026-12-06T15:30:29.917Z",
+      "updatedAt": "2026-12-07T18:58:22.500Z",
       "provider": "Bzzoiro + Football-Data.org",
       "fallbackSource": null,
       "scorerSource": "leaderboard"
@@ -55,11 +55,11 @@
       "source": "bzzoiro"
     },
     "discipline": {
-      "updatedAt": "2026-12-06T15:30:29.917Z",
+      "updatedAt": "2026-12-07T18:58:22.500Z",
       "provider": "Bzzoiro + Football-Data.org"
     },
     "history": {
-      "rows": 533
+      "rows": 540
     },
     "venue": null
   },
@@ -187,30 +187,30 @@
   "method": "poisson-blend-v1",
   "provider": {
     "oneX2": {
-      "home": 0.8190000000000001,
-      "draw": 0.114,
-      "away": 0.067,
+      "home": 0.835,
+      "draw": 0.105,
+      "away": 0.06,
       "predicted": "H"
     },
     "xg": {
       "home": 2.56,
       "away": 1.17
     },
-    "over15": 0.8909999999999999,
-    "over25": 0.755,
-    "over35": 0.556,
-    "btts": 0.545,
+    "over15": 0.8959999999999999,
+    "over25": 0.767,
+    "over35": 0.565,
+    "btts": 0.544,
     "score": "2-1",
     "cornersOver95": 0.49700000000000005,
     "recommendations": {
       "favorite": "H",
-      "favoriteProb": 0.819,
+      "favoriteProb": 0.835,
       "over25": false,
       "btts": false
     },
-    "confidence": 0.8194,
+    "confidence": 0.8345,
     "model": "dc-blend-v1",
-    "capturedAt": "2026-12-06T15:31:18.056Z",
+    "capturedAt": "2026-12-07T18:59:14.385Z",
     "source": "Bzzoiro"
   },
   "afPrediction": null,
@@ -309,7 +309,7 @@
     },
     "sample": {
       "scorers": 52,
-      "historyRows": 533
+      "historyRows": 540
     },
     "source": "GoatLab",
     "expectedTotal": 3.2
@@ -320,7 +320,7 @@
     "shots": null,
     "xgTotal": null,
     "sample": {
-      "historyRows": 533
+      "historyRows": 540
     },
     "source": "GoatLab",
     "expectedTotal": 9.8
@@ -534,5 +534,11 @@
       "player": null
     }
   },
-  "llmReview": null
+  "llmReview": {
+    "flag": false,
+    "note": "Los datos son consistentes internamente. Las probabilidades del modelo Bzzoiro (0.835 H) son más extremas que las de GoatLab (0.19 H), lo cual refleja la diferencia entre un modelo de distribución de goles (Poisson) y uno de resultado directo (Machine Learning). No hay discrepancias graves que exija",
+    "provider": "AGNES",
+    "model": "agnes-3.0-flash",
+    "generatedAt": "2026-12-07T19:01:29.945Z"
+  }
 }
