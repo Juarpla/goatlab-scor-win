@@ -4,7 +4,7 @@
   "away": "Paris Saint-Germain FC",
   "competition": "champions",
   "kickoff": "2026-12-08T20:00:00Z",
-  "updatedAt": "2026-12-08T01:59:52.173Z",
+  "updatedAt": "2026-12-08T18:02:15.467Z",
   "schemaVersion": 5,
   "inputs": {
     "lambdas": {
@@ -62,7 +62,7 @@
       }
     },
     "scorers": {
-      "updatedAt": "2026-12-07T18:58:22.500Z",
+      "updatedAt": "2026-12-08T18:01:08.733Z",
       "provider": "Bzzoiro + Football-Data.org",
       "fallbackSource": null,
       "scorerSource": "leaderboard"
@@ -73,11 +73,11 @@
       "source": "bzzoiro"
     },
     "discipline": {
-      "updatedAt": "2026-12-07T18:58:22.500Z",
+      "updatedAt": "2026-12-08T18:01:08.733Z",
       "provider": "Bzzoiro + Football-Data.org"
     },
     "history": {
-      "rows": 540
+      "rows": 541
     },
     "venue": {
       "city": "Birmingham",
@@ -236,30 +236,30 @@
   "method": "poisson-blend-v1",
   "provider": {
     "oneX2": {
-      "home": 0.263,
-      "draw": 0.237,
-      "away": 0.5,
+      "home": 0.267,
+      "draw": 0.24600000000000002,
+      "away": 0.48700000000000004,
       "predicted": "A"
     },
     "xg": {
       "home": 1.48,
       "away": 1.95
     },
-    "over15": 0.8340000000000001,
-    "over25": 0.6559999999999999,
-    "over35": 0.446,
+    "over15": 0.833,
+    "over25": 0.65,
+    "over35": 0.439,
     "btts": 0.652,
     "score": "1-1",
     "cornersOver95": 0.45399999999999996,
     "recommendations": {
       "favorite": "A",
-      "favoriteProb": 0.5,
+      "favoriteProb": 0.487,
       "over25": false,
       "btts": false
     },
-    "confidence": 0.5003,
+    "confidence": 0.4873,
     "model": "dc-blend-v1",
-    "capturedAt": "2026-12-07T18:59:13.259Z",
+    "capturedAt": "2026-12-08T18:01:54.625Z",
     "source": "Bzzoiro"
   },
   "afPrediction": null,
@@ -389,7 +389,7 @@
     },
     "sample": {
       "scorers": 52,
-      "historyRows": 540
+      "historyRows": 541
     },
     "source": "GoatLab",
     "expectedTotal": 3.6
@@ -400,7 +400,7 @@
     "shots": null,
     "xgTotal": null,
     "sample": {
-      "historyRows": 540
+      "historyRows": 541
     },
     "source": "GoatLab",
     "expectedTotal": 10.1
@@ -628,10 +628,10 @@
     }
   },
   "llmReview": {
-    "flag": false,
-    "note": "Coherencia en los modelos respecto a la probabilidad de local. El histórico favorece claramente al PSG.",
+    "flag": true,
+    "note": "La probabilidad de empata en GoatLab (2.867) y en Bzzoiro (0.246) difiere enormemente. Además, Bzzoiro estima 0.652 goles totales, lo cual es atípico para un cruce de Champions, mientras que GoatLab sugiere una mayor cantidad de goles. Hay inconsistencia clara en las estimaciones de goles.",
     "provider": "AGNES",
     "model": "agnes-3.0-flash",
-    "generatedAt": "2026-12-07T19:01:05.476Z"
+    "generatedAt": "2026-12-08T18:04:09.197Z"
   }
 }

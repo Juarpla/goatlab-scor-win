@@ -1,0 +1,618 @@
+{
+  "id": "fd-560684",
+  "home": "Hull City AFC",
+  "away": "Tottenham Hotspur FC",
+  "competition": "premier",
+  "kickoff": "2026-12-14T20:00:00Z",
+  "updatedAt": "2026-12-08T18:02:15.467Z",
+  "schemaVersion": 5,
+  "inputs": {
+    "lambdas": {
+      "home": 1.17,
+      "away": 1.073
+    },
+    "lambdaSource": "Poisson",
+    "lambdasBlend": {
+      "home": 1.305,
+      "away": 1.192
+    },
+    "firstGoalSource": "Blend Poisson+xG",
+    "sample": {
+      "home": 6,
+      "away": 6
+    },
+    "standings": {
+      "Hull City AFC": {
+        "position": 9,
+        "team": "Hull City AFC",
+        "played": 14,
+        "won": 5,
+        "drawn": 6,
+        "lost": 3,
+        "goalsFor": 19,
+        "goalsAgainst": 14,
+        "goalDifference": 5,
+        "points": 21,
+        "form": null
+      },
+      "Tottenham Hotspur FC": {
+        "position": 10,
+        "team": "Tottenham Hotspur FC",
+        "played": 14,
+        "won": 5,
+        "drawn": 5,
+        "lost": 4,
+        "goalsFor": 16,
+        "goalsAgainst": 13,
+        "goalDifference": 3,
+        "points": 20,
+        "form": null
+      }
+    },
+    "scorers": {
+      "updatedAt": "2026-12-08T18:01:48.152Z",
+      "provider": "Bzzoiro + Football-Data.org",
+      "fallbackSource": null,
+      "scorerSource": "leaderboard"
+    },
+    "resultsWindowDays": 180,
+    "weather": {
+      "sampledAt": "2026-12-14T20:00:00Z",
+      "source": "bzzoiro"
+    },
+    "discipline": {
+      "updatedAt": "2026-12-08T18:01:48.152Z",
+      "provider": "Bzzoiro + Football-Data.org"
+    },
+    "history": {
+      "rows": 541
+    },
+    "venue": null
+  },
+  "markets": {
+    "oneX2": {
+      "home": 0.367,
+      "draw": 0.314,
+      "away": 0.319
+    },
+    "doubleChance": {
+      "12": 0.686,
+      "1X": 0.681,
+      "X2": 0.633
+    },
+    "dnb": {
+      "home": 0.535,
+      "away": 0.465
+    },
+    "totals": {
+      "over15": 0.669,
+      "under15": 0.331,
+      "over25": 0.389,
+      "under25": 0.611,
+      "over35": 0.189,
+      "under35": 0.811
+    },
+    "btts": {
+      "yes": 0.467,
+      "no": 0.533
+    },
+    "cleanSheet": {
+      "home": 0.342,
+      "away": 0.31
+    },
+    "exactScores": [
+      {
+        "home": 1,
+        "away": 1,
+        "p": 0.147
+      },
+      {
+        "home": 0,
+        "away": 0,
+        "p": 0.119
+      },
+      {
+        "home": 1,
+        "away": 0,
+        "p": 0.111
+      },
+      {
+        "home": 0,
+        "away": 1,
+        "p": 0.101
+      },
+      {
+        "home": 2,
+        "away": 1,
+        "p": 0.078
+      }
+    ]
+  },
+  "firstGoal": {
+    "lambdaTotal": 2.5,
+    "noGoal": 0.082,
+    "bands": [
+      {
+        "from": 0,
+        "to": 15,
+        "p": 0.34
+      },
+      {
+        "from": 15,
+        "to": 30,
+        "p": 0.225
+      },
+      {
+        "from": 30,
+        "to": 45,
+        "p": 0.148
+      },
+      {
+        "from": 45,
+        "to": 60,
+        "p": 0.098
+      },
+      {
+        "from": 60,
+        "to": 75,
+        "p": 0.064
+      },
+      {
+        "from": 75,
+        "to": 90,
+        "p": 0.042
+      }
+    ],
+    "firstHome": 0.48,
+    "firstAway": 0.438
+  },
+  "scorers": {
+    "home": [
+      {
+        "player": "Oliver McBurnie",
+        "goals": 6,
+        "matches": 13,
+        "share": 0.316,
+        "rate": 0.41,
+        "anytime": 0.338,
+        "first": 0.165
+      },
+      {
+        "player": "Mohamed Belloumi",
+        "goals": 4,
+        "matches": 13,
+        "share": 0.211,
+        "rate": 0.28,
+        "anytime": 0.241,
+        "first": 0.11
+      }
+    ],
+    "away": [
+      {
+        "player": "James Maddison",
+        "goals": 3,
+        "matches": 11,
+        "share": 0.188,
+        "rate": 0.22,
+        "anytime": 0.201,
+        "first": 0.09
+      }
+    ]
+  },
+  "hasScorers": true,
+  "method": "poisson-blend-v1",
+  "provider": {
+    "oneX2": {
+      "home": 0.212,
+      "draw": 0.249,
+      "away": 0.539,
+      "predicted": "A"
+    },
+    "xg": {
+      "home": 1.44,
+      "away": 1.31
+    },
+    "over15": 0.755,
+    "over25": 0.527,
+    "over35": 0.314,
+    "btts": 0.541,
+    "score": "1-1",
+    "cornersOver95": 0.54,
+    "recommendations": {
+      "favorite": "A",
+      "favoriteProb": 0.539,
+      "over25": false,
+      "btts": false
+    },
+    "confidence": 0.5389,
+    "model": "dc-blend-v1",
+    "capturedAt": "2026-12-08T18:02:04.951Z",
+    "source": "Bzzoiro"
+  },
+  "afPrediction": null,
+  "afOdds": null,
+  "xgMarkets": {
+    "oneX2": {
+      "home": 0.39,
+      "draw": 0.279,
+      "away": 0.331
+    },
+    "doubleChance": {
+      "12": 0.721,
+      "1X": 0.669,
+      "X2": 0.61
+    },
+    "dnb": {
+      "home": 0.541,
+      "away": 0.459
+    },
+    "totals": {
+      "over15": 0.772,
+      "under15": 0.228,
+      "over25": 0.519,
+      "under25": 0.481,
+      "over35": 0.297,
+      "under35": 0.703
+    },
+    "btts": {
+      "yes": 0.569,
+      "no": 0.431
+    },
+    "cleanSheet": {
+      "home": 0.27,
+      "away": 0.237
+    },
+    "exactScores": [
+      {
+        "home": 1,
+        "away": 1,
+        "p": 0.109,
+        "share": 0.25290023201856143
+      },
+      {
+        "home": 2,
+        "away": 1,
+        "p": 0.087,
+        "share": 0.2018561484918793
+      },
+      {
+        "home": 1,
+        "away": 0,
+        "p": 0.08,
+        "share": 0.18561484918793503
+      },
+      {
+        "home": 1,
+        "away": 2,
+        "p": 0.079,
+        "share": 0.18329466357308583
+      },
+      {
+        "home": 0,
+        "away": 0,
+        "p": 0.076,
+        "share": 0.17633410672853825
+      }
+    ],
+    "providerPick": {
+      "home": 1,
+      "away": 1
+    },
+    "method": "poisson-xg-bzzoiro-v1",
+    "source": "derivado-xG-Bzzoiro"
+  },
+  "market": null,
+  "h2h": {
+    "totalMatches": 11,
+    "homeWins": 1,
+    "draws": 3,
+    "awayWins": 7,
+    "avgTotalGoals": 3,
+    "recent": [
+      {
+        "eventId": 367178,
+        "date": "2017-05-21T14:00:00+00:00",
+        "home": "Hull City",
+        "away": "Tottenham Hotspur",
+        "homeTeamId": 204,
+        "awayTeamId": 9,
+        "homeScore": 1,
+        "awayScore": 7
+      },
+      {
+        "eventId": 366952,
+        "date": "2016-12-14T20:00:00+00:00",
+        "home": "Tottenham Hotspur",
+        "away": "Hull City",
+        "homeTeamId": 9,
+        "awayTeamId": 204,
+        "homeScore": 3,
+        "awayScore": 0
+      },
+      {
+        "eventId": 400834,
+        "date": "2015-05-16T14:00:00+00:00",
+        "home": "Tottenham Hotspur",
+        "away": "Hull City",
+        "homeTeamId": 9,
+        "awayTeamId": 204,
+        "homeScore": 2,
+        "awayScore": 0
+      },
+      {
+        "eventId": 400587,
+        "date": "2014-11-23T16:00:00+00:00",
+        "home": "Hull City",
+        "away": "Tottenham Hotspur",
+        "homeTeamId": 204,
+        "awayTeamId": 9,
+        "homeScore": 1,
+        "awayScore": 2
+      },
+      {
+        "eventId": 416062,
+        "date": "2014-02-01T15:00:00+00:00",
+        "home": "Hull City",
+        "away": "Tottenham Hotspur",
+        "homeTeamId": 204,
+        "awayTeamId": 9,
+        "homeScore": 1,
+        "awayScore": 1
+      }
+    ],
+    "source": "Bzzoiro"
+  },
+  "discipline": {
+    "method": "stats-ratings-v1",
+    "home": {
+      "yellowOver35": null,
+      "redAnytime": null,
+      "foulsAvg": null
+    },
+    "away": {
+      "yellowOver35": null,
+      "redAnytime": null,
+      "foulsAvg": null
+    },
+    "sample": {
+      "scorers": 50,
+      "historyRows": 541
+    },
+    "source": "GoatLab",
+    "expectedTotal": 4.2
+  },
+  "setPieces": {
+    "method": "stats-ratings-v1",
+    "cornersOver95": null,
+    "shots": null,
+    "xgTotal": null,
+    "sample": {
+      "historyRows": 541
+    },
+    "source": "GoatLab",
+    "expectedTotal": 10.2
+  },
+  "statsForecast": {
+    "method": "stats-ratings-v2",
+    "home": {
+      "shots": 11.72,
+      "shotsOnTarget": 3.78,
+      "xg": 1.44,
+      "corners": 4.3,
+      "fouls": 11.63,
+      "yellowCards": 2.31,
+      "redCards": 0.16,
+      "offsides": 1.89,
+      "possession": 41.03
+    },
+    "away": {
+      "shots": 14.91,
+      "shotsOnTarget": 5.12,
+      "xg": 1.31,
+      "corners": 5.86,
+      "fouls": 11.69,
+      "yellowCards": 1.87,
+      "redCards": 0.17,
+      "offsides": 2.3,
+      "possession": 58.97
+    },
+    "sample": {
+      "home": 10,
+      "away": 10
+    },
+    "coverage": {
+      "home": {
+        "possession": 10,
+        "shots": 10,
+        "shotsOnTarget": 10,
+        "xg": 10,
+        "corners": 10,
+        "fouls": 10,
+        "yellowCards": 10,
+        "redCards": 8,
+        "offsides": 9
+      },
+      "away": {
+        "possession": 10,
+        "shots": 10,
+        "shotsOnTarget": 10,
+        "xg": 10,
+        "corners": 10,
+        "fouls": 10,
+        "yellowCards": 10,
+        "redCards": 9,
+        "offsides": 10
+      }
+    },
+    "league": {
+      "possession": 50,
+      "shots": 13.76,
+      "shotsOnTarget": 4.4,
+      "xg": 1.45,
+      "corners": 4.88,
+      "fouls": 11.52,
+      "yellowCards": 2.07,
+      "redCards": 0.16,
+      "offsides": 1.81
+    },
+    "sources": {
+      "home": {
+        "shots": "Bzzoiro",
+        "shotsOnTarget": "Bzzoiro",
+        "xg": "Bzzoiro",
+        "corners": "Bzzoiro",
+        "fouls": "Bzzoiro",
+        "yellowCards": "Bzzoiro",
+        "redCards": "Bzzoiro",
+        "offsides": "Bzzoiro",
+        "possession": "Bzzoiro"
+      },
+      "away": {
+        "shots": "Bzzoiro",
+        "shotsOnTarget": "Bzzoiro",
+        "xg": "Bzzoiro",
+        "corners": "Bzzoiro",
+        "fouls": "Bzzoiro",
+        "yellowCards": "Bzzoiro",
+        "redCards": "Bzzoiro",
+        "offsides": "Bzzoiro",
+        "possession": "Bzzoiro"
+      }
+    },
+    "origins": [
+      "Bzzoiro"
+    ],
+    "xgSource": "Bzzoiro",
+    "shortSample": false,
+    "source": "Bzzoiro"
+  },
+  "dominance": {
+    "method": "dominance-v1",
+    "cornersDuel": {
+      "home": 0.257,
+      "draw": 0.113,
+      "away": 0.629
+    },
+    "cardsDuel": {
+      "home": 0.484,
+      "draw": 0.198,
+      "away": 0.318
+    },
+    "lastGoal": {
+      "home": 0.48,
+      "away": 0.438,
+      "noGoal": 0.082
+    },
+    "cornerRace": {
+      "3": {
+        "home": 0.358,
+        "away": 0.642
+      },
+      "5": {
+        "home": 0.317,
+        "away": 0.683
+      },
+      "7": {
+        "home": 0.285,
+        "away": 0.715
+      }
+    },
+    "cornerMargin": {
+      "home3plus": 0.098,
+      "home12": 0.159,
+      "level": 0.113,
+      "away12": 0.25,
+      "away3plus": 0.379
+    },
+    "source": "GoatLab"
+  },
+  "weatherVenue": {
+    "weather": {
+      "temp": null,
+      "precipitation": null,
+      "weathercode": null,
+      "wind": 16.8,
+      "condition": "rain",
+      "sampledAt": "2026-12-14T20:00:00Z",
+      "source": "bzzoiro"
+    },
+    "venue": {
+      "stadium": null,
+      "city": null,
+      "capacity": null,
+      "tz": null
+    },
+    "referee": null,
+    "pitch": null,
+    "attendance": null,
+    "derby": null,
+    "neutral": null,
+    "travelKm": null
+  },
+  "availability": {
+    "status": null,
+    "unavailablePlayers": null,
+    "source": null
+  },
+  "context": {
+    "home": {
+      "team": "Hull City AFC",
+      "recentSample": 5,
+      "debut": false,
+      "cleanSheets": {
+        "value": 2,
+        "sample": 5
+      },
+      "biggestWin": {
+        "value": 2,
+        "sample": 5
+      },
+      "unbeaten": {
+        "value": 4,
+        "sample": 5
+      },
+      "season": {
+        "position": 9,
+        "played": 14,
+        "gf": 19,
+        "ga": 14,
+        "provider": null
+      },
+      "player": {
+        "name": "Oliver McBurnie",
+        "detail": "6 goles en 13 partidos",
+        "source": "líder del equipo en la temporada"
+      }
+    },
+    "away": {
+      "team": "Tottenham Hotspur FC",
+      "recentSample": 5,
+      "debut": false,
+      "cleanSheets": {
+        "value": 2,
+        "sample": 5
+      },
+      "biggestWin": {
+        "value": 2,
+        "sample": 5
+      },
+      "unbeaten": {
+        "value": 4,
+        "sample": 5
+      },
+      "season": {
+        "position": 10,
+        "played": 14,
+        "gf": 16,
+        "ga": 13,
+        "provider": null
+      },
+      "player": {
+        "name": "James Maddison",
+        "detail": "3 goles en 11 partidos",
+        "source": "líder del equipo en la temporada"
+      }
+    }
+  },
+  "llmReview": null
+}
