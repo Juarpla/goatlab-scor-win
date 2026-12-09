@@ -1,76 +1,6 @@
 {
-  "updatedAt": "2026-12-09T11:22:24.843Z",
+  "updatedAt": "2026-12-09T11:30:10.911Z",
   "runs": [
-    {
-      "at": "2026-11-30T18:56:19.554Z",
-      "matchId": "fd-560668",
-      "attempts": 1,
-      "failures": [],
-      "ok": {
-        "provider": "AGNES",
-        "model": "agnes-3.0-flash"
-      },
-      "usage": null,
-      "charged": false,
-      "truncated": false,
-      "maxTokens": 40000,
-      "batchSize": 2,
-      "callId": "73f5d5d7-1770-4873-9532-da81c19be73f"
-    },
-    {
-      "at": "2026-11-30T18:56:41.357Z",
-      "matchId": "fd-564855",
-      "attempts": 1,
-      "failures": [],
-      "ok": {
-        "provider": "AGNES",
-        "model": "agnes-3.0-flash"
-      },
-      "usage": {
-        "inputTokens": 2285,
-        "outputTokens": 2152
-      },
-      "charged": true,
-      "truncated": false,
-      "maxTokens": 40000,
-      "batchSize": 2,
-      "callId": "d860f364-8fab-4528-9a0c-35960915b2af"
-    },
-    {
-      "at": "2026-11-30T18:56:41.357Z",
-      "matchId": "fd-560663",
-      "attempts": 1,
-      "failures": [],
-      "ok": {
-        "provider": "AGNES",
-        "model": "agnes-3.0-flash"
-      },
-      "usage": null,
-      "charged": false,
-      "truncated": false,
-      "maxTokens": 40000,
-      "batchSize": 2,
-      "callId": "d860f364-8fab-4528-9a0c-35960915b2af"
-    },
-    {
-      "at": "2026-11-30T18:57:03.718Z",
-      "matchId": "fd-560669",
-      "attempts": 1,
-      "failures": [],
-      "ok": {
-        "provider": "AGNES",
-        "model": "agnes-3.0-flash"
-      },
-      "usage": {
-        "inputTokens": 2218,
-        "outputTokens": 1981
-      },
-      "charged": true,
-      "truncated": false,
-      "maxTokens": 40000,
-      "batchSize": 2,
-      "callId": "f55dab9c-a593-4466-b7a5-9add682daa60"
-    },
     {
       "at": "2026-11-30T18:57:03.718Z",
       "matchId": "fd-560665",
@@ -6005,6 +5935,192 @@
       "maxTokens": 15000,
       "batchSize": 1,
       "callId": "1dc766ba-d318-4bf3-8e98-bbd16f2d1bf1"
+    },
+    {
+      "at": "2026-12-09T11:29:37.336Z",
+      "task": "shorts",
+      "matchId": "borussia-dortmund-vs-inter-2026-12-09",
+      "attempts": 1,
+      "failures": [
+        {
+          "provider": "AGNES",
+          "model": "agnes-3.0-flash",
+          "kind": "validation",
+          "reason": "guion 2: falta Borussia Dortmund; guion 2: falta FC Internazionale Milano; guion 4: falta FC Internazionale Milano; guion 5: falta Borussia Dortmund; guion 5: falta FC Internazionale Milano; guion 6: falta FC Internazionale Milano; guion 6: el cero no se escribe en dígitos; guion 7: falta FC Internazionale Milano",
+          "truncated": false,
+          "usage": {
+            "inputTokens": 7364,
+            "outputTokens": 1879
+          },
+          "retryAfterMs": 0,
+          "latencyMs": 7885
+        }
+      ],
+      "ok": {
+        "provider": "AGNES",
+        "model": "agnes-3.0-flash",
+        "latencyMs": 5811
+      },
+      "usage": {
+        "inputTokens": 9584,
+        "outputTokens": 2295
+      },
+      "truncated": false,
+      "maxTokens": 131072,
+      "batchSize": 1,
+      "callId": "e1d6df3b-cc83-4dff-8f0e-5753f8d91bf9"
+    },
+    {
+      "at": "2026-12-09T11:29:53.614Z",
+      "task": "shorts",
+      "matchId": "malaga-vs-barcelona-2026-12-12",
+      "attempts": 2,
+      "failures": [
+        {
+          "provider": "AGNES",
+          "model": "agnes-3.0-flash",
+          "kind": "validation",
+          "reason": "guion 2: falta Málaga CF; guion 3: falta Málaga CF; guion 3: falta FC Barcelona; guion 4: falta FC Barcelona; guion 5: falta Málaga CF; guion 5: falta FC Barcelona; guion 5: 52 palabras, mínimo 55; guion 6: falta Málaga CF",
+          "truncated": false,
+          "usage": {
+            "inputTokens": 7761,
+            "outputTokens": 1712
+          },
+          "retryAfterMs": 0,
+          "latencyMs": 6535
+        },
+        {
+          "provider": "AGNES",
+          "model": "agnes-3.0-flash",
+          "kind": "validation",
+          "reason": "guion 6: el cero no se escribe en dígitos",
+          "truncated": false,
+          "usage": {
+            "inputTokens": 10058,
+            "outputTokens": 2516
+          },
+          "retryAfterMs": 0,
+          "latencyMs": 7449
+        },
+        {
+          "provider": "AGNES",
+          "model": "agnes-3.0-flash",
+          "kind": "validation",
+          "reason": "guion 6: el cero no se escribe en dígitos",
+          "truncated": false,
+          "usage": {
+            "inputTokens": 9743,
+            "outputTokens": 276
+          },
+          "retryAfterMs": 0,
+          "latencyMs": 1161
+        },
+        {
+          "provider": "MISTRAL",
+          "model": "ministral-8b-2512",
+          "kind": "validation",
+          "reason": "guion 1: 4 cifras, máximo 3; guion 2: falta Málaga CF; guion 5: falta Málaga CF; guion 6: el cero no se escribe en dígitos; guion 7: 4 cifras, máximo 3; guion 8: 54 palabras, mínimo 55; guion 9: falta Málaga CF; guion 9: 5 cifras, máximo 3",
+          "truncated": false,
+          "usage": {
+            "inputTokens": 7894,
+            "outputTokens": 2320
+          },
+          "retryAfterMs": 0,
+          "latencyMs": 18304
+        },
+        {
+          "provider": "MISTRAL",
+          "model": "ministral-8b-2512",
+          "kind": "validation",
+          "reason": "guion 1: proyección fuera de rango; guion 1: 4 cifras, máximo 3; guion 5: proyección fuera de rango; guion 8: 4 cifras, máximo 3; guion 9: proyección fuera de rango",
+          "truncated": false,
+          "usage": {
+            "inputTokens": 10358,
+            "outputTokens": 1784
+          },
+          "retryAfterMs": 0,
+          "latencyMs": 15887
+        },
+        {
+          "provider": "MISTRAL",
+          "model": "ministral-8b-2512",
+          "kind": "validation",
+          "reason": "guion 1: proyección fuera de rango; guion 5: proyección fuera de rango; guion 8: 4 cifras, máximo 3",
+          "truncated": false,
+          "usage": {
+            "inputTokens": 10211,
+            "outputTokens": 992
+          },
+          "retryAfterMs": 0,
+          "latencyMs": 7775
+        },
+        {
+          "provider": "WORKERS_AI",
+          "model": "@cf/zai-org/glm-4.7-flash",
+          "kind": "validation",
+          "reason": "guion 1: proyección fuera de rango; guion 1: 6 cifras, máximo 3; guion 2: proyección fuera de rango; guion 2: el cero no se escribe en dígitos; guion 2: 6 cifras, máximo 3; guion 3: falta Málaga CF; guion 3: 4 cifras, máximo 3; guion 6: proyección fuera de rango",
+          "truncated": false,
+          "usage": {
+            "inputTokens": 7263,
+            "outputTokens": 7530
+          },
+          "retryAfterMs": 0,
+          "latencyMs": 68805
+        },
+        {
+          "provider": "WORKERS_AI",
+          "model": "@cf/zai-org/glm-4.7-flash",
+          "kind": "transport",
+          "reason": "HTTP 408",
+          "truncated": false,
+          "usage": null,
+          "retryAfterMs": 0,
+          "latencyMs": 235125
+        }
+      ],
+      "ok": {
+        "provider": "AGNES",
+        "model": "agnes-3.0-flash",
+        "latencyMs": 1115
+      },
+      "usage": {
+        "inputTokens": 9849,
+        "outputTokens": 179
+      },
+      "truncated": false,
+      "maxTokens": 131072,
+      "batchSize": 1,
+      "callId": "45f31f5b-ab2e-4bc6-bd73-bb303cc9046c"
+    },
+    {
+      "at": "2026-12-09T11:30:00.372Z",
+      "task": "image-prompts",
+      "matchId": "malaga-vs-barcelona-2026-12-12",
+      "instructionVersion": "12ad6002325eda4f8bc9df218cfac46afb8d94724c8d16596a588a4e395327f9",
+      "ok": {
+        "provider": "AGNES",
+        "model": "agnes-3.0-flash"
+      },
+      "failures": [],
+      "usage": {
+        "inputTokens": 2826,
+        "outputTokens": 1473
+      }
+    },
+    {
+      "at": "2026-12-09T11:30:10.911Z",
+      "task": "image-prompts",
+      "matchId": "borussia-dortmund-vs-inter-2026-12-09",
+      "instructionVersion": "12ad6002325eda4f8bc9df218cfac46afb8d94724c8d16596a588a4e395327f9",
+      "ok": {
+        "provider": "AGNES",
+        "model": "agnes-3.0-flash"
+      },
+      "failures": [],
+      "usage": {
+        "inputTokens": 2426,
+        "outputTokens": 2363
+      }
     }
   ]
 }
