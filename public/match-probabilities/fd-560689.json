@@ -4,7 +4,7 @@
   "away": "Chelsea FC",
   "competition": "premier",
   "kickoff": "2026-12-12T17:30:00Z",
-  "updatedAt": "2026-12-10T03:00:41.187Z",
+  "updatedAt": "2026-12-10T22:20:22.225Z",
   "schemaVersion": 5,
   "inputs": {
     "lambdas": {
@@ -50,7 +50,7 @@
       }
     },
     "scorers": {
-      "updatedAt": "2026-12-09T20:29:37.109Z",
+      "updatedAt": "2026-12-10T22:19:57.774Z",
       "provider": "Bzzoiro + Football-Data.org",
       "fallbackSource": null,
       "scorerSource": "leaderboard"
@@ -61,11 +61,11 @@
       "source": "bzzoiro"
     },
     "discipline": {
-      "updatedAt": "2026-12-09T20:29:37.109Z",
+      "updatedAt": "2026-12-10T22:19:57.774Z",
       "provider": "Bzzoiro + Football-Data.org"
     },
     "history": {
-      "rows": 549
+      "rows": 557
     },
     "venue": {
       "city": "Mánchester",
@@ -233,9 +233,9 @@
   "method": "poisson-blend-v1",
   "provider": {
     "oneX2": {
-      "home": 0.606,
-      "draw": 0.207,
-      "away": 0.187,
+      "home": 0.602,
+      "draw": 0.20800000000000002,
+      "away": 0.19,
       "predicted": "H"
     },
     "xg": {
@@ -243,20 +243,20 @@
       "away": 1.17
     },
     "over15": 0.836,
-    "over25": 0.659,
-    "over35": 0.434,
-    "btts": 0.621,
+    "over25": 0.657,
+    "over35": 0.433,
+    "btts": 0.622,
     "score": "1-1",
     "cornersOver95": 0.502,
     "recommendations": {
       "favorite": "H",
-      "favoriteProb": 0.606,
+      "favoriteProb": 0.602,
       "over25": false,
       "btts": false
     },
-    "confidence": 0.6055,
+    "confidence": 0.602,
     "model": "dc-blend-v1",
-    "capturedAt": "2026-12-09T20:30:27.625Z",
+    "capturedAt": "2026-12-10T22:20:13.649Z",
     "source": "Bzzoiro"
   },
   "afPrediction": null,
@@ -406,7 +406,7 @@
     },
     "sample": {
       "scorers": 50,
-      "historyRows": 549
+      "historyRows": 557
     },
     "source": "GoatLab",
     "expectedTotal": 4.6
@@ -417,7 +417,7 @@
     "shots": null,
     "xgTotal": null,
     "sample": {
-      "historyRows": 549
+      "historyRows": 557
     },
     "source": "GoatLab",
     "expectedTotal": 9.9
@@ -644,5 +644,11 @@
       }
     }
   },
-  "llmReview": null
+  "llmReview": {
+    "flag": true,
+    "note": "El modelo Bzzoiro predice un empate 1-1 como resultado más probable (0.502 de probabilidad específica para ese score), pero la lectura B2 declara 'no' para ambos equipos anotando. Esta es una contradicción interna en los datos del proveedor, ya que un 1-1 implica que ambos anotan. Se marca como inco",
+    "provider": "AGNES",
+    "model": "agnes-3.0-flash",
+    "generatedAt": "2026-12-10T22:24:27.741Z"
+  }
 }
