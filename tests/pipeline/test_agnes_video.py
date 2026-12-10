@@ -28,13 +28,14 @@ class VideoTests(unittest.TestCase):
         self.posts=[]
     def sleep(self,seconds):self.now+=seconds
 
-    def test_freedom_generates_four_clips_from_no_prompts_then_reuses(self):
-        with patch('media_policy.CONFIG', {'mode':'freedom', 'matches':None, 'clips':4}):
+    def test_freedom_generates_six_clips_from_no_prompts_then_reuses(self):
+        with patch('media_policy.CONFIG', {'mode':'freedom', 'matches':None, 'clips':6}):
             result = self.pool.bank('a-b', [], self.images, self.root, 2000, 3000, call=self.success, download=self.download)
-            self.assertEqual(len(result['clips']), 4)
-            self.assertEqual(len(self.posts), 4)
-            self.assertEqual(len(self.bank(self.success)['clips']), 4)
-            self.assertEqual(len(self.posts), 4)
+            self.assertEqual(len(result['clips']), 6)
+            self.assertEqual(len(self.posts), 6)
+            reused = self.pool.bank('a-b', [], self.images, self.root, 2000, 3000, call=self.success, download=self.download)
+            self.assertEqual(len(reused['clips']), 6)
+            self.assertEqual(len(self.posts), 6)
 
     def test_recovery_only_skips_unused_slots_and_never_posts(self):
         self.state.seed('a-b', 3, prompt='Prompt 3')
@@ -69,11 +70,12 @@ class VideoTests(unittest.TestCase):
         self.assertEqual(len(self.posts), 2)
 
     def test_exhausted_attempts_are_reported_even_after_sqlite_loss(self):
-        for ordinal in range(5):
+        for ordinal in range(7):
             self.state.seed('a-b', ordinal, prompt=f'Prompt {ordinal}')
             self.state.event(self.state.status('a-b', 'video', ordinal)['attemptId'], 'abandoned')
         result = self.bank(lambda *a, **k: self.fail('no provider calls'))
-        self.assertIn('cinco intentos consumidos (5/5)', '; '.join(result['failures']))
+        self.assertIn('límite de intentos alcanzado (7/7)', result['failures'][0])
+        self.assertIn('intentos consumidos 7/7', result['failures'][0])
         self.assertNotIn('plazo, cancelación', '; '.join(result['failures']))
 
     def test_stale_terminal_tasks_do_not_occupy_available_attempts(self):
@@ -296,13 +298,17 @@ class VideoTests(unittest.TestCase):
         self.bank(lost)
         restored=VideoPool(self.root/'agnes.sqlite',clock=lambda:self.now,sleep=self.sleep,state=self.state);self.addCleanup(restored.db.close)
         result=restored.bank('a-b',self.prompts,self.images,self.root,2000,3000,call=self.success,download=self.download)
-        self.assertEqual(len(self.posts),5);self.assertIn('cinco intentos',result['failures'][0])
-    def test_confirmed_failures_use_remaining_prompts_at_most_five_tasks(self):
+        self.assertEqual(len(self.posts), 7)
+        self.assertIn('límite de intentos alcanzado (7/7)', result['failures'][0])
+
+    def test_confirmed_failures_use_remaining_prompts_at_most_seven_tasks(self):
         def failed(url,body=None,headers=None,**kwargs):
             if body:self.posts.append(body);return {'video_id':f'id-{len(self.posts)}'}
             return {'status':'failed'}
-        self.bank(failed);self.assertEqual(len(self.posts),5)
-        self.bank(failed);self.assertEqual(len(self.posts),5)
+        self.bank(failed)
+        self.assertEqual(len(self.posts), 7)
+        self.bank(failed)
+        self.assertEqual(len(self.posts), 7)
     def test_known_pending_task_is_polled_without_another_post(self):
         self.pool.db.execute('INSERT INTO video_tasks VALUES(?,?,?,?,?,?,?,NULL)',('a-b',0,'pending','old-id','Prompt 0',self.images[0]['url'],3000))
         self.state.seed('a-b',0)
@@ -350,11 +356,11 @@ class VideoTests(unittest.TestCase):
                 row = state.status(match_id,'video',0)
                 self.assertEqual(row['state'],'abandoned')
                 self.assertFalse(row['refunded'])
-                self.assertEqual(state.quota[row['day']]['video_seconds'],30)
+                self.assertEqual(state.quota[row['day']]['video_seconds'], 42)
                 self.assertEqual(pool.db.execute('SELECT status FROM video_tasks').fetchone()[0],'abandoned')
                 self.assertIn('HTTP 429',result['failures'][0])
                 pool.bank(match_id,self.prompts,self.images,self.root,2000,3000,call=self.success,download=self.download)
-                self.assertEqual(len(posts),5)
+                self.assertEqual(len(posts), 7)
 
     def test_unreadable_or_short_body_does_not_prove_rejection(self):
         class Unreadable(io.BytesIO):
@@ -410,20 +416,22 @@ class VideoTests(unittest.TestCase):
             if body: self.posts.append(body);return {'video_id':f'id-{len(self.posts)}'}
             return {'status':'failed'}
         self.pool.bank('a-b',self.prompts,images,self.root,2000,3000,call=call,download=self.download)
-        self.assertEqual([p['first_frame'] for p in self.posts],[images[i%2]['url'] for i in range(5)])
+        self.assertEqual([p['first_frame'] for p in self.posts],[images[i%2]['url'] for i in range(7)])
 
     def test_503_without_id_is_redacted_bounded_and_does_not_block_other_matches(self):
         def unavailable(url,body=None,**kwargs):
             self.posts.append(body)
             raise urllib.error.HTTPError(url,503,'unavailable',{'X-Request-ID':'req-1'},io.BytesIO(b'{"detail":"Bearer fake-secret","api_key":"fake-secret","url":"https://example.org/x?sig=secret"}'))
         with patch.dict(os.environ,{'AGNES_API_KEY':'fake-secret'}): result=self.bank(unavailable)
-        self.assertEqual(len(self.posts),5);self.assertGreaterEqual(self.now,1048.4)
+        self.assertEqual(len(self.posts), 7)
+        self.assertGreaterEqual(self.now, 1072.6)
         event=json.loads(self.pool.db.execute('select metadata from video_errors').fetchone()[0])
         self.assertEqual(event['httpStatus'],503);self.assertEqual(event['requestId'],'req-1');self.assertEqual(event['stage'],'create')
         self.assertNotIn('fake-secret',event['body']);self.assertNotIn('sig=secret',event['body'])
-        self.bank(self.success);self.assertEqual(len(self.posts),5)
+        self.bank(self.success)
+        self.assertEqual(len(self.posts), 7)
         self.pool.bank('other',self.prompts,self.images,self.root,2000,3000,call=self.success,download=self.download)
-        self.assertEqual(len(self.posts),7)
+        self.assertEqual(len(self.posts), 9)
 
     def test_known_task_recovery_is_bounded_per_run_and_can_resume_after_restart(self):
         self.pool.db.execute('INSERT INTO video_tasks VALUES(?,?,?,?,?,?,?,NULL)',('a-b',0,'pending','old-id','Prompt 0',self.images[0]['url'],3000))
@@ -472,9 +480,12 @@ class VideoTests(unittest.TestCase):
         self.bank(forbidden)
         self.pool.bank('other',self.prompts,self.images,self.root,2000,3000,call=forbidden,download=self.download)
 
-    def test_malformed_creation_response_uses_at_most_five_attempts(self):
+    def test_malformed_creation_response_uses_at_most_seven_attempts(self):
         def malformed(url,body=None,**kwargs): self.posts.append(body);return []
-        self.bank(malformed);self.bank(self.success);self.assertEqual(len(self.posts),5)
+        self.bank(malformed)
+        self.assertEqual(len(self.posts), 7)
+        self.bank(self.success)
+        self.assertEqual(len(self.posts), 7)
 
     def test_empty_prompt_list_uses_only_fixed_instruction_and_keyframe(self):
         result = self.pool.bank('fixed', [], self.images, self.root/'fixed', 2000, 3000,

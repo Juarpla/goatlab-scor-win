@@ -29,6 +29,21 @@ test('image contract requires exactly twelve ordered scenes, both teams and stad
   data.prompts[0].prompt=data.prompts[0].prompt.replace('Beta','Gamma');assert.ok(promptErrors(data).some(e=>e.includes('ambos equipos')));
   data.prompts.pop();assert.ok(promptErrors(data).some(e=>e.includes('12')));
 });
+test('repository audit validates archived four-scene banks while generation still requires twelve', () => {
+  const full = images();
+  const archived = { ...full, competition: 'laliga', kickoff: '2026-10-24T14:00:00Z',
+    generatedAt: '2026-10-23T05:08:14Z', prompts: full.prompts.slice(0, 4) };
+  const audit = { allowArchivedImagePrompts: true };
+  const valid = (data, options) => validateContent(data, data.category, data.matchId, options);
+  assert.equal(valid(archived, audit), true);
+  assert.equal(valid(archived), false);
+  assert.equal(valid({ ...archived, generatedAt: '2026-11-10T00:00:00Z' }, audit), false);
+  assert.equal(valid({ ...archived, kickoff: '2026-11-10T20:00:00Z' }, audit), false);
+  const supporters = { ...full.prompts[4], n: 3 };
+  assert.equal(valid({ ...archived, prompts: [archived.prompts[0], archived.prompts[1], supporters, archived.prompts[3]] }, audit), true);
+  assert.equal(valid({ ...archived, prompts: archived.prompts.map((row, i) => i === 0 ? { ...row, prompt: 'invalid' } : row) }, audit), false);
+});
+
 test('supporters scene requires crowd identity words',()=>{
   const data=images();
   data.prompts[4].prompt=data.prompts[4].prompt.replace(/Supporters, fans and crowd of both sides./,'').replace(/supporters/,'');

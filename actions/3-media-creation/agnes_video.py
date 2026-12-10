@@ -22,6 +22,7 @@ from media_policy import clip_target
 ANIMATION = json.loads((Path(__file__).resolve().parents[2] / 'src/lib/video-animation.json').read_text())
 MODEL = ANIMATION['model']
 CLIP_SECONDS = 6
+VIDEO_ATTEMPT_SLOTS = 7
 IDENTIFIER_KEYS = {'id', 'videoid', 'taskid', 'resultid', 'generationid'}
 
 
@@ -198,9 +199,9 @@ class VideoPool:
         if os.environ.get('AGNES_RESOURCE_RETRIES') != '3' or recover_only:
             return self._bank(match, prompts, images, out, deadline, expires, call, download, cancelled, verified, recover_only)
         verified = set(verified or [])
-        slots = [self.state.status(match, 'video', i) for i in range(7)]
-        protected = {i for i in range(7) if f'clip-{i}.mp4' in verified}
-        candidates = [i for i in range(7) if i not in protected]
+        slots = [self.state.status(match, 'video', i) for i in range(VIDEO_ATTEMPT_SLOTS)]
+        protected = {i for i in range(VIDEO_ATTEMPT_SLOTS) if f'clip-{i}.mp4' in verified}
+        candidates = [i for i in range(VIDEO_ATTEMPT_SLOTS) if i not in protected]
         candidates.sort(key=lambda i: 0 if slots[i] and slots[i].get('videoId') and slots[i]['state'] in ('pending', 'completed') else 1)
         counts = getattr(self, 'run_posts', {})
         self.run_posts = counts
@@ -323,18 +324,22 @@ class VideoPool:
             if not target: return {'clips': [], 'failures': [], 'diagnostics': prior_diagnostics}
             # Count consumed attempts from the authority even with a fresh SQLite.
             try:
-                remote_slots = [self.state.status(match, 'video', i) for i in range(7)]
+                remote_slots = [self.state.status(match, 'video', i) for i in range(VIDEO_ATTEMPT_SLOTS)]
             except ValueError as error:
                 return {'clips': [], 'failures': [self.safe_detail(str(error))], 'diagnostics': prior_diagnostics}
             consumed = {i for i, slot in enumerate(remote_slots) if slot and slot['state'] != 'rejected'}
-            consumed.update(int(name[5]) for name in verified if re.fullmatch(r'clip-[0-6]\.mp4', name))
-            consumed.update(row['ordinal'] for row in self.db.execute("SELECT ordinal FROM video_tasks WHERE match_id=? AND ordinal BETWEEN 0 AND 6 AND status!='limited'", (match,)) if remote_slots[row['ordinal']] is None)
+            consumed.update(i for i in range(VIDEO_ATTEMPT_SLOTS) if f'clip-{i}.mp4' in verified)
+            local_slots = self.db.execute(
+                "SELECT ordinal FROM video_tasks WHERE match_id=? AND ordinal>=0 AND ordinal<? AND status!='limited'",
+                (match, VIDEO_ATTEMPT_SLOTS),
+            )
+            consumed.update(row['ordinal'] for row in local_slots if remote_slots[row['ordinal']] is None)
             # Clear stale cache occupancy before considering any available ordinal.
             for i, slot in enumerate(remote_slots):
                 if slot and slot['state'] in ('failed', 'abandoned'):
                     self.db.execute('UPDATE video_tasks SET status=? WHERE match_id=? AND ordinal=?', (slot['state'], match, i))
             stop_reason = None
-            for ordinal in (candidate_ordinals if candidate_ordinals is not None else range(7)):
+            for ordinal in (candidate_ordinals if candidate_ordinals is not None else range(VIDEO_ATTEMPT_SLOTS)):
                 if f'clip-{ordinal}.mp4' in verified: continue
                 prompt = prompts[ordinal % len(prompts)]
                 if self.clock() >= deadline or cancelled(): break
@@ -576,11 +581,12 @@ class VideoPool:
         if len(clips) < target and not recover_only and candidate_ordinals is None:
             reason = 'cancelación' if cancelled() else stop_reason
             if not reason and self.clock() >= deadline: reason = 'plazo de generación agotado'
-            if not reason and len(consumed) == 5:
-                reason = 'cinco intentos consumidos (5/5); no se crean nuevas tareas'
+            attempt_count = f'{len(consumed)}/{VIDEO_ATTEMPT_SLOTS}'
+            if not reason and len(consumed) == VIDEO_ATTEMPT_SLOTS:
+                reason = f'límite de intentos alcanzado ({attempt_count}); no se crean nuevas tareas'
                 if failures: reason += '; último motivo: ' + self.safe_detail(failures[-1])
             if not reason: reason = failures[-1] if failures else 'recursos existentes sin recuperar; no se crean tareas duplicadas'
-            failures.insert(0, f'faltan clips: {reason}; intentos consumidos {len(consumed)}/5')
+            failures.insert(0, f'faltan clips: {reason}; intentos consumidos {attempt_count}')
         if failures:
             failures.extend(self.failure_details(match))
         return {'clips':clips[:target],'failures':failures,'diagnostics':json.loads(diagnostics_path.read_text()) if diagnostics_path.exists() else prior_diagnostics}

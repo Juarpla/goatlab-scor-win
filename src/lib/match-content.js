@@ -9,6 +9,14 @@ export const CONTENT_CATEGORIES = Object.freeze({
   scripts: { label: 'Scripts', directory: 'youtube-scripts', count: 10 },
   'image-prompts': { label: 'Image Prompts', directory: 'image-prompts', count: 12, kinds: ['ball-duel', 'goal-action', 'ball-duel-in-the-air', 'stadium', 'supporters', 'goalkeeper-save', 'free-kick', 'corner-kick', 'dribble', 'tackle', 'celebration', 'floodlights'], legacyKinds: ['ball-duel', 'goal-action', 'ball-duel-in-the-air', 'stadium'] },
 });
+// The repository audit can still check artifacts saved before the 12-image rollout.
+const IMAGE_PROMPT_EXPANSION = Date.parse('2026-11-09T23:48:32Z');
+const ARCHIVED_IMAGE_PROMPTS = {
+  count: 4,
+  kinds: CONTENT_CATEGORIES['image-prompts'].legacyKinds,
+  legacyKinds: ['ball-duel', 'goal-action', 'supporters', 'stadium'],
+};
+
 export function contentUrl(matchId, category, json = false) {
   if (!CONTENT_CATEGORIES[category]) throw new Error('Categoría desconocida');
   return `/partido/${encodeURIComponent(matchId)}/${category}${json ? '.json' : ''}`;
@@ -117,8 +125,13 @@ export function scriptStructureErrors(data, { matchId = null, match = null } = {
   }
   return errors;
 }
-export function promptErrors(data, { category = data?.category, home = data?.home, away = data?.away, facts = data?.facts ?? [], published = false } = {}) {
-  const spec = CONTENT_CATEGORIES[category] ?? (category === 'video-prompts' ? { count: 2, kinds: ['push-in', 'tracking'] } : null);
+export function promptErrors(data, { category = data?.category, home = data?.home, away = data?.away, facts = data?.facts ?? [], published = false, allowArchivedImagePrompts = false } = {}) {
+  const archived = allowArchivedImagePrompts && category === 'image-prompts' && data?.version === CONTENT_VERSION &&
+    data.prompts?.length === ARCHIVED_IMAGE_PROMPTS.count &&
+    kickoffTime(data.kickoff) < IMAGE_PROMPT_EXPANSION &&
+    kickoffTime(data.generatedAt) < IMAGE_PROMPT_EXPANSION && contentIdentityErrors(data).length === 0;
+  const spec = archived ? ARCHIVED_IMAGE_PROMPTS : CONTENT_CATEGORIES[category] ??
+    (category === 'video-prompts' ? { count: 2, kinds: ['push-in', 'tracking'] } : null);
   if (!spec?.kinds) return ['Categoría de prompts desconocida'];
   if (!data || !Array.isArray(data.prompts) || data.prompts.length !== spec.count) return [`Se requieren ${spec.count} prompts`];
   const errors = [];
@@ -151,11 +164,11 @@ export function promptErrors(data, { category = data?.category, home = data?.hom
   }
   return errors;
 }
-export function validateContent(data, category, matchId, { match = null } = {}) {
+export function validateContent(data, category, matchId, { match = null, allowArchivedImagePrompts = false } = {}) {
   if (category === 'scripts') return scriptStructureErrors(data, { matchId, match }).length === 0;
   if (!data || data.matchId !== matchId || !data.home || !data.away) return false;
   if (data.facts != null && (!Array.isArray(data.facts) || data.facts.length > 128 || data.facts.some(f => !f || typeof f.id !== 'string' || typeof f.label !== 'string' || !Number.isFinite(f.value) || f.value < 0 || typeof f.unit !== 'string' || typeof f.source !== 'string'))) return false;
   // Accepts v1 and v2: banks generated with CONTENT_VERSION 2 remain valid.
   if (data.version !== CONTENT_VERSION && data.version !== CONTENT_VERSION + 1) return false;
-  return data.category === category && promptErrors(data, { published: data.published === true }).length === 0;
+  return data.category === category && promptErrors(data, { published: data.published === true, allowArchivedImagePrompts }).length === 0;
 }

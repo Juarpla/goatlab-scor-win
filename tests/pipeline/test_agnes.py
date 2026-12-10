@@ -77,7 +77,10 @@ class AgnesTests(unittest.TestCase):
         self.assertEqual(calls[0][0]['ratio'], '9:16')
         self.assertEqual(calls[0][1], 300)
         self.assertEqual(first['width'], 1472)
-        with self.assertRaises(ValueError): self.pool.generate('match', 10, 'prompt', out, call)
+        self.pool.generate('match', 11, 'last image', out, call)
+        with self.assertRaisesRegex(ValueError, 'máximo 12 imágenes por encuentro'):
+            self.pool.generate('match', 12, 'out of bounds', out, call)
+        self.assertEqual(len(calls), 2)
 
     def test_timeout_is_not_repeated_after_restart(self):
         def timeout(*_, **__): raise TimeoutError()
