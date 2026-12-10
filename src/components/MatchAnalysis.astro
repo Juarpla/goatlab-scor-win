@@ -26,12 +26,6 @@ const seasonRead = sides.flatMap(side => {
   const sample = forecast?.seasonUsed[side] ? ` · ${standing.played} partidos de liga respaldan su promedio de goles` : '';
   return [`${teams[side].name}: puesto ${standing.position} en ${standing.league}${points}${sample}`];
 });
-const quickRows = [
-  ['Victorias recientes', ...sides.map(side => teams[side].summary.wins == null ? '—' :
-    `${teams[side].summary.wins} de ${teams[side].summary.count}`)],
-  ['Goles anotados por partido', ...sides.map(side => matchNumber(teams[side].summary.goalsFor))],
-  ['Goles recibidos por partido', ...sides.map(side => matchNumber(teams[side].summary.goalsAgainst))],
-];
 const formRows = [
   ['Partidos registrados', home.summary.count, away.summary.count],
   ['Victorias', home.summary.wins, away.summary.wins],
@@ -57,12 +51,16 @@ const goalEvents = (match.events ?? []).filter(event =>
   !/anulad|disallow|cancel|fallado|missed|shoot.?out/i.test(event.detail ?? '')).sort((a, b) => a.minute - b.minute);
 const firstGoal = ['live', 'final'].includes(phase) && match.status !== 'PEN' && goalEvents.length === match.homeScore + match.awayScore
   && goalEvents.filter(event => event.team === 'home').length === match.homeScore ? goalEvents[0] : null;
+const liveMetrics = ['live', 'final'].includes(phase)
+  ? metrics.filter(row => sides.some(side => row.current[side] != null)) : [];
+const historicalMetrics = metrics.filter(row => sides.some(side => row[side].count > 0));
+const hasHistory = home.summary.count > 0 || away.summary.count > 0 || h2h.length > 0 || historicalMetrics.length > 0;
 const observed = (row, side) => row[side].count ? `${matchNumber(row[side].value)}${row.suffix ?? ''} (${row[side].count} partidos)` : '—';
 const percent = new Intl.NumberFormat('es-PE', { style: 'percent', maximumFractionDigits: 0 });
 ---
 <article class="editorial-prose match-analysis" aria-label="Análisis del encuentro">
-  {sections.map(section => <section class="match-analysis-section" id={section.id} data-term-illustration={section.id}>
-    <h2>{phase === 'final' && section.id === 'forma-reciente' ? 'La forma con la que llegaron' : section.title}</h2>
+  {sections.map(section => <section class="match-analysis-section" id={section.id} data-analysis-kind={section.kind} data-term-illustration={section.id}>
+    <h2>{phase === 'final' && section.id === 'forma-reciente' ? 'Repaso de la forma previa' : section.title}</h2>
     {section.id === 'lectura-rapida' && <aside class="match-outlook" aria-labelledby="match-outlook-title">
       <header>
         <div>
@@ -87,15 +85,6 @@ const percent = new Intl.NumberFormat('es-PE', { style: 'percent', maximumFracti
         </ul>
       </> : <p>Se necesitan resultados recientes o registros de liga con goles anotados y recibidos para los dos equipos. La ficha muestra los registros disponibles más abajo.</p>}
     </aside>}
-    {section.id === 'lectura-rapida' && <div class="table-wrap match-quick-table" tabindex="0" role="region" aria-label="Tres datos para entender el encuentro">
-      <table>
-        <caption>Últimos cinco resultados disponibles por equipo</caption>
-        <thead><tr><th scope="col">Forma previa</th><th scope="col">{home.name}</th><th scope="col">{away.name}</th></tr></thead>
-        <tbody>{quickRows.map(([label, homeValue, awayValue]) => <tr>
-          <th scope="row">{label}</th><td>{homeValue}</td><td>{awayValue}</td>
-        </tr>)}</tbody>
-      </table>
-    </div>}
     <div class="match-paragraph-pair">
       <EditorialDiagram visual={section.visual}/>
       <Fragment set:html={section.html}/>
@@ -115,15 +104,6 @@ const percent = new Intl.NumberFormat('es-PE', { style: 'percent', maximumFracti
       </div>}
     </>}
     {section.id === 'forma-reciente' && <>
-      <div class="table-wrap" tabindex="0" role="region" aria-label="Forma reciente por equipo">
-        <table>
-          <caption>Resultados previos. El rendimiento por sede usa partidos en casa para el local y salidas para el visitante.</caption>
-          <thead><tr><th scope="col">Dato</th><th scope="col">{home.name}</th><th scope="col">{away.name}</th></tr></thead>
-          <tbody>{formRows.map(([label, homeValue, awayValue]) => <tr>
-            <th scope="row">{label}</th><td>{matchNumber(homeValue)}</td><td>{matchNumber(awayValue)}</td>
-          </tr>)}</tbody>
-        </table>
-      </div>
       <div class="match-result-lists">
         {sides.map(side => <div>
           <h3><TeamLogo name={match[side]} size={25}/> {teams[side].name}</h3>
@@ -134,47 +114,63 @@ const percent = new Intl.NumberFormat('es-PE', { style: 'percent', maximumFracti
         </div>)}
       </div>
     </>}
-    {section.id === 'goles-y-mitades' && <>
-      <div class="table-wrap" tabindex="0" role="region" aria-label="Goles y mitades">
-        <table>
-          <caption>Frecuencias en los encuentros previos de cada equipo. Las dos últimas filas usan solo juegos con marcador al descanso.</caption>
-          <thead><tr><th scope="col">Qué pasó</th><th scope="col">{home.name}</th><th scope="col">{away.name}</th></tr></thead>
-          <tbody>{goalRows.map(([label, homeValue, awayValue]) => <tr>
-            <th scope="row">{label}</th><td>{homeValue}</td><td>{awayValue}</td>
-          </tr>)}</tbody>
-        </table>
-      </div>
+    {section.id === 'corners-y-tarjetas' && (firstGoal || liveMetrics.length > 0) && <details class="match-detail-panel">
+      <summary>Datos registrados en este encuentro</summary>
       {firstGoal && <p>Abrió el marcador {teams[firstGoal.team].name} en el minuto {firstGoal.minute}{firstGoal.player ? ` (${firstGoal.player})` : ''}.</p>}
-    </>}
-    {['ataque-y-control', 'corners-y-tarjetas'].includes(section.id) && (() => {
-      const rows = metrics.filter(row => row.group === (section.id === 'ataque-y-control' ? 'ataque' : 'disciplina'));
-      const actual = ['live', 'final'].includes(phase) && rows.some(row => sides.some(side => row.current[side] != null));
-      return <div class="table-wrap" tabindex="0" role="region" aria-label={`Comparación de ${section.title.toLocaleLowerCase('es')}`}>
+      {liveMetrics.length > 0 && <div class="table-wrap" tabindex="0" role="region" aria-label="Estadísticas de este partido">
         <table>
-          <caption>Promedios de hasta cinco partidos con dato por equipo. El guion señala una cifra sin registrar.</caption>
-          <thead><tr><th scope="col">Métrica</th><th scope="col">{home.name}</th><th scope="col">{away.name}</th>
-            {actual && <><th scope="col">Este partido · local</th><th scope="col">Este partido · visita</th></>}
-          </tr></thead>
-          <tbody>{rows.map(row => <tr>
-            <th scope="row">{row.label}</th><td>{observed(row, 'home')}</td><td>{observed(row, 'away')}</td>
-            {actual && sides.map(side => <td>{row.current[side] == null ? '—' : `${matchNumber(row.current[side])}${row.suffix ?? ''}`}</td>)}
-          </tr>)}</tbody>
-        </table>
-      </div>;
-    })()}
-    {section.id === 'historial-y-fuentes' && <>
-      {h2h.length > 0 && <div class="table-wrap" tabindex="0" role="region" aria-label="Cruces directos">
-        <table>
-          <caption>Últimos cruces registrados. Marcador en orden local–visitante según la sede de cada cruce.</caption>
-          <thead><tr><th scope="col">Fecha</th><th scope="col">Local</th><th scope="col">Marcador</th><th scope="col">Visita</th></tr></thead>
-          <tbody>{h2h.map(row => <tr>
-            <th scope="row"><time datetime={row.day}>{row.day}</time></th>
-            <td>{row.side === 'home' ? home.name : away.name}</td>
-            <td>{row.side === 'home' ? `${row.gf}–${row.ga}` : `${row.ga}–${row.gf}`}</td>
-            <td>{row.side === 'home' ? away.name : home.name}</td>
+          <caption>Cifras del encuentro publicadas por el proveedor.</caption>
+          <thead><tr><th scope="col">Métrica</th><th scope="col">{home.name}</th><th scope="col">{away.name}</th></tr></thead>
+          <tbody>{liveMetrics.map(row => <tr>
+            <th scope="row">{row.label}</th>
+            {sides.map(side => <td>{row.current[side] == null ? '—' : `${matchNumber(row.current[side])}${row.suffix ?? ''}`}</td>)}
           </tr>)}</tbody>
         </table>
       </div>}
+    </details>}
+    {section.id === 'historial-y-fuentes' && <>
+      {hasHistory && <details class="match-detail-panel">
+        <summary>Ver estadísticas previas y cruces directos</summary>
+        <div class="table-wrap" tabindex="0" role="region" aria-label="Forma reciente por equipo">
+          <table>
+            <caption>Resultados previos. El rendimiento por sede usa partidos en casa para el local y salidas para el visitante.</caption>
+            <thead><tr><th scope="col">Dato</th><th scope="col">{home.name}</th><th scope="col">{away.name}</th></tr></thead>
+            <tbody>{formRows.map(([label, homeValue, awayValue]) => <tr>
+              <th scope="row">{label}</th><td>{matchNumber(homeValue)}</td><td>{matchNumber(awayValue)}</td>
+            </tr>)}</tbody>
+          </table>
+        </div>
+        <div class="table-wrap" tabindex="0" role="region" aria-label="Goles y mitades">
+          <table>
+            <caption>Frecuencias previas por equipo. Las dos últimas filas usan solo partidos con marcador al descanso.</caption>
+            <thead><tr><th scope="col">Qué pasó</th><th scope="col">{home.name}</th><th scope="col">{away.name}</th></tr></thead>
+            <tbody>{goalRows.map(([label, homeValue, awayValue]) => <tr>
+              <th scope="row">{label}</th><td>{homeValue}</td><td>{awayValue}</td>
+            </tr>)}</tbody>
+          </table>
+        </div>
+        {historicalMetrics.length > 0 && <div class="table-wrap" tabindex="0" role="region" aria-label="Promedios técnicos previos">
+          <table>
+            <caption>Promedios de hasta cinco partidos por equipo con datos para cada métrica.</caption>
+            <thead><tr><th scope="col">Métrica</th><th scope="col">{home.name}</th><th scope="col">{away.name}</th></tr></thead>
+            <tbody>{historicalMetrics.map(row => <tr>
+              <th scope="row">{row.label}</th><td>{observed(row, 'home')}</td><td>{observed(row, 'away')}</td>
+            </tr>)}</tbody>
+          </table>
+        </div>}
+        {h2h.length > 0 && <div class="table-wrap" tabindex="0" role="region" aria-label="Cruces directos">
+          <table>
+            <caption>Últimos cruces registrados. Marcador en orden local–visitante según la sede de cada cruce.</caption>
+            <thead><tr><th scope="col">Fecha</th><th scope="col">Local</th><th scope="col">Marcador</th><th scope="col">Visita</th></tr></thead>
+            <tbody>{h2h.map(row => <tr>
+              <th scope="row"><time datetime={row.day}>{row.day}</time></th>
+              <td>{row.side === 'home' ? home.name : away.name}</td>
+              <td>{row.side === 'home' ? `${row.gf}–${row.ga}` : `${row.ga}–${row.gf}`}</td>
+              <td>{row.side === 'home' ? away.name : home.name}</td>
+            </tr>)}</tbody>
+          </table>
+        </div>}
+      </details>}
       {sources.length > 0 && <p class="match-analysis-source">Fuentes de la muestra: {sources.join(' · ')}.</p>}
     </>}
   </section>)}
@@ -198,9 +194,9 @@ const percent = new Intl.NumberFormat('es-PE', { style: 'percent', maximumFracti
   .match-paragraph-pair :global(.editorial-diagram) { width: min(43%, 340px); }
   .match-analysis .table-wrap { margin-bottom: 18px; }
   .match-analysis table { margin-block: 8px 0; }
-  .match-analysis .match-quick-table { margin-block: 0 22px; border: 1px solid var(--line); border-radius: 10px; padding: 12px; background: var(--surface); }
-  .match-quick-table td { font-weight: 700; color: var(--accent); }
-  .match-quick-table tr:last-child > * { border-bottom: 0; }
+  .match-detail-panel { margin: 16px 0; padding-inline: 14px; border: 1px solid var(--line); border-radius: 10px; background: var(--surface); }
+  .match-detail-panel summary { color: var(--text); }
+  .match-detail-panel summary::marker { color: var(--accent); }
   .match-analysis tbody th { background: transparent; color: var(--text); font-weight: 600; }
   .match-analysis-nav { display: flex; gap: 8px 18px; flex-wrap: wrap; margin-top: 14px; font-size: .86rem; }
   .match-analysis-nav a { text-underline-offset: .27em; }

@@ -65,16 +65,22 @@ test('only the exact historically evaluated model and approved indicators can pr
   assert.deepEqual(projections({ ...snapshot, inputs: { ...snapshot.inputs, lambdaSource: 'Media-liga' } }), []);
 });
 
-test('all captured fixtures and a sparse fixture meet the editorial format and word minimum', () => {
+test('captured and sparse fixtures devote about three quarters of the editorial prose to the outlook', () => {
   const read = path => JSON.parse(readFileSync(new URL(`../public/${path}`, import.meta.url), 'utf8'));
   const results = read('data/results.json').results;
   const history = read('data/history-stats.json').rows;
   const evaluation = read('data/evaluation-report.json');
+  const tables = read('data/standings.json');
   for (const fixture of [...read('data/fixtures.json').matches, { ...match, home: 'Equipo de prueba A', away: 'Equipo de prueba B' }]) {
     const path = `match-probabilities/${fixture.id}.json`;
     const snapshot = existsSync(new URL(`../public/${path}`, import.meta.url)) ? read(path) : null;
-    const { sections } = buildMatchAnalysis({ match: fixture, results, history, snapshot, evaluation, now: Date.parse(fixture.kickoff) });
-    assert.ok(editorialProseWords(sections.map(section => section.html).join('')) >= 800, fixture.id);
+    const { sections } = buildMatchAnalysis({ match: fixture, results, history, snapshot, evaluation, tables, now: Date.parse(fixture.kickoff) });
+    const words = kind => editorialProseWords(sections.filter(section => !kind || section.kind === kind)
+      .map(section => section.html).join(''));
+    assert.ok(words() >= 800, fixture.id);
+    assert.deepEqual(sections.map(section => section.kind), ['forecast', 'forecast', 'forecast', 'forecast', 'history', 'history']);
+    const share = words('forecast') / words();
+    assert.ok(share >= 0.72 && share <= 0.78, `${fixture.id}: ${share}`);
     for (const section of sections) {
       assert.ok(section.visual.caption);
       assert.equal((section.html.match(/<p>/g) ?? []).length, 2);
