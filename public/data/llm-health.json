@@ -1,22 +1,6 @@
 {
-  "updatedAt": "2026-12-10T23:27:50.998Z",
+  "updatedAt": "2026-12-10T23:29:02.381Z",
   "runs": [
-    {
-      "at": "2026-12-03T18:30:45.255Z",
-      "matchId": "fd-564770",
-      "attempts": 1,
-      "failures": [],
-      "ok": {
-        "provider": "AGNES",
-        "model": "agnes-3.0-flash"
-      },
-      "usage": null,
-      "charged": false,
-      "truncated": false,
-      "maxTokens": 40000,
-      "batchSize": 2,
-      "callId": "31645c34-34fb-4486-94e3-25893bcf7ec2"
-    },
     {
       "at": "2026-12-03T18:31:05.576Z",
       "matchId": "fd-560676",
@@ -6024,6 +6008,53 @@
       "maxTokens": 15000,
       "batchSize": 1,
       "callId": null
+    },
+    {
+      "at": "2026-12-10T23:29:02.378Z",
+      "task": "shorts",
+      "matchId": "levante-ud-vs-deportivo-alaves-2026-12-12",
+      "attempts": 1,
+      "failures": [
+        {
+          "provider": "AGNES",
+          "model": "agnes-3.0-flash",
+          "kind": "validation",
+          "reason": "guion 2: falta Levante UD; guion 4: falta Levante UD; guion 6: el cero no se escribe en dígitos; guion 8: falta Deportivo Alavés; guion 9: falta Levante UD; guion 10: 4 cifras, máximo 3",
+          "truncated": false,
+          "usage": {
+            "inputTokens": 7924,
+            "outputTokens": 2856
+          },
+          "retryAfterMs": 0,
+          "latencyMs": 8546
+        },
+        {
+          "provider": "AGNES",
+          "model": "agnes-3.0-flash",
+          "kind": "validation",
+          "reason": "guion 2: falta Levante UD; guion 2: falta Deportivo Alavés; guion 4: falta Levante UD; guion 9: falta Levante UD",
+          "truncated": false,
+          "usage": {
+            "inputTokens": 10097,
+            "outputTokens": 1065
+          },
+          "retryAfterMs": 0,
+          "latencyMs": 2890
+        }
+      ],
+      "ok": {
+        "provider": "AGNES",
+        "model": "agnes-3.0-flash",
+        "latencyMs": 2079
+      },
+      "usage": {
+        "inputTokens": 9989,
+        "outputTokens": 597
+      },
+      "truncated": false,
+      "maxTokens": 131072,
+      "batchSize": 1,
+      "callId": "bee3fb41-f4b0-432d-bc34-a08fa253cb0c"
     }
   ]
 }
