@@ -1,407 +1,6 @@
 {
-  "updatedAt": "2026-12-10T22:24:55.770Z",
+  "updatedAt": "2026-12-10T22:38:31.330Z",
   "runs": [
-    {
-      "at": "2026-12-03T07:32:35.450Z",
-      "task": "shorts",
-      "matchId": "tottenham-hotspur-vs-fulham-2026-12-03",
-      "attempts": 2,
-      "failures": [
-        {
-          "provider": "AGNES",
-          "model": "agnes-3.0-flash",
-          "kind": "validation",
-          "reason": "guion 3: 6 cifras, máximo 3; guion 5: 4 cifras, máximo 3; guion 8: falta Tottenham Hotspur FC; guion 9: falta Fulham FC; guion 9: 4 cifras, máximo 3; descripción: vocabulario prohibido: apuestas?",
-          "truncated": false,
-          "usage": {
-            "inputTokens": 7775,
-            "outputTokens": 2913
-          },
-          "retryAfterMs": 0,
-          "latencyMs": 8874
-        },
-        {
-          "provider": "AGNES",
-          "model": "agnes-3.0-flash",
-          "kind": "validation",
-          "reason": "guion 8: proyección fuera de rango; guion 8: proyección fuera de rango; descripción: vocabulario prohibido: apuestas?",
-          "truncated": false,
-          "usage": {
-            "inputTokens": 10129,
-            "outputTokens": 1201
-          },
-          "retryAfterMs": 0,
-          "latencyMs": 3698
-        },
-        {
-          "provider": "AGNES",
-          "model": "agnes-3.0-flash",
-          "kind": "validation",
-          "reason": "guion 8: proyección fuera de rango; guion 8: proyección fuera de rango; falta la entrada de la descripción",
-          "truncated": false,
-          "usage": {
-            "inputTokens": 9882,
-            "outputTokens": 189
-          },
-          "retryAfterMs": 0,
-          "latencyMs": 1185
-        },
-        {
-          "provider": "MISTRAL",
-          "model": "ministral-8b-2512",
-          "kind": "validation",
-          "reason": "guion 1: 5 cifras, máximo 3; guion 2: 5 cifras, máximo 3; guion 5: falta Fulham FC; guion 5: 4 cifras, máximo 3; guion 7: el gancho no lleva cifras; guion 7: 4 cifras, máximo 3; guion 9: proyección fuera de rango; guion 9: 4 cifras, máximo 3",
-          "truncated": false,
-          "usage": {
-            "inputTokens": 7883,
-            "outputTokens": 2443
-          },
-          "retryAfterMs": 0,
-          "latencyMs": 26774
-        },
-        {
-          "provider": "MISTRAL",
-          "model": "ministral-8b-2512",
-          "kind": "validation",
-          "reason": "guion 1: 5 cifras, máximo 3; guion 2: cifra 2.5 no está en los hechos; guion 9: proyección fuera de rango; guion 9: 4 cifras, máximo 3; guion 10: 4 cifras, máximo 3; descripción: 47 palabras superan el techo de 45",
-          "truncated": false,
-          "usage": {
-            "inputTokens": 10685,
-            "outputTokens": 1446
-          },
-          "retryAfterMs": 0,
-          "latencyMs": 14646
-        },
-        {
-          "provider": "MISTRAL",
-          "model": "ministral-8b-2512",
-          "kind": "transport",
-          "reason": "HTTP 429",
-          "truncated": false,
-          "usage": null,
-          "retryAfterMs": 0,
-          "latencyMs": 192
-        },
-        {
-          "provider": "WORKERS_AI",
-          "model": "@cf/zai-org/glm-4.7-flash",
-          "kind": "transport",
-          "reason": "HTTP 408",
-          "truncated": false,
-          "usage": null,
-          "retryAfterMs": 0,
-          "latencyMs": 235630
-        },
-        {
-          "provider": "AGNES",
-          "model": "agnes-3.0-flash",
-          "kind": "validation",
-          "reason": "guion 1: 54 palabras, mínimo 55; guion 2: 4 cifras, máximo 3; guion 7: 4 cifras, máximo 3; guion 7: 54 palabras, mínimo 55; guion 8: 54 palabras, mínimo 55; guion 10: 4 cifras, máximo 3",
-          "truncated": false,
-          "usage": {
-            "inputTokens": 7775,
-            "outputTokens": 2734
-          },
-          "retryAfterMs": 0,
-          "latencyMs": 8352
-        }
-      ],
-      "ok": {
-        "provider": "AGNES",
-        "model": "agnes-3.0-flash",
-        "latencyMs": 3190
-      },
-      "usage": {
-        "inputTokens": 9969,
-        "outputTokens": 1140
-      },
-      "truncated": false,
-      "maxTokens": 131072,
-      "batchSize": 1,
-      "callId": "6bd85dcb-b61c-4ea3-9993-fc5fcca96f0c"
-    },
-    {
-      "at": "2026-12-03T07:32:46.938Z",
-      "task": "shorts",
-      "matchId": "deportivo-alaves-vs-espanyol-2026-12-04",
-      "attempts": 2,
-      "failures": [
-        {
-          "provider": "AGNES",
-          "model": "agnes-3.0-flash",
-          "kind": "validation",
-          "reason": "guion 1: 4 cifras, máximo 3; guion 2: falta Deportivo Alavés; guion 2: 5 cifras, máximo 3; guion 3: falta RCD Espanyol de Barcelona; guion 3: 4 cifras, máximo 3; guion 4: falta Deportivo Alavés; guion 4: proyección fuera de rango; guion 4: 4 cifras, máximo 3",
-          "truncated": false,
-          "usage": {
-            "inputTokens": 7971,
-            "outputTokens": 3084
-          },
-          "retryAfterMs": 0,
-          "latencyMs": 13076
-        },
-        {
-          "provider": "AGNES",
-          "model": "agnes-3.0-flash",
-          "kind": "validation",
-          "reason": "guion 1: proyección fuera de rango; guion 3: falta RCD Espanyol de Barcelona; guion 4: proyección fuera de rango; guion 5: falta RCD Espanyol de Barcelona; guion 6: 4 cifras, máximo 3; guion 10: falta Deportivo Alavés; guion 10: falta RCD Espanyol de Barcelona",
-          "truncated": false,
-          "usage": {
-            "inputTokens": 11062,
-            "outputTokens": 2983
-          },
-          "retryAfterMs": 0,
-          "latencyMs": 9932
-        },
-        {
-          "provider": "AGNES",
-          "model": "agnes-3.0-flash",
-          "kind": "validation",
-          "reason": "guion 1: proyección fuera de rango; guion 4: proyección fuera de rango",
-          "truncated": false,
-          "usage": {
-            "inputTokens": 10298,
-            "outputTokens": 1237
-          },
-          "retryAfterMs": 0,
-          "latencyMs": 4092
-        },
-        {
-          "provider": "MISTRAL",
-          "model": "ministral-8b-2512",
-          "kind": "validation",
-          "reason": "guion 1: 4 cifras, máximo 3; guion 2: falta Deportivo Alavés; guion 3: 5 cifras, máximo 3; guion 4: falta Deportivo Alavés; guion 5: 6 cifras, máximo 3; guion 6: falta RCD Espanyol de Barcelona; guion 7: falta RCD Espanyol de Barcelona; guion 7: 4 cifras, máximo 3",
-          "truncated": false,
-          "usage": {
-            "inputTokens": 8060,
-            "outputTokens": 2459
-          },
-          "retryAfterMs": 0,
-          "latencyMs": 29180
-        },
-        {
-          "provider": "MISTRAL",
-          "model": "ministral-8b-2512",
-          "kind": "validation",
-          "reason": "guion 2: 4 cifras, máximo 3; guion 7: 4 cifras, máximo 3",
-          "truncated": false,
-          "usage": {
-            "inputTokens": 10748,
-            "outputTokens": 1863
-          },
-          "retryAfterMs": 0,
-          "latencyMs": 21530
-        },
-        {
-          "provider": "MISTRAL",
-          "model": "ministral-8b-2512",
-          "kind": "validation",
-          "reason": "guion 2: 5 cifras, máximo 3; guion 7: 4 cifras, máximo 3",
-          "truncated": false,
-          "usage": {
-            "inputTokens": 10422,
-            "outputTokens": 521
-          },
-          "retryAfterMs": 0,
-          "latencyMs": 5181
-        },
-        {
-          "provider": "WORKERS_AI",
-          "model": "@cf/zai-org/glm-4.7-flash",
-          "kind": "validation",
-          "reason": "guion 1: 4 cifras, máximo 3; guion 2: 6 cifras, máximo 3; guion 3: 4 cifras, máximo 3; guion 4: proyección fuera de rango; guion 4: 5 cifras, máximo 3; guion 5: 6 cifras, máximo 3; guion 6: proyección fuera de rango; guion 6: 6 cifras, máximo 3",
-          "truncated": false,
-          "usage": {
-            "inputTokens": 7490,
-            "outputTokens": 7875
-          },
-          "retryAfterMs": 0,
-          "latencyMs": 221354
-        },
-        {
-          "provider": "WORKERS_AI",
-          "model": "@cf/zai-org/glm-4.7-flash",
-          "kind": "transport",
-          "reason": "HTTP 408",
-          "truncated": false,
-          "usage": null,
-          "retryAfterMs": 0,
-          "latencyMs": 235704
-        }
-      ],
-      "ok": {
-        "provider": "AGNES",
-        "model": "agnes-3.0-flash",
-        "latencyMs": 2352
-      },
-      "usage": {
-        "inputTokens": 10085,
-        "outputTokens": 851
-      },
-      "truncated": false,
-      "maxTokens": 131072,
-      "batchSize": 1,
-      "callId": "c13bc926-3934-4a05-a7b9-50ab7dc6d9a4"
-    },
-    {
-      "at": "2026-12-03T07:37:27.753Z",
-      "task": "shorts",
-      "matchId": "chelsea-vs-liverpool-2026-12-05",
-      "attempts": 2,
-      "failures": [
-        {
-          "provider": "AGNES",
-          "model": "agnes-3.0-flash",
-          "kind": "validation",
-          "reason": "guion 2: falta Chelsea FC; guion 2: falta Liverpool FC; guion 3: 4 cifras, máximo 3; guion 4: falta Chelsea FC; guion 4: proyección fuera de rango; guion 4: proyección fuera de rango; guion 4: 4 cifras, máximo 3; guion 5: 54 palabras, mínimo 55",
-          "truncated": false,
-          "usage": {
-            "inputTokens": 7970,
-            "outputTokens": 1677
-          },
-          "retryAfterMs": 0,
-          "latencyMs": 6537
-        },
-        {
-          "provider": "AGNES",
-          "model": "agnes-3.0-flash",
-          "kind": "validation",
-          "reason": "guion 2: 54 palabras, mínimo 55; guion 3: falta Chelsea FC; guion 4: 51 palabras, mínimo 55; guion 5: 52 palabras, mínimo 55; guion 7: 54 palabras, mínimo 55; guion 8: 52 palabras, mínimo 55; guion 9: falta Chelsea FC",
-          "truncated": false,
-          "usage": {
-            "inputTokens": 10293,
-            "outputTokens": 1686
-          },
-          "retryAfterMs": 0,
-          "latencyMs": 4854
-        },
-        {
-          "provider": "AGNES",
-          "model": "agnes-3.0-flash",
-          "kind": "validation",
-          "reason": "guion 9: falta Chelsea FC",
-          "truncated": false,
-          "usage": {
-            "inputTokens": 9917,
-            "outputTokens": 1856
-          },
-          "retryAfterMs": 0,
-          "latencyMs": 4452
-        },
-        {
-          "provider": "MISTRAL",
-          "model": "ministral-8b-2512",
-          "kind": "validation",
-          "reason": "guion 6: 4 cifras, máximo 3; guion 7: 4 cifras, máximo 3; guion 9: falta Chelsea FC; guion 10: 4 cifras, máximo 3",
-          "truncated": false,
-          "usage": {
-            "inputTokens": 8154,
-            "outputTokens": 2473
-          },
-          "retryAfterMs": 0,
-          "latencyMs": 20485
-        },
-        {
-          "provider": "MISTRAL",
-          "model": "ministral-8b-2512",
-          "kind": "validation",
-          "reason": "guion 6: 4 cifras, máximo 3; guion 7: 4 cifras, máximo 3",
-          "truncated": false,
-          "usage": {
-            "inputTokens": 10691,
-            "outputTokens": 963
-          },
-          "retryAfterMs": 0,
-          "latencyMs": 8900
-        },
-        {
-          "provider": "MISTRAL",
-          "model": "ministral-8b-2512",
-          "kind": "transport",
-          "reason": "HTTP 429",
-          "truncated": false,
-          "usage": null,
-          "retryAfterMs": 0,
-          "latencyMs": 209
-        },
-        {
-          "provider": "WORKERS_AI",
-          "model": "@cf/zai-org/glm-4.7-flash",
-          "kind": "transport",
-          "reason": "HTTP 408",
-          "truncated": false,
-          "usage": null,
-          "retryAfterMs": 0,
-          "latencyMs": 235178
-        },
-        {
-          "provider": "AGNES",
-          "model": "agnes-3.0-flash",
-          "kind": "validation",
-          "reason": "guion 1: 4 cifras, máximo 3; guion 3: 4 cifras, máximo 3; guion 4: falta Chelsea FC; guion 5: falta Chelsea FC; guion 5: 54 palabras, mínimo 55; guion 7: falta Chelsea FC; guion 8: falta Chelsea FC; guion 8: 4 cifras, máximo 3",
-          "truncated": false,
-          "usage": {
-            "inputTokens": 7970,
-            "outputTokens": 2281
-          },
-          "retryAfterMs": 0,
-          "latencyMs": 8619
-        }
-      ],
-      "ok": null,
-      "usage": {
-        "inputTokens": 10808,
-        "outputTokens": 1351
-      },
-      "truncated": false,
-      "maxTokens": 131072,
-      "batchSize": 1,
-      "callId": null
-    },
-    {
-      "at": "2026-12-03T07:37:34.889Z",
-      "task": "image-prompts",
-      "matchId": "barcelona-vs-celta-vigo-2026-12-05",
-      "instructionVersion": "12ad6002325eda4f8bc9df218cfac46afb8d94724c8d16596a588a4e395327f9",
-      "ok": {
-        "provider": "AGNES",
-        "model": "agnes-3.0-flash"
-      },
-      "failures": [],
-      "usage": {
-        "inputTokens": 2471,
-        "outputTokens": 2218
-      }
-    },
-    {
-      "at": "2026-12-03T07:37:41.605Z",
-      "task": "image-prompts",
-      "matchId": "athletic-club-vs-real-madrid-2026-12-06",
-      "instructionVersion": "12ad6002325eda4f8bc9df218cfac46afb8d94724c8d16596a588a4e395327f9",
-      "ok": {
-        "provider": "AGNES",
-        "model": "agnes-3.0-flash"
-      },
-      "failures": [],
-      "usage": {
-        "inputTokens": 2953,
-        "outputTokens": 1877
-      }
-    },
-    {
-      "at": "2026-12-03T07:37:48.608Z",
-      "task": "image-prompts",
-      "matchId": "tottenham-hotspur-vs-fulham-2026-12-03",
-      "instructionVersion": "12ad6002325eda4f8bc9df218cfac46afb8d94724c8d16596a588a4e395327f9",
-      "ok": {
-        "provider": "AGNES",
-        "model": "agnes-3.0-flash"
-      },
-      "failures": [],
-      "usage": {
-        "inputTokens": 2847,
-        "outputTokens": 1976
-      }
-    },
     {
       "at": "2026-12-03T07:37:56.902Z",
       "task": "image-prompts",
@@ -6026,6 +5625,250 @@
       "maxTokens": 40000,
       "batchSize": 2,
       "callId": "8e32be36-7f93-43ce-a003-b9e8c4ae9318"
+    },
+    {
+      "at": "2026-12-10T22:26:20.976Z",
+      "task": "shorts",
+      "matchId": "elche-vs-sevilla-2026-12-11",
+      "attempts": 1,
+      "failures": [
+        {
+          "provider": "AGNES",
+          "model": "agnes-3.0-flash",
+          "kind": "validation",
+          "reason": "guion 5: 5 cifras, máximo 3; guion 6: artículo delante de Sevilla FC; guion 7: 6 cifras, máximo 3; guion 8: 4 cifras, máximo 3; guion 9: 4 cifras, máximo 3; guion 10: 4 cifras, máximo 3",
+          "truncated": false,
+          "usage": {
+            "inputTokens": 7781,
+            "outputTokens": 2911
+          },
+          "retryAfterMs": 0,
+          "latencyMs": 8420
+        }
+      ],
+      "ok": {
+        "provider": "AGNES",
+        "model": "agnes-3.0-flash",
+        "latencyMs": 4305
+      },
+      "usage": {
+        "inputTokens": 10273,
+        "outputTokens": 1705
+      },
+      "truncated": false,
+      "maxTokens": 131072,
+      "batchSize": 1,
+      "callId": "9c2a913d-dfd8-4f4b-be02-b4202f4bc9d2"
+    },
+    {
+      "at": "2026-12-10T22:26:35.522Z",
+      "task": "shorts",
+      "matchId": "manchester-city-vs-chelsea-2026-12-12",
+      "attempts": 1,
+      "failures": [
+        {
+          "provider": "AGNES",
+          "model": "agnes-3.0-flash",
+          "kind": "validation",
+          "reason": "guion 1: 4 cifras, máximo 3; guion 2: falta Manchester City FC; guion 3: 4 cifras, máximo 3; guion 5: 4 cifras, máximo 3; guion 6: proyección fuera de rango; guion 6: el cero no se escribe en dígitos; guion 6: 4 cifras, máximo 3; guion 8: falta Chelsea FC",
+          "truncated": false,
+          "usage": {
+            "inputTokens": 7987,
+            "outputTokens": 2821
+          },
+          "retryAfterMs": 0,
+          "latencyMs": 8225
+        },
+        {
+          "provider": "AGNES",
+          "model": "agnes-3.0-flash",
+          "kind": "validation",
+          "reason": "guion 1: falta Chelsea FC; guion 1: 4 cifras, máximo 3; guion 8: 4 cifras, máximo 3",
+          "truncated": false,
+          "usage": {
+            "inputTokens": 10417,
+            "outputTokens": 1464
+          },
+          "retryAfterMs": 0,
+          "latencyMs": 4392
+        }
+      ],
+      "ok": {
+        "provider": "AGNES",
+        "model": "agnes-3.0-flash",
+        "latencyMs": 1921
+      },
+      "usage": {
+        "inputTokens": 10111,
+        "outputTokens": 549
+      },
+      "truncated": false,
+      "maxTokens": 131072,
+      "batchSize": 1,
+      "callId": "63f54a34-236e-4349-86d4-424d5441397f"
+    },
+    {
+      "at": "2026-12-10T22:38:05.679Z",
+      "task": "shorts",
+      "matchId": "levante-ud-vs-deportivo-alaves-2026-12-12",
+      "attempts": 2,
+      "failures": [
+        {
+          "provider": "AGNES",
+          "model": "agnes-3.0-flash",
+          "kind": "validation",
+          "reason": "guion 1: 54 palabras, mínimo 55; guion 2: 5 cifras, máximo 3; guion 3: 4 cifras, máximo 3; guion 6: el cero no se escribe en dígitos; guion 7: 4 cifras, máximo 3; guion 8: falta Deportivo Alavés; guion 8: 4 cifras, máximo 3; guion 9: falta Levante UD",
+          "truncated": false,
+          "usage": {
+            "inputTokens": 7924,
+            "outputTokens": 2794
+          },
+          "retryAfterMs": 0,
+          "latencyMs": 7745
+        },
+        {
+          "provider": "AGNES",
+          "model": "agnes-3.0-flash",
+          "kind": "validation",
+          "reason": "guion 1: 54 palabras, mínimo 55; guion 2: 54 palabras, mínimo 55; guion 3: falta Deportivo Alavés; guion 3: 4 cifras, máximo 3; guion 7: 54 palabras, mínimo 55; guion 8: 4 cifras, máximo 3; guion 8: 54 palabras, mínimo 55; guion 9: falta Levante UD",
+          "truncated": false,
+          "usage": {
+            "inputTokens": 10335,
+            "outputTokens": 1635
+          },
+          "retryAfterMs": 0,
+          "latencyMs": 4744
+        },
+        {
+          "provider": "AGNES",
+          "model": "agnes-3.0-flash",
+          "kind": "validation",
+          "reason": "guion 3: artículo delante de Levante UD; guion 3: falta Deportivo Alavés; guion 3: 4 cifras, máximo 3; guion 7: 54 palabras, mínimo 55; guion 8: 4 cifras, máximo 3; guion 9: falta Levante UD; guion 9: 4 cifras, máximo 3",
+          "truncated": false,
+          "usage": {
+            "inputTokens": 10186,
+            "outputTokens": 1019
+          },
+          "retryAfterMs": 0,
+          "latencyMs": 3238
+        },
+        {
+          "provider": "MISTRAL",
+          "model": "ministral-8b-2512",
+          "kind": "validation",
+          "reason": "guion 1: 4 cifras, máximo 3; guion 3: 5 cifras, máximo 3; guion 5: 4 cifras, máximo 3; guion 6: el cero no se escribe en dígitos; guion 7: 4 cifras, máximo 3; guion 8: falta Deportivo Alavés; guion 10: 4 cifras, máximo 3",
+          "truncated": false,
+          "usage": {
+            "inputTokens": 8047,
+            "outputTokens": 2459
+          },
+          "retryAfterMs": 0,
+          "latencyMs": 22874
+        },
+        {
+          "provider": "MISTRAL",
+          "model": "ministral-8b-2512",
+          "kind": "validation",
+          "reason": "guion 1: 5 cifras, máximo 3; guion 3: 5 cifras, máximo 3; guion 5: falta Levante UD; guion 7: 4 cifras, máximo 3; guion 8: 4 cifras, máximo 3; guion 10: 4 cifras, máximo 3",
+          "truncated": false,
+          "usage": {
+            "inputTokens": 10765,
+            "outputTokens": 1663
+          },
+          "retryAfterMs": 0,
+          "latencyMs": 14582
+        },
+        {
+          "provider": "MISTRAL",
+          "model": "ministral-8b-2512",
+          "kind": "validation",
+          "reason": "guion 1: 4 cifras, máximo 3; guion 3: 5 cifras, máximo 3; guion 7: 4 cifras, máximo 3; guion 8: 4 cifras, máximo 3; guion 10: 54 palabras, mínimo 55",
+          "truncated": false,
+          "usage": {
+            "inputTokens": 10726,
+            "outputTokens": 1390
+          },
+          "retryAfterMs": 0,
+          "latencyMs": 11904
+        },
+        {
+          "provider": "WORKERS_AI",
+          "model": "@cf/zai-org/glm-4.7-flash",
+          "kind": "transport",
+          "reason": "HTTP 408",
+          "truncated": false,
+          "usage": null,
+          "retryAfterMs": 0,
+          "latencyMs": 235255
+        },
+        {
+          "provider": "AGNES",
+          "model": "agnes-3.0-flash",
+          "kind": "validation",
+          "reason": "guion 1: el cero no se escribe en dígitos; guion 1: 4 cifras, máximo 3; guion 2: falta Levante UD; guion 3: 5 cifras, máximo 3; guion 6: el cero no se escribe en dígitos; guion 9: 5 cifras, máximo 3",
+          "truncated": false,
+          "usage": {
+            "inputTokens": 7924,
+            "outputTokens": 2333
+          },
+          "retryAfterMs": 0,
+          "latencyMs": 7308
+        }
+      ],
+      "ok": null,
+      "usage": {
+        "inputTokens": 7399,
+        "outputTokens": 6694
+      },
+      "truncated": false,
+      "maxTokens": 131072,
+      "batchSize": 1,
+      "callId": null
+    },
+    {
+      "at": "2026-12-10T22:38:14.294Z",
+      "task": "image-prompts",
+      "matchId": "elche-vs-sevilla-2026-12-11",
+      "instructionVersion": "12ad6002325eda4f8bc9df218cfac46afb8d94724c8d16596a588a4e395327f9",
+      "ok": {
+        "provider": "AGNES",
+        "model": "agnes-3.0-flash"
+      },
+      "failures": [],
+      "usage": {
+        "inputTokens": 2830,
+        "outputTokens": 2251
+      }
+    },
+    {
+      "at": "2026-12-10T22:38:18.974Z",
+      "task": "image-prompts",
+      "matchId": "manchester-city-vs-chelsea-2026-12-12",
+      "instructionVersion": "12ad6002325eda4f8bc9df218cfac46afb8d94724c8d16596a588a4e395327f9",
+      "ok": {
+        "provider": "AGNES",
+        "model": "agnes-3.0-flash"
+      },
+      "failures": [],
+      "usage": {
+        "inputTokens": 2890,
+        "outputTokens": 1286
+      }
+    },
+    {
+      "at": "2026-12-10T22:38:31.330Z",
+      "task": "image-prompts",
+      "matchId": "levante-ud-vs-deportivo-alaves-2026-12-12",
+      "instructionVersion": "12ad6002325eda4f8bc9df218cfac46afb8d94724c8d16596a588a4e395327f9",
+      "ok": {
+        "provider": "AGNES",
+        "model": "agnes-3.0-flash"
+      },
+      "failures": [],
+      "usage": {
+        "inputTokens": 3010,
+        "outputTokens": 2580
+      }
     }
   ]
 }
