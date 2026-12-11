@@ -1,41 +1,6 @@
 {
-  "updatedAt": "2026-12-11T15:10:46.054Z",
+  "updatedAt": "2026-12-11T15:17:00.380Z",
   "runs": [
-    {
-      "at": "2026-12-03T18:35:20.938Z",
-      "matchId": "fd-560673",
-      "attempts": 1,
-      "failures": [],
-      "ok": {
-        "provider": "AGNES",
-        "model": "agnes-3.0-flash"
-      },
-      "usage": {
-        "inputTokens": 2231,
-        "outputTokens": 1542
-      },
-      "charged": true,
-      "truncated": false,
-      "maxTokens": 40000,
-      "batchSize": 2,
-      "callId": "b463011c-6a11-4ec5-a90a-d9c33a6fe167"
-    },
-    {
-      "at": "2026-12-03T18:35:20.938Z",
-      "matchId": "fd-560679",
-      "attempts": 1,
-      "failures": [],
-      "ok": {
-        "provider": "AGNES",
-        "model": "agnes-3.0-flash"
-      },
-      "usage": null,
-      "charged": false,
-      "truncated": false,
-      "maxTokens": 40000,
-      "batchSize": 2,
-      "callId": "b463011c-6a11-4ec5-a90a-d9c33a6fe167"
-    },
     {
       "at": "2026-12-03T18:35:46.518Z",
       "matchId": "fd-560678",
@@ -6056,6 +6021,140 @@
       "maxTokens": 15000,
       "batchSize": 1,
       "callId": "6b3f6fcc-6788-4ff9-a662-1f79abc86b0b"
+    },
+    {
+      "at": "2026-12-11T15:16:52.944Z",
+      "task": "shorts",
+      "matchId": "liverpool-vs-leeds-united-2026-12-12",
+      "attempts": 2,
+      "failures": [
+        {
+          "provider": "AGNES",
+          "model": "agnes-3.0-flash",
+          "kind": "validation",
+          "reason": "guion 2: falta Leeds United FC; guion 4: 4 cifras, máximo 3; guion 5: 4 cifras, máximo 3; guion 7: 4 cifras, máximo 3; guion 8: falta Leeds United FC; guion 10: falta Liverpool FC; guion 10: falta Leeds United FC; descripción: 49 palabras superan el techo de 45",
+          "truncated": false,
+          "usage": {
+            "inputTokens": 7939,
+            "outputTokens": 3483
+          },
+          "retryAfterMs": 0,
+          "latencyMs": 10575
+        },
+        {
+          "provider": "AGNES",
+          "model": "agnes-3.0-flash",
+          "kind": "validation",
+          "reason": "guion 4: proyección fuera de rango; guion 4: proyección fuera de rango; guion 4: 4 cifras, máximo 3",
+          "truncated": false,
+          "usage": {
+            "inputTokens": 10649,
+            "outputTokens": 1996
+          },
+          "retryAfterMs": 0,
+          "latencyMs": 5818
+        },
+        {
+          "provider": "AGNES",
+          "model": "agnes-3.0-flash",
+          "kind": "validation",
+          "reason": "guion 4: proyección fuera de rango; guion 4: proyección fuera de rango",
+          "truncated": false,
+          "usage": {
+            "inputTokens": 10385,
+            "outputTokens": 282
+          },
+          "retryAfterMs": 0,
+          "latencyMs": 1297
+        },
+        {
+          "provider": "MISTRAL",
+          "model": "ministral-8b-2512",
+          "kind": "validation",
+          "reason": "guion 1: 5 cifras, máximo 3; guion 3: cifra 2.92 no está en los hechos; guion 3: 4 cifras, máximo 3; guion 6: falta Liverpool FC; guion 6: el gancho no lleva cifras; guion 6: 5 cifras, máximo 3; guion 7: el gancho no lleva cifras; guion 7: 4 cifras, máximo 3",
+          "truncated": false,
+          "usage": {
+            "inputTokens": 8097,
+            "outputTokens": 2381
+          },
+          "retryAfterMs": 0,
+          "latencyMs": 29590
+        },
+        {
+          "provider": "MISTRAL",
+          "model": "ministral-8b-2512",
+          "kind": "validation",
+          "reason": "guion 1: 5 cifras, máximo 3; guion 3: 4 cifras, máximo 3; guion 9: 5 cifras, máximo 3",
+          "truncated": false,
+          "usage": {
+            "inputTokens": 10753,
+            "outputTokens": 1182
+          },
+          "retryAfterMs": 0,
+          "latencyMs": 13100
+        },
+        {
+          "provider": "MISTRAL",
+          "model": "ministral-8b-2512",
+          "kind": "transport",
+          "reason": "HTTP 429",
+          "truncated": false,
+          "usage": null,
+          "retryAfterMs": 0,
+          "latencyMs": 249
+        },
+        {
+          "provider": "WORKERS_AI",
+          "model": "@cf/zai-org/glm-4.7-flash",
+          "kind": "transport",
+          "reason": "HTTP 408",
+          "truncated": false,
+          "usage": null,
+          "retryAfterMs": 0,
+          "latencyMs": 235118
+        },
+        {
+          "provider": "AGNES",
+          "model": "agnes-3.0-flash",
+          "kind": "validation",
+          "reason": "guion 4: falta Liverpool FC; guion 5: falta Liverpool FC",
+          "truncated": false,
+          "usage": {
+            "inputTokens": 7939,
+            "outputTokens": 2788
+          },
+          "retryAfterMs": 0,
+          "latencyMs": 7942
+        }
+      ],
+      "ok": {
+        "provider": "AGNES",
+        "model": "agnes-3.0-flash",
+        "latencyMs": 1714
+      },
+      "usage": {
+        "inputTokens": 9922,
+        "outputTokens": 585
+      },
+      "truncated": false,
+      "maxTokens": 131072,
+      "batchSize": 1,
+      "callId": "79b8e7a5-ee3c-4352-9d98-47f85d97fbad"
+    },
+    {
+      "at": "2026-12-11T15:17:00.380Z",
+      "task": "image-prompts",
+      "matchId": "liverpool-vs-leeds-united-2026-12-12",
+      "instructionVersion": "12ad6002325eda4f8bc9df218cfac46afb8d94724c8d16596a588a4e395327f9",
+      "ok": {
+        "provider": "AGNES",
+        "model": "agnes-3.0-flash"
+      },
+      "failures": [],
+      "usage": {
+        "inputTokens": 2933,
+        "outputTokens": 1853
+      }
     }
   ]
 }
