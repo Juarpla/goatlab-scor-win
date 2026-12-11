@@ -4,7 +4,7 @@
   "away": "Brentford FC",
   "competition": "premier",
   "kickoff": "2026-12-12T15:00:00Z",
-  "updatedAt": "2026-12-11T15:06:25.231Z",
+  "updatedAt": "2026-12-11T23:12:51.275Z",
   "schemaVersion": 5,
   "inputs": {
     "lambdas": {
@@ -50,7 +50,7 @@
       }
     },
     "scorers": {
-      "updatedAt": "2026-12-10T22:19:57.774Z",
+      "updatedAt": "2026-12-11T23:12:37.826Z",
       "provider": "Bzzoiro + Football-Data.org",
       "fallbackSource": null,
       "scorerSource": "leaderboard"
@@ -61,11 +61,11 @@
       "source": "bzzoiro"
     },
     "discipline": {
-      "updatedAt": "2026-12-10T22:19:57.774Z",
+      "updatedAt": "2026-12-11T23:12:37.826Z",
       "provider": "Bzzoiro + Football-Data.org"
     },
     "history": {
-      "rows": 557
+      "rows": 576
     },
     "venue": {
       "city": "Londres",
@@ -215,30 +215,30 @@
   "method": "poisson-blend-v1",
   "provider": {
     "oneX2": {
-      "home": 0.312,
-      "draw": 0.273,
-      "away": 0.415,
+      "home": 0.305,
+      "draw": 0.272,
+      "away": 0.423,
       "predicted": "A"
     },
     "xg": {
       "home": 1.41,
       "away": 1.36
     },
-    "over15": 0.765,
-    "over25": 0.544,
-    "over35": 0.327,
-    "btts": 0.586,
+    "over15": 0.767,
+    "over25": 0.541,
+    "over35": 0.32799999999999996,
+    "btts": 0.585,
     "score": "1-1",
     "cornersOver95": 0.512,
     "recommendations": {
       "favorite": "A",
-      "favoriteProb": 0.415,
+      "favoriteProb": 0.423,
       "over25": false,
       "btts": false
     },
-    "confidence": 0.415,
+    "confidence": 0.423,
     "model": "dc-blend-v1",
-    "capturedAt": "2026-12-10T22:20:12.760Z",
+    "capturedAt": "2026-12-11T23:12:43.394Z",
     "source": "Bzzoiro"
   },
   "afPrediction": null,
@@ -388,7 +388,7 @@
     },
     "sample": {
       "scorers": 50,
-      "historyRows": 557
+      "historyRows": 576
     },
     "source": "GoatLab",
     "expectedTotal": 3.9
@@ -399,7 +399,7 @@
     "shots": null,
     "xgTotal": null,
     "sample": {
-      "historyRows": 557
+      "historyRows": 576
     },
     "source": "GoatLab",
     "expectedTotal": 10
@@ -624,10 +624,10 @@
     }
   },
   "llmReview": {
-    "flag": false,
-    "note": null,
+    "flag": true,
+    "note": "Se detecta una anomalía en los datos de la tabla (fila T): Brentford en el puesto 6 con menos puntos (13) que Fulham en el puesto 16 con más puntos (18). Además, la lectura API-Football (B2) incluye valores categóricos 'no' que dificultan la comparación numérica directa con los otros modelos.",
     "provider": "AGNES",
     "model": "agnes-3.0-flash",
-    "generatedAt": "2026-12-10T22:22:09.050Z"
+    "generatedAt": "2026-12-11T23:13:36.003Z"
   }
 }
