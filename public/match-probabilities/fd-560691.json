@@ -4,7 +4,7 @@
   "away": "Brentford FC",
   "competition": "premier",
   "kickoff": "2026-12-12T15:00:00Z",
-  "updatedAt": "2026-12-11T23:12:51.275Z",
+  "updatedAt": "2026-12-12T09:34:39.400Z",
   "schemaVersion": 5,
   "inputs": {
     "lambdas": {
@@ -215,30 +215,30 @@
   "method": "poisson-blend-v1",
   "provider": {
     "oneX2": {
-      "home": 0.305,
-      "draw": 0.272,
-      "away": 0.423,
+      "home": 0.301,
+      "draw": 0.27399999999999997,
+      "away": 0.425,
       "predicted": "A"
     },
     "xg": {
       "home": 1.41,
       "away": 1.36
     },
-    "over15": 0.767,
-    "over25": 0.541,
-    "over35": 0.32799999999999996,
-    "btts": 0.585,
+    "over15": 0.76,
+    "over25": 0.532,
+    "over35": 0.318,
+    "btts": 0.573,
     "score": "1-1",
     "cornersOver95": 0.512,
     "recommendations": {
       "favorite": "A",
-      "favoriteProb": 0.423,
+      "favoriteProb": 0.425,
       "over25": false,
       "btts": false
     },
-    "confidence": 0.423,
+    "confidence": 0.425,
     "model": "dc-blend-v1",
-    "capturedAt": "2026-12-11T23:12:43.394Z",
+    "capturedAt": "2026-12-12T09:34:35.529Z",
     "source": "Bzzoiro"
   },
   "afPrediction": null,
@@ -625,9 +625,9 @@
   },
   "llmReview": {
     "flag": true,
-    "note": "Se detecta una anomalía en los datos de la tabla (fila T): Brentford en el puesto 6 con menos puntos (13) que Fulham en el puesto 16 con más puntos (18). Además, la lectura API-Football (B2) incluye valores categóricos 'no' que dificultan la comparación numérica directa con los otros modelos.",
+    "note": "El campo P|0.99 presenta una anomalía estadística grave (probabilidad superior a 1 o formato corrupto) que invalida la lectura directa del modelo Poisson GoatLab. El bloque B de CatBoost es coherente y se debe priorizar. El historial H muestra dominancia reciente de Fulham en cruces, contradictorío ",
     "provider": "AGNES",
     "model": "agnes-3.0-flash",
-    "generatedAt": "2026-12-11T23:13:36.003Z"
+    "generatedAt": "2026-12-12T09:39:18.227Z"
   }
 }
