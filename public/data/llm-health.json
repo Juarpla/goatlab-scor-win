@@ -1,24 +1,6 @@
 {
-  "updatedAt": "2026-12-13T21:39:30.309Z",
+  "updatedAt": "2026-12-13T22:26:59.839Z",
   "runs": [
-    {
-      "at": "2026-12-06T15:32:50.328Z",
-      "matchId": "fd-564771",
-      "attempts": 1,
-      "failures": [],
-      "ok": {
-        "provider": "AGNES",
-        "model": "agnes-3.0-flash"
-      },
-      "usage": {
-        "inputTokens": 1457,
-        "outputTokens": 1229
-      },
-      "truncated": false,
-      "maxTokens": 15000,
-      "batchSize": 1,
-      "callId": "a43fe3f2-1d7a-4190-95b9-3c1e42577742"
-    },
     {
       "at": "2026-12-06T15:32:56.003Z",
       "matchId": "fd-564774",
@@ -6326,6 +6308,121 @@
       },
       "truncated": false,
       "maxTokens": 15000,
+      "batchSize": 1,
+      "callId": null
+    },
+    {
+      "at": "2026-12-13T22:26:59.837Z",
+      "task": "shorts",
+      "matchId": "sevilla-vs-real-racing-club-2026-12-19",
+      "attempts": 2,
+      "failures": [
+        {
+          "provider": "AGNES",
+          "model": "agnes-3.0-flash",
+          "kind": "validation",
+          "reason": "guion 1: falta Real Racing Club de Santander; guion 1: 50 palabras, mínimo 55; guion 2: falta Sevilla FC; guion 2: falta Real Racing Club de Santander; guion 2: 53 palabras, mínimo 55; guion 3: falta Sevilla FC; guion 3: falta Real Racing Club de Santander; guion 3: 53 palabras, mínimo 55",
+          "truncated": false,
+          "usage": {
+            "inputTokens": 7888,
+            "outputTokens": 1888
+          },
+          "retryAfterMs": 0,
+          "latencyMs": 6329
+        },
+        {
+          "provider": "AGNES",
+          "model": "agnes-3.0-flash",
+          "kind": "validation",
+          "reason": "guion 1: 54 palabras, mínimo 55; guion 9: 4 cifras, máximo 3",
+          "truncated": false,
+          "usage": {
+            "inputTokens": 10226,
+            "outputTokens": 2728
+          },
+          "retryAfterMs": 0,
+          "latencyMs": 7427
+        },
+        {
+          "provider": "AGNES",
+          "model": "agnes-3.0-flash",
+          "kind": "validation",
+          "reason": "guion 9: 4 cifras, máximo 3",
+          "truncated": false,
+          "usage": {
+            "inputTokens": 9883,
+            "outputTokens": 549
+          },
+          "retryAfterMs": 0,
+          "latencyMs": 1721
+        },
+        {
+          "provider": "MISTRAL",
+          "model": "ministral-8b-2512",
+          "kind": "validation",
+          "reason": "guion 3: cifra 3.5 no está en los hechos; guion 3: 5 cifras, máximo 3; guion 7: 4 cifras, máximo 3; guion 9: falta Real Racing Club de Santander; guion 9: 5 cifras, máximo 3",
+          "truncated": false,
+          "usage": {
+            "inputTokens": 8046,
+            "outputTokens": 2528
+          },
+          "retryAfterMs": 0,
+          "latencyMs": 34545
+        },
+        {
+          "provider": "MISTRAL",
+          "model": "ministral-8b-2512",
+          "kind": "validation",
+          "reason": "guion 3: cifra 2.5 no está en los hechos; guion 3: 4 cifras, máximo 3; guion 7: 4 cifras, máximo 3",
+          "truncated": false,
+          "usage": {
+            "inputTokens": 10659,
+            "outputTokens": 762
+          },
+          "retryAfterMs": 0,
+          "latencyMs": 11245
+        },
+        {
+          "provider": "MISTRAL",
+          "model": "ministral-8b-2512",
+          "kind": "transport",
+          "reason": "HTTP 429",
+          "truncated": false,
+          "usage": null,
+          "retryAfterMs": 0,
+          "latencyMs": 224
+        },
+        {
+          "provider": "WORKERS_AI",
+          "model": "@cf/zai-org/glm-4.7-flash",
+          "kind": "transport",
+          "reason": "HTTP 408",
+          "truncated": false,
+          "usage": null,
+          "retryAfterMs": 0,
+          "latencyMs": 235249
+        },
+        {
+          "provider": "AGNES",
+          "model": "agnes-3.0-flash",
+          "kind": "validation",
+          "reason": "guion 2: falta Real Racing Club de Santander; guion 3: 4 cifras, máximo 3; guion 6: el cero no se escribe en dígitos; guion 8: falta Real Racing Club de Santander",
+          "truncated": false,
+          "usage": {
+            "inputTokens": 7888,
+            "outputTokens": 2378
+          },
+          "retryAfterMs": 0,
+          "latencyMs": 7047
+        }
+      ],
+      "ok": null,
+      "usage": {
+        "inputTokens": 7348,
+        "outputTokens": 9407
+      },
+      "truncated": false,
+      "maxTokens": 131072,
       "batchSize": 1,
       "callId": null
     }
