@@ -532644,7 +532644,11 @@
           }
         }
       ],
-      "finalScore": null
+      "finalScore": {
+        "home": 1,
+        "away": 1,
+        "recordedAt": "2026-12-13T04:26:23.682Z"
+      }
     },
     "fd-564787": {
       "kickoff": "2026-12-13T13:00:00Z",
@@ -533758,6 +533762,98 @@
         {
           "capturedAt": "2026-12-12T21:57:22.271Z",
           "computedAt": "2026-12-12T21:57:22.271Z",
+          "catboost": {
+            "oneX2": {
+              "home": 0.7040000000000001,
+              "draw": 0.185,
+              "away": 0.111,
+              "predicted": "H"
+            },
+            "xg": {
+              "home": 1.86,
+              "away": 1.06
+            },
+            "over15": 0.778,
+            "over25": 0.56,
+            "over35": 0.344,
+            "btts": 0.474,
+            "score": "1-1",
+            "cornersOver95": 0.513,
+            "recommendations": {
+              "favorite": "H",
+              "favoriteProb": 0.704,
+              "over25": false,
+              "btts": false
+            },
+            "confidence": 0.704,
+            "model": "dc-blend-v1"
+          },
+          "apiFootball": null,
+          "goatlab": {
+            "oneX2": {
+              "home": 0.588,
+              "draw": 0.207,
+              "away": 0.205
+            },
+            "over25": 0.597,
+            "btts": 0.555,
+            "inputs": [
+              {
+                "label": "CatBoost (Bzzoiro)",
+                "weight": 0.5,
+                "detail": "confianza del proveedor 0.704"
+              },
+              {
+                "label": "Poisson (GoatLab)",
+                "weight": 0.3,
+                "detail": "λ 1.89 – 1.38 (tasas de goles recientes)"
+              },
+              {
+                "label": "Consenso externo",
+                "weight": 0,
+                "detail": "sin consenso externo para este encuentro"
+              },
+              {
+                "label": "Historial cara a cara",
+                "weight": 0.2,
+                "detail": "señal a favor del local (0.149)"
+              },
+              {
+                "label": "Racha y forma",
+                "weight": 0,
+                "detail": "sin datos suficientes"
+              },
+              {
+                "label": "Índice de rendimiento",
+                "weight": 0,
+                "detail": "sin datos suficientes"
+              },
+              {
+                "label": "Localía y sede",
+                "weight": 0,
+                "detail": "factor cualitativo: no mueve el número"
+              },
+              {
+                "label": "Ausencias confirmadas",
+                "weight": 0,
+                "detail": "sin bajas confirmadas al momento de la captura"
+              }
+            ],
+            "method": "goatlab-ensemble-v1",
+            "lambdas": {
+              "home": 1.89,
+              "away": 1.38
+            },
+            "sample": {
+              "home": 6,
+              "away": 6
+            },
+            "drawBase": 0.23666666666666666
+          }
+        },
+        {
+          "capturedAt": "2026-12-13T04:26:23.503Z",
+          "computedAt": "2026-12-13T04:26:23.503Z",
           "catboost": {
             "oneX2": {
               "home": 0.7040000000000001,
@@ -535050,6 +535146,98 @@
             },
             "drawBase": 0.23666666666666666
           }
+        },
+        {
+          "capturedAt": "2026-12-13T04:26:23.527Z",
+          "computedAt": "2026-12-13T04:26:23.527Z",
+          "catboost": {
+            "oneX2": {
+              "home": 0.589,
+              "draw": 0.23399999999999999,
+              "away": 0.177,
+              "predicted": "H"
+            },
+            "xg": {
+              "home": 1.73,
+              "away": 1.02
+            },
+            "over15": 0.758,
+            "over25": 0.531,
+            "over35": 0.315,
+            "btts": 0.523,
+            "score": "1-1",
+            "cornersOver95": 0.469,
+            "recommendations": {
+              "favorite": "H",
+              "favoriteProb": 0.589,
+              "over25": false,
+              "btts": false
+            },
+            "confidence": 0.5894,
+            "model": "dc-blend-v1"
+          },
+          "apiFootball": null,
+          "goatlab": {
+            "oneX2": {
+              "home": 0.516,
+              "draw": 0.239,
+              "away": 0.245
+            },
+            "over25": 0.542,
+            "btts": 0.554,
+            "inputs": [
+              {
+                "label": "CatBoost (Bzzoiro)",
+                "weight": 0.5,
+                "detail": "confianza del proveedor 0.5894"
+              },
+              {
+                "label": "Poisson (GoatLab)",
+                "weight": 0.3,
+                "detail": "λ 1.44 – 1.457 (tasas de goles recientes)"
+              },
+              {
+                "label": "Consenso externo",
+                "weight": 0,
+                "detail": "sin consenso externo para este encuentro"
+              },
+              {
+                "label": "Historial cara a cara",
+                "weight": 0.2,
+                "detail": "señal a favor del local (0.474)"
+              },
+              {
+                "label": "Racha y forma",
+                "weight": 0,
+                "detail": "sin datos suficientes"
+              },
+              {
+                "label": "Índice de rendimiento",
+                "weight": 0,
+                "detail": "sin datos suficientes"
+              },
+              {
+                "label": "Localía y sede",
+                "weight": 0,
+                "detail": "factor cualitativo: no mueve el número"
+              },
+              {
+                "label": "Ausencias confirmadas",
+                "weight": 0,
+                "detail": "sin bajas confirmadas al momento de la captura"
+              }
+            ],
+            "method": "goatlab-ensemble-v1",
+            "lambdas": {
+              "home": 1.44,
+              "away": 1.457
+            },
+            "sample": {
+              "home": 6,
+              "away": 6
+            },
+            "drawBase": 0.23666666666666666
+          }
         }
       ],
       "finalScore": null
@@ -536166,6 +536354,98 @@
         {
           "capturedAt": "2026-12-12T21:57:22.329Z",
           "computedAt": "2026-12-12T21:57:22.329Z",
+          "catboost": {
+            "oneX2": {
+              "home": 0.5579999999999999,
+              "draw": 0.239,
+              "away": 0.203,
+              "predicted": "H"
+            },
+            "xg": {
+              "home": 1.74,
+              "away": 0.96
+            },
+            "over15": 0.774,
+            "over25": 0.556,
+            "over35": 0.33,
+            "btts": 0.5529999999999999,
+            "score": "1-1",
+            "cornersOver95": 0.536,
+            "recommendations": {
+              "favorite": "H",
+              "favoriteProb": 0.558,
+              "over25": false,
+              "btts": false
+            },
+            "confidence": 0.5577,
+            "model": "dc-blend-v1"
+          },
+          "apiFootball": null,
+          "goatlab": {
+            "oneX2": {
+              "home": 0.473,
+              "draw": 0.257,
+              "away": 0.27
+            },
+            "over25": 0.441,
+            "btts": 0.473,
+            "inputs": [
+              {
+                "label": "CatBoost (Bzzoiro)",
+                "weight": 0.5,
+                "detail": "confianza del proveedor 0.5577"
+              },
+              {
+                "label": "Poisson (GoatLab)",
+                "weight": 0.3,
+                "detail": "λ 1.17 – 0.843 (tasas de goles recientes)"
+              },
+              {
+                "label": "Consenso externo",
+                "weight": 0,
+                "detail": "sin consenso externo para este encuentro"
+              },
+              {
+                "label": "Historial cara a cara",
+                "weight": 0.2,
+                "detail": "señal a favor del visitante (-0.167)"
+              },
+              {
+                "label": "Racha y forma",
+                "weight": 0,
+                "detail": "sin datos suficientes"
+              },
+              {
+                "label": "Índice de rendimiento",
+                "weight": 0,
+                "detail": "sin datos suficientes"
+              },
+              {
+                "label": "Localía y sede",
+                "weight": 0,
+                "detail": "factor cualitativo: no mueve el número"
+              },
+              {
+                "label": "Ausencias confirmadas",
+                "weight": 0,
+                "detail": "sin bajas confirmadas al momento de la captura"
+              }
+            ],
+            "method": "goatlab-ensemble-v1",
+            "lambdas": {
+              "home": 1.17,
+              "away": 0.843
+            },
+            "sample": {
+              "home": 6,
+              "away": 6
+            },
+            "drawBase": 0.23666666666666666
+          }
+        },
+        {
+          "capturedAt": "2026-12-13T04:26:23.541Z",
+          "computedAt": "2026-12-13T04:26:23.541Z",
           "catboost": {
             "oneX2": {
               "home": 0.5579999999999999,
@@ -537458,6 +537738,98 @@
             },
             "drawBase": 0.23666666666666666
           }
+        },
+        {
+          "capturedAt": "2026-12-13T04:26:23.557Z",
+          "computedAt": "2026-12-13T04:26:23.557Z",
+          "catboost": {
+            "oneX2": {
+              "home": 0.256,
+              "draw": 0.303,
+              "away": 0.441,
+              "predicted": "A"
+            },
+            "xg": {
+              "home": 1.33,
+              "away": 1.23
+            },
+            "over15": 0.662,
+            "over25": 0.406,
+            "over35": 0.225,
+            "btts": 0.473,
+            "score": "1-1",
+            "cornersOver95": 0.45899999999999996,
+            "recommendations": {
+              "favorite": "A",
+              "favoriteProb": 0.441,
+              "over25": false,
+              "btts": false
+            },
+            "confidence": 0.4409,
+            "model": "dc-blend-v1"
+          },
+          "apiFootball": null,
+          "goatlab": {
+            "oneX2": {
+              "home": 0.315,
+              "draw": 0.287,
+              "away": 0.398
+            },
+            "over25": 0.384,
+            "btts": 0.451,
+            "inputs": [
+              {
+                "label": "CatBoost (Bzzoiro)",
+                "weight": 0.5,
+                "detail": "confianza del proveedor 0.4409"
+              },
+              {
+                "label": "Poisson (GoatLab)",
+                "weight": 0.3,
+                "detail": "λ 0.99 – 1.15 (tasas de goles recientes)"
+              },
+              {
+                "label": "Consenso externo",
+                "weight": 0,
+                "detail": "sin consenso externo para este encuentro"
+              },
+              {
+                "label": "Historial cara a cara",
+                "weight": 0.2,
+                "detail": "señal a favor del local (0.222)"
+              },
+              {
+                "label": "Racha y forma",
+                "weight": 0,
+                "detail": "sin datos suficientes"
+              },
+              {
+                "label": "Índice de rendimiento",
+                "weight": 0,
+                "detail": "sin datos suficientes"
+              },
+              {
+                "label": "Localía y sede",
+                "weight": 0,
+                "detail": "factor cualitativo: no mueve el número"
+              },
+              {
+                "label": "Ausencias confirmadas",
+                "weight": 0,
+                "detail": "sin bajas confirmadas al momento de la captura"
+              }
+            ],
+            "method": "goatlab-ensemble-v1",
+            "lambdas": {
+              "home": 0.99,
+              "away": 1.15
+            },
+            "sample": {
+              "home": 6,
+              "away": 6
+            },
+            "drawBase": 0.23666666666666666
+          }
         }
       ],
       "finalScore": null
@@ -538574,6 +538946,98 @@
         {
           "capturedAt": "2026-12-12T21:57:22.371Z",
           "computedAt": "2026-12-12T21:57:22.371Z",
+          "catboost": {
+            "oneX2": {
+              "home": 0.287,
+              "draw": 0.278,
+              "away": 0.436,
+              "predicted": "A"
+            },
+            "xg": {
+              "home": 1.45,
+              "away": 1.37
+            },
+            "over15": 0.736,
+            "over25": 0.499,
+            "over35": 0.297,
+            "btts": 0.545,
+            "score": "1-1",
+            "cornersOver95": 0.556,
+            "recommendations": {
+              "favorite": "A",
+              "favoriteProb": 0.436,
+              "over25": false,
+              "btts": false
+            },
+            "confidence": 0.4356,
+            "model": "dc-blend-v1"
+          },
+          "apiFootball": null,
+          "goatlab": {
+            "oneX2": {
+              "home": 0.3,
+              "draw": 0.255,
+              "away": 0.445
+            },
+            "over25": 0.539,
+            "btts": 0.563,
+            "inputs": [
+              {
+                "label": "CatBoost (Bzzoiro)",
+                "weight": 0.5,
+                "detail": "confianza del proveedor 0.4356"
+              },
+              {
+                "label": "Poisson (GoatLab)",
+                "weight": 0.3,
+                "detail": "λ 1.17 – 1.84 (tasas de goles recientes)"
+              },
+              {
+                "label": "Consenso externo",
+                "weight": 0,
+                "detail": "sin consenso externo para este encuentro"
+              },
+              {
+                "label": "Historial cara a cara",
+                "weight": 0.2,
+                "detail": "señal a favor del local (0.107)"
+              },
+              {
+                "label": "Racha y forma",
+                "weight": 0,
+                "detail": "sin datos suficientes"
+              },
+              {
+                "label": "Índice de rendimiento",
+                "weight": 0,
+                "detail": "sin datos suficientes"
+              },
+              {
+                "label": "Localía y sede",
+                "weight": 0,
+                "detail": "factor cualitativo: no mueve el número"
+              },
+              {
+                "label": "Ausencias confirmadas",
+                "weight": 0,
+                "detail": "sin bajas confirmadas al momento de la captura"
+              }
+            ],
+            "method": "goatlab-ensemble-v1",
+            "lambdas": {
+              "home": 1.17,
+              "away": 1.84
+            },
+            "sample": {
+              "home": 6,
+              "away": 6
+            },
+            "drawBase": 0.23666666666666666
+          }
+        },
+        {
+          "capturedAt": "2026-12-13T04:26:23.572Z",
+          "computedAt": "2026-12-13T04:26:23.572Z",
           "catboost": {
             "oneX2": {
               "home": 0.287,
@@ -539866,6 +540330,98 @@
             },
             "drawBase": 0.23666666666666666
           }
+        },
+        {
+          "capturedAt": "2026-12-13T04:26:23.588Z",
+          "computedAt": "2026-12-13T04:26:23.588Z",
+          "catboost": {
+            "oneX2": {
+              "home": 0.258,
+              "draw": 0.266,
+              "away": 0.47600000000000003,
+              "predicted": "A"
+            },
+            "xg": {
+              "home": 1.72,
+              "away": 1.34
+            },
+            "over15": 0.792,
+            "over25": 0.584,
+            "over35": 0.373,
+            "btts": 0.611,
+            "score": "1-1",
+            "cornersOver95": 0.466,
+            "recommendations": {
+              "favorite": "A",
+              "favoriteProb": 0.476,
+              "over25": false,
+              "btts": false
+            },
+            "confidence": 0.4761,
+            "model": "dc-blend-v1"
+          },
+          "apiFootball": null,
+          "goatlab": {
+            "oneX2": {
+              "home": 0.292,
+              "draw": 0.251,
+              "away": 0.457
+            },
+            "over25": 0.597,
+            "btts": 0.62,
+            "inputs": [
+              {
+                "label": "CatBoost (Bzzoiro)",
+                "weight": 0.5,
+                "detail": "confianza del proveedor 0.4761"
+              },
+              {
+                "label": "Poisson (GoatLab)",
+                "weight": 0.3,
+                "detail": "λ 1.62 – 1.533 (tasas de goles recientes)"
+              },
+              {
+                "label": "Consenso externo",
+                "weight": 0,
+                "detail": "sin consenso externo para este encuentro"
+              },
+              {
+                "label": "Historial cara a cara",
+                "weight": 0.2,
+                "detail": "señal a favor del visitante (-0.474)"
+              },
+              {
+                "label": "Racha y forma",
+                "weight": 0,
+                "detail": "sin datos suficientes"
+              },
+              {
+                "label": "Índice de rendimiento",
+                "weight": 0,
+                "detail": "sin datos suficientes"
+              },
+              {
+                "label": "Localía y sede",
+                "weight": 0,
+                "detail": "factor cualitativo: no mueve el número"
+              },
+              {
+                "label": "Ausencias confirmadas",
+                "weight": 0,
+                "detail": "sin bajas confirmadas al momento de la captura"
+              }
+            ],
+            "method": "goatlab-ensemble-v1",
+            "lambdas": {
+              "home": 1.62,
+              "away": 1.533
+            },
+            "sample": {
+              "home": 6,
+              "away": 6
+            },
+            "drawBase": 0.23666666666666666
+          }
         }
       ],
       "finalScore": null
@@ -540982,6 +541538,98 @@
         {
           "capturedAt": "2026-12-12T21:57:22.414Z",
           "computedAt": "2026-12-12T21:57:22.414Z",
+          "catboost": {
+            "oneX2": {
+              "home": 0.611,
+              "draw": 0.226,
+              "away": 0.163,
+              "predicted": "H"
+            },
+            "xg": {
+              "home": 1.77,
+              "away": 1.06
+            },
+            "over15": 0.7559999999999999,
+            "over25": 0.532,
+            "over35": 0.318,
+            "btts": 0.509,
+            "score": "1-1",
+            "cornersOver95": 0.552,
+            "recommendations": {
+              "favorite": "H",
+              "favoriteProb": 0.611,
+              "over25": false,
+              "btts": false
+            },
+            "confidence": 0.611,
+            "model": "dc-blend-v1"
+          },
+          "apiFootball": null,
+          "goatlab": {
+            "oneX2": {
+              "home": 0.511,
+              "draw": 0.225,
+              "away": 0.264
+            },
+            "over25": 0.614,
+            "btts": 0.599,
+            "inputs": [
+              {
+                "label": "CatBoost (Bzzoiro)",
+                "weight": 0.5,
+                "detail": "confianza del proveedor 0.611"
+              },
+              {
+                "label": "Poisson (GoatLab)",
+                "weight": 0.3,
+                "detail": "λ 1.98 – 1.61 (tasas de goles recientes)"
+              },
+              {
+                "label": "Consenso externo",
+                "weight": 0,
+                "detail": "sin consenso externo para este encuentro"
+              },
+              {
+                "label": "Historial cara a cara",
+                "weight": 0.2,
+                "detail": "señal a favor del visitante (-0.139)"
+              },
+              {
+                "label": "Racha y forma",
+                "weight": 0,
+                "detail": "sin datos suficientes"
+              },
+              {
+                "label": "Índice de rendimiento",
+                "weight": 0,
+                "detail": "sin datos suficientes"
+              },
+              {
+                "label": "Localía y sede",
+                "weight": 0,
+                "detail": "factor cualitativo: no mueve el número"
+              },
+              {
+                "label": "Ausencias confirmadas",
+                "weight": 0,
+                "detail": "sin bajas confirmadas al momento de la captura"
+              }
+            ],
+            "method": "goatlab-ensemble-v1",
+            "lambdas": {
+              "home": 1.98,
+              "away": 1.61
+            },
+            "sample": {
+              "home": 6,
+              "away": 6
+            },
+            "drawBase": 0.23666666666666666
+          }
+        },
+        {
+          "capturedAt": "2026-12-13T04:26:23.604Z",
+          "computedAt": "2026-12-13T04:26:23.604Z",
           "catboost": {
             "oneX2": {
               "home": 0.611,
@@ -542274,6 +542922,98 @@
             },
             "drawBase": 0.23666666666666666
           }
+        },
+        {
+          "capturedAt": "2026-12-13T04:26:23.620Z",
+          "computedAt": "2026-12-13T04:26:23.620Z",
+          "catboost": {
+            "oneX2": {
+              "home": 0.305,
+              "draw": 0.252,
+              "away": 0.44299999999999995,
+              "predicted": "A"
+            },
+            "xg": {
+              "home": 1.77,
+              "away": 1.41
+            },
+            "over15": 0.8140000000000001,
+            "over25": 0.618,
+            "over35": 0.406,
+            "btts": 0.638,
+            "score": "1-1",
+            "cornersOver95": 0.46,
+            "recommendations": {
+              "favorite": "A",
+              "favoriteProb": 0.443,
+              "over25": false,
+              "btts": false
+            },
+            "confidence": 0.4427,
+            "model": "dc-blend-v1"
+          },
+          "apiFootball": null,
+          "goatlab": {
+            "oneX2": {
+              "home": 0.36,
+              "draw": 0.232,
+              "away": 0.408
+            },
+            "over25": 0.686,
+            "btts": 0.681,
+            "inputs": [
+              {
+                "label": "CatBoost (Bzzoiro)",
+                "weight": 0.5,
+                "detail": "confianza del proveedor 0.4427"
+              },
+              {
+                "label": "Poisson (GoatLab)",
+                "weight": 0.3,
+                "detail": "λ 2.34 – 1.61 (tasas de goles recientes)"
+              },
+              {
+                "label": "Consenso externo",
+                "weight": 0,
+                "detail": "sin consenso externo para este encuentro"
+              },
+              {
+                "label": "Historial cara a cara",
+                "weight": 0.2,
+                "detail": "señal a favor del visitante (-0.432)"
+              },
+              {
+                "label": "Racha y forma",
+                "weight": 0,
+                "detail": "sin datos suficientes"
+              },
+              {
+                "label": "Índice de rendimiento",
+                "weight": 0,
+                "detail": "sin datos suficientes"
+              },
+              {
+                "label": "Localía y sede",
+                "weight": 0,
+                "detail": "factor cualitativo: no mueve el número"
+              },
+              {
+                "label": "Ausencias confirmadas",
+                "weight": 0,
+                "detail": "sin bajas confirmadas al momento de la captura"
+              }
+            ],
+            "method": "goatlab-ensemble-v1",
+            "lambdas": {
+              "home": 2.34,
+              "away": 1.61
+            },
+            "sample": {
+              "home": 6,
+              "away": 6
+            },
+            "drawBase": 0.23666666666666666
+          }
         }
       ],
       "finalScore": null
@@ -543478,6 +544218,98 @@
             },
             "drawBase": 0.23666666666666666
           }
+        },
+        {
+          "capturedAt": "2026-12-13T04:26:23.636Z",
+          "computedAt": "2026-12-13T04:26:23.636Z",
+          "catboost": {
+            "oneX2": {
+              "home": 0.846,
+              "draw": 0.1,
+              "away": 0.054000000000000006,
+              "predicted": "H"
+            },
+            "xg": {
+              "home": 2.35,
+              "away": 0.97
+            },
+            "over15": 0.875,
+            "over25": 0.7290000000000001,
+            "over35": 0.508,
+            "btts": 0.479,
+            "score": "2-0",
+            "cornersOver95": 0.542,
+            "recommendations": {
+              "favorite": "H",
+              "favoriteProb": 0.846,
+              "over25": false,
+              "btts": false
+            },
+            "confidence": 0.846,
+            "model": "dc-blend-v1"
+          },
+          "apiFootball": null,
+          "goatlab": {
+            "oneX2": {
+              "home": 0.718,
+              "draw": 0.159,
+              "away": 0.123
+            },
+            "over25": 0.66,
+            "btts": 0.515,
+            "inputs": [
+              {
+                "label": "CatBoost (Bzzoiro)",
+                "weight": 0.5,
+                "detail": "confianza del proveedor 0.846"
+              },
+              {
+                "label": "Poisson (GoatLab)",
+                "weight": 0.3,
+                "detail": "λ 2.07 – 0.997 (tasas de goles recientes)"
+              },
+              {
+                "label": "Consenso externo",
+                "weight": 0,
+                "detail": "sin consenso externo para este encuentro"
+              },
+              {
+                "label": "Historial cara a cara",
+                "weight": 0.2,
+                "detail": "señal a favor del local (0.453)"
+              },
+              {
+                "label": "Racha y forma",
+                "weight": 0,
+                "detail": "sin datos suficientes"
+              },
+              {
+                "label": "Índice de rendimiento",
+                "weight": 0,
+                "detail": "sin datos suficientes"
+              },
+              {
+                "label": "Localía y sede",
+                "weight": 0,
+                "detail": "factor cualitativo: no mueve el número"
+              },
+              {
+                "label": "Ausencias confirmadas",
+                "weight": 0,
+                "detail": "sin bajas confirmadas al momento de la captura"
+              }
+            ],
+            "method": "goatlab-ensemble-v1",
+            "lambdas": {
+              "home": 2.07,
+              "away": 0.997
+            },
+            "sample": {
+              "home": 6,
+              "away": 6
+            },
+            "drawBase": 0.23666666666666666
+          }
         }
       ],
       "finalScore": null
@@ -544410,6 +545242,98 @@
         {
           "capturedAt": "2026-12-12T21:57:22.476Z",
           "computedAt": "2026-12-12T21:57:22.476Z",
+          "catboost": {
+            "oneX2": {
+              "home": 0.369,
+              "draw": 0.298,
+              "away": 0.33299999999999996,
+              "predicted": "H"
+            },
+            "xg": {
+              "home": 1.4,
+              "away": 1.27
+            },
+            "over15": 0.7,
+            "over25": 0.456,
+            "over35": 0.26,
+            "btts": 0.522,
+            "score": "1-1",
+            "cornersOver95": 0.447,
+            "recommendations": {
+              "favorite": "H",
+              "favoriteProb": 0.369,
+              "over25": false,
+              "btts": false
+            },
+            "confidence": 0.3685,
+            "model": "dc-blend-v1"
+          },
+          "apiFootball": null,
+          "goatlab": {
+            "oneX2": {
+              "home": 0.444,
+              "draw": 0.277,
+              "away": 0.279
+            },
+            "over25": 0.387,
+            "btts": 0.42,
+            "inputs": [
+              {
+                "label": "CatBoost (Bzzoiro)",
+                "weight": 0.5,
+                "detail": "confianza del proveedor 0.3685"
+              },
+              {
+                "label": "Poisson (GoatLab)",
+                "weight": 0.3,
+                "detail": "λ 1.44 – 0.537 (tasas de goles recientes)"
+              },
+              {
+                "label": "Consenso externo",
+                "weight": 0,
+                "detail": "sin consenso externo para este encuentro"
+              },
+              {
+                "label": "Historial cara a cara",
+                "weight": 0.2,
+                "detail": "señal a favor del local (0.065)"
+              },
+              {
+                "label": "Racha y forma",
+                "weight": 0,
+                "detail": "sin datos suficientes"
+              },
+              {
+                "label": "Índice de rendimiento",
+                "weight": 0,
+                "detail": "sin datos suficientes"
+              },
+              {
+                "label": "Localía y sede",
+                "weight": 0,
+                "detail": "factor cualitativo: no mueve el número"
+              },
+              {
+                "label": "Ausencias confirmadas",
+                "weight": 0,
+                "detail": "sin bajas confirmadas al momento de la captura"
+              }
+            ],
+            "method": "goatlab-ensemble-v1",
+            "lambdas": {
+              "home": 1.44,
+              "away": 0.537
+            },
+            "sample": {
+              "home": 6,
+              "away": 6
+            },
+            "drawBase": 0.23666666666666666
+          }
+        },
+        {
+          "capturedAt": "2026-12-13T04:26:23.650Z",
+          "computedAt": "2026-12-13T04:26:23.650Z",
           "catboost": {
             "oneX2": {
               "home": 0.369,
@@ -545518,10 +546442,102 @@
             },
             "drawBase": 0.23666666666666666
           }
+        },
+        {
+          "capturedAt": "2026-12-13T04:26:23.667Z",
+          "computedAt": "2026-12-13T04:26:23.667Z",
+          "catboost": {
+            "oneX2": {
+              "home": 0.214,
+              "draw": 0.258,
+              "away": 0.528,
+              "predicted": "A"
+            },
+            "xg": {
+              "home": 1.44,
+              "away": 1.31
+            },
+            "over15": 0.733,
+            "over25": 0.501,
+            "over35": 0.293,
+            "btts": 0.523,
+            "score": "1-1",
+            "cornersOver95": 0.541,
+            "recommendations": {
+              "favorite": "A",
+              "favoriteProb": 0.528,
+              "over25": false,
+              "btts": false
+            },
+            "confidence": 0.5281,
+            "model": "dc-blend-v1"
+          },
+          "apiFootball": null,
+          "goatlab": {
+            "oneX2": {
+              "home": 0.26,
+              "draw": 0.263,
+              "away": 0.478
+            },
+            "over25": 0.445,
+            "btts": 0.488,
+            "inputs": [
+              {
+                "label": "CatBoost (Bzzoiro)",
+                "weight": 0.5,
+                "detail": "confianza del proveedor 0.5281"
+              },
+              {
+                "label": "Poisson (GoatLab)",
+                "weight": 0.3,
+                "detail": "λ 1.17 – 1.073 (tasas de goles recientes)"
+              },
+              {
+                "label": "Consenso externo",
+                "weight": 0,
+                "detail": "sin consenso externo para este encuentro"
+              },
+              {
+                "label": "Historial cara a cara",
+                "weight": 0.2,
+                "detail": "señal a favor del visitante (-0.545)"
+              },
+              {
+                "label": "Racha y forma",
+                "weight": 0,
+                "detail": "sin datos suficientes"
+              },
+              {
+                "label": "Índice de rendimiento",
+                "weight": 0,
+                "detail": "sin datos suficientes"
+              },
+              {
+                "label": "Localía y sede",
+                "weight": 0,
+                "detail": "factor cualitativo: no mueve el número"
+              },
+              {
+                "label": "Ausencias confirmadas",
+                "weight": 0,
+                "detail": "sin bajas confirmadas al momento de la captura"
+              }
+            ],
+            "method": "goatlab-ensemble-v1",
+            "lambdas": {
+              "home": 1.17,
+              "away": 1.073
+            },
+            "sample": {
+              "home": 6,
+              "away": 6
+            },
+            "drawBase": 0.23666666666666666
+          }
         }
       ],
       "finalScore": null
     }
   },
-  "updatedAt": "2026-12-12T21:57:22.520Z"
+  "updatedAt": "2026-12-13T04:26:23.683Z"
 }
