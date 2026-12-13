@@ -1,0 +1,630 @@
+{
+  "id": "fd-564792",
+  "home": "CA Osasuna",
+  "away": "Villarreal CF",
+  "competition": "laliga",
+  "kickoff": "2026-12-19T17:30:00Z",
+  "updatedAt": "2026-12-13T21:15:39.730Z",
+  "schemaVersion": 5,
+  "inputs": {
+    "lambdas": {
+      "home": 1.17,
+      "away": 1.533
+    },
+    "lambdaSource": "Poisson",
+    "lambdasBlend": {
+      "home": 1.335,
+      "away": 1.531
+    },
+    "firstGoalSource": "Blend Poisson+xG",
+    "sample": {
+      "home": 6,
+      "away": 6
+    },
+    "standings": {
+      "CA Osasuna": {
+        "position": 12,
+        "team": "CA Osasuna",
+        "played": 15,
+        "won": 5,
+        "drawn": 4,
+        "lost": 6,
+        "goalsFor": 16,
+        "goalsAgainst": 24,
+        "goalDifference": -8,
+        "points": 19,
+        "form": null
+      },
+      "Villarreal CF": {
+        "position": 8,
+        "team": "Villarreal CF",
+        "played": 16,
+        "won": 7,
+        "drawn": 3,
+        "lost": 6,
+        "goalsFor": 26,
+        "goalsAgainst": 20,
+        "goalDifference": 6,
+        "points": 24,
+        "form": null
+      }
+    },
+    "scorers": {
+      "updatedAt": "2026-12-13T21:15:11.159Z",
+      "provider": "Bzzoiro + Football-Data.org",
+      "fallbackSource": null,
+      "scorerSource": "leaderboard"
+    },
+    "resultsWindowDays": 180,
+    "weather": {
+      "sampledAt": "2026-12-19T17:30:00Z",
+      "source": "bzzoiro"
+    },
+    "discipline": {
+      "updatedAt": "2026-12-13T21:15:11.159Z",
+      "provider": "Bzzoiro + Football-Data.org"
+    },
+    "history": {
+      "rows": 585
+    },
+    "venue": {
+      "city": "Pamplona",
+      "tz": "Europe/Madrid"
+    }
+  },
+  "markets": {
+    "oneX2": {
+      "home": 0.278,
+      "draw": 0.277,
+      "away": 0.445
+    },
+    "doubleChance": {
+      "12": 0.723,
+      "1X": 0.555,
+      "X2": 0.722
+    },
+    "dnb": {
+      "home": 0.385,
+      "away": 0.615
+    },
+    "totals": {
+      "over15": 0.764,
+      "under15": 0.236,
+      "over25": 0.507,
+      "under25": 0.493,
+      "over35": 0.287,
+      "under35": 0.713
+    },
+    "btts": {
+      "yes": 0.553,
+      "no": 0.447
+    },
+    "cleanSheet": {
+      "home": 0.216,
+      "away": 0.31
+    },
+    "exactScores": [
+      {
+        "home": 1,
+        "away": 1,
+        "p": 0.132
+      },
+      {
+        "home": 1,
+        "away": 2,
+        "p": 0.092
+      },
+      {
+        "home": 0,
+        "away": 1,
+        "p": 0.091
+      },
+      {
+        "home": 0,
+        "away": 0,
+        "p": 0.079
+      },
+      {
+        "home": 0,
+        "away": 2,
+        "p": 0.079
+      }
+    ]
+  },
+  "firstGoal": {
+    "lambdaTotal": 2.87,
+    "noGoal": 0.057,
+    "bands": [
+      {
+        "from": 0,
+        "to": 15,
+        "p": 0.38
+      },
+      {
+        "from": 15,
+        "to": 30,
+        "p": 0.236
+      },
+      {
+        "from": 30,
+        "to": 45,
+        "p": 0.146
+      },
+      {
+        "from": 45,
+        "to": 60,
+        "p": 0.091
+      },
+      {
+        "from": 60,
+        "to": 75,
+        "p": 0.056
+      },
+      {
+        "from": 75,
+        "to": 90,
+        "p": 0.035
+      }
+    ],
+    "firstHome": 0.439,
+    "firstAway": 0.504
+  },
+  "scorers": {
+    "home": [
+      {
+        "player": "Ante Budimir",
+        "goals": 10,
+        "matches": 16,
+        "share": 0.625,
+        "rate": 0.83,
+        "anytime": 0.566,
+        "first": 0.291
+      }
+    ],
+    "away": [
+      {
+        "player": "Georges Mikautadze",
+        "goals": 6,
+        "matches": 16,
+        "share": 0.231,
+        "rate": 0.35,
+        "anytime": 0.298,
+        "first": 0.123
+      },
+      {
+        "player": "Pape Gueye",
+        "goals": 4,
+        "matches": 15,
+        "share": 0.154,
+        "rate": 0.24,
+        "anytime": 0.21,
+        "first": 0.082
+      },
+      {
+        "player": "Nicolas Pépé",
+        "goals": 3,
+        "matches": 13,
+        "share": 0.115,
+        "rate": 0.18,
+        "anytime": 0.161,
+        "first": 0.061
+      }
+    ]
+  },
+  "hasScorers": true,
+  "method": "poisson-blend-v1",
+  "provider": {
+    "oneX2": {
+      "home": 0.336,
+      "draw": 0.265,
+      "away": 0.39899999999999997,
+      "predicted": "A"
+    },
+    "xg": {
+      "home": 1.5,
+      "away": 1.53
+    },
+    "over15": 0.7759999999999999,
+    "over25": 0.556,
+    "over35": 0.35,
+    "btts": 0.5920000000000001,
+    "score": "1-1",
+    "cornersOver95": 0.495,
+    "recommendations": {
+      "favorite": "A",
+      "favoriteProb": 0.399,
+      "over25": false,
+      "btts": false
+    },
+    "confidence": 0.3987,
+    "model": "dc-blend-v1",
+    "capturedAt": "2026-12-13T21:15:36.756Z",
+    "source": "Bzzoiro"
+  },
+  "afPrediction": null,
+  "afOdds": null,
+  "xgMarkets": {
+    "oneX2": {
+      "home": 0.362,
+      "draw": 0.264,
+      "away": 0.375
+    },
+    "doubleChance": {
+      "12": 0.736,
+      "1X": 0.625,
+      "X2": 0.638
+    },
+    "dnb": {
+      "home": 0.491,
+      "away": 0.509
+    },
+    "totals": {
+      "over15": 0.816,
+      "under15": 0.184,
+      "over25": 0.583,
+      "under25": 0.417,
+      "over35": 0.359,
+      "under35": 0.641
+    },
+    "btts": {
+      "yes": 0.62,
+      "no": 0.38
+    },
+    "cleanSheet": {
+      "home": 0.217,
+      "away": 0.223
+    },
+    "exactScores": [
+      {
+        "home": 1,
+        "away": 1,
+        "p": 0.106,
+        "share": 0.2643391521197007
+      },
+      {
+        "home": 1,
+        "away": 2,
+        "p": 0.085,
+        "share": 0.2119700748129676
+      },
+      {
+        "home": 2,
+        "away": 1,
+        "p": 0.083,
+        "share": 0.20698254364089774
+      },
+      {
+        "home": 2,
+        "away": 2,
+        "p": 0.064,
+        "share": 0.1596009975062344
+      },
+      {
+        "home": 0,
+        "away": 1,
+        "p": 0.063,
+        "share": 0.15710723192019949
+      }
+    ],
+    "providerPick": {
+      "home": 1,
+      "away": 1
+    },
+    "method": "poisson-xg-bzzoiro-v1",
+    "source": "derivado-xG-Bzzoiro"
+  },
+  "market": null,
+  "h2h": {
+    "totalMatches": 42,
+    "homeWins": 13,
+    "draws": 10,
+    "awayWins": 19,
+    "avgTotalGoals": 3.0952380952380953,
+    "recent": [
+      {
+        "eventId": 907,
+        "date": "2026-01-31T15:15:00+00:00",
+        "home": "Osasuna",
+        "away": "Villarreal",
+        "homeTeamId": 58,
+        "awayTeamId": 41,
+        "homeScore": 2,
+        "awayScore": 2
+      },
+      {
+        "eventId": 734,
+        "date": "2025-09-20T16:30:00+00:00",
+        "home": "Villarreal",
+        "away": "Osasuna",
+        "homeTeamId": 41,
+        "awayTeamId": 58,
+        "homeScore": 2,
+        "awayScore": 1
+      },
+      {
+        "eventId": 305686,
+        "date": "2025-05-03T14:15:00+00:00",
+        "home": "Villarreal",
+        "away": "Osasuna",
+        "homeTeamId": 41,
+        "awayTeamId": 58,
+        "homeScore": 4,
+        "awayScore": 2
+      },
+      {
+        "eventId": 305490,
+        "date": "2024-11-24T13:00:00+00:00",
+        "home": "Osasuna",
+        "away": "Villarreal",
+        "homeTeamId": 58,
+        "awayTeamId": 41,
+        "homeScore": 2,
+        "awayScore": 2
+      },
+      {
+        "eventId": 311189,
+        "date": "2024-05-25T12:00:00+00:00",
+        "home": "Osasuna",
+        "away": "Villarreal",
+        "homeTeamId": 58,
+        "awayTeamId": 41,
+        "homeScore": 1,
+        "awayScore": 1
+      }
+    ],
+    "source": "Bzzoiro"
+  },
+  "discipline": {
+    "method": "stats-ratings-v1",
+    "home": {
+      "yellowOver35": null,
+      "redAnytime": null,
+      "foulsAvg": null
+    },
+    "away": {
+      "yellowOver35": null,
+      "redAnytime": null,
+      "foulsAvg": null
+    },
+    "sample": {
+      "scorers": 50,
+      "historyRows": 585
+    },
+    "source": "GoatLab",
+    "expectedTotal": 4.8
+  },
+  "setPieces": {
+    "method": "stats-ratings-v1",
+    "cornersOver95": null,
+    "shots": null,
+    "xgTotal": null,
+    "sample": {
+      "historyRows": 585
+    },
+    "source": "GoatLab",
+    "expectedTotal": 10.1
+  },
+  "statsForecast": {
+    "method": "stats-ratings-v2",
+    "home": {
+      "shots": 13.3,
+      "shotsOnTarget": 4.29,
+      "xg": 1.5,
+      "corners": 4.9,
+      "fouls": 13.26,
+      "yellowCards": 2.31,
+      "redCards": 0.23,
+      "offsides": 1.96,
+      "possession": 47.05
+    },
+    "away": {
+      "shots": 14.24,
+      "shotsOnTarget": 4.6,
+      "xg": 1.53,
+      "corners": 5.21,
+      "fouls": 12.17,
+      "yellowCards": 2.53,
+      "redCards": 0.17,
+      "offsides": 1.72,
+      "possession": 52.95
+    },
+    "sample": {
+      "home": 10,
+      "away": 10
+    },
+    "coverage": {
+      "home": {
+        "possession": 10,
+        "shots": 10,
+        "shotsOnTarget": 10,
+        "xg": 10,
+        "corners": 10,
+        "fouls": 10,
+        "yellowCards": 10,
+        "redCards": 7,
+        "offsides": 10
+      },
+      "away": {
+        "possession": 10,
+        "shots": 10,
+        "shotsOnTarget": 10,
+        "xg": 10,
+        "corners": 10,
+        "fouls": 10,
+        "yellowCards": 10,
+        "redCards": 10,
+        "offsides": 9
+      }
+    },
+    "league": {
+      "possession": 50,
+      "shots": 13.64,
+      "shotsOnTarget": 4.68,
+      "xg": 1.49,
+      "corners": 4.9,
+      "fouls": 12.44,
+      "yellowCards": 2.33,
+      "redCards": 0.24,
+      "offsides": 2.15
+    },
+    "sources": {
+      "home": {
+        "shots": "Bzzoiro",
+        "shotsOnTarget": "Bzzoiro",
+        "xg": "Bzzoiro",
+        "corners": "Bzzoiro",
+        "fouls": "Bzzoiro",
+        "yellowCards": "Bzzoiro",
+        "redCards": "Bzzoiro",
+        "offsides": "Bzzoiro",
+        "possession": "Bzzoiro"
+      },
+      "away": {
+        "shots": "Bzzoiro",
+        "shotsOnTarget": "Bzzoiro",
+        "xg": "Bzzoiro",
+        "corners": "Bzzoiro",
+        "fouls": "Bzzoiro",
+        "yellowCards": "Bzzoiro",
+        "redCards": "Bzzoiro",
+        "offsides": "Bzzoiro",
+        "possession": "Bzzoiro"
+      }
+    },
+    "origins": [
+      "Bzzoiro"
+    ],
+    "xgSource": "Bzzoiro",
+    "shortSample": false,
+    "source": "Bzzoiro"
+  },
+  "dominance": {
+    "method": "dominance-v1",
+    "cornersDuel": {
+      "home": 0.398,
+      "draw": 0.127,
+      "away": 0.475
+    },
+    "cardsDuel": {
+      "home": 0.368,
+      "draw": 0.186,
+      "away": 0.446
+    },
+    "lastGoal": {
+      "home": 0.439,
+      "away": 0.504,
+      "noGoal": 0.057
+    },
+    "cornerRace": {
+      "3": {
+        "home": 0.471,
+        "away": 0.529
+      },
+      "5": {
+        "home": 0.462,
+        "away": 0.538
+      },
+      "7": {
+        "home": 0.455,
+        "away": 0.545
+      }
+    },
+    "cornerMargin": {
+      "home3plus": 0.185,
+      "home12": 0.213,
+      "level": 0.127,
+      "away12": 0.233,
+      "away3plus": 0.242
+    },
+    "source": "GoatLab"
+  },
+  "weatherVenue": {
+    "weather": {
+      "temp": null,
+      "precipitation": null,
+      "weathercode": null,
+      "wind": 29,
+      "condition": "rain",
+      "sampledAt": "2026-12-19T17:30:00Z",
+      "source": "bzzoiro"
+    },
+    "venue": {
+      "stadium": "El Sadar",
+      "city": "Pamplona",
+      "capacity": 23576,
+      "tz": "Europe/Madrid"
+    },
+    "referee": null,
+    "pitch": null,
+    "attendance": null,
+    "derby": null,
+    "neutral": null,
+    "travelKm": null
+  },
+  "availability": {
+    "status": null,
+    "unavailablePlayers": null,
+    "source": null
+  },
+  "context": {
+    "home": {
+      "team": "CA Osasuna",
+      "recentSample": 5,
+      "debut": false,
+      "cleanSheets": {
+        "value": 2,
+        "sample": 5
+      },
+      "biggestWin": {
+        "value": 2,
+        "sample": 5
+      },
+      "unbeaten": {
+        "value": 4,
+        "sample": 5
+      },
+      "season": {
+        "position": 12,
+        "played": 15,
+        "gf": 16,
+        "ga": 24,
+        "provider": null
+      },
+      "player": {
+        "name": "Ante Budimir",
+        "detail": "10 goles en 16 partidos",
+        "source": "líder del equipo en la temporada"
+      }
+    },
+    "away": {
+      "team": "Villarreal CF",
+      "recentSample": 5,
+      "debut": false,
+      "cleanSheets": {
+        "value": 2,
+        "sample": 5
+      },
+      "biggestWin": {
+        "value": 2,
+        "sample": 5
+      },
+      "unbeaten": {
+        "value": 3,
+        "sample": 5
+      },
+      "season": {
+        "position": 8,
+        "played": 16,
+        "gf": 26,
+        "ga": 20,
+        "provider": null
+      },
+      "player": {
+        "name": "Georges Mikautadze",
+        "detail": "6 goles en 16 partidos",
+        "source": "líder del equipo en la temporada"
+      }
+    }
+  },
+  "llmReview": null
+}

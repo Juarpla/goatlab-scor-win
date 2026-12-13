@@ -1,0 +1,624 @@
+{
+  "id": "fd-560692",
+  "home": "Leeds United FC",
+  "away": "Fulham FC",
+  "competition": "premier",
+  "kickoff": "2026-12-19T15:00:00Z",
+  "updatedAt": "2026-12-13T21:15:39.730Z",
+  "schemaVersion": 5,
+  "inputs": {
+    "lambdas": {
+      "home": 1.71,
+      "away": 0.767
+    },
+    "lambdaSource": "Poisson",
+    "lambdasBlend": {
+      "home": 1.69,
+      "away": 0.904
+    },
+    "firstGoalSource": "Blend Poisson+xG",
+    "sample": {
+      "home": 6,
+      "away": 6
+    },
+    "standings": {
+      "Leeds United FC": {
+        "position": 6,
+        "team": "Leeds United FC",
+        "played": 15,
+        "won": 6,
+        "drawn": 6,
+        "lost": 3,
+        "goalsFor": 19,
+        "goalsAgainst": 12,
+        "goalDifference": 7,
+        "points": 24,
+        "form": null
+      },
+      "Fulham FC": {
+        "position": 16,
+        "team": "Fulham FC",
+        "played": 15,
+        "won": 2,
+        "drawn": 7,
+        "lost": 6,
+        "goalsFor": 15,
+        "goalsAgainst": 20,
+        "goalDifference": -5,
+        "points": 13,
+        "form": null
+      }
+    },
+    "scorers": {
+      "updatedAt": "2026-12-13T21:15:22.402Z",
+      "provider": "Bzzoiro + Football-Data.org",
+      "fallbackSource": null,
+      "scorerSource": "leaderboard"
+    },
+    "resultsWindowDays": 180,
+    "weather": {
+      "sampledAt": "2026-12-19T15:00:00Z",
+      "source": "bzzoiro"
+    },
+    "discipline": {
+      "updatedAt": "2026-12-13T21:15:22.402Z",
+      "provider": "Bzzoiro + Football-Data.org"
+    },
+    "history": {
+      "rows": 585
+    },
+    "venue": {
+      "city": "Leeds",
+      "tz": "Europe/London"
+    }
+  },
+  "markets": {
+    "oneX2": {
+      "home": 0.588,
+      "draw": 0.258,
+      "away": 0.154
+    },
+    "doubleChance": {
+      "12": 0.742,
+      "1X": 0.846,
+      "X2": 0.412
+    },
+    "dnb": {
+      "home": 0.793,
+      "away": 0.207
+    },
+    "totals": {
+      "over15": 0.719,
+      "under15": 0.281,
+      "over25": 0.45,
+      "under25": 0.55,
+      "over35": 0.237,
+      "under35": 0.763
+    },
+    "btts": {
+      "yes": 0.45,
+      "no": 0.55
+    },
+    "cleanSheet": {
+      "home": 0.464,
+      "away": 0.181
+    },
+    "exactScores": [
+      {
+        "home": 1,
+        "away": 0,
+        "p": 0.133
+      },
+      {
+        "home": 2,
+        "away": 0,
+        "p": 0.123
+      },
+      {
+        "home": 1,
+        "away": 1,
+        "p": 0.121
+      },
+      {
+        "home": 0,
+        "away": 0,
+        "p": 0.095
+      },
+      {
+        "home": 2,
+        "away": 1,
+        "p": 0.094
+      }
+    ]
+  },
+  "firstGoal": {
+    "lambdaTotal": 2.59,
+    "noGoal": 0.075,
+    "bands": [
+      {
+        "from": 0,
+        "to": 15,
+        "p": 0.351
+      },
+      {
+        "from": 15,
+        "to": 30,
+        "p": 0.228
+      },
+      {
+        "from": 30,
+        "to": 45,
+        "p": 0.148
+      },
+      {
+        "from": 45,
+        "to": 60,
+        "p": 0.096
+      },
+      {
+        "from": 60,
+        "to": 75,
+        "p": 0.062
+      },
+      {
+        "from": 75,
+        "to": 90,
+        "p": 0.04
+      }
+    ],
+    "firstHome": 0.603,
+    "firstAway": 0.322
+  },
+  "scorers": {
+    "home": [
+      {
+        "player": "Dominic Calvert-Lewin",
+        "goals": 7,
+        "matches": 15,
+        "share": 0.368,
+        "rate": 0.62,
+        "anytime": 0.463,
+        "first": 0.24
+      },
+      {
+        "player": "Noah Okafor",
+        "goals": 4,
+        "matches": 13,
+        "share": 0.211,
+        "rate": 0.36,
+        "anytime": 0.3,
+        "first": 0.138
+      }
+    ],
+    "away": [
+      {
+        "player": "Rodrigo Muniz",
+        "goals": 4,
+        "matches": 15,
+        "share": 0.267,
+        "rate": 0.24,
+        "anytime": 0.214,
+        "first": 0.093
+      }
+    ]
+  },
+  "hasScorers": true,
+  "method": "poisson-blend-v1",
+  "provider": {
+    "oneX2": {
+      "home": 0.52,
+      "draw": 0.259,
+      "away": 0.22,
+      "predicted": "H"
+    },
+    "xg": {
+      "home": 1.67,
+      "away": 1.04
+    },
+    "over15": 0.723,
+    "over25": 0.485,
+    "over35": 0.281,
+    "btts": 0.513,
+    "score": "1-1",
+    "cornersOver95": 0.488,
+    "recommendations": {
+      "favorite": "H",
+      "favoriteProb": 0.52,
+      "over25": false,
+      "btts": false
+    },
+    "confidence": 0.5203,
+    "model": "dc-blend-v1",
+    "capturedAt": "2026-12-13T21:15:35.324Z",
+    "source": "Bzzoiro"
+  },
+  "afPrediction": null,
+  "afOdds": null,
+  "xgMarkets": {
+    "oneX2": {
+      "home": 0.509,
+      "draw": 0.266,
+      "away": 0.224
+    },
+    "doubleChance": {
+      "12": 0.734,
+      "1X": 0.776,
+      "X2": 0.491
+    },
+    "dnb": {
+      "home": 0.694,
+      "away": 0.306
+    },
+    "totals": {
+      "over15": 0.765,
+      "under15": 0.235,
+      "over25": 0.509,
+      "under25": 0.491,
+      "over35": 0.288,
+      "under35": 0.712
+    },
+    "btts": {
+      "yes": 0.536,
+      "no": 0.464
+    },
+    "cleanSheet": {
+      "home": 0.353,
+      "away": 0.188
+    },
+    "exactScores": [
+      {
+        "home": 1,
+        "away": 1,
+        "p": 0.125,
+        "share": 0.25406504065040647
+      },
+      {
+        "home": 1,
+        "away": 0,
+        "p": 0.1,
+        "share": 0.2032520325203252
+      },
+      {
+        "home": 2,
+        "away": 1,
+        "p": 0.096,
+        "share": 0.19512195121951217
+      },
+      {
+        "home": 2,
+        "away": 0,
+        "p": 0.093,
+        "share": 0.1890243902439024
+      },
+      {
+        "home": 0,
+        "away": 0,
+        "p": 0.078,
+        "share": 0.15853658536585363
+      }
+    ],
+    "providerPick": {
+      "home": 1,
+      "away": 1
+    },
+    "method": "poisson-xg-bzzoiro-v1",
+    "source": "derivado-xG-Bzzoiro"
+  },
+  "market": null,
+  "h2h": {
+    "totalMatches": 24,
+    "homeWins": 7,
+    "draws": 7,
+    "awayWins": 10,
+    "avgTotalGoals": 2.2083333333333335,
+    "recent": [
+      {
+        "eventId": 214,
+        "date": "2026-01-17T15:00:00+00:00",
+        "home": "Leeds United",
+        "away": "Fulham",
+        "homeTeamId": 19,
+        "awayTeamId": 6,
+        "homeScore": 1,
+        "awayScore": 0
+      },
+      {
+        "eventId": 35,
+        "date": "2025-09-13T14:00:00+00:00",
+        "home": "Fulham",
+        "away": "Leeds United",
+        "homeTeamId": 6,
+        "awayTeamId": 19,
+        "homeScore": 1,
+        "awayScore": 0
+      },
+      {
+        "eventId": 317232,
+        "date": "2023-04-22T11:30:00+00:00",
+        "home": "Fulham",
+        "away": "Leeds United",
+        "homeTeamId": 6,
+        "awayTeamId": 19,
+        "homeScore": 2,
+        "awayScore": 1
+      },
+      {
+        "eventId": 253883,
+        "date": "2023-02-28T19:45:00+00:00",
+        "home": "Fulham",
+        "away": "Leeds United",
+        "homeTeamId": 6,
+        "awayTeamId": 19,
+        "homeScore": 2,
+        "awayScore": 0
+      },
+      {
+        "eventId": 317040,
+        "date": "2022-10-23T13:00:00+00:00",
+        "home": "Leeds United",
+        "away": "Fulham",
+        "homeTeamId": 19,
+        "awayTeamId": 6,
+        "homeScore": 2,
+        "awayScore": 3
+      }
+    ],
+    "source": "Bzzoiro"
+  },
+  "discipline": {
+    "method": "stats-ratings-v1",
+    "home": {
+      "yellowOver35": null,
+      "redAnytime": null,
+      "foulsAvg": null
+    },
+    "away": {
+      "yellowOver35": null,
+      "redAnytime": null,
+      "foulsAvg": null
+    },
+    "sample": {
+      "scorers": 50,
+      "historyRows": 585
+    },
+    "source": "GoatLab",
+    "expectedTotal": 3.9
+  },
+  "setPieces": {
+    "method": "stats-ratings-v1",
+    "cornersOver95": null,
+    "shots": null,
+    "xgTotal": null,
+    "sample": {
+      "historyRows": 585
+    },
+    "source": "GoatLab",
+    "expectedTotal": 9.3
+  },
+  "statsForecast": {
+    "method": "stats-ratings-v2",
+    "home": {
+      "shots": 13.28,
+      "shotsOnTarget": 3.93,
+      "xg": 1.67,
+      "corners": 4.61,
+      "fouls": 11.72,
+      "yellowCards": 1.87,
+      "redCards": 0.1,
+      "offsides": 2.06,
+      "possession": 48.6
+    },
+    "away": {
+      "shots": 12.78,
+      "shotsOnTarget": 4.37,
+      "xg": 1.04,
+      "corners": 4.73,
+      "fouls": 11.31,
+      "yellowCards": 2,
+      "redCards": 0.1,
+      "offsides": 2.11,
+      "possession": 51.4
+    },
+    "sample": {
+      "home": 10,
+      "away": 10
+    },
+    "coverage": {
+      "home": {
+        "possession": 10,
+        "shots": 10,
+        "shotsOnTarget": 10,
+        "xg": 10,
+        "corners": 10,
+        "fouls": 10,
+        "yellowCards": 10,
+        "redCards": 9,
+        "offsides": 10
+      },
+      "away": {
+        "possession": 10,
+        "shots": 10,
+        "shotsOnTarget": 10,
+        "xg": 10,
+        "corners": 10,
+        "fouls": 10,
+        "yellowCards": 10,
+        "redCards": 9,
+        "offsides": 9
+      }
+    },
+    "league": {
+      "possession": 50,
+      "shots": 13.84,
+      "shotsOnTarget": 4.4,
+      "xg": 1.47,
+      "corners": 4.88,
+      "fouls": 11.5,
+      "yellowCards": 2.08,
+      "redCards": 0.15,
+      "offsides": 1.87
+    },
+    "sources": {
+      "home": {
+        "shots": "Bzzoiro",
+        "shotsOnTarget": "Bzzoiro",
+        "xg": "Bzzoiro",
+        "corners": "Bzzoiro",
+        "fouls": "Bzzoiro",
+        "yellowCards": "Bzzoiro",
+        "redCards": "Bzzoiro",
+        "offsides": "Bzzoiro",
+        "possession": "Bzzoiro"
+      },
+      "away": {
+        "shots": "Bzzoiro",
+        "shotsOnTarget": "Bzzoiro",
+        "xg": "Bzzoiro",
+        "corners": "Bzzoiro",
+        "fouls": "Bzzoiro",
+        "yellowCards": "Bzzoiro",
+        "redCards": "Bzzoiro",
+        "offsides": "Bzzoiro",
+        "possession": "Bzzoiro"
+      }
+    },
+    "origins": [
+      "Bzzoiro"
+    ],
+    "xgSource": "Bzzoiro",
+    "shortSample": false,
+    "source": "Bzzoiro"
+  },
+  "dominance": {
+    "method": "dominance-v1",
+    "cornersDuel": {
+      "home": 0.418,
+      "draw": 0.132,
+      "away": 0.449
+    },
+    "cardsDuel": {
+      "home": 0.369,
+      "draw": 0.21,
+      "away": 0.42
+    },
+    "lastGoal": {
+      "home": 0.603,
+      "away": 0.322,
+      "noGoal": 0.075
+    },
+    "cornerRace": {
+      "3": {
+        "home": 0.488,
+        "away": 0.512
+      },
+      "5": {
+        "home": 0.484,
+        "away": 0.516
+      },
+      "7": {
+        "home": 0.481,
+        "away": 0.519
+      }
+    },
+    "cornerMargin": {
+      "home3plus": 0.192,
+      "home12": 0.226,
+      "level": 0.132,
+      "away12": 0.235,
+      "away3plus": 0.214
+    },
+    "source": "GoatLab"
+  },
+  "weatherVenue": {
+    "weather": {
+      "temp": null,
+      "precipitation": null,
+      "weathercode": null,
+      "wind": 21.3,
+      "condition": "rain",
+      "sampledAt": "2026-12-19T15:00:00Z",
+      "source": "bzzoiro"
+    },
+    "venue": {
+      "stadium": "Elland Road",
+      "city": "Leeds",
+      "capacity": 37890,
+      "tz": "Europe/London"
+    },
+    "referee": null,
+    "pitch": null,
+    "attendance": null,
+    "derby": null,
+    "neutral": null,
+    "travelKm": null
+  },
+  "availability": {
+    "status": null,
+    "unavailablePlayers": null,
+    "source": null
+  },
+  "context": {
+    "home": {
+      "team": "Leeds United FC",
+      "recentSample": 5,
+      "debut": false,
+      "cleanSheets": {
+        "value": 2,
+        "sample": 5
+      },
+      "biggestWin": {
+        "value": 3,
+        "sample": 5
+      },
+      "unbeaten": {
+        "value": 2,
+        "sample": 5
+      },
+      "season": {
+        "position": 6,
+        "played": 15,
+        "gf": 19,
+        "ga": 12,
+        "provider": null
+      },
+      "player": {
+        "name": "Dominic Calvert-Lewin",
+        "detail": "7 goles en 15 partidos",
+        "source": "líder del equipo en la temporada"
+      }
+    },
+    "away": {
+      "team": "Fulham FC",
+      "recentSample": 5,
+      "debut": false,
+      "cleanSheets": {
+        "value": 0,
+        "sample": 5
+      },
+      "biggestWin": null,
+      "unbeaten": {
+        "value": 0,
+        "sample": 5
+      },
+      "season": {
+        "position": 16,
+        "played": 15,
+        "gf": 15,
+        "ga": 20,
+        "provider": null
+      },
+      "player": {
+        "name": "Rodrigo Muniz",
+        "detail": "4 goles en 15 partidos",
+        "source": "líder del equipo en la temporada"
+      }
+    }
+  },
+  "llmReview": {
+    "flag": false,
+    "note": null,
+    "provider": "AGNES",
+    "model": "agnes-3.0-flash",
+    "generatedAt": "2026-12-13T21:17:09.741Z"
+  }
+}
