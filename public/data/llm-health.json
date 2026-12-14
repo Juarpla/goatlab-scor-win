@@ -1,22 +1,6 @@
 {
-  "updatedAt": "2026-12-14T14:07:54.486Z",
+  "updatedAt": "2026-12-14T14:09:23.310Z",
   "runs": [
-    {
-      "at": "2026-12-06T15:33:14.157Z",
-      "matchId": "fd-575414",
-      "attempts": 1,
-      "failures": [],
-      "ok": {
-        "provider": "AGNES",
-        "model": "agnes-3.0-flash"
-      },
-      "usage": null,
-      "charged": false,
-      "truncated": false,
-      "maxTokens": 40000,
-      "batchSize": 2,
-      "callId": "9801e101-f0f2-43bb-a081-7723cf36dce9"
-    },
     {
       "at": "2026-12-06T15:33:35.120Z",
       "matchId": "fd-575413",
@@ -6462,6 +6446,40 @@
       "maxTokens": 15000,
       "batchSize": 1,
       "callId": "0dc1939c-3e3f-4b6a-8da2-cc98419e34a3"
+    },
+    {
+      "at": "2026-12-14T14:09:23.306Z",
+      "task": "shorts",
+      "matchId": "sevilla-vs-real-racing-club-2026-12-19",
+      "attempts": 1,
+      "failures": [
+        {
+          "provider": "AGNES",
+          "model": "agnes-3.0-flash",
+          "kind": "validation",
+          "reason": "guion 2: falta Real Racing Club de Santander; guion 4: falta Real Racing Club de Santander; guion 5: 4 cifras, máximo 3; guion 6: falta Sevilla FC; guion 6: el cero no se escribe en dígitos; guion 7: 4 cifras, máximo 3; guion 8: falta Real Racing Club de Santander; guion 9: falta Real Racing Club de Santander",
+          "truncated": false,
+          "usage": {
+            "inputTokens": 7888,
+            "outputTokens": 2444
+          },
+          "retryAfterMs": 0,
+          "latencyMs": 7514
+        }
+      ],
+      "ok": {
+        "provider": "AGNES",
+        "model": "agnes-3.0-flash",
+        "latencyMs": 6862
+      },
+      "usage": {
+        "inputTokens": 10334,
+        "outputTokens": 2359
+      },
+      "truncated": false,
+      "maxTokens": 131072,
+      "batchSize": 1,
+      "callId": "795892d4-eb36-4085-be4a-b8a28c910934"
     }
   ]
 }
