@@ -1,158 +1,6 @@
 {
-  "updatedAt": "2026-12-15T01:30:19.306Z",
+  "updatedAt": "2026-12-15T14:02:39.100Z",
   "runs": [
-    {
-      "at": "2026-12-07T08:27:20.801Z",
-      "task": "shorts",
-      "matchId": "manchester-united-vs-rb-leipzig-2026-12-08",
-      "attempts": 2,
-      "failures": [
-        {
-          "provider": "AGNES",
-          "model": "agnes-3.0-flash",
-          "kind": "validation",
-          "reason": "guion 1: 5 cifras, máximo 3; guion 2: falta Manchester United FC; guion 2: falta RB Leipzig; guion 2: el cero no se escribe en dígitos; guion 2: 5 cifras, máximo 3; guion 4: falta RB Leipzig; guion 6: falta Manchester United FC; guion 7: falta RB Leipzig",
-          "truncated": false,
-          "usage": {
-            "inputTokens": 7423,
-            "outputTokens": 1835
-          },
-          "retryAfterMs": 0,
-          "latencyMs": 6665
-        },
-        {
-          "provider": "AGNES",
-          "model": "agnes-3.0-flash",
-          "kind": "validation",
-          "reason": "guion 1: proyección fuera de rango",
-          "truncated": false,
-          "usage": {
-            "inputTokens": 9687,
-            "outputTokens": 1605
-          },
-          "retryAfterMs": 0,
-          "latencyMs": 4930
-        },
-        {
-          "provider": "AGNES",
-          "model": "agnes-3.0-flash",
-          "kind": "validation",
-          "reason": "guion 1: proyección fuera de rango; guion 1: 5 cifras, máximo 3",
-          "truncated": false,
-          "usage": {
-            "inputTokens": 9377,
-            "outputTokens": 345
-          },
-          "retryAfterMs": 0,
-          "latencyMs": 1370
-        },
-        {
-          "provider": "MISTRAL",
-          "model": "ministral-8b-2512",
-          "kind": "validation",
-          "reason": "guion 2: el cero no se escribe en dígitos; guion 3: 5 cifras, máximo 3; guion 5: 4 cifras, máximo 3; guion 8: falta RB Leipzig; guion 8: 4 cifras, máximo 3; guion 9: 5 cifras, máximo 3",
-          "truncated": false,
-          "usage": {
-            "inputTokens": 7557,
-            "outputTokens": 2423
-          },
-          "retryAfterMs": 0,
-          "latencyMs": 33028
-        },
-        {
-          "provider": "MISTRAL",
-          "model": "ministral-8b-2512",
-          "kind": "validation",
-          "reason": "guion 2: el cero no se escribe en dígitos; guion 3: 4 cifras, máximo 3; guion 5: la narración debe tener al menos un golpe picante; guion 5: 43 palabras, mínimo 55; guion 8: la narración debe tener al menos un golpe picante; guion 8: 4 cifras, máximo 3; guion 8: 49 palabras, mínimo 55; guion 9: 5 cifras, máximo 3",
-          "truncated": false,
-          "usage": {
-            "inputTokens": 10139,
-            "outputTokens": 1111
-          },
-          "retryAfterMs": 0,
-          "latencyMs": 9794
-        },
-        {
-          "provider": "MISTRAL",
-          "model": "ministral-8b-2512",
-          "kind": "validation",
-          "reason": "guion 2: el cero no se escribe en dígitos; guion 2: 4 cifras, máximo 3; guion 3: 4 cifras, máximo 3; guion 8: 6 cifras, máximo 3; guion 9: 4 cifras, máximo 3",
-          "truncated": false,
-          "usage": {
-            "inputTokens": 10023,
-            "outputTokens": 1271
-          },
-          "retryAfterMs": 0,
-          "latencyMs": 10660
-        },
-        {
-          "provider": "WORKERS_AI",
-          "model": "@cf/zai-org/glm-4.7-flash",
-          "kind": "transport",
-          "reason": "HTTP 408",
-          "truncated": false,
-          "usage": null,
-          "retryAfterMs": 0,
-          "latencyMs": 235208
-        },
-        {
-          "provider": "AGNES",
-          "model": "agnes-3.0-flash",
-          "kind": "validation",
-          "reason": "guion 2: falta Manchester United FC; guion 2: falta RB Leipzig; guion 5: 54 palabras, mínimo 55; guion 6: falta Manchester United FC; guion 6: 4 cifras, máximo 3; guion 7: falta RB Leipzig; guion 8: falta RB Leipzig",
-          "truncated": false,
-          "usage": {
-            "inputTokens": 7423,
-            "outputTokens": 2723
-          },
-          "retryAfterMs": 0,
-          "latencyMs": 7241
-        }
-      ],
-      "ok": {
-        "provider": "AGNES",
-        "model": "agnes-3.0-flash",
-        "latencyMs": 3665
-      },
-      "usage": {
-        "inputTokens": 9466,
-        "outputTokens": 1379
-      },
-      "truncated": false,
-      "maxTokens": 131072,
-      "batchSize": 1,
-      "callId": "7966487f-4e35-4bbf-824a-e82ff7d7a51f"
-    },
-    {
-      "at": "2026-12-07T08:27:27.515Z",
-      "task": "image-prompts",
-      "matchId": "aston-villa-vs-paris-saint-germain-2026-12-08",
-      "instructionVersion": "12ad6002325eda4f8bc9df218cfac46afb8d94724c8d16596a588a4e395327f9",
-      "ok": {
-        "provider": "AGNES",
-        "model": "agnes-3.0-flash"
-      },
-      "failures": [],
-      "usage": {
-        "inputTokens": 3027,
-        "outputTokens": 1939
-      }
-    },
-    {
-      "at": "2026-12-07T08:27:35.015Z",
-      "task": "image-prompts",
-      "matchId": "manchester-united-vs-rb-leipzig-2026-12-08",
-      "instructionVersion": "12ad6002325eda4f8bc9df218cfac46afb8d94724c8d16596a588a4e395327f9",
-      "ok": {
-        "provider": "AGNES",
-        "model": "agnes-3.0-flash"
-      },
-      "failures": [],
-      "usage": {
-        "inputTokens": 2885,
-        "outputTokens": 1846
-      }
-    },
     {
       "at": "2026-12-07T08:27:43.996Z",
       "task": "image-prompts",
@@ -6225,6 +6073,133 @@
         "inputTokens": 2941,
         "outputTokens": 1901
       }
+    },
+    {
+      "at": "2026-12-15T13:56:45.383Z",
+      "matchId": "fd-564791",
+      "attempts": 1,
+      "failures": [],
+      "ok": {
+        "provider": "AGNES",
+        "model": "agnes-3.0-flash"
+      },
+      "usage": {
+        "inputTokens": 1427,
+        "outputTokens": 1348
+      },
+      "truncated": false,
+      "maxTokens": 15000,
+      "batchSize": 1,
+      "callId": "b9974407-6994-4b62-925b-bbd94b8ccbf3"
+    },
+    {
+      "at": "2026-12-15T13:56:56.856Z",
+      "matchId": "fd-560700",
+      "attempts": 1,
+      "failures": [],
+      "ok": {
+        "provider": "AGNES",
+        "model": "agnes-3.0-flash"
+      },
+      "usage": {
+        "inputTokens": 1429,
+        "outputTokens": 1024
+      },
+      "truncated": false,
+      "maxTokens": 15000,
+      "batchSize": 1,
+      "callId": "29681f28-1ca0-44c0-9a43-a05e16c655fd"
+    },
+    {
+      "at": "2026-12-15T14:02:32.526Z",
+      "matchId": "fd-564792",
+      "attempts": 2,
+      "failures": [
+        {
+          "provider": "AGNES",
+          "model": "agnes-3.0-flash",
+          "kind": "validation",
+          "reason": "Análisis inválido",
+          "truncated": false,
+          "usage": {
+            "inputTokens": 1447,
+            "outputTokens": 1013
+          },
+          "retryAfterMs": 0,
+          "latencyMs": 4561
+        },
+        {
+          "provider": "MISTRAL",
+          "model": "codestral-2508",
+          "kind": "validation",
+          "reason": "Análisis inválido",
+          "truncated": false,
+          "usage": {
+            "inputTokens": 1398,
+            "outputTokens": 1333
+          },
+          "retryAfterMs": 0,
+          "latencyMs": 8926
+        },
+        {
+          "provider": "WORKERS_AI",
+          "model": "@cf/zai-org/glm-4.7-flash",
+          "kind": "transport",
+          "reason": "The operation was aborted due to timeout",
+          "truncated": false,
+          "usage": null,
+          "retryAfterMs": 0,
+          "latencyMs": 180002
+        },
+        {
+          "provider": "AGNES",
+          "model": "agnes-3.0-flash",
+          "kind": "validation",
+          "reason": "Análisis inválido",
+          "truncated": false,
+          "usage": {
+            "inputTokens": 1447,
+            "outputTokens": 1350
+          },
+          "retryAfterMs": 0,
+          "latencyMs": 5050
+        },
+        {
+          "provider": "MISTRAL",
+          "model": "codestral-2508",
+          "kind": "validation",
+          "reason": "Análisis inválido",
+          "truncated": false,
+          "usage": {
+            "inputTokens": 1398,
+            "outputTokens": 1545
+          },
+          "retryAfterMs": 0,
+          "latencyMs": 11367
+        },
+        {
+          "provider": "WORKERS_AI",
+          "model": "@cf/zai-org/glm-4.7-flash",
+          "kind": "validation",
+          "reason": "Análisis inválido",
+          "truncated": false,
+          "usage": {
+            "inputTokens": 1313,
+            "outputTokens": 6353
+          },
+          "retryAfterMs": 0,
+          "latencyMs": 83901
+        }
+      ],
+      "ok": null,
+      "usage": {
+        "inputTokens": 1313,
+        "outputTokens": 6353
+      },
+      "truncated": false,
+      "maxTokens": 15000,
+      "batchSize": 1,
+      "callId": null
     }
   ]
 }
