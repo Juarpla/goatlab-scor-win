@@ -1,0 +1,633 @@
+{
+  "id": "fd-564795",
+  "home": "Rayo Vallecano de Madrid",
+  "away": "Málaga CF",
+  "competition": "laliga",
+  "kickoff": "2026-12-20T13:00:00Z",
+  "updatedAt": "2026-12-15T01:16:57.061Z",
+  "schemaVersion": 5,
+  "inputs": {
+    "lambdas": {
+      "home": 2.16,
+      "away": 1.227
+    },
+    "lambdaSource": "Poisson",
+    "lambdasBlend": {
+      "home": 1.95,
+      "away": 1.244
+    },
+    "firstGoalSource": "Blend Poisson+xG",
+    "sample": {
+      "home": 6,
+      "away": 6
+    },
+    "standings": {
+      "Rayo Vallecano de Madrid": {
+        "position": 14,
+        "team": "Rayo Vallecano de Madrid",
+        "played": 16,
+        "won": 5,
+        "drawn": 3,
+        "lost": 8,
+        "goalsFor": 18,
+        "goalsAgainst": 30,
+        "goalDifference": -12,
+        "points": 18,
+        "form": null
+      },
+      "Málaga CF": {
+        "position": 20,
+        "team": "Málaga CF",
+        "played": 16,
+        "won": 0,
+        "drawn": 5,
+        "lost": 11,
+        "goalsFor": 13,
+        "goalsAgainst": 40,
+        "goalDifference": -27,
+        "points": 5,
+        "form": null
+      }
+    },
+    "scorers": {
+      "updatedAt": "2026-12-15T01:16:28.289Z",
+      "provider": "Bzzoiro + Football-Data.org",
+      "fallbackSource": null,
+      "scorerSource": "leaderboard"
+    },
+    "resultsWindowDays": 180,
+    "weather": {
+      "sampledAt": "2026-12-20T13:00:00Z",
+      "source": "bzzoiro"
+    },
+    "discipline": {
+      "updatedAt": "2026-12-15T01:16:28.289Z",
+      "provider": "Bzzoiro + Football-Data.org"
+    },
+    "history": {
+      "rows": 586
+    },
+    "venue": {
+      "city": "Madrid",
+      "tz": "Europe/Madrid"
+    }
+  },
+  "markets": {
+    "oneX2": {
+      "home": 0.577,
+      "draw": 0.222,
+      "away": 0.201
+    },
+    "doubleChance": {
+      "12": 0.778,
+      "1X": 0.799,
+      "X2": 0.423
+    },
+    "dnb": {
+      "home": 0.742,
+      "away": 0.258
+    },
+    "totals": {
+      "over15": 0.861,
+      "under15": 0.139,
+      "over25": 0.658,
+      "under25": 0.342,
+      "over35": 0.439,
+      "under35": 0.561
+    },
+    "btts": {
+      "yes": 0.634,
+      "no": 0.366
+    },
+    "cleanSheet": {
+      "home": 0.293,
+      "away": 0.115
+    },
+    "exactScores": [
+      {
+        "home": 1,
+        "away": 1,
+        "p": 0.099
+      },
+      {
+        "home": 2,
+        "away": 1,
+        "p": 0.097
+      },
+      {
+        "home": 2,
+        "away": 0,
+        "p": 0.079
+      },
+      {
+        "home": 3,
+        "away": 1,
+        "p": 0.07
+      },
+      {
+        "home": 1,
+        "away": 0,
+        "p": 0.064
+      }
+    ]
+  },
+  "firstGoal": {
+    "lambdaTotal": 3.19,
+    "noGoal": 0.041,
+    "bands": [
+      {
+        "from": 0,
+        "to": 15,
+        "p": 0.413
+      },
+      {
+        "from": 15,
+        "to": 30,
+        "p": 0.242
+      },
+      {
+        "from": 30,
+        "to": 45,
+        "p": 0.142
+      },
+      {
+        "from": 45,
+        "to": 60,
+        "p": 0.084
+      },
+      {
+        "from": 60,
+        "to": 75,
+        "p": 0.049
+      },
+      {
+        "from": 75,
+        "to": 90,
+        "p": 0.029
+      }
+    ],
+    "firstHome": 0.585,
+    "firstAway": 0.374
+  },
+  "scorers": {
+    "home": [
+      {
+        "player": "Sergio Camello",
+        "goals": 7,
+        "matches": 15,
+        "share": 0.389,
+        "rate": 0.76,
+        "anytime": 0.532,
+        "first": 0.238
+      },
+      {
+        "player": "Álvaro García",
+        "goals": 4,
+        "matches": 15,
+        "share": 0.222,
+        "rate": 0.43,
+        "anytime": 0.351,
+        "first": 0.136
+      },
+      {
+        "player": "Jorge de Frutos",
+        "goals": 4,
+        "matches": 14,
+        "share": 0.222,
+        "rate": 0.43,
+        "anytime": 0.351,
+        "first": 0.136
+      }
+    ],
+    "away": [
+      {
+        "player": "Adrián Niño",
+        "goals": 7,
+        "matches": 12,
+        "share": 0.538,
+        "rate": 0.67,
+        "anytime": 0.488,
+        "first": 0.21
+      }
+    ]
+  },
+  "hasScorers": true,
+  "method": "poisson-blend-v1",
+  "provider": {
+    "oneX2": {
+      "home": 0.575,
+      "draw": 0.235,
+      "away": 0.19,
+      "predicted": "H"
+    },
+    "xg": {
+      "home": 1.74,
+      "away": 1.26
+    },
+    "over15": 0.772,
+    "over25": 0.5539999999999999,
+    "over35": 0.34600000000000003,
+    "btts": 0.5429999999999999,
+    "score": "1-1",
+    "cornersOver95": 0.5379999999999999,
+    "recommendations": {
+      "favorite": "H",
+      "favoriteProb": 0.575,
+      "over25": false,
+      "btts": false
+    },
+    "confidence": 0.5752,
+    "model": "dc-blend-v1",
+    "capturedAt": "2026-12-15T01:16:49.809Z",
+    "source": "Bzzoiro"
+  },
+  "afPrediction": null,
+  "afOdds": null,
+  "xgMarkets": {
+    "oneX2": {
+      "home": 0.476,
+      "draw": 0.257,
+      "away": 0.267
+    },
+    "doubleChance": {
+      "12": 0.743,
+      "1X": 0.733,
+      "X2": 0.524
+    },
+    "dnb": {
+      "home": 0.641,
+      "away": 0.359
+    },
+    "totals": {
+      "over15": 0.812,
+      "under15": 0.188,
+      "over25": 0.577,
+      "under25": 0.423,
+      "over35": 0.353,
+      "under35": 0.647
+    },
+    "btts": {
+      "yes": 0.602,
+      "no": 0.398
+    },
+    "cleanSheet": {
+      "home": 0.284,
+      "away": 0.176
+    },
+    "exactScores": [
+      {
+        "home": 1,
+        "away": 1,
+        "p": 0.119,
+        "share": 0.27419354838709675
+      },
+      {
+        "home": 2,
+        "away": 1,
+        "p": 0.095,
+        "share": 0.21889400921658986
+      },
+      {
+        "home": 1,
+        "away": 0,
+        "p": 0.076,
+        "share": 0.17511520737327188
+      },
+      {
+        "home": 2,
+        "away": 0,
+        "p": 0.075,
+        "share": 0.1728110599078341
+      },
+      {
+        "home": 1,
+        "away": 2,
+        "p": 0.069,
+        "share": 0.15898617511520738
+      }
+    ],
+    "providerPick": {
+      "home": 1,
+      "away": 1
+    },
+    "method": "poisson-xg-bzzoiro-v1",
+    "source": "derivado-xG-Bzzoiro"
+  },
+  "market": null,
+  "h2h": {
+    "totalMatches": 26,
+    "homeWins": 12,
+    "draws": 5,
+    "awayWins": 9,
+    "avgTotalGoals": 3.0384615384615383,
+    "recent": [
+      {
+        "eventId": 283959,
+        "date": "2021-02-21T20:00:00+00:00",
+        "home": "Málaga CF",
+        "away": "Rayo Vallecano",
+        "homeTeamId": 1259,
+        "awayTeamId": 40,
+        "homeScore": 2,
+        "awayScore": 0
+      },
+      {
+        "eventId": 283709,
+        "date": "2020-10-03T19:00:00+00:00",
+        "home": "Rayo Vallecano",
+        "away": "Málaga CF",
+        "homeTeamId": 40,
+        "awayTeamId": 1259,
+        "homeScore": 4,
+        "awayScore": 0
+      },
+      {
+        "eventId": 295462,
+        "date": "2020-07-02T19:45:00+00:00",
+        "home": "Rayo Vallecano",
+        "away": "Málaga CF",
+        "homeTeamId": 40,
+        "awayTeamId": 1259,
+        "homeScore": 0,
+        "awayScore": 0
+      },
+      {
+        "eventId": 295110,
+        "date": "2019-09-17T17:00:00+00:00",
+        "home": "Málaga CF",
+        "away": "Rayo Vallecano",
+        "homeTeamId": 1259,
+        "awayTeamId": 40,
+        "homeScore": 1,
+        "awayScore": 1
+      },
+      {
+        "eventId": 381352,
+        "date": "2016-04-20T18:45:00+00:00",
+        "home": "Málaga CF",
+        "away": "Rayo Vallecano",
+        "homeTeamId": 1259,
+        "awayTeamId": 40,
+        "homeScore": 1,
+        "awayScore": 1
+      }
+    ],
+    "source": "Bzzoiro"
+  },
+  "discipline": {
+    "method": "stats-ratings-v1",
+    "home": {
+      "yellowOver35": null,
+      "redAnytime": null,
+      "foulsAvg": null
+    },
+    "away": {
+      "yellowOver35": null,
+      "redAnytime": null,
+      "foulsAvg": null
+    },
+    "sample": {
+      "scorers": 50,
+      "historyRows": 586
+    },
+    "source": "GoatLab",
+    "expectedTotal": 4.7
+  },
+  "setPieces": {
+    "method": "stats-ratings-v1",
+    "cornersOver95": null,
+    "shots": null,
+    "xgTotal": null,
+    "sample": {
+      "historyRows": 586
+    },
+    "source": "GoatLab",
+    "expectedTotal": 9.8
+  },
+  "statsForecast": {
+    "method": "stats-ratings-v2",
+    "home": {
+      "shots": 14.99,
+      "shotsOnTarget": 5.16,
+      "xg": 1.74,
+      "corners": 4.81,
+      "fouls": 11.28,
+      "yellowCards": 2.36,
+      "redCards": 0.16,
+      "offsides": 2.22,
+      "possession": 51.19
+    },
+    "away": {
+      "shots": 13.02,
+      "shotsOnTarget": 4.48,
+      "xg": 1.26,
+      "corners": 4.94,
+      "fouls": 12.09,
+      "yellowCards": 2.3,
+      "redCards": 0.16,
+      "offsides": 2.29,
+      "possession": 48.81
+    },
+    "sample": {
+      "home": 10,
+      "away": 10
+    },
+    "coverage": {
+      "home": {
+        "possession": 10,
+        "shots": 10,
+        "shotsOnTarget": 10,
+        "xg": 10,
+        "corners": 10,
+        "fouls": 10,
+        "yellowCards": 10,
+        "redCards": 9,
+        "offsides": 9
+      },
+      "away": {
+        "possession": 10,
+        "shots": 10,
+        "shotsOnTarget": 10,
+        "xg": 10,
+        "corners": 10,
+        "fouls": 10,
+        "yellowCards": 10,
+        "redCards": 9,
+        "offsides": 10
+      }
+    },
+    "league": {
+      "possession": 50,
+      "shots": 13.63,
+      "shotsOnTarget": 4.68,
+      "xg": 1.48,
+      "corners": 4.91,
+      "fouls": 12.32,
+      "yellowCards": 2.3,
+      "redCards": 0.24,
+      "offsides": 2.15
+    },
+    "sources": {
+      "home": {
+        "shots": "Bzzoiro",
+        "shotsOnTarget": "Bzzoiro",
+        "xg": "Bzzoiro",
+        "corners": "Bzzoiro",
+        "fouls": "Bzzoiro",
+        "yellowCards": "Bzzoiro",
+        "redCards": "Bzzoiro",
+        "offsides": "Bzzoiro",
+        "possession": "Bzzoiro"
+      },
+      "away": {
+        "shots": "Bzzoiro",
+        "shotsOnTarget": "Bzzoiro",
+        "xg": "Bzzoiro",
+        "corners": "Bzzoiro",
+        "fouls": "Bzzoiro",
+        "yellowCards": "Bzzoiro",
+        "redCards": "Bzzoiro",
+        "offsides": "Bzzoiro",
+        "possession": "Bzzoiro"
+      }
+    },
+    "origins": [
+      "Bzzoiro"
+    ],
+    "xgSource": "Bzzoiro",
+    "shortSample": false,
+    "source": "Bzzoiro"
+  },
+  "dominance": {
+    "method": "dominance-v1",
+    "cornersDuel": {
+      "home": 0.419,
+      "draw": 0.129,
+      "away": 0.452
+    },
+    "cardsDuel": {
+      "home": 0.416,
+      "draw": 0.191,
+      "away": 0.394
+    },
+    "lastGoal": {
+      "home": 0.585,
+      "away": 0.374,
+      "noGoal": 0.041
+    },
+    "cornerRace": {
+      "3": {
+        "home": 0.488,
+        "away": 0.512
+      },
+      "5": {
+        "home": 0.484,
+        "away": 0.516
+      },
+      "7": {
+        "home": 0.48,
+        "away": 0.52
+      }
+    },
+    "cornerMargin": {
+      "home3plus": 0.196,
+      "home12": 0.222,
+      "level": 0.129,
+      "away12": 0.231,
+      "away3plus": 0.22
+    },
+    "source": "GoatLab"
+  },
+  "weatherVenue": {
+    "weather": {
+      "temp": null,
+      "precipitation": null,
+      "weathercode": null,
+      "wind": 3.8,
+      "condition": null,
+      "sampledAt": "2026-12-20T13:00:00Z",
+      "source": "bzzoiro"
+    },
+    "venue": {
+      "stadium": "Campo de Vallecas",
+      "city": "Madrid",
+      "capacity": 14708,
+      "tz": "Europe/Madrid"
+    },
+    "referee": null,
+    "pitch": null,
+    "attendance": null,
+    "derby": null,
+    "neutral": null,
+    "travelKm": null
+  },
+  "availability": {
+    "status": null,
+    "unavailablePlayers": null,
+    "source": null
+  },
+  "context": {
+    "home": {
+      "team": "Rayo Vallecano de Madrid",
+      "recentSample": 5,
+      "debut": false,
+      "cleanSheets": {
+        "value": 1,
+        "sample": 5
+      },
+      "biggestWin": {
+        "value": 1,
+        "sample": 5
+      },
+      "unbeaten": {
+        "value": 0,
+        "sample": 5
+      },
+      "season": {
+        "position": 14,
+        "played": 16,
+        "gf": 18,
+        "ga": 30,
+        "provider": null
+      },
+      "player": {
+        "name": "Sergio Camello",
+        "detail": "7 goles en 15 partidos",
+        "source": "líder del equipo en la temporada"
+      }
+    },
+    "away": {
+      "team": "Málaga CF",
+      "recentSample": 5,
+      "debut": false,
+      "cleanSheets": {
+        "value": 0,
+        "sample": 5
+      },
+      "biggestWin": null,
+      "unbeaten": {
+        "value": 0,
+        "sample": 5
+      },
+      "season": {
+        "position": 20,
+        "played": 16,
+        "gf": 13,
+        "ga": 40,
+        "provider": null
+      },
+      "player": {
+        "name": "Adrián Niño",
+        "detail": "7 goles en 12 partidos",
+        "source": "líder del equipo en la temporada"
+      }
+    }
+  },
+  "llmReview": {
+    "flag": false,
+    "note": "Los modelos son coherentes en señalar al Rayo Vallecano como favorito, aunque el marcador más probable del modelo Bzzoiro (1-1) contrasta con la probabilidad de victoria local. El historial de 26 partidos es limitado para un análisis a largo plazo, pero muestra una tendencia clara.",
+    "provider": "AGNES",
+    "model": "agnes-3.0-flash",
+    "generatedAt": "2026-12-15T01:22:54.688Z"
+  }
+}

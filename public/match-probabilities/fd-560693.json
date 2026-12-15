@@ -1,0 +1,636 @@
+{
+  "id": "fd-560693",
+  "home": "Brighton & Hove Albion FC",
+  "away": "Ipswich Town FC",
+  "competition": "premier",
+  "kickoff": "2026-12-20T14:00:00Z",
+  "updatedAt": "2026-12-15T01:16:57.061Z",
+  "schemaVersion": 5,
+  "inputs": {
+    "lambdas": {
+      "home": 1.53,
+      "away": 0.613
+    },
+    "lambdaSource": "Poisson",
+    "lambdasBlend": {
+      "home": 1.72,
+      "away": 0.862
+    },
+    "firstGoalSource": "Blend Poisson+xG",
+    "sample": {
+      "home": 6,
+      "away": 6
+    },
+    "standings": {
+      "Brighton & Hove Albion FC": {
+        "position": 3,
+        "team": "Brighton & Hove Albion FC",
+        "played": 15,
+        "won": 8,
+        "drawn": 3,
+        "lost": 4,
+        "goalsFor": 28,
+        "goalsAgainst": 11,
+        "goalDifference": 17,
+        "points": 27,
+        "form": null
+      },
+      "Ipswich Town FC": {
+        "position": 18,
+        "team": "Ipswich Town FC",
+        "played": 15,
+        "won": 3,
+        "drawn": 3,
+        "lost": 9,
+        "goalsFor": 18,
+        "goalsAgainst": 31,
+        "goalDifference": -13,
+        "points": 12,
+        "form": null
+      }
+    },
+    "scorers": {
+      "updatedAt": "2026-12-15T01:16:40.590Z",
+      "provider": "Bzzoiro + Football-Data.org",
+      "fallbackSource": null,
+      "scorerSource": "leaderboard"
+    },
+    "resultsWindowDays": 180,
+    "weather": {
+      "sampledAt": "2026-12-20T14:00:00Z",
+      "source": "bzzoiro"
+    },
+    "discipline": {
+      "updatedAt": "2026-12-15T01:16:40.590Z",
+      "provider": "Bzzoiro + Football-Data.org"
+    },
+    "history": {
+      "rows": 586
+    },
+    "venue": {
+      "city": "Brighton",
+      "tz": "Europe/London"
+    }
+  },
+  "markets": {
+    "oneX2": {
+      "home": 0.585,
+      "draw": 0.278,
+      "away": 0.137
+    },
+    "doubleChance": {
+      "12": 0.722,
+      "1X": 0.863,
+      "X2": 0.415
+    },
+    "dnb": {
+      "home": 0.811,
+      "away": 0.189
+    },
+    "totals": {
+      "over15": 0.642,
+      "under15": 0.358,
+      "over25": 0.362,
+      "under25": 0.638,
+      "over35": 0.17,
+      "under35": 0.83
+    },
+    "btts": {
+      "yes": 0.37,
+      "no": 0.63
+    },
+    "cleanSheet": {
+      "home": 0.542,
+      "away": 0.217
+    },
+    "exactScores": [
+      {
+        "home": 1,
+        "away": 0,
+        "p": 0.168
+      },
+      {
+        "home": 2,
+        "away": 0,
+        "p": 0.137
+      },
+      {
+        "home": 0,
+        "away": 0,
+        "p": 0.128
+      },
+      {
+        "home": 1,
+        "away": 1,
+        "p": 0.121
+      },
+      {
+        "home": 2,
+        "away": 1,
+        "p": 0.084
+      }
+    ]
+  },
+  "firstGoal": {
+    "lambdaTotal": 2.58,
+    "noGoal": 0.076,
+    "bands": [
+      {
+        "from": 0,
+        "to": 15,
+        "p": 0.35
+      },
+      {
+        "from": 15,
+        "to": 30,
+        "p": 0.227
+      },
+      {
+        "from": 30,
+        "to": 45,
+        "p": 0.148
+      },
+      {
+        "from": 45,
+        "to": 60,
+        "p": 0.096
+      },
+      {
+        "from": 60,
+        "to": 75,
+        "p": 0.063
+      },
+      {
+        "from": 75,
+        "to": 90,
+        "p": 0.041
+      }
+    ],
+    "firstHome": 0.616,
+    "firstAway": 0.309
+  },
+  "scorers": {
+    "home": [
+      {
+        "player": "Pascal Groß",
+        "goals": 5,
+        "matches": 15,
+        "share": 0.179,
+        "rate": 0.31,
+        "anytime": 0.265,
+        "first": 0.119
+      },
+      {
+        "player": "Charalampos Kostoulas",
+        "goals": 4,
+        "matches": 15,
+        "share": 0.143,
+        "rate": 0.25,
+        "anytime": 0.218,
+        "first": 0.095
+      },
+      {
+        "player": "Jack Hinshelwood",
+        "goals": 3,
+        "matches": 10,
+        "share": 0.107,
+        "rate": 0.18,
+        "anytime": 0.168,
+        "first": 0.071
+      }
+    ],
+    "away": [
+      {
+        "player": "Emersonn",
+        "goals": 3,
+        "matches": 15,
+        "share": 0.167,
+        "rate": 0.14,
+        "anytime": 0.134,
+        "first": 0.056
+      },
+      {
+        "player": "Leif Davis",
+        "goals": 3,
+        "matches": 15,
+        "share": 0.167,
+        "rate": 0.14,
+        "anytime": 0.134,
+        "first": 0.056
+      }
+    ]
+  },
+  "hasScorers": true,
+  "method": "poisson-blend-v1",
+  "provider": {
+    "oneX2": {
+      "home": 0.7040000000000001,
+      "draw": 0.17800000000000002,
+      "away": 0.11800000000000001,
+      "predicted": "H"
+    },
+    "xg": {
+      "home": 1.91,
+      "away": 1.11
+    },
+    "over15": 0.81,
+    "over25": 0.614,
+    "over35": 0.39299999999999996,
+    "btts": 0.528,
+    "score": "1-1",
+    "cornersOver95": 0.465,
+    "recommendations": {
+      "favorite": "H",
+      "favoriteProb": 0.704,
+      "over25": false,
+      "btts": false
+    },
+    "confidence": 0.7041,
+    "model": "dc-blend-v1",
+    "capturedAt": "2026-12-15T01:16:50.631Z",
+    "source": "Bzzoiro"
+  },
+  "afPrediction": null,
+  "afOdds": null,
+  "xgMarkets": {
+    "oneX2": {
+      "home": 0.55,
+      "draw": 0.243,
+      "away": 0.208
+    },
+    "doubleChance": {
+      "12": 0.757,
+      "1X": 0.792,
+      "X2": 0.45
+    },
+    "dnb": {
+      "home": 0.726,
+      "away": 0.274
+    },
+    "totals": {
+      "over15": 0.814,
+      "under15": 0.186,
+      "over25": 0.581,
+      "under25": 0.419,
+      "over35": 0.357,
+      "under35": 0.643
+    },
+    "btts": {
+      "yes": 0.581,
+      "no": 0.419
+    },
+    "cleanSheet": {
+      "home": 0.33,
+      "away": 0.148
+    },
+    "exactScores": [
+      {
+        "home": 1,
+        "away": 1,
+        "p": 0.124,
+        "share": 0.2707423580786026
+      },
+      {
+        "home": 2,
+        "away": 1,
+        "p": 0.099,
+        "share": 0.21615720524017468
+      },
+      {
+        "home": 2,
+        "away": 0,
+        "p": 0.089,
+        "share": 0.19432314410480347
+      },
+      {
+        "home": 1,
+        "away": 0,
+        "p": 0.083,
+        "share": 0.1812227074235808
+      },
+      {
+        "home": 3,
+        "away": 1,
+        "p": 0.063,
+        "share": 0.13755458515283842
+      }
+    ],
+    "providerPick": {
+      "home": 1,
+      "away": 1
+    },
+    "method": "poisson-xg-bzzoiro-v1",
+    "source": "derivado-xG-Bzzoiro"
+  },
+  "market": null,
+  "h2h": {
+    "totalMatches": 14,
+    "homeWins": 5,
+    "draws": 4,
+    "awayWins": 5,
+    "avgTotalGoals": 2.357142857142857,
+    "recent": [
+      {
+        "eventId": 306860,
+        "date": "2025-01-16T19:30:00+00:00",
+        "home": "Ipswich Town",
+        "away": "Brighton & Hove Albion",
+        "homeTeamId": 200,
+        "awayTeamId": 5,
+        "homeScore": 0,
+        "awayScore": 2
+      },
+      {
+        "eventId": 306682,
+        "date": "2024-09-14T14:00:00+00:00",
+        "home": "Brighton & Hove Albion",
+        "away": "Ipswich Town",
+        "homeTeamId": 5,
+        "awayTeamId": 200,
+        "homeScore": 0,
+        "awayScore": 0
+      },
+      {
+        "eventId": 357591,
+        "date": "2017-02-14T19:45:00+00:00",
+        "home": "Brighton & Hove Albion",
+        "away": "Ipswich Town",
+        "homeTeamId": 5,
+        "awayTeamId": 200,
+        "homeScore": 1,
+        "awayScore": 1
+      },
+      {
+        "eventId": 357324,
+        "date": "2016-09-27T18:45:00+00:00",
+        "home": "Ipswich Town",
+        "away": "Brighton & Hove Albion",
+        "homeTeamId": 200,
+        "awayTeamId": 5,
+        "homeScore": 0,
+        "awayScore": 0
+      },
+      {
+        "eventId": 373036,
+        "date": "2015-12-29T19:45:00+00:00",
+        "home": "Brighton & Hove Albion",
+        "away": "Ipswich Town",
+        "homeTeamId": 5,
+        "awayTeamId": 200,
+        "homeScore": 0,
+        "awayScore": 1
+      }
+    ],
+    "source": "Bzzoiro"
+  },
+  "discipline": {
+    "method": "stats-ratings-v1",
+    "home": {
+      "yellowOver35": null,
+      "redAnytime": null,
+      "foulsAvg": null
+    },
+    "away": {
+      "yellowOver35": null,
+      "redAnytime": null,
+      "foulsAvg": null
+    },
+    "sample": {
+      "scorers": 50,
+      "historyRows": 586
+    },
+    "source": "GoatLab",
+    "expectedTotal": 4.2
+  },
+  "setPieces": {
+    "method": "stats-ratings-v1",
+    "cornersOver95": null,
+    "shots": null,
+    "xgTotal": null,
+    "sample": {
+      "historyRows": 586
+    },
+    "source": "GoatLab",
+    "expectedTotal": 9
+  },
+  "statsForecast": {
+    "method": "stats-ratings-v2",
+    "home": {
+      "shots": 15.32,
+      "shotsOnTarget": 4.97,
+      "xg": 1.91,
+      "corners": 4.78,
+      "fouls": 12.35,
+      "yellowCards": 2.34,
+      "redCards": 0.09,
+      "offsides": 1.71,
+      "possession": 54.02
+    },
+    "away": {
+      "shots": 11.92,
+      "shotsOnTarget": 3.47,
+      "xg": 1.11,
+      "corners": 4.21,
+      "fouls": 11.07,
+      "yellowCards": 1.9,
+      "redCards": 0.09,
+      "offsides": 1.93,
+      "possession": 45.98
+    },
+    "sample": {
+      "home": 10,
+      "away": 10
+    },
+    "coverage": {
+      "home": {
+        "possession": 10,
+        "shots": 10,
+        "shotsOnTarget": 10,
+        "xg": 10,
+        "corners": 10,
+        "fouls": 10,
+        "yellowCards": 10,
+        "redCards": 10,
+        "offsides": 10
+      },
+      "away": {
+        "possession": 10,
+        "shots": 10,
+        "shotsOnTarget": 10,
+        "xg": 10,
+        "corners": 10,
+        "fouls": 10,
+        "yellowCards": 10,
+        "redCards": 8,
+        "offsides": 10
+      }
+    },
+    "league": {
+      "possession": 50,
+      "shots": 13.86,
+      "shotsOnTarget": 4.41,
+      "xg": 1.46,
+      "corners": 4.9,
+      "fouls": 11.52,
+      "yellowCards": 2.08,
+      "redCards": 0.14,
+      "offsides": 1.82
+    },
+    "sources": {
+      "home": {
+        "shots": "Bzzoiro",
+        "shotsOnTarget": "Bzzoiro",
+        "xg": "Bzzoiro",
+        "corners": "Bzzoiro",
+        "fouls": "Bzzoiro",
+        "yellowCards": "Bzzoiro",
+        "redCards": "Bzzoiro",
+        "offsides": "Bzzoiro",
+        "possession": "Bzzoiro"
+      },
+      "away": {
+        "shots": "Bzzoiro",
+        "shotsOnTarget": "Bzzoiro",
+        "xg": "Bzzoiro",
+        "corners": "Bzzoiro",
+        "fouls": "Bzzoiro",
+        "yellowCards": "Bzzoiro",
+        "redCards": "Bzzoiro",
+        "offsides": "Bzzoiro",
+        "possession": "Bzzoiro"
+      }
+    },
+    "origins": [
+      "Bzzoiro"
+    ],
+    "xgSource": "Bzzoiro",
+    "shortSample": false,
+    "source": "Bzzoiro"
+  },
+  "dominance": {
+    "method": "dominance-v1",
+    "cornersDuel": {
+      "home": 0.508,
+      "draw": 0.133,
+      "away": 0.359
+    },
+    "cardsDuel": {
+      "home": 0.484,
+      "draw": 0.197,
+      "away": 0.32
+    },
+    "lastGoal": {
+      "home": 0.616,
+      "away": 0.309,
+      "noGoal": 0.076
+    },
+    "cornerRace": {
+      "3": {
+        "home": 0.559,
+        "away": 0.441
+      },
+      "5": {
+        "home": 0.578,
+        "away": 0.422
+      },
+      "7": {
+        "home": 0.592,
+        "away": 0.408
+      }
+    },
+    "cornerMargin": {
+      "home3plus": 0.256,
+      "home12": 0.252,
+      "level": 0.133,
+      "away12": 0.21,
+      "away3plus": 0.149
+    },
+    "source": "GoatLab"
+  },
+  "weatherVenue": {
+    "weather": {
+      "temp": null,
+      "precipitation": null,
+      "weathercode": null,
+      "wind": 10.8,
+      "condition": null,
+      "sampledAt": "2026-12-20T14:00:00Z",
+      "source": "bzzoiro"
+    },
+    "venue": {
+      "stadium": "American Express Stadium",
+      "city": "Brighton",
+      "capacity": 31876,
+      "tz": "Europe/London"
+    },
+    "referee": null,
+    "pitch": null,
+    "attendance": null,
+    "derby": null,
+    "neutral": null,
+    "travelKm": null
+  },
+  "availability": {
+    "status": null,
+    "unavailablePlayers": null,
+    "source": null
+  },
+  "context": {
+    "home": {
+      "team": "Brighton & Hove Albion FC",
+      "recentSample": 5,
+      "debut": false,
+      "cleanSheets": {
+        "value": 2,
+        "sample": 5
+      },
+      "biggestWin": {
+        "value": 1,
+        "sample": 5
+      },
+      "unbeaten": {
+        "value": 3,
+        "sample": 5
+      },
+      "season": {
+        "position": 3,
+        "played": 15,
+        "gf": 28,
+        "ga": 11,
+        "provider": null
+      },
+      "player": {
+        "name": "Pascal Groß",
+        "detail": "5 goles en 15 partidos",
+        "source": "líder del equipo en la temporada"
+      }
+    },
+    "away": {
+      "team": "Ipswich Town FC",
+      "recentSample": 5,
+      "debut": false,
+      "cleanSheets": {
+        "value": 0,
+        "sample": 5
+      },
+      "biggestWin": null,
+      "unbeaten": {
+        "value": 0,
+        "sample": 5
+      },
+      "season": {
+        "position": 18,
+        "played": 15,
+        "gf": 18,
+        "ga": 31,
+        "provider": null
+      },
+      "player": {
+        "name": "Emersonn",
+        "detail": "3 goles en 15 partidos",
+        "source": "líder del equipo en la temporada"
+      }
+    }
+  },
+  "llmReview": null
+}
