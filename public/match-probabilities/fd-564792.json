@@ -4,7 +4,7 @@
   "away": "Villarreal CF",
   "competition": "laliga",
   "kickoff": "2026-12-19T17:30:00Z",
-  "updatedAt": "2026-12-16T08:34:05.500Z",
+  "updatedAt": "2026-12-16T17:01:18.286Z",
   "schemaVersion": 5,
   "inputs": {
     "lambdas": {
@@ -14,7 +14,7 @@
     "lambdaSource": "Poisson",
     "lambdasBlend": {
       "home": 1.325,
-      "away": 1.672
+      "away": 1.662
     },
     "firstGoalSource": "Blend Poisson+xG",
     "sample": {
@@ -50,7 +50,7 @@
       }
     },
     "scorers": {
-      "updatedAt": "2026-12-16T02:10:22.945Z",
+      "updatedAt": "2026-12-16T16:59:59.216Z",
       "provider": "Bzzoiro + Football-Data.org",
       "fallbackSource": null,
       "scorerSource": "leaderboard"
@@ -61,7 +61,7 @@
       "source": "bzzoiro"
     },
     "discipline": {
-      "updatedAt": "2026-12-16T02:10:22.945Z",
+      "updatedAt": "2026-12-16T16:59:59.216Z",
       "provider": "Bzzoiro + Football-Data.org"
     },
     "history": {
@@ -132,18 +132,18 @@
     ]
   },
   "firstGoal": {
-    "lambdaTotal": 3,
+    "lambdaTotal": 2.99,
     "noGoal": 0.05,
     "bands": [
       {
         "from": 0,
         "to": 15,
-        "p": 0.393
+        "p": 0.392
       },
       {
         "from": 15,
         "to": 30,
-        "p": 0.239
+        "p": 0.238
       },
       {
         "from": 30,
@@ -158,16 +158,16 @@
       {
         "from": 60,
         "to": 75,
-        "p": 0.053
+        "p": 0.054
       },
       {
         "from": 75,
         "to": 90,
-        "p": 0.032
+        "p": 0.033
       }
     ],
-    "firstHome": 0.42,
-    "firstAway": 0.53
+    "firstHome": 0.421,
+    "firstAway": 0.528
   },
   "scorers": {
     "home": [
@@ -178,7 +178,7 @@
         "share": 0.625,
         "rate": 0.83,
         "anytime": 0.563,
-        "first": 0.276
+        "first": 0.277
       }
     ],
     "away": [
@@ -187,9 +187,9 @@
         "goals": 6,
         "matches": 16,
         "share": 0.231,
-        "rate": 0.39,
-        "anytime": 0.32,
-        "first": 0.129
+        "rate": 0.38,
+        "anytime": 0.319,
+        "first": 0.128
       },
       {
         "player": "Pape Gueye",
@@ -197,7 +197,7 @@
         "matches": 15,
         "share": 0.154,
         "rate": 0.26,
-        "anytime": 0.227,
+        "anytime": 0.226,
         "first": 0.086
       },
       {
@@ -206,7 +206,7 @@
         "matches": 13,
         "share": 0.115,
         "rate": 0.19,
-        "anytime": 0.175,
+        "anytime": 0.174,
         "first": 0.064
       }
     ]
@@ -215,95 +215,95 @@
   "method": "poisson-blend-v1",
   "provider": {
     "oneX2": {
-      "home": 0.325,
-      "draw": 0.266,
-      "away": 0.409,
+      "home": 0.318,
+      "draw": 0.267,
+      "away": 0.415,
       "predicted": "A"
     },
     "xg": {
       "home": 1.48,
-      "away": 1.58
+      "away": 1.56
     },
-    "over15": 0.774,
-    "over25": 0.556,
-    "over35": 0.35,
-    "btts": 0.5920000000000001,
+    "over15": 0.77,
+    "over25": 0.5529999999999999,
+    "over35": 0.34600000000000003,
+    "btts": 0.589,
     "score": "1-1",
-    "cornersOver95": 0.495,
+    "cornersOver95": 0.49700000000000005,
     "recommendations": {
       "favorite": "A",
-      "favoriteProb": 0.409,
+      "favoriteProb": 0.415,
       "over25": false,
       "btts": false
     },
-    "confidence": 0.4092,
+    "confidence": 0.4149,
     "model": "dc-blend-v1",
-    "capturedAt": "2026-12-16T02:10:47.311Z",
+    "capturedAt": "2026-12-16T17:00:44.141Z",
     "source": "Bzzoiro"
   },
   "afPrediction": null,
   "afOdds": null,
   "xgMarkets": {
     "oneX2": {
-      "home": 0.347,
-      "draw": 0.262,
-      "away": 0.391
+      "home": 0.351,
+      "draw": 0.263,
+      "away": 0.386
     },
     "doubleChance": {
-      "12": 0.738,
-      "1X": 0.609,
-      "X2": 0.653
+      "12": 0.737,
+      "1X": 0.614,
+      "X2": 0.649
     },
     "dnb": {
-      "home": 0.47,
-      "away": 0.53
+      "home": 0.476,
+      "away": 0.524
     },
     "totals": {
-      "over15": 0.821,
-      "under15": 0.179,
-      "over25": 0.59,
-      "under25": 0.41,
-      "over35": 0.366,
-      "under35": 0.634
+      "over15": 0.818,
+      "under15": 0.182,
+      "over25": 0.586,
+      "under25": 0.414,
+      "over35": 0.362,
+      "under35": 0.638
     },
     "btts": {
-      "yes": 0.624,
-      "no": 0.376
+      "yes": 0.621,
+      "no": 0.379
     },
     "cleanSheet": {
-      "home": 0.206,
+      "home": 0.21,
       "away": 0.228
     },
     "exactScores": [
       {
         "home": 1,
         "away": 1,
-        "p": 0.109,
-        "share": 0.26980198019801976
+        "p": 0.107,
+        "share": 0.2655086848635235
       },
       {
         "home": 1,
         "away": 2,
-        "p": 0.087,
-        "share": 0.21534653465346532
+        "p": 0.086,
+        "share": 0.21339950372208433
       },
       {
         "home": 2,
         "away": 1,
-        "p": 0.081,
-        "share": 0.20049504950495048
+        "p": 0.082,
+        "share": 0.20347394540942929
       },
       {
         "home": 2,
         "away": 2,
         "p": 0.064,
-        "share": 0.15841584158415842
+        "share": 0.1588089330024814
       },
       {
         "home": 0,
         "away": 1,
-        "p": 0.063,
-        "share": 0.15594059405940594
+        "p": 0.064,
+        "share": 0.1588089330024814
       }
     ],
     "providerPick": {
@@ -420,7 +420,7 @@
     "away": {
       "shots": 14.88,
       "shotsOnTarget": 4.7,
-      "xg": 1.58,
+      "xg": 1.56,
       "corners": 5.39,
       "fouls": 12.66,
       "yellowCards": 2.43,
@@ -511,8 +511,8 @@
       "away": 0.417
     },
     "lastGoal": {
-      "home": 0.42,
-      "away": 0.53,
+      "home": 0.421,
+      "away": 0.528,
       "noGoal": 0.05
     },
     "cornerRace": {
@@ -631,6 +631,6 @@
     "note": null,
     "provider": "AGNES",
     "model": "agnes-3.0-flash",
-    "generatedAt": "2026-12-16T02:19:17.426Z"
+    "generatedAt": "2026-12-16T17:02:55.987Z"
   }
 }
