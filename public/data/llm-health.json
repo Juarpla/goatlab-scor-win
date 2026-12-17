@@ -1,75 +1,6 @@
 {
-  "updatedAt": "2026-12-16T21:11:47.376Z",
+  "updatedAt": "2026-12-17T05:53:57.013Z",
   "runs": [
-    {
-      "at": "2026-12-08T18:08:38.807Z",
-      "matchId": "fd-575421",
-      "attempts": 1,
-      "failures": [],
-      "ok": {
-        "provider": "AGNES",
-        "model": "agnes-3.0-flash"
-      },
-      "usage": {
-        "inputTokens": 1877,
-        "outputTokens": 1684
-      },
-      "charged": true,
-      "truncated": false,
-      "maxTokens": 40000,
-      "batchSize": 2,
-      "callId": "5ac24bad-d1e3-48a1-b42c-aef4850ae492"
-    },
-    {
-      "at": "2026-12-08T18:08:38.807Z",
-      "matchId": "fd-575422",
-      "attempts": 1,
-      "failures": [],
-      "ok": {
-        "provider": "AGNES",
-        "model": "agnes-3.0-flash"
-      },
-      "usage": null,
-      "charged": false,
-      "truncated": false,
-      "maxTokens": 40000,
-      "batchSize": 2,
-      "callId": "5ac24bad-d1e3-48a1-b42c-aef4850ae492"
-    },
-    {
-      "at": "2026-12-08T18:10:17.258Z",
-      "task": "shorts",
-      "matchId": "psv-eindhoven-vs-atletico-madrid-2026-12-09",
-      "attempts": 1,
-      "failures": [
-        {
-          "provider": "AGNES",
-          "model": "agnes-3.0-flash",
-          "kind": "validation",
-          "reason": "guion 2: falta PSV; guion 3: 4 cifras, máximo 3; guion 5: 5 cifras, máximo 3; guion 6: falta PSV; guion 7: 4 cifras, máximo 3; guion 8: falta PSV; guion 8: falta Club Atlético de Madrid; guion 9: 4 cifras, máximo 3",
-          "truncated": false,
-          "usage": {
-            "inputTokens": 7303,
-            "outputTokens": 2783
-          },
-          "retryAfterMs": 0,
-          "latencyMs": 7844
-        }
-      ],
-      "ok": {
-        "provider": "AGNES",
-        "model": "agnes-3.0-flash",
-        "latencyMs": 4658
-      },
-      "usage": {
-        "inputTokens": 9613,
-        "outputTokens": 1620
-      },
-      "truncated": false,
-      "maxTokens": 131072,
-      "batchSize": 1,
-      "callId": "1b52538f-8162-43fe-a52c-c825c69ba6b4"
-    },
     {
       "at": "2026-12-08T18:10:32.498Z",
       "task": "shorts",
@@ -6350,6 +6281,97 @@
       "maxTokens": 15000,
       "batchSize": 1,
       "callId": null
+    },
+    {
+      "at": "2026-12-17T05:52:23.840Z",
+      "matchId": "fd-560697",
+      "attempts": 1,
+      "failures": [],
+      "ok": {
+        "provider": "AGNES",
+        "model": "agnes-3.0-flash"
+      },
+      "usage": {
+        "inputTokens": 1429,
+        "outputTokens": 1238
+      },
+      "truncated": false,
+      "maxTokens": 15000,
+      "batchSize": 1,
+      "callId": "dcd8c86b-77f0-44bf-baf5-ea9456f3ea94"
+    },
+    {
+      "at": "2026-12-17T05:53:40.295Z",
+      "matchId": "fd-560693",
+      "attempts": 1,
+      "failures": [
+        {
+          "provider": "AGNES",
+          "model": "agnes-3.0-flash",
+          "kind": "validation",
+          "reason": "Análisis inválido",
+          "truncated": false,
+          "usage": {
+            "inputTokens": 1539,
+            "outputTokens": 1571
+          },
+          "retryAfterMs": 0,
+          "latencyMs": 5586
+        },
+        {
+          "provider": "MISTRAL",
+          "model": "codestral-2508",
+          "kind": "validation",
+          "reason": "Análisis inválido",
+          "truncated": false,
+          "usage": {
+            "inputTokens": 1485,
+            "outputTokens": 1401
+          },
+          "retryAfterMs": 0,
+          "latencyMs": 6328
+        },
+        {
+          "provider": "WORKERS_AI",
+          "model": "@cf/zai-org/glm-4.7-flash",
+          "kind": "validation",
+          "reason": "Análisis inválido",
+          "truncated": false,
+          "usage": {
+            "inputTokens": 1400,
+            "outputTokens": 5423
+          },
+          "retryAfterMs": 0,
+          "latencyMs": 57464
+        }
+      ],
+      "ok": null,
+      "usage": {
+        "inputTokens": 1400,
+        "outputTokens": 5423
+      },
+      "truncated": false,
+      "maxTokens": 15000,
+      "batchSize": 1,
+      "callId": null
+    },
+    {
+      "at": "2026-12-17T05:53:50.968Z",
+      "matchId": "fd-564794",
+      "attempts": 1,
+      "failures": [],
+      "ok": {
+        "provider": "AGNES",
+        "model": "agnes-3.0-flash"
+      },
+      "usage": {
+        "inputTokens": 1383,
+        "outputTokens": 1134
+      },
+      "truncated": false,
+      "maxTokens": 15000,
+      "batchSize": 1,
+      "callId": "4b3a404d-27bf-4875-a2b9-db5d60fc93b6"
     }
   ]
 }
