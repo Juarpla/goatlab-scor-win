@@ -1,59 +1,6 @@
 {
-  "updatedAt": "2026-12-17T12:53:49.149Z",
+  "updatedAt": "2026-12-17T13:14:14.413Z",
   "runs": [
-    {
-      "at": "2026-12-09T20:32:56.059Z",
-      "matchId": "fd-575322",
-      "attempts": 1,
-      "failures": [],
-      "ok": {
-        "provider": "AGNES",
-        "model": "agnes-3.0-flash"
-      },
-      "usage": null,
-      "charged": false,
-      "truncated": false,
-      "maxTokens": 40000,
-      "batchSize": 2,
-      "callId": "d0c84a88-18fd-48cb-be1b-9bed25981797"
-    },
-    {
-      "at": "2026-12-09T20:33:21.950Z",
-      "matchId": "fd-575315",
-      "attempts": 1,
-      "failures": [],
-      "ok": {
-        "provider": "AGNES",
-        "model": "agnes-3.0-flash"
-      },
-      "usage": {
-        "inputTokens": 1149,
-        "outputTokens": 560
-      },
-      "truncated": false,
-      "maxTokens": 15000,
-      "batchSize": 1,
-      "callId": "15761d02-5f07-411a-8bb3-2d904bcab777"
-    },
-    {
-      "at": "2026-12-09T20:33:29.012Z",
-      "matchId": "fd-575290",
-      "attempts": 1,
-      "failures": [],
-      "ok": {
-        "provider": "AGNES",
-        "model": "agnes-3.0-flash"
-      },
-      "usage": {
-        "inputTokens": 1825,
-        "outputTokens": 2389
-      },
-      "charged": true,
-      "truncated": false,
-      "maxTokens": 40000,
-      "batchSize": 2,
-      "callId": "63956dd1-c07d-4830-8686-29f5592e78e5"
-    },
     {
       "at": "2026-12-09T20:33:29.012Z",
       "matchId": "fd-575315",
@@ -6297,6 +6244,174 @@
       "maxTokens": 40000,
       "batchSize": 2,
       "callId": "54eb428e-420a-4577-882d-20296a9c8649"
+    },
+    {
+      "at": "2026-12-17T13:06:28.258Z",
+      "matchId": "fd-560695",
+      "attempts": 1,
+      "failures": [
+        {
+          "provider": "AGNES",
+          "model": "agnes-3.0-flash",
+          "kind": "validation",
+          "reason": "Análisis inválido",
+          "truncated": false,
+          "usage": {
+            "inputTokens": 1444,
+            "outputTokens": 1286
+          },
+          "retryAfterMs": 0,
+          "latencyMs": 4598
+        },
+        {
+          "provider": "MISTRAL",
+          "model": "codestral-2508",
+          "kind": "validation",
+          "reason": "Análisis inválido",
+          "truncated": false,
+          "usage": {
+            "inputTokens": 1407,
+            "outputTokens": 1396
+          },
+          "retryAfterMs": 0,
+          "latencyMs": 7098
+        },
+        {
+          "provider": "WORKERS_AI",
+          "model": "@cf/zai-org/glm-4.7-flash",
+          "kind": "validation",
+          "reason": "Análisis inválido",
+          "truncated": false,
+          "usage": {
+            "inputTokens": 1309,
+            "outputTokens": 4892
+          },
+          "retryAfterMs": 0,
+          "latencyMs": 140336
+        }
+      ],
+      "ok": null,
+      "usage": {
+        "inputTokens": 1309,
+        "outputTokens": 4892
+      },
+      "truncated": false,
+      "maxTokens": 15000,
+      "batchSize": 1,
+      "callId": null
+    },
+    {
+      "at": "2026-12-17T13:10:25.269Z",
+      "matchId": "fd-564791",
+      "attempts": 2,
+      "failures": [
+        {
+          "provider": "AGNES",
+          "model": "agnes-3.0-flash",
+          "kind": "validation",
+          "reason": "Análisis inválido",
+          "truncated": false,
+          "usage": {
+            "inputTokens": 1426,
+            "outputTokens": 1315
+          },
+          "retryAfterMs": 0,
+          "latencyMs": 4802
+        },
+        {
+          "provider": "MISTRAL",
+          "model": "codestral-2508",
+          "kind": "validation",
+          "reason": "Análisis inválido",
+          "truncated": false,
+          "usage": {
+            "inputTokens": 1380,
+            "outputTokens": 1336
+          },
+          "retryAfterMs": 0,
+          "latencyMs": 7015
+        },
+        {
+          "provider": "WORKERS_AI",
+          "model": "@cf/zai-org/glm-4.7-flash",
+          "kind": "transport",
+          "reason": "The operation was aborted due to timeout",
+          "truncated": false,
+          "usage": null,
+          "retryAfterMs": 0,
+          "latencyMs": 180000
+        }
+      ],
+      "ok": {
+        "provider": "AGNES",
+        "model": "agnes-3.0-flash"
+      },
+      "usage": {
+        "inputTokens": 1426,
+        "outputTokens": 1172
+      },
+      "truncated": false,
+      "maxTokens": 15000,
+      "batchSize": 1,
+      "callId": "0f927b1c-b178-4bda-92e0-933a2bb9f3fe"
+    },
+    {
+      "at": "2026-12-17T13:14:06.706Z",
+      "matchId": "fd-560697",
+      "attempts": 2,
+      "failures": [
+        {
+          "provider": "AGNES",
+          "model": "agnes-3.0-flash",
+          "kind": "validation",
+          "reason": "Análisis inválido",
+          "truncated": false,
+          "usage": {
+            "inputTokens": 1425,
+            "outputTokens": 1167
+          },
+          "retryAfterMs": 0,
+          "latencyMs": 4311
+        },
+        {
+          "provider": "MISTRAL",
+          "model": "codestral-2508",
+          "kind": "validation",
+          "reason": "Análisis inválido",
+          "truncated": false,
+          "usage": {
+            "inputTokens": 1371,
+            "outputTokens": 1626
+          },
+          "retryAfterMs": 0,
+          "latencyMs": 7991
+        },
+        {
+          "provider": "WORKERS_AI",
+          "model": "@cf/zai-org/glm-4.7-flash",
+          "kind": "transport",
+          "reason": "Respuesta truncada (techo 15000 tokens)",
+          "truncated": true,
+          "usage": {
+            "inputTokens": 1291,
+            "outputTokens": 15000
+          },
+          "retryAfterMs": 0,
+          "latencyMs": 167218
+        }
+      ],
+      "ok": {
+        "provider": "AGNES",
+        "model": "agnes-3.0-flash"
+      },
+      "usage": {
+        "inputTokens": 1425,
+        "outputTokens": 1183
+      },
+      "truncated": false,
+      "maxTokens": 15000,
+      "batchSize": 1,
+      "callId": "d7d0c1e4-9d0c-448b-952f-3c44db7f9c6b"
     }
   ]
 }
