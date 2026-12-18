@@ -1,40 +1,6 @@
 {
-  "updatedAt": "2026-12-18T05:26:31.118Z",
+  "updatedAt": "2026-12-18T05:31:34.374Z",
   "runs": [
-    {
-      "at": "2026-12-09T20:34:31.169Z",
-      "matchId": "fd-575317",
-      "attempts": 1,
-      "failures": [],
-      "ok": {
-        "provider": "AGNES",
-        "model": "agnes-3.0-flash"
-      },
-      "usage": null,
-      "charged": false,
-      "truncated": false,
-      "maxTokens": 40000,
-      "batchSize": 2,
-      "callId": "6cf94d3b-0d74-4ec6-b407-9af408ca14a4"
-    },
-    {
-      "at": "2026-12-09T20:34:54.044Z",
-      "matchId": "bz-601302",
-      "attempts": 1,
-      "failures": [],
-      "ok": {
-        "provider": "AGNES",
-        "model": "agnes-3.0-flash"
-      },
-      "usage": {
-        "inputTokens": 1138,
-        "outputTokens": 942
-      },
-      "truncated": false,
-      "maxTokens": 15000,
-      "batchSize": 1,
-      "callId": "6a9dadcd-c51e-4aa6-8d11-2a12d97ea98c"
-    },
     {
       "at": "2026-12-09T20:36:39.490Z",
       "matchId": "bz-601284",
@@ -6488,6 +6454,120 @@
       "maxTokens": 15000,
       "batchSize": 1,
       "callId": "62d688b3-3d13-4a13-baba-60969c0669ee"
+    },
+    {
+      "at": "2026-12-18T05:31:29.052Z",
+      "task": "shorts",
+      "matchId": "manchester-city-vs-hull-city-2026-12-19",
+      "attempts": 1,
+      "failures": [
+        {
+          "provider": "AGNES",
+          "model": "agnes-3.0-flash",
+          "kind": "validation",
+          "reason": "guion 1: 5 cifras, máximo 3; guion 2: falta Hull City AFC; guion 2: 5 cifras, máximo 3; guion 5: falta Hull City AFC; guion 6: falta Hull City AFC; guion 7: falta Hull City AFC; guion 7: 4 cifras, máximo 3; guion 8: falta Hull City AFC",
+          "truncated": false,
+          "usage": {
+            "inputTokens": 8000,
+            "outputTokens": 2351
+          },
+          "retryAfterMs": 0,
+          "latencyMs": 7561
+        },
+        {
+          "provider": "AGNES",
+          "model": "agnes-3.0-flash",
+          "kind": "validation",
+          "reason": "guion 1: proyección fuera de rango; guion 1: 4 cifras, máximo 3; guion 2: falta Hull City AFC; guion 7: falta Hull City AFC; guion 7: 4 cifras, máximo 3; guion 8: falta Hull City AFC; guion 8: 6 cifras, máximo 3",
+          "truncated": false,
+          "usage": {
+            "inputTokens": 10305,
+            "outputTokens": 1050
+          },
+          "retryAfterMs": 0,
+          "latencyMs": 3160
+        },
+        {
+          "provider": "AGNES",
+          "model": "agnes-3.0-flash",
+          "kind": "validation",
+          "reason": "guion 1: proyección fuera de rango; guion 1: 4 cifras, máximo 3; guion 8: 4 cifras, máximo 3",
+          "truncated": false,
+          "usage": {
+            "inputTokens": 10224,
+            "outputTokens": 712
+          },
+          "retryAfterMs": 0,
+          "latencyMs": 2276
+        },
+        {
+          "provider": "MISTRAL",
+          "model": "ministral-8b-2512",
+          "kind": "validation",
+          "reason": "guion 1: 6 cifras, máximo 3; guion 2: 5 cifras, máximo 3; guion 3: 4 cifras, máximo 3; guion 5: 5 cifras, máximo 3; guion 6: 4 cifras, máximo 3; guion 7: 4 cifras, máximo 3; guion 8: 4 cifras, máximo 3; guion 9: 5 cifras, máximo 3",
+          "truncated": false,
+          "usage": {
+            "inputTokens": 8134,
+            "outputTokens": 2558
+          },
+          "retryAfterMs": 0,
+          "latencyMs": 24172
+        },
+        {
+          "provider": "MISTRAL",
+          "model": "ministral-8b-2512",
+          "kind": "validation",
+          "reason": "guion 2: 4 cifras, máximo 3; guion 8: 4 cifras, máximo 3; guion 9: 5 cifras, máximo 3; guion 10: 4 cifras, máximo 3; descripción: 46 palabras superan el techo de 45",
+          "truncated": false,
+          "usage": {
+            "inputTokens": 11271,
+            "outputTokens": 2109
+          },
+          "retryAfterMs": 0,
+          "latencyMs": 21883
+        },
+        {
+          "provider": "MISTRAL",
+          "model": "ministral-8b-2512",
+          "kind": "validation",
+          "reason": "guion 2: 4 cifras, máximo 3; guion 8: 4 cifras, máximo 3; guion 9: 5 cifras, máximo 3; guion 10: 4 cifras, máximo 3; descripción: 46 palabras superan el techo de 45",
+          "truncated": false,
+          "usage": {
+            "inputTokens": 10708,
+            "outputTokens": 931
+          },
+          "retryAfterMs": 0,
+          "latencyMs": 9014
+        }
+      ],
+      "ok": {
+        "provider": "WORKERS_AI",
+        "model": "@cf/zai-org/glm-4.7-flash",
+        "latencyMs": 171383
+      },
+      "usage": {
+        "inputTokens": 7458,
+        "outputTokens": 11565
+      },
+      "truncated": false,
+      "maxTokens": 131072,
+      "batchSize": 1,
+      "callId": "06e42e91-b429-4538-ba4a-acb603d6d9ef"
+    },
+    {
+      "at": "2026-12-18T05:31:34.374Z",
+      "task": "image-prompts",
+      "matchId": "manchester-city-vs-hull-city-2026-12-19",
+      "instructionVersion": "12ad6002325eda4f8bc9df218cfac46afb8d94724c8d16596a588a4e395327f9",
+      "ok": {
+        "provider": "AGNES",
+        "model": "agnes-3.0-flash"
+      },
+      "failures": [],
+      "usage": {
+        "inputTokens": 2935,
+        "outputTokens": 1569
+      }
     }
   ]
 }
