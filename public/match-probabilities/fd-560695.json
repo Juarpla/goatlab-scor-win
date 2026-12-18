@@ -4,7 +4,7 @@
   "away": "Newcastle United FC",
   "competition": "premier",
   "kickoff": "2026-12-19T12:30:00Z",
-  "updatedAt": "2026-12-18T05:23:09.949Z",
+  "updatedAt": "2026-12-18T12:26:53.525Z",
   "schemaVersion": 5,
   "inputs": {
     "lambdas": {
@@ -50,7 +50,7 @@
       }
     },
     "scorers": {
-      "updatedAt": "2026-12-17T12:47:20.701Z",
+      "updatedAt": "2026-12-18T12:26:06.490Z",
       "provider": "Bzzoiro + Football-Data.org",
       "fallbackSource": null,
       "scorerSource": "leaderboard"
@@ -61,7 +61,7 @@
       "source": "bzzoiro"
     },
     "discipline": {
-      "updatedAt": "2026-12-17T12:47:20.701Z",
+      "updatedAt": "2026-12-18T12:26:06.490Z",
       "provider": "Bzzoiro + Football-Data.org"
     },
     "history": {
@@ -215,9 +215,9 @@
   "method": "poisson-blend-v1",
   "provider": {
     "oneX2": {
-      "home": 0.489,
-      "draw": 0.249,
-      "away": 0.263,
+      "home": 0.486,
+      "draw": 0.25,
+      "away": 0.264,
       "predicted": "H"
     },
     "xg": {
@@ -227,18 +227,18 @@
     "over15": 0.7979999999999999,
     "over25": 0.594,
     "over35": 0.381,
-    "btts": 0.61,
+    "btts": 0.609,
     "score": "1-1",
-    "cornersOver95": 0.513,
+    "cornersOver95": 0.514,
     "recommendations": {
       "favorite": "H",
-      "favoriteProb": 0.489,
+      "favoriteProb": 0.486,
       "over25": false,
       "btts": false
     },
-    "confidence": 0.4885,
+    "confidence": 0.4865,
     "model": "dc-blend-v1",
-    "capturedAt": "2026-12-17T12:47:24.870Z",
+    "capturedAt": "2026-12-18T12:26:22.436Z",
     "source": "Bzzoiro"
   },
   "afPrediction": null,
@@ -628,9 +628,9 @@
   },
   "llmReview": {
     "flag": true,
-    "note": "Se detecta inconsistencia en la lectura del modelo P: la suma de probabilidades de victoria local, empate y visitante no coincide exactamente con el 100% al reordenar los valores telegráficos, aunque los porcentajes de B y B2 son coherentes entre sí.",
+    "note": "Auditoría: El campo H indica 14 partidos de historia con 4 victorias locales, 1 empate y 9 visitas, pero la suma es 14 (4+1+9=14). Sin embargo, el listado HR solo muestra 5 partidos recientes. El dato de media 3.86 goles es coherente con una historia larga. Los modelos P y B tienen discrepancia leve",
     "provider": "AGNES",
     "model": "agnes-3.0-flash",
-    "generatedAt": "2026-12-17T22:05:27.402Z"
+    "generatedAt": "2026-12-18T12:27:27.977Z"
   }
 }
