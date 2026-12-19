@@ -4,7 +4,7 @@
   "away": "Fulham FC",
   "competition": "premier",
   "kickoff": "2026-12-19T15:00:00Z",
-  "updatedAt": "2026-12-19T05:12:26.914Z",
+  "updatedAt": "2026-12-19T11:50:48.983Z",
   "schemaVersion": 5,
   "inputs": {
     "lambdas": {
@@ -50,7 +50,7 @@
       }
     },
     "scorers": {
-      "updatedAt": "2026-12-18T12:26:06.490Z",
+      "updatedAt": "2026-12-19T11:49:18.427Z",
       "provider": "Bzzoiro + Football-Data.org",
       "fallbackSource": null,
       "scorerSource": "leaderboard"
@@ -61,7 +61,7 @@
       "source": "bzzoiro"
     },
     "discipline": {
-      "updatedAt": "2026-12-18T12:26:06.490Z",
+      "updatedAt": "2026-12-19T11:49:18.427Z",
       "provider": "Bzzoiro + Football-Data.org"
     },
     "history": {
@@ -206,30 +206,30 @@
   "method": "poisson-blend-v1",
   "provider": {
     "oneX2": {
-      "home": 0.527,
-      "draw": 0.259,
-      "away": 0.214,
+      "home": 0.513,
+      "draw": 0.26899999999999996,
+      "away": 0.218,
       "predicted": "H"
     },
     "xg": {
       "home": 1.67,
       "away": 1.04
     },
-    "over15": 0.721,
-    "over25": 0.483,
-    "over35": 0.278,
-    "btts": 0.506,
+    "over15": 0.716,
+    "over25": 0.473,
+    "over35": 0.27399999999999997,
+    "btts": 0.503,
     "score": "1-1",
     "cornersOver95": 0.489,
     "recommendations": {
       "favorite": "H",
-      "favoriteProb": 0.527,
+      "favoriteProb": 0.513,
       "over25": false,
       "btts": false
     },
-    "confidence": 0.527,
+    "confidence": 0.5128,
     "model": "dc-blend-v1",
-    "capturedAt": "2026-12-19T05:12:12.018Z",
+    "capturedAt": "2026-12-19T11:50:01.461Z",
     "source": "Bzzoiro"
   },
   "afPrediction": null,
@@ -615,10 +615,10 @@
     }
   },
   "llmReview": {
-    "flag": false,
-    "note": "Los datos de B y B2 de Bzzoiro son consistentes entre sí. Poisson GoatLab no se contrasta directamente con Bzzoiro por diferencia de metodología, pero los bloques son coherentes con el input.",
+    "flag": true,
+    "note": "Hay una divergencia significativa entre los modelos: Poisson predice empataje (58.8%) mientras CatBoost favorece la victoria local (51.3%). El historial de goles (2.21 promedio) contrasta con el 1-1 proyectado por CatBoost. Además, las jornadas 24 y 16 son inconsistentes para un mismo torneo en una ",
     "provider": "AGNES",
     "model": "agnes-3.0-flash",
-    "generatedAt": "2026-12-18T12:27:50.040Z"
+    "generatedAt": "2026-12-19T11:53:29.083Z"
   }
 }
