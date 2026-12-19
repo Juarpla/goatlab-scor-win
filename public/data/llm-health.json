@@ -1,40 +1,6 @@
 {
-  "updatedAt": "2026-12-19T05:17:58.393Z",
+  "updatedAt": "2026-12-19T05:19:22.920Z",
   "runs": [
-    {
-      "at": "2026-12-10T22:23:58.993Z",
-      "matchId": "fd-564784",
-      "attempts": 1,
-      "failures": [],
-      "ok": {
-        "provider": "AGNES",
-        "model": "agnes-3.0-flash"
-      },
-      "usage": {
-        "inputTokens": 1494,
-        "outputTokens": 1423
-      },
-      "truncated": false,
-      "maxTokens": 15000,
-      "batchSize": 1,
-      "callId": "6d3fe9f2-8a95-4542-9877-92e1c35782fa"
-    },
-    {
-      "at": "2026-12-10T22:24:05.906Z",
-      "matchId": "fd-560686",
-      "attempts": 1,
-      "failures": [],
-      "ok": null,
-      "usage": {
-        "inputTokens": 2322,
-        "outputTokens": 2231
-      },
-      "charged": true,
-      "truncated": false,
-      "maxTokens": 40000,
-      "batchSize": 2,
-      "callId": "25e9f611-b360-448b-b9d3-88ecf75752af"
-    },
     {
       "at": "2026-12-10T22:24:05.906Z",
       "matchId": "fd-564784",
@@ -6312,6 +6278,82 @@
       "maxTokens": 15000,
       "batchSize": 1,
       "callId": "82de3911-7241-4c13-9b9b-4afbfc3e4241"
+    },
+    {
+      "at": "2026-12-19T05:19:04.407Z",
+      "task": "shorts",
+      "matchId": "celta-vigo-vs-atletico-madrid-2026-12-20",
+      "attempts": 1,
+      "failures": [
+        {
+          "provider": "AGNES",
+          "model": "agnes-3.0-flash",
+          "kind": "validation",
+          "reason": "guion 1: falta RC Celta de Vigo; guion 2: falta RC Celta de Vigo; guion 4: falta RC Celta de Vigo; guion 5: 4 cifras, máximo 3; guion 6: falta Club Atlético de Madrid; guion 6: el cero no se escribe en dígitos; guion 7: falta RC Celta de Vigo; guion 8: falta RC Celta de Vigo",
+          "truncated": false,
+          "usage": {
+            "inputTokens": 7541,
+            "outputTokens": 2848
+          },
+          "retryAfterMs": 0,
+          "latencyMs": 9208
+        },
+        {
+          "provider": "AGNES",
+          "model": "agnes-3.0-flash",
+          "kind": "validation",
+          "reason": "guion 5: 4 cifras, máximo 3",
+          "truncated": false,
+          "usage": {
+            "inputTokens": 9780,
+            "outputTokens": 1521
+          },
+          "retryAfterMs": 0,
+          "latencyMs": 4520
+        }
+      ],
+      "ok": {
+        "provider": "AGNES",
+        "model": "agnes-3.0-flash",
+        "latencyMs": 1179
+      },
+      "usage": {
+        "inputTokens": 9750,
+        "outputTokens": 201
+      },
+      "truncated": false,
+      "maxTokens": 131072,
+      "batchSize": 1,
+      "callId": "a8274175-45d1-4166-a409-e79a31b4ed8f"
+    },
+    {
+      "at": "2026-12-19T05:19:22.920Z",
+      "task": "image-prompts",
+      "matchId": "celta-vigo-vs-atletico-madrid-2026-12-20",
+      "instructionVersion": "12ad6002325eda4f8bc9df218cfac46afb8d94724c8d16596a588a4e395327f9",
+      "ok": {
+        "provider": "MISTRAL",
+        "model": "codestral-2508"
+      },
+      "failures": [
+        {
+          "provider": "AGNES",
+          "model": "agnes-3.0-flash",
+          "kind": "validation",
+          "reason": "Se requieren 12 prompts",
+          "truncated": false,
+          "usage": {
+            "inputTokens": 2002,
+            "outputTokens": 1692
+          },
+          "retryAfterMs": 0,
+          "latencyMs": 6922
+        }
+      ],
+      "usage": {
+        "inputTokens": 1973,
+        "outputTokens": 2046
+      }
     }
   ]
 }
