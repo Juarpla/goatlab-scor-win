@@ -1,40 +1,6 @@
 {
-  "updatedAt": "2026-12-20T05:01:17.168Z",
+  "updatedAt": "2026-12-20T05:11:27.388Z",
   "runs": [
-    {
-      "at": "2026-12-11T23:16:48.583Z",
-      "matchId": "fd-560689",
-      "attempts": 1,
-      "failures": [],
-      "ok": {
-        "provider": "AGNES",
-        "model": "agnes-3.0-flash"
-      },
-      "usage": null,
-      "charged": false,
-      "truncated": false,
-      "maxTokens": 40000,
-      "batchSize": 2,
-      "callId": "49bcb3c5-1810-474a-9cd4-7097ad05c7b1"
-    },
-    {
-      "at": "2026-12-11T23:17:11.429Z",
-      "matchId": "fd-564779",
-      "attempts": 1,
-      "failures": [],
-      "ok": {
-        "provider": "AGNES",
-        "model": "agnes-3.0-flash"
-      },
-      "usage": {
-        "inputTokens": 1401,
-        "outputTokens": 1292
-      },
-      "truncated": false,
-      "maxTokens": 15000,
-      "batchSize": 1,
-      "callId": "9390c4b7-90f6-45e7-80f0-86c88e81d0a3"
-    },
     {
       "at": "2026-12-11T23:17:21.561Z",
       "matchId": "fd-564785",
@@ -6330,6 +6296,136 @@
       "maxTokens": 15000,
       "batchSize": 1,
       "callId": "4baf0a8f-ecde-4d74-b8e3-1904af8e12ec"
+    },
+    {
+      "at": "2026-12-20T05:11:18.221Z",
+      "task": "shorts",
+      "matchId": "chelsea-vs-aston-villa-2026-12-21",
+      "attempts": 2,
+      "failures": [
+        {
+          "provider": "AGNES",
+          "model": "agnes-3.0-flash",
+          "kind": "validation",
+          "reason": "guion 1: 54 palabras, mínimo 55; guion 2: falta Chelsea FC; guion 2: falta Aston Villa FC; guion 3: 4 cifras, máximo 3; guion 4: proyección fuera de rango; guion 4: 4 cifras, máximo 3; guion 5: falta Aston Villa FC; guion 6: 4 cifras, máximo 3",
+          "truncated": false,
+          "usage": {
+            "inputTokens": 7296,
+            "outputTokens": 2803
+          },
+          "retryAfterMs": 0,
+          "latencyMs": 8030
+        },
+        {
+          "provider": "AGNES",
+          "model": "agnes-3.0-flash",
+          "kind": "validation",
+          "reason": "guion 4: proyección fuera de rango; guion 4: 4 cifras, máximo 3; guion 8: 4 cifras, máximo 3",
+          "truncated": false,
+          "usage": {
+            "inputTokens": 9657,
+            "outputTokens": 2285
+          },
+          "retryAfterMs": 0,
+          "latencyMs": 6754
+        },
+        {
+          "provider": "AGNES",
+          "model": "agnes-3.0-flash",
+          "kind": "validation",
+          "reason": "guion 4: proyección fuera de rango",
+          "truncated": false,
+          "usage": {
+            "inputTokens": 9465,
+            "outputTokens": 579
+          },
+          "retryAfterMs": 0,
+          "latencyMs": 1821
+        },
+        {
+          "provider": "MISTRAL",
+          "model": "ministral-8b-2512",
+          "kind": "validation",
+          "reason": "guion 5: 4 cifras, máximo 3; guion 7: 4 cifras, máximo 3; guion 8: falta Aston Villa FC; guion 9: falta Chelsea FC; guion 9: 5 cifras, máximo 3; descripción: 53 palabras superan el techo de 45",
+          "truncated": false,
+          "usage": {
+            "inputTokens": 7442,
+            "outputTokens": 2356
+          },
+          "retryAfterMs": 0,
+          "latencyMs": 17263
+        },
+        {
+          "provider": "MISTRAL",
+          "model": "ministral-8b-2512",
+          "kind": "validation",
+          "reason": "guion 9: 5 cifras, máximo 3; descripción: 53 palabras superan el techo de 45",
+          "truncated": false,
+          "usage": {
+            "inputTokens": 9886,
+            "outputTokens": 992
+          },
+          "retryAfterMs": 0,
+          "latencyMs": 6979
+        },
+        {
+          "provider": "MISTRAL",
+          "model": "ministral-8b-2512",
+          "kind": "transport",
+          "reason": "HTTP 429",
+          "truncated": false,
+          "usage": null,
+          "retryAfterMs": 0,
+          "latencyMs": 211
+        },
+        {
+          "provider": "WORKERS_AI",
+          "model": "@cf/zai-org/glm-4.7-flash",
+          "kind": "transport",
+          "reason": "HTTP 408",
+          "truncated": false,
+          "usage": null,
+          "retryAfterMs": 0,
+          "latencyMs": 235190
+        },
+        {
+          "provider": "AGNES",
+          "model": "agnes-3.0-flash",
+          "kind": "validation",
+          "reason": "guion 1: el cero no se escribe en dígitos; guion 1: 6 cifras, máximo 3; guion 2: falta Aston Villa FC; guion 3: 4 cifras, máximo 3; guion 8: falta Chelsea FC; guion 8: 54 palabras, mínimo 55; guion 9: falta Chelsea FC; guion 9: 4 cifras, máximo 3",
+          "truncated": false,
+          "usage": {
+            "inputTokens": 7296,
+            "outputTokens": 2432
+          },
+          "retryAfterMs": 0,
+          "latencyMs": 7676
+        }
+      ],
+      "ok": null,
+      "usage": {
+        "inputTokens": 9672,
+        "outputTokens": 2163
+      },
+      "truncated": false,
+      "maxTokens": 131072,
+      "batchSize": 1,
+      "callId": null
+    },
+    {
+      "at": "2026-12-20T05:11:27.388Z",
+      "task": "image-prompts",
+      "matchId": "chelsea-vs-aston-villa-2026-12-21",
+      "instructionVersion": "12ad6002325eda4f8bc9df218cfac46afb8d94724c8d16596a588a4e395327f9",
+      "ok": {
+        "provider": "AGNES",
+        "model": "agnes-3.0-flash"
+      },
+      "failures": [],
+      "usage": {
+        "inputTokens": 2915,
+        "outputTokens": 2514
+      }
     }
   ]
 }
