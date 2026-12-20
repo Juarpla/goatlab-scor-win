@@ -1,61 +1,6 @@
 {
-  "updatedAt": "2026-12-20T11:58:42.470Z",
+  "updatedAt": "2026-12-20T12:00:52.693Z",
   "runs": [
-    {
-      "at": "2026-12-12T22:01:29.150Z",
-      "matchId": "fd-564787",
-      "attempts": 2,
-      "failures": [
-        {
-          "provider": "AGNES",
-          "model": "agnes-3.0-flash",
-          "kind": "validation",
-          "reason": "Análisis inválido",
-          "truncated": false,
-          "usage": {
-            "inputTokens": 1362,
-            "outputTokens": 1311
-          },
-          "retryAfterMs": 0,
-          "latencyMs": 4947
-        },
-        {
-          "provider": "MISTRAL",
-          "model": "codestral-2508",
-          "kind": "validation",
-          "reason": "Análisis inválido",
-          "truncated": false,
-          "usage": {
-            "inputTokens": 1321,
-            "outputTokens": 1283
-          },
-          "retryAfterMs": 0,
-          "latencyMs": 5928
-        },
-        {
-          "provider": "WORKERS_AI",
-          "model": "@cf/zai-org/glm-4.7-flash",
-          "kind": "transport",
-          "reason": "The operation was aborted due to timeout",
-          "truncated": false,
-          "usage": null,
-          "retryAfterMs": 0,
-          "latencyMs": 180002
-        }
-      ],
-      "ok": {
-        "provider": "AGNES",
-        "model": "agnes-3.0-flash"
-      },
-      "usage": {
-        "inputTokens": 1362,
-        "outputTokens": 1016
-      },
-      "truncated": false,
-      "maxTokens": 15000,
-      "batchSize": 1,
-      "callId": "e6d82201-df2a-4b73-beac-74a209f33384"
-    },
     {
       "at": "2026-12-12T22:01:35.303Z",
       "matchId": "fd-564785",
@@ -6249,6 +6194,92 @@
       "maxTokens": 40000,
       "batchSize": 2,
       "callId": "772e7313-e5b2-4993-9e43-53786158f4a4"
+    },
+    {
+      "at": "2026-12-20T12:00:52.689Z",
+      "task": "shorts",
+      "matchId": "chelsea-vs-aston-villa-2026-12-21",
+      "attempts": 1,
+      "failures": [
+        {
+          "provider": "AGNES",
+          "model": "agnes-3.0-flash",
+          "kind": "validation",
+          "reason": "guion 2: falta Aston Villa FC; guion 3: 6 cifras, máximo 3; guion 4: falta Aston Villa FC; guion 6: falta Aston Villa FC; guion 7: falta Chelsea FC; guion 8: falta Aston Villa FC; guion 8: 4 cifras, máximo 3; guion 9: falta Chelsea FC",
+          "truncated": false,
+          "usage": {
+            "inputTokens": 7301,
+            "outputTokens": 1739
+          },
+          "retryAfterMs": 0,
+          "latencyMs": 6331
+        },
+        {
+          "provider": "AGNES",
+          "model": "agnes-3.0-flash",
+          "kind": "validation",
+          "reason": "guion 3: 4 cifras, máximo 3; guion 8: falta Aston Villa FC; guion 8: 4 cifras, máximo 3",
+          "truncated": false,
+          "usage": {
+            "inputTokens": 9458,
+            "outputTokens": 1208
+          },
+          "retryAfterMs": 0,
+          "latencyMs": 3215
+        },
+        {
+          "provider": "AGNES",
+          "model": "agnes-3.0-flash",
+          "kind": "validation",
+          "reason": "guion 3: 4 cifras, máximo 3",
+          "truncated": false,
+          "usage": {
+            "inputTokens": 9397,
+            "outputTokens": 355
+          },
+          "retryAfterMs": 0,
+          "latencyMs": 1443
+        },
+        {
+          "provider": "MISTRAL",
+          "model": "ministral-8b-2512",
+          "kind": "validation",
+          "reason": "guion 5: 4 cifras, máximo 3; guion 8: 52 palabras, mínimo 55; guion 10: 4 cifras, máximo 3",
+          "truncated": false,
+          "usage": {
+            "inputTokens": 7447,
+            "outputTokens": 2311
+          },
+          "retryAfterMs": 0,
+          "latencyMs": 39861
+        },
+        {
+          "provider": "MISTRAL",
+          "model": "ministral-8b-2512",
+          "kind": "validation",
+          "reason": "guion 10: 4 cifras, máximo 3",
+          "truncated": false,
+          "usage": {
+            "inputTokens": 9750,
+            "outputTokens": 782
+          },
+          "retryAfterMs": 0,
+          "latencyMs": 12363
+        }
+      ],
+      "ok": {
+        "provider": "MISTRAL",
+        "model": "ministral-8b-2512",
+        "latencyMs": 4407
+      },
+      "usage": {
+        "inputTokens": 9748,
+        "outputTokens": 284
+      },
+      "truncated": false,
+      "maxTokens": 131072,
+      "batchSize": 1,
+      "callId": "ff0e1044-a246-4096-8fe4-f6a414306b0c"
     }
   ]
 }
