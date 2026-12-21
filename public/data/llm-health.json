@@ -1,43 +1,6 @@
 {
-  "updatedAt": "2026-12-21T05:44:41.690Z",
+  "updatedAt": "2026-12-21T05:46:38.292Z",
   "runs": [
-    {
-      "at": "2026-12-13T21:16:28.711Z",
-      "matchId": "fd-560695",
-      "attempts": 1,
-      "failures": [],
-      "ok": {
-        "provider": "AGNES",
-        "model": "agnes-3.0-flash"
-      },
-      "usage": {
-        "inputTokens": 1444,
-        "outputTokens": 771
-      },
-      "truncated": false,
-      "maxTokens": 15000,
-      "batchSize": 1,
-      "callId": "30791499-984c-46df-8765-2ae79a7f6b05"
-    },
-    {
-      "at": "2026-12-13T21:16:36.149Z",
-      "matchId": "fd-560684",
-      "attempts": 1,
-      "failures": [],
-      "ok": {
-        "provider": "AGNES",
-        "model": "agnes-3.0-flash"
-      },
-      "usage": {
-        "inputTokens": 2273,
-        "outputTokens": 2279
-      },
-      "charged": true,
-      "truncated": false,
-      "maxTokens": 40000,
-      "batchSize": 2,
-      "callId": "0aeda99b-0c17-4d53-9727-7e2453abcf23"
-    },
     {
       "at": "2026-12-13T21:16:36.149Z",
       "matchId": "fd-560695",
@@ -6526,6 +6489,113 @@
       "maxTokens": 15000,
       "batchSize": 1,
       "callId": "8cc2a836-9f51-4fde-8f81-4d2c1f724304"
+    },
+    {
+      "at": "2026-12-21T05:46:25.130Z",
+      "task": "shorts",
+      "matchId": "hull-city-vs-liverpool-2026-12-26",
+      "attempts": 1,
+      "failures": [
+        {
+          "provider": "AGNES",
+          "model": "agnes-3.0-flash",
+          "kind": "validation",
+          "reason": "guion 1: 6 cifras, máximo 3; guion 2: falta Hull City AFC; guion 2: 5 cifras, máximo 3; guion 3: 4 cifras, máximo 3; guion 4: proyección fuera de rango; guion 4: 5 cifras, máximo 3; guion 5: falta Hull City AFC; guion 6: el cero no se escribe en dígitos",
+          "truncated": false,
+          "usage": {
+            "inputTokens": 7800,
+            "outputTokens": 2818
+          },
+          "retryAfterMs": 0,
+          "latencyMs": 12535
+        },
+        {
+          "provider": "AGNES",
+          "model": "agnes-3.0-flash",
+          "kind": "validation",
+          "reason": "guion 1: proyección fuera de rango; guion 4: proyección fuera de rango; guion 5: falta Hull City AFC; guion 6: el cero no se escribe en dígitos; guion 8: falta Liverpool FC; guion 8: proyección fuera de rango; guion 9: proyección fuera de rango",
+          "truncated": false,
+          "usage": {
+            "inputTokens": 10415,
+            "outputTokens": 2545
+          },
+          "retryAfterMs": 0,
+          "latencyMs": 7885
+        },
+        {
+          "provider": "AGNES",
+          "model": "agnes-3.0-flash",
+          "kind": "validation",
+          "reason": "guion 5: falta Hull City AFC",
+          "truncated": false,
+          "usage": {
+            "inputTokens": 9866,
+            "outputTokens": 1053
+          },
+          "retryAfterMs": 0,
+          "latencyMs": 3399
+        },
+        {
+          "provider": "MISTRAL",
+          "model": "ministral-8b-2512",
+          "kind": "validation",
+          "reason": "guion 6: el cero no se escribe en dígitos; guion 10: 4 cifras, máximo 3",
+          "truncated": false,
+          "usage": {
+            "inputTokens": 7949,
+            "outputTokens": 2400
+          },
+          "retryAfterMs": 0,
+          "latencyMs": 16533
+        }
+      ],
+      "ok": {
+        "provider": "MISTRAL",
+        "model": "ministral-8b-2512",
+        "latencyMs": 4700
+      },
+      "usage": {
+        "inputTokens": 10258,
+        "outputTokens": 578
+      },
+      "truncated": false,
+      "maxTokens": 131072,
+      "batchSize": 1,
+      "callId": "2154933d-00ba-4b05-a13a-a29250f924b6"
+    },
+    {
+      "at": "2026-12-21T05:46:38.290Z",
+      "task": "shorts",
+      "matchId": "tottenham-hotspur-vs-bournemouth-2026-12-26",
+      "attempts": 1,
+      "failures": [
+        {
+          "provider": "AGNES",
+          "model": "agnes-3.0-flash",
+          "kind": "validation",
+          "reason": "guion 1: 5 cifras, máximo 3; guion 2: falta Tottenham Hotspur FC; guion 2: falta AFC Bournemouth; guion 4: falta AFC Bournemouth; guion 4: proyección fuera de rango; guion 4: 4 cifras, máximo 3; guion 6: falta Tottenham Hotspur FC; guion 6: 4 cifras, máximo 3",
+          "truncated": false,
+          "usage": {
+            "inputTokens": 7793,
+            "outputTokens": 2443
+          },
+          "retryAfterMs": 0,
+          "latencyMs": 7543
+        }
+      ],
+      "ok": {
+        "provider": "AGNES",
+        "model": "agnes-3.0-flash",
+        "latencyMs": 5613
+      },
+      "usage": {
+        "inputTokens": 10304,
+        "outputTokens": 1563
+      },
+      "truncated": false,
+      "maxTokens": 131072,
+      "batchSize": 1,
+      "callId": "633c5594-055c-4b7d-b067-3dda9dc3ef58"
     }
   ]
 }
