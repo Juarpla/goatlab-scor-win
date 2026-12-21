@@ -1,80 +1,6 @@
 {
-  "updatedAt": "2026-12-21T14:51:58.381Z",
+  "updatedAt": "2026-12-21T15:10:56.824Z",
   "runs": [
-    {
-      "at": "2026-12-13T21:36:06.637Z",
-      "task": "image-prompts",
-      "matchId": "barcelona-vs-real-sociedad-2026-12-19",
-      "instructionVersion": "12ad6002325eda4f8bc9df218cfac46afb8d94724c8d16596a588a4e395327f9",
-      "ok": {
-        "provider": "AGNES",
-        "model": "agnes-3.0-flash"
-      },
-      "failures": [],
-      "usage": {
-        "inputTokens": 2932,
-        "outputTokens": 2004
-      }
-    },
-    {
-      "at": "2026-12-13T21:36:15.555Z",
-      "task": "image-prompts",
-      "matchId": "hull-city-vs-tottenham-hotspur-2026-12-14",
-      "instructionVersion": "12ad6002325eda4f8bc9df218cfac46afb8d94724c8d16596a588a4e395327f9",
-      "ok": {
-        "provider": "AGNES",
-        "model": "agnes-3.0-flash"
-      },
-      "failures": [],
-      "usage": {
-        "inputTokens": 2897,
-        "outputTokens": 1899
-      }
-    },
-    {
-      "at": "2026-12-13T21:36:23.475Z",
-      "task": "image-prompts",
-      "matchId": "espanyol-vs-celta-vigo-2026-12-14",
-      "instructionVersion": "12ad6002325eda4f8bc9df218cfac46afb8d94724c8d16596a588a4e395327f9",
-      "ok": {
-        "provider": "AGNES",
-        "model": "agnes-3.0-flash"
-      },
-      "failures": [],
-      "usage": {
-        "inputTokens": 2422,
-        "outputTokens": 1777
-      }
-    },
-    {
-      "at": "2026-12-13T21:36:39.639Z",
-      "task": "image-prompts",
-      "matchId": "brentford-vs-newcastle-united-2026-12-19",
-      "instructionVersion": "12ad6002325eda4f8bc9df218cfac46afb8d94724c8d16596a588a4e395327f9",
-      "ok": {
-        "provider": "MISTRAL",
-        "model": "codestral-2508"
-      },
-      "failures": [
-        {
-          "provider": "AGNES",
-          "model": "agnes-3.0-flash",
-          "kind": "validation",
-          "reason": "Se requieren 12 prompts",
-          "truncated": false,
-          "usage": {
-            "inputTokens": 2887,
-            "outputTokens": 1692
-          },
-          "retryAfterMs": 0,
-          "latencyMs": 6336
-        }
-      ],
-      "usage": {
-        "inputTokens": 2920,
-        "outputTokens": 1702
-      }
-    },
     {
       "at": "2026-12-13T21:36:48.825Z",
       "task": "image-prompts",
@@ -6321,6 +6247,272 @@
       "maxTokens": 40000,
       "batchSize": 2,
       "callId": "765cc081-1ed8-4011-af59-48a05a9e8a35"
+    },
+    {
+      "at": "2026-12-21T15:09:38.646Z",
+      "task": "shorts",
+      "matchId": "manchester-united-vs-nottingham-forest-2026-12-27",
+      "attempts": 2,
+      "failures": [
+        {
+          "provider": "AGNES",
+          "model": "agnes-3.0-flash",
+          "kind": "validation",
+          "reason": "hacen falta 10 guiones; falta la entrada de la descripción",
+          "truncated": false,
+          "usage": {
+            "inputTokens": 7831,
+            "outputTokens": 1610
+          },
+          "retryAfterMs": 0,
+          "latencyMs": 6147
+        },
+        {
+          "provider": "AGNES",
+          "model": "agnes-3.0-flash",
+          "kind": "validation",
+          "reason": "guion 3: 4 cifras, máximo 3; guion 4: falta Manchester United FC; guion 9: 4 cifras, máximo 3; descripción: 51 palabras superan el techo de 45",
+          "truncated": false,
+          "usage": {
+            "inputTokens": 9563,
+            "outputTokens": 2827
+          },
+          "retryAfterMs": 0,
+          "latencyMs": 7767
+        },
+        {
+          "provider": "AGNES",
+          "model": "agnes-3.0-flash",
+          "kind": "validation",
+          "reason": "guion 9: 4 cifras, máximo 3",
+          "truncated": false,
+          "usage": {
+            "inputTokens": 10002,
+            "outputTokens": 548
+          },
+          "retryAfterMs": 0,
+          "latencyMs": 1956
+        },
+        {
+          "provider": "MISTRAL",
+          "model": "ministral-8b-2512",
+          "kind": "validation",
+          "reason": "guion 1: 5 cifras, máximo 3; guion 2: 5 cifras, máximo 3; guion 4: proyección fuera de rango; guion 4: 5 cifras, máximo 3; guion 6: proyección fuera de rango; guion 6: 4 cifras, máximo 3; guion 7: 4 cifras, máximo 3; guion 8: 4 cifras, máximo 3",
+          "truncated": false,
+          "usage": {
+            "inputTokens": 7977,
+            "outputTokens": 2620
+          },
+          "retryAfterMs": 0,
+          "latencyMs": 36649
+        },
+        {
+          "provider": "MISTRAL",
+          "model": "ministral-8b-2512",
+          "kind": "validation",
+          "reason": "guion 1: 4 cifras, máximo 3; guion 2: 5 cifras, máximo 3; guion 4: proyección fuera de rango; guion 4: 4 cifras, máximo 3; guion 6: 4 cifras, máximo 3; guion 7: 4 cifras, máximo 3; guion 8: 4 cifras, máximo 3; guion 9: 6 cifras, máximo 3",
+          "truncated": false,
+          "usage": {
+            "inputTokens": 11098,
+            "outputTokens": 1898
+          },
+          "retryAfterMs": 0,
+          "latencyMs": 21224
+        },
+        {
+          "provider": "MISTRAL",
+          "model": "ministral-8b-2512",
+          "kind": "validation",
+          "reason": "guion 4: proyección fuera de rango; guion 4: 4 cifras, máximo 3; guion 6: 4 cifras, máximo 3; guion 7: 4 cifras, máximo 3; guion 8: 4 cifras, máximo 3; guion 9: 6 cifras, máximo 3; guion 10: 4 cifras, máximo 3",
+          "truncated": false,
+          "usage": {
+            "inputTokens": 10925,
+            "outputTokens": 1873
+          },
+          "retryAfterMs": 0,
+          "latencyMs": 22837
+        },
+        {
+          "provider": "WORKERS_AI",
+          "model": "@cf/zai-org/glm-4.7-flash",
+          "kind": "transport",
+          "reason": "HTTP 408",
+          "truncated": false,
+          "usage": null,
+          "retryAfterMs": 0,
+          "latencyMs": 235184
+        },
+        {
+          "provider": "AGNES",
+          "model": "agnes-3.0-flash",
+          "kind": "validation",
+          "reason": "guion 2: 4 cifras, máximo 3; guion 3: 4 cifras, máximo 3; guion 5: falta Nottingham Forest FC; guion 5: 4 cifras, máximo 3; guion 6: falta Nottingham Forest FC; guion 6: 4 cifras, máximo 3; guion 8: 4 cifras, máximo 3; guion 9: 4 cifras, máximo 3",
+          "truncated": false,
+          "usage": {
+            "inputTokens": 7831,
+            "outputTokens": 2262
+          },
+          "retryAfterMs": 0,
+          "latencyMs": 8800
+        }
+      ],
+      "ok": null,
+      "usage": {
+        "inputTokens": 10600,
+        "outputTokens": 995
+      },
+      "truncated": false,
+      "maxTokens": 131072,
+      "batchSize": 1,
+      "callId": null
+    },
+    {
+      "at": "2026-12-21T15:10:40.452Z",
+      "task": "shorts",
+      "matchId": "crystal-palace-vs-arsenal-2026-12-27",
+      "attempts": 2,
+      "failures": [
+        {
+          "provider": "AGNES",
+          "model": "agnes-3.0-flash",
+          "kind": "validation",
+          "reason": "guion 2: falta Crystal Palace FC; guion 3: falta Arsenal FC; guion 4: falta Arsenal FC; guion 6: falta Crystal Palace FC; guion 6: 53 palabras, mínimo 55; guion 7: falta Crystal Palace FC; guion 7: 53 palabras, mínimo 55; guion 8: falta Arsenal FC",
+          "truncated": false,
+          "usage": {
+            "inputTokens": 7840,
+            "outputTokens": 2727
+          },
+          "retryAfterMs": 0,
+          "latencyMs": 7874
+        },
+        {
+          "provider": "AGNES",
+          "model": "agnes-3.0-flash",
+          "kind": "validation",
+          "reason": "guion 8: 4 cifras, máximo 3; guion 8: 53 palabras, mínimo 55; guion 9: 4 cifras, máximo 3",
+          "truncated": false,
+          "usage": {
+            "inputTokens": 10007,
+            "outputTokens": 1922
+          },
+          "retryAfterMs": 0,
+          "latencyMs": 5170
+        },
+        {
+          "provider": "AGNES",
+          "model": "agnes-3.0-flash",
+          "kind": "validation",
+          "reason": "guion 8: 4 cifras, máximo 3; guion 9: 54 palabras, mínimo 55",
+          "truncated": false,
+          "usage": {
+            "inputTokens": 9913,
+            "outputTokens": 325
+          },
+          "retryAfterMs": 0,
+          "latencyMs": 1399
+        },
+        {
+          "provider": "MISTRAL",
+          "model": "ministral-8b-2512",
+          "kind": "validation",
+          "reason": "guion 1: 5 cifras, máximo 3; guion 2: 5 cifras, máximo 3; guion 3: 5 cifras, máximo 3; guion 5: 5 cifras, máximo 3; guion 6: cifra 68 no está en los hechos; guion 6: 6 cifras, máximo 3; guion 7: 4 cifras, máximo 3; guion 8: 4 cifras, máximo 3",
+          "truncated": false,
+          "usage": {
+            "inputTokens": 7969,
+            "outputTokens": 2497
+          },
+          "retryAfterMs": 0,
+          "latencyMs": 37144
+        },
+        {
+          "provider": "MISTRAL",
+          "model": "ministral-8b-2512",
+          "kind": "validation",
+          "reason": "guion 1: 5 cifras, máximo 3; guion 2: 4 cifras, máximo 3; guion 3: 4 cifras, máximo 3; guion 5: 4 cifras, máximo 3; guion 6: 4 cifras, máximo 3; guion 7: 4 cifras, máximo 3; guion 8: falta Arsenal FC; guion 8: 4 cifras, máximo 3",
+          "truncated": false,
+          "usage": {
+            "inputTokens": 10968,
+            "outputTokens": 1916
+          },
+          "retryAfterMs": 0,
+          "latencyMs": 35025
+        },
+        {
+          "provider": "MISTRAL",
+          "model": "ministral-8b-2512",
+          "kind": "validation",
+          "reason": "guion 1: 5 cifras, máximo 3; guion 2: 4 cifras, máximo 3; guion 3: 4 cifras, máximo 3; guion 5: 4 cifras, máximo 3; guion 6: 4 cifras, máximo 3; guion 7: falta Crystal Palace FC; guion 7: 4 cifras, máximo 3; guion 8: 4 cifras, máximo 3",
+          "truncated": false,
+          "usage": {
+            "inputTokens": 10914,
+            "outputTokens": 1890
+          },
+          "retryAfterMs": 0,
+          "latencyMs": 35255
+        },
+        {
+          "provider": "WORKERS_AI",
+          "model": "@cf/zai-org/glm-4.7-flash",
+          "kind": "transport",
+          "reason": "HTTP 408",
+          "truncated": false,
+          "usage": null,
+          "retryAfterMs": 0,
+          "latencyMs": 235326
+        },
+        {
+          "provider": "AGNES",
+          "model": "agnes-3.0-flash",
+          "kind": "validation",
+          "reason": "guion 2: 4 cifras, máximo 3; guion 3: 5 cifras, máximo 3; guion 4: falta Arsenal FC; guion 8: falta Arsenal FC; guion 9: 4 cifras, máximo 3",
+          "truncated": false,
+          "usage": {
+            "inputTokens": 7840,
+            "outputTokens": 2881
+          },
+          "retryAfterMs": 0,
+          "latencyMs": 10800
+        }
+      ],
+      "ok": null,
+      "usage": {
+        "inputTokens": 10767,
+        "outputTokens": 1432
+      },
+      "truncated": false,
+      "maxTokens": 131072,
+      "batchSize": 1,
+      "callId": null
+    },
+    {
+      "at": "2026-12-21T15:10:50.127Z",
+      "task": "image-prompts",
+      "matchId": "manchester-united-vs-nottingham-forest-2026-12-27",
+      "instructionVersion": "12ad6002325eda4f8bc9df218cfac46afb8d94724c8d16596a588a4e395327f9",
+      "ok": {
+        "provider": "AGNES",
+        "model": "agnes-3.0-flash"
+      },
+      "failures": [],
+      "usage": {
+        "inputTokens": 2964,
+        "outputTokens": 2016
+      }
+    },
+    {
+      "at": "2026-12-21T15:10:56.824Z",
+      "task": "image-prompts",
+      "matchId": "crystal-palace-vs-arsenal-2026-12-27",
+      "instructionVersion": "12ad6002325eda4f8bc9df218cfac46afb8d94724c8d16596a588a4e395327f9",
+      "ok": {
+        "provider": "AGNES",
+        "model": "agnes-3.0-flash"
+      },
+      "failures": [],
+      "usage": {
+        "inputTokens": 2970,
+        "outputTokens": 1534
+      }
     }
   ]
 }
