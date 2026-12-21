@@ -4,7 +4,7 @@
   "away": "Aston Villa FC",
   "competition": "premier",
   "kickoff": "2026-12-21T20:00:00Z",
-  "updatedAt": "2026-12-21T05:40:39.381Z",
+  "updatedAt": "2026-12-21T14:49:39.304Z",
   "schemaVersion": 5,
   "inputs": {
     "lambdas": {
@@ -12,8 +12,11 @@
       "away": 1.993
     },
     "lambdaSource": "Poisson",
-    "lambdasBlend": null,
-    "firstGoalSource": "Poisson",
+    "lambdasBlend": {
+      "home": 1.735,
+      "away": 1.667
+    },
+    "firstGoalSource": "Blend Poisson+xG",
     "sample": {
       "home": 6,
       "away": 6
@@ -47,22 +50,22 @@
       }
     },
     "scorers": {
-      "updatedAt": "2026-12-20T11:56:05.310Z",
+      "updatedAt": "2026-12-21T14:49:21.114Z",
       "provider": "Bzzoiro + Football-Data.org",
       "fallbackSource": null,
       "scorerSource": "leaderboard"
     },
     "resultsWindowDays": 180,
     "weather": {
-      "sampledAt": "2026-12-21T20:00",
-      "source": "open-meteo-forecast"
+      "sampledAt": "2026-12-21T20:00:00Z",
+      "source": "bzzoiro"
     },
     "discipline": {
-      "updatedAt": "2026-12-20T11:56:05.310Z",
+      "updatedAt": "2026-12-21T14:49:21.114Z",
       "provider": "Bzzoiro + Football-Data.org"
     },
     "history": {
-      "rows": 595
+      "rows": 600
     },
     "venue": {
       "city": "Londres",
@@ -129,42 +132,42 @@
     ]
   },
   "firstGoal": {
-    "lambdaTotal": 3.7,
-    "noGoal": 0.025,
+    "lambdaTotal": 3.4,
+    "noGoal": 0.033,
     "bands": [
       {
         "from": 0,
         "to": 15,
-        "p": 0.461
+        "p": 0.433
       },
       {
         "from": 15,
         "to": 30,
-        "p": 0.248
+        "p": 0.245
       },
       {
         "from": 30,
         "to": 45,
-        "p": 0.134
+        "p": 0.139
       },
       {
         "from": 45,
         "to": 60,
-        "p": 0.072
+        "p": 0.079
       },
       {
         "from": 60,
         "to": 75,
-        "p": 0.039
+        "p": 0.045
       },
       {
         "from": 75,
         "to": 90,
-        "p": 0.021
+        "p": 0.025
       }
     ],
-    "firstHome": 0.45,
-    "firstAway": 0.525
+    "firstHome": 0.493,
+    "firstAway": 0.474
   },
   "scorers": {
     "home": [
@@ -173,9 +176,9 @@
         "goals": 6,
         "matches": 15,
         "share": 0.2,
-        "rate": 0.34,
-        "anytime": 0.29,
-        "first": 0.092
+        "rate": 0.35,
+        "anytime": 0.293,
+        "first": 0.102
       },
       {
         "player": "João Pedro",
@@ -183,8 +186,8 @@
         "matches": 6,
         "share": 0.167,
         "rate": 0.29,
-        "anytime": 0.248,
-        "first": 0.077
+        "anytime": 0.252,
+        "first": 0.085
       },
       {
         "player": "Cole Palmer",
@@ -192,8 +195,8 @@
         "matches": 15,
         "share": 0.133,
         "rate": 0.23,
-        "anytime": 0.203,
-        "first": 0.061
+        "anytime": 0.206,
+        "first": 0.068
       }
     ],
     "away": [
@@ -202,50 +205,132 @@
         "goals": 9,
         "matches": 14,
         "share": 0.333,
-        "rate": 0.66,
-        "anytime": 0.485,
-        "first": 0.179
+        "rate": 0.56,
+        "anytime": 0.426,
+        "first": 0.163
       },
       {
         "player": "Alysson",
         "goals": 6,
         "matches": 14,
         "share": 0.222,
-        "rate": 0.44,
-        "anytime": 0.358,
-        "first": 0.12
+        "rate": 0.37,
+        "anytime": 0.309,
+        "first": 0.109
       },
       {
         "player": "Johan Manzambi",
         "goals": 3,
         "matches": 12,
         "share": 0.111,
-        "rate": 0.22,
-        "anytime": 0.198,
-        "first": 0.06
+        "rate": 0.19,
+        "anytime": 0.169,
+        "first": 0.054
       }
     ]
   },
   "hasScorers": true,
-  "method": "poisson-dixoncoles-v1",
+  "method": "poisson-blend-v1",
   "provider": {
-    "oneX2": null,
-    "xg": null,
-    "over15": null,
-    "over25": null,
-    "over35": null,
-    "btts": null,
-    "score": null,
-    "cornersOver95": null,
-    "recommendations": null,
-    "confidence": null,
-    "model": null,
-    "capturedAt": null,
-    "source": null
+    "oneX2": {
+      "home": 0.46399999999999997,
+      "draw": 0.254,
+      "away": 0.282,
+      "predicted": "H"
+    },
+    "xg": {
+      "home": 1.76,
+      "away": 1.34
+    },
+    "over15": 0.812,
+    "over25": 0.611,
+    "over35": 0.39,
+    "btts": 0.627,
+    "score": "1-1",
+    "cornersOver95": 0.504,
+    "recommendations": {
+      "favorite": "H",
+      "favoriteProb": 0.464,
+      "over25": false,
+      "btts": false
+    },
+    "confidence": 0.4639,
+    "model": "dc-blend-v1",
+    "capturedAt": "2026-12-21T14:49:28.848Z",
+    "source": "Bzzoiro"
   },
   "afPrediction": null,
   "afOdds": null,
-  "xgMarkets": null,
+  "xgMarkets": {
+    "oneX2": {
+      "home": 0.463,
+      "draw": 0.254,
+      "away": 0.282
+    },
+    "doubleChance": {
+      "12": 0.746,
+      "1X": 0.718,
+      "X2": 0.537
+    },
+    "dnb": {
+      "home": 0.621,
+      "away": 0.379
+    },
+    "totals": {
+      "over15": 0.826,
+      "under15": 0.174,
+      "over25": 0.599,
+      "under25": 0.401,
+      "over35": 0.375,
+      "under35": 0.625
+    },
+    "btts": {
+      "yes": 0.622,
+      "no": 0.378
+    },
+    "cleanSheet": {
+      "home": 0.262,
+      "away": 0.172
+    },
+    "exactScores": [
+      {
+        "home": 1,
+        "away": 1,
+        "p": 0.116,
+        "share": 0.27684964200477324
+      },
+      {
+        "home": 2,
+        "away": 1,
+        "p": 0.093,
+        "share": 0.22195704057279234
+      },
+      {
+        "home": 1,
+        "away": 2,
+        "p": 0.071,
+        "share": 0.16945107398568016
+      },
+      {
+        "home": 2,
+        "away": 0,
+        "p": 0.07,
+        "share": 0.16706443914081145
+      },
+      {
+        "home": 1,
+        "away": 0,
+        "p": 0.069,
+        "share": 0.16467780429594273
+      }
+    ],
+    "providerPick": {
+      "home": 1,
+      "away": 1
+    },
+    "method": "poisson-xg-bzzoiro-v1",
+    "source": "derivado-xG-Bzzoiro"
+  },
   "market": null,
   "h2h": {
     "totalMatches": 66,
@@ -321,7 +406,7 @@
     },
     "sample": {
       "scorers": 50,
-      "historyRows": 595
+      "historyRows": 600
     },
     "source": "GoatLab",
     "expectedTotal": 5.2
@@ -332,7 +417,7 @@
     "shots": null,
     "xgTotal": null,
     "sample": {
-      "historyRows": 595
+      "historyRows": 600
     },
     "source": "GoatLab",
     "expectedTotal": 10.2
@@ -340,9 +425,9 @@
   "statsForecast": {
     "method": "stats-ratings-v2",
     "home": {
-      "shots": 14.02,
+      "shots": 14.01,
       "shotsOnTarget": 4.92,
-      "xg": 1.51,
+      "xg": 1.76,
       "corners": 5,
       "fouls": 11.36,
       "yellowCards": 2.41,
@@ -351,13 +436,13 @@
       "possession": 51.66
     },
     "away": {
-      "shots": 13.3,
-      "shotsOnTarget": 4.51,
-      "xg": 1.59,
+      "shots": 13.29,
+      "shotsOnTarget": 4.52,
+      "xg": 1.34,
       "corners": 5.22,
       "fouls": 12.11,
       "yellowCards": 2.75,
-      "redCards": 0.14,
+      "redCards": 0.13,
       "offsides": 2.06,
       "possession": 48.34
     },
@@ -391,13 +476,13 @@
     },
     "league": {
       "possession": 50,
-      "shots": 13.96,
-      "shotsOnTarget": 4.44,
-      "xg": 1.48,
+      "shots": 13.95,
+      "shotsOnTarget": 4.46,
+      "xg": 1.49,
       "corners": 4.92,
-      "fouls": 11.39,
-      "yellowCards": 2.08,
-      "redCards": 0.15,
+      "fouls": 11.37,
+      "yellowCards": 2.09,
+      "redCards": 0.14,
       "offsides": 1.9
     },
     "sources": {
@@ -444,9 +529,9 @@
       "away": 0.469
     },
     "lastGoal": {
-      "home": 0.45,
-      "away": 0.525,
-      "noGoal": 0.025
+      "home": 0.493,
+      "away": 0.474,
+      "noGoal": 0.033
     },
     "cornerRace": {
       "3": {
@@ -473,13 +558,13 @@
   },
   "weatherVenue": {
     "weather": {
-      "temp": 9.1,
-      "precipitation": 0.6,
-      "weathercode": 53,
-      "wind": 21.2,
-      "condition": null,
-      "sampledAt": "2026-12-21T20:00",
-      "source": "open-meteo-forecast"
+      "temp": null,
+      "precipitation": null,
+      "weathercode": null,
+      "wind": 14,
+      "condition": "rain",
+      "sampledAt": "2026-12-21T20:00:00Z",
+      "source": "bzzoiro"
     },
     "venue": {
       "stadium": "Stamford Bridge",
@@ -561,9 +646,9 @@
   },
   "llmReview": {
     "flag": false,
-    "note": "Los datos proporcionados son consistentes. La diferencia de 1 punto en la tabla y la posición de ambos equipos en zona media es coherente con el contexto de la temporada 2026.",
+    "note": null,
     "provider": "AGNES",
     "model": "agnes-3.0-flash",
-    "generatedAt": "2026-12-21T05:44:24.944Z"
+    "generatedAt": "2026-12-21T14:49:57.284Z"
   }
 }
