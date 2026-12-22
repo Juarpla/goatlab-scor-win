@@ -1,24 +1,6 @@
 {
-  "updatedAt": "2026-12-21T16:22:50.710Z",
+  "updatedAt": "2026-12-22T00:36:28.318Z",
   "runs": [
-    {
-      "at": "2026-12-14T14:07:36.456Z",
-      "matchId": "fd-560684",
-      "attempts": 1,
-      "failures": [],
-      "ok": {
-        "provider": "AGNES",
-        "model": "agnes-3.0-flash"
-      },
-      "usage": {
-        "inputTokens": 1442,
-        "outputTokens": 1331
-      },
-      "truncated": false,
-      "maxTokens": 15000,
-      "batchSize": 1,
-      "callId": "57ea94b3-90d0-4b9b-95ed-51dc956b0a86"
-    },
     {
       "at": "2026-12-14T14:07:47.550Z",
       "matchId": "fd-564793",
@@ -6546,6 +6528,61 @@
       },
       "truncated": false,
       "maxTokens": 131072,
+      "batchSize": 1,
+      "callId": null
+    },
+    {
+      "at": "2026-12-22T00:36:22.033Z",
+      "matchId": "fd-560704",
+      "attempts": 1,
+      "failures": [
+        {
+          "provider": "AGNES",
+          "model": "agnes-3.0-flash",
+          "kind": "validation",
+          "reason": "Análisis inválido",
+          "truncated": false,
+          "usage": {
+            "inputTokens": 1430,
+            "outputTokens": 785
+          },
+          "retryAfterMs": 0,
+          "latencyMs": 3636
+        },
+        {
+          "provider": "MISTRAL",
+          "model": "codestral-2508",
+          "kind": "validation",
+          "reason": "Análisis inválido",
+          "truncated": false,
+          "usage": {
+            "inputTokens": 1393,
+            "outputTokens": 1414
+          },
+          "retryAfterMs": 0,
+          "latencyMs": 6956
+        },
+        {
+          "provider": "WORKERS_AI",
+          "model": "@cf/zai-org/glm-4.7-flash",
+          "kind": "validation",
+          "reason": "Análisis inválido",
+          "truncated": false,
+          "usage": {
+            "inputTokens": 1292,
+            "outputTokens": 5770
+          },
+          "retryAfterMs": 0,
+          "latencyMs": 47607
+        }
+      ],
+      "ok": null,
+      "usage": {
+        "inputTokens": 1292,
+        "outputTokens": 5770
+      },
+      "truncated": false,
+      "maxTokens": 15000,
       "batchSize": 1,
       "callId": null
     }
