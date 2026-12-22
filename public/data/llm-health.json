@@ -1,61 +1,6 @@
 {
-  "updatedAt": "2026-12-22T14:05:29.465Z",
+  "updatedAt": "2026-12-22T14:21:57.496Z",
   "runs": [
-    {
-      "at": "2026-12-16T02:12:12.297Z",
-      "matchId": "fd-560695",
-      "attempts": 1,
-      "failures": [],
-      "ok": {
-        "provider": "AGNES",
-        "model": "agnes-3.0-flash"
-      },
-      "usage": {
-        "inputTokens": 1442,
-        "outputTokens": 705
-      },
-      "truncated": false,
-      "maxTokens": 15000,
-      "batchSize": 1,
-      "callId": "a384a5c2-792d-4334-a1a5-d7f3f3015812"
-    },
-    {
-      "at": "2026-12-16T02:12:22.496Z",
-      "matchId": "fd-564797",
-      "attempts": 1,
-      "failures": [],
-      "ok": {
-        "provider": "AGNES",
-        "model": "agnes-3.0-flash"
-      },
-      "usage": {
-        "inputTokens": 1429,
-        "outputTokens": 1096
-      },
-      "truncated": false,
-      "maxTokens": 15000,
-      "batchSize": 1,
-      "callId": "5a6653f3-dc74-4ebc-b028-6b3ecf305876"
-    },
-    {
-      "at": "2026-12-16T02:12:29.373Z",
-      "matchId": "fd-560695",
-      "attempts": 1,
-      "failures": [],
-      "ok": {
-        "provider": "MISTRAL",
-        "model": "codestral-2508"
-      },
-      "usage": {
-        "inputTokens": 2237,
-        "outputTokens": 2615
-      },
-      "charged": true,
-      "truncated": false,
-      "maxTokens": 40000,
-      "batchSize": 2,
-      "callId": "062bbcef-0289-4230-81e4-b37032817127"
-    },
     {
       "at": "2026-12-16T02:12:29.373Z",
       "matchId": "fd-564797",
@@ -6858,6 +6803,293 @@
       "maxTokens": 15000,
       "batchSize": 1,
       "callId": null
+    },
+    {
+      "at": "2026-12-22T14:06:27.764Z",
+      "task": "shorts",
+      "matchId": "aston-villa-vs-leeds-united-2026-12-26",
+      "attempts": 1,
+      "failures": [
+        {
+          "provider": "AGNES",
+          "model": "agnes-3.0-flash",
+          "kind": "validation",
+          "reason": "guion 2: falta Aston Villa FC; guion 2: falta Leeds United FC; guion 2: 54 palabras, mínimo 55; guion 3: falta Leeds United FC; guion 5: falta Leeds United FC; guion 5: 53 palabras, mínimo 55; guion 6: falta Aston Villa FC; guion 6: falta Leeds United FC",
+          "truncated": false,
+          "usage": {
+            "inputTokens": 7960,
+            "outputTokens": 2818
+          },
+          "retryAfterMs": 0,
+          "latencyMs": 8301
+        },
+        {
+          "provider": "AGNES",
+          "model": "agnes-3.0-flash",
+          "kind": "validation",
+          "reason": "guion 5: 4 cifras, máximo 3",
+          "truncated": false,
+          "usage": {
+            "inputTokens": 10135,
+            "outputTokens": 1256
+          },
+          "retryAfterMs": 0,
+          "latencyMs": 3504
+        }
+      ],
+      "ok": {
+        "provider": "AGNES",
+        "model": "agnes-3.0-flash",
+        "latencyMs": 1342
+      },
+      "usage": {
+        "inputTokens": 10000,
+        "outputTokens": 293
+      },
+      "truncated": false,
+      "maxTokens": 131072,
+      "batchSize": 1,
+      "callId": "d1cee99d-b4af-4c53-9bfb-3ea201d24e88"
+    },
+    {
+      "at": "2026-12-22T14:21:23.510Z",
+      "task": "shorts",
+      "matchId": "fulham-vs-brighton-hove-albion-2026-12-26",
+      "attempts": 2,
+      "failures": [
+        {
+          "provider": "AGNES",
+          "model": "agnes-3.0-flash",
+          "kind": "validation",
+          "reason": "guion 2: falta Brighton & Hove Albion FC; guion 5: 4 cifras, máximo 3; guion 8: 7 cifras, máximo 3; descripción: 61 palabras superan el techo de 45",
+          "truncated": false,
+          "usage": {
+            "inputTokens": 7894,
+            "outputTokens": 3040
+          },
+          "retryAfterMs": 0,
+          "latencyMs": 9260
+        },
+        {
+          "provider": "AGNES",
+          "model": "agnes-3.0-flash",
+          "kind": "validation",
+          "reason": "guion 5: 4 cifras, máximo 3; guion 8: 4 cifras, máximo 3; descripción: 58 palabras superan el techo de 45",
+          "truncated": false,
+          "usage": {
+            "inputTokens": 10301,
+            "outputTokens": 1025
+          },
+          "retryAfterMs": 0,
+          "latencyMs": 3452
+        },
+        {
+          "provider": "AGNES",
+          "model": "agnes-3.0-flash",
+          "kind": "validation",
+          "reason": "descripción: 46 palabras superan el techo de 45",
+          "truncated": false,
+          "usage": {
+            "inputTokens": 10319,
+            "outputTokens": 688
+          },
+          "retryAfterMs": 0,
+          "latencyMs": 2424
+        },
+        {
+          "provider": "MISTRAL",
+          "model": "ministral-8b-2512",
+          "kind": "validation",
+          "reason": "guion 1: 4 cifras, máximo 3; guion 5: 4 cifras, máximo 3; guion 7: 4 cifras, máximo 3; guion 8: falta Brighton & Hove Albion FC",
+          "truncated": false,
+          "usage": {
+            "inputTokens": 8005,
+            "outputTokens": 2403
+          },
+          "retryAfterMs": 0,
+          "latencyMs": 13918
+        },
+        {
+          "provider": "MISTRAL",
+          "model": "ministral-8b-2512",
+          "kind": "validation",
+          "reason": "guion 1: 4 cifras, máximo 3; guion 7: 4 cifras, máximo 3",
+          "truncated": false,
+          "usage": {
+            "inputTokens": 10477,
+            "outputTokens": 960
+          },
+          "retryAfterMs": 0,
+          "latencyMs": 6386
+        },
+        {
+          "provider": "MISTRAL",
+          "model": "ministral-8b-2512",
+          "kind": "validation",
+          "reason": "guion 1: 4 cifras, máximo 3; guion 7: 4 cifras, máximo 3",
+          "truncated": false,
+          "usage": {
+            "inputTokens": 10395,
+            "outputTokens": 539
+          },
+          "retryAfterMs": 0,
+          "latencyMs": 3572
+        },
+        {
+          "provider": "WORKERS_AI",
+          "model": "@cf/zai-org/glm-4.7-flash",
+          "kind": "transport",
+          "reason": "HTTP 408",
+          "truncated": false,
+          "usage": null,
+          "retryAfterMs": 0,
+          "latencyMs": 235204
+        },
+        {
+          "provider": "AGNES",
+          "model": "agnes-3.0-flash",
+          "kind": "validation",
+          "reason": "guion 1: el cero no se escribe en dígitos; guion 1: 5 cifras, máximo 3; guion 2: falta Brighton & Hove Albion FC; guion 3: falta Brighton & Hove Albion FC; guion 5: 4 cifras, máximo 3; guion 6: falta Brighton & Hove Albion FC; guion 6: 4 cifras, máximo 3; guion 8: falta Brighton & Hove Albion FC",
+          "truncated": false,
+          "usage": {
+            "inputTokens": 7894,
+            "outputTokens": 2964
+          },
+          "retryAfterMs": 0,
+          "latencyMs": 8642
+        }
+      ],
+      "ok": null,
+      "usage": {
+        "inputTokens": 10331,
+        "outputTokens": 491
+      },
+      "truncated": false,
+      "maxTokens": 131072,
+      "batchSize": 1,
+      "callId": null
+    },
+    {
+      "at": "2026-12-22T14:21:57.493Z",
+      "task": "shorts",
+      "matchId": "ipswich-town-vs-brentford-2026-12-26",
+      "attempts": 2,
+      "failures": [
+        {
+          "provider": "AGNES",
+          "model": "agnes-3.0-flash",
+          "kind": "validation",
+          "reason": "guion 3: 54 palabras, mínimo 55; guion 4: falta Ipswich Town FC; guion 6: falta Ipswich Town FC; guion 6: el cero no se escribe en dígitos; guion 6: 50 palabras, mínimo 55; guion 7: 53 palabras, mínimo 55; guion 8: falta Brentford FC; guion 8: 54 palabras, mínimo 55",
+          "truncated": false,
+          "usage": {
+            "inputTokens": 7920,
+            "outputTokens": 2712
+          },
+          "retryAfterMs": 0,
+          "latencyMs": 7957
+        },
+        {
+          "provider": "AGNES",
+          "model": "agnes-3.0-flash",
+          "kind": "validation",
+          "reason": "guion 6: 50 palabras, mínimo 55; guion 7: 52 palabras, mínimo 55; guion 8: 54 palabras, mínimo 55; guion 9: 54 palabras, mínimo 55",
+          "truncated": false,
+          "usage": {
+            "inputTokens": 9974,
+            "outputTokens": 1371
+          },
+          "retryAfterMs": 0,
+          "latencyMs": 3220
+        },
+        {
+          "provider": "AGNES",
+          "model": "agnes-3.0-flash",
+          "kind": "validation",
+          "reason": "guion 6: 54 palabras, mínimo 55; guion 7: 54 palabras, mínimo 55; guion 9: 54 palabras, mínimo 55",
+          "truncated": false,
+          "usage": {
+            "inputTokens": 9879,
+            "outputTokens": 649
+          },
+          "retryAfterMs": 0,
+          "latencyMs": 2179
+        },
+        {
+          "provider": "MISTRAL",
+          "model": "ministral-8b-2512",
+          "kind": "validation",
+          "reason": "guion 1: 5 cifras, máximo 3; guion 2: proyección fuera de rango; guion 2: el cero no se escribe en dígitos; guion 2: 7 cifras, máximo 3; guion 4: el cero no se escribe en dígitos; guion 4: 5 cifras, máximo 3; guion 5: Keane Lewis-Potter va en un guion de jugadores; guion 5: Kevin Schade va en un guion de jugadores",
+          "truncated": false,
+          "usage": {
+            "inputTokens": 8060,
+            "outputTokens": 2679
+          },
+          "retryAfterMs": 0,
+          "latencyMs": 41929
+        },
+        {
+          "provider": "MISTRAL",
+          "model": "ministral-8b-2512",
+          "kind": "validation",
+          "reason": "guion 2: proyección fuera de rango; guion 2: cifra 2.9 no está en los hechos; guion 4: proyección fuera de rango; guion 5: falta Ipswich Town FC; guion 5: proyección fuera de rango; guion 6: proyección fuera de rango; guion 9: proyección fuera de rango; guion 10: falta Ipswich Town FC",
+          "truncated": false,
+          "usage": {
+            "inputTokens": 11457,
+            "outputTokens": 2275
+          },
+          "retryAfterMs": 0,
+          "latencyMs": 29084
+        },
+        {
+          "provider": "MISTRAL",
+          "model": "ministral-8b-2512",
+          "kind": "validation",
+          "reason": "guion 2: cifra 2.9 no está en los hechos; guion 4: proyección fuera de rango; guion 5: proyección fuera de rango; guion 6: proyección fuera de rango; guion 9: golpe 1 (gancho): 15 palabras, rango 4–14; guion 9: proyección fuera de rango; guion 10: proyección fuera de rango",
+          "truncated": false,
+          "usage": {
+            "inputTokens": 10590,
+            "outputTokens": 1647
+          },
+          "retryAfterMs": 0,
+          "latencyMs": 14086
+        },
+        {
+          "provider": "WORKERS_AI",
+          "model": "@cf/zai-org/glm-4.7-flash",
+          "kind": "transport",
+          "reason": "HTTP 408",
+          "truncated": false,
+          "usage": null,
+          "retryAfterMs": 0,
+          "latencyMs": 235192
+        },
+        {
+          "provider": "AGNES",
+          "model": "agnes-3.0-flash",
+          "kind": "validation",
+          "reason": "guion 1: 54 palabras, mínimo 55; guion 2: falta Ipswich Town FC; guion 2: 54 palabras, mínimo 55; guion 3: falta Ipswich Town FC; guion 4: falta Ipswich Town FC; guion 6: falta Ipswich Town FC; guion 6: 53 palabras, mínimo 55; guion 9: falta Ipswich Town FC",
+          "truncated": false,
+          "usage": {
+            "inputTokens": 7920,
+            "outputTokens": 9039
+          },
+          "retryAfterMs": 0,
+          "latencyMs": 27476
+        }
+      ],
+      "ok": {
+        "provider": "AGNES",
+        "model": "agnes-3.0-flash",
+        "latencyMs": 6506
+      },
+      "usage": {
+        "inputTokens": 9931,
+        "outputTokens": 2068
+      },
+      "truncated": false,
+      "maxTokens": 131072,
+      "batchSize": 1,
+      "callId": "6253f846-3242-4e2e-9420-334d3d7471c8"
     }
   ]
 }
