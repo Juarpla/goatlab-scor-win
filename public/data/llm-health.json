@@ -1,22 +1,6 @@
 {
-  "updatedAt": "2026-12-22T14:21:57.496Z",
+  "updatedAt": "2026-12-22T14:32:39.182Z",
   "runs": [
-    {
-      "at": "2026-12-16T02:12:29.373Z",
-      "matchId": "fd-564797",
-      "attempts": 1,
-      "failures": [],
-      "ok": {
-        "provider": "MISTRAL",
-        "model": "codestral-2508"
-      },
-      "usage": null,
-      "charged": false,
-      "truncated": false,
-      "maxTokens": 40000,
-      "batchSize": 2,
-      "callId": "062bbcef-0289-4230-81e4-b37032817127"
-    },
     {
       "at": "2026-12-16T02:13:11.289Z",
       "matchId": "fd-560696",
@@ -7090,6 +7074,121 @@
       "maxTokens": 131072,
       "batchSize": 1,
       "callId": "6253f846-3242-4e2e-9420-334d3d7471c8"
+    },
+    {
+      "at": "2026-12-22T14:32:39.180Z",
+      "task": "shorts",
+      "matchId": "fulham-vs-brighton-hove-albion-2026-12-26",
+      "attempts": 2,
+      "failures": [
+        {
+          "provider": "AGNES",
+          "model": "agnes-3.0-flash",
+          "kind": "validation",
+          "reason": "guion 1: 4 cifras, máximo 3; guion 2: falta Brighton & Hove Albion FC; guion 2: 4 cifras, máximo 3; guion 4: falta Fulham FC; guion 5: 4 cifras, máximo 3; guion 6: falta Brighton & Hove Albion FC; guion 8: falta Brighton & Hove Albion FC; guion 8: el cero no se escribe en dígitos",
+          "truncated": false,
+          "usage": {
+            "inputTokens": 7894,
+            "outputTokens": 2976
+          },
+          "retryAfterMs": 0,
+          "latencyMs": 9166
+        },
+        {
+          "provider": "AGNES",
+          "model": "agnes-3.0-flash",
+          "kind": "validation",
+          "reason": "guion 9: 4 cifras, máximo 3",
+          "truncated": false,
+          "usage": {
+            "inputTokens": 10620,
+            "outputTokens": 2043
+          },
+          "retryAfterMs": 0,
+          "latencyMs": 6102
+        },
+        {
+          "provider": "AGNES",
+          "model": "agnes-3.0-flash",
+          "kind": "validation",
+          "reason": "guion 9: 4 cifras, máximo 3",
+          "truncated": false,
+          "usage": {
+            "inputTokens": 10096,
+            "outputTokens": 188
+          },
+          "retryAfterMs": 0,
+          "latencyMs": 1020
+        },
+        {
+          "provider": "MISTRAL",
+          "model": "ministral-8b-2512",
+          "kind": "validation",
+          "reason": "guion 1: el cero no se escribe en dígitos; guion 1: 6 cifras, máximo 3; guion 3: 6 cifras, máximo 3; guion 5: 4 cifras, máximo 3; guion 6: falta Brighton & Hove Albion FC; guion 6: 4 cifras, máximo 3; guion 6: 54 palabras, mínimo 55; guion 8: falta Brighton & Hove Albion FC",
+          "truncated": false,
+          "usage": {
+            "inputTokens": 8005,
+            "outputTokens": 2344
+          },
+          "retryAfterMs": 0,
+          "latencyMs": 30602
+        },
+        {
+          "provider": "MISTRAL",
+          "model": "ministral-8b-2512",
+          "kind": "validation",
+          "reason": "guion 1: 5 cifras, máximo 3; guion 3: 5 cifras, máximo 3; guion 6: 4 cifras, máximo 3",
+          "truncated": false,
+          "usage": {
+            "inputTokens": 10553,
+            "outputTokens": 1189
+          },
+          "retryAfterMs": 0,
+          "latencyMs": 10025
+        },
+        {
+          "provider": "MISTRAL",
+          "model": "ministral-8b-2512",
+          "kind": "transport",
+          "reason": "HTTP 429",
+          "truncated": false,
+          "usage": null,
+          "retryAfterMs": 0,
+          "latencyMs": 176
+        },
+        {
+          "provider": "WORKERS_AI",
+          "model": "@cf/zai-org/glm-4.7-flash",
+          "kind": "transport",
+          "reason": "HTTP 408",
+          "truncated": false,
+          "usage": null,
+          "retryAfterMs": 0,
+          "latencyMs": 235171
+        },
+        {
+          "provider": "AGNES",
+          "model": "agnes-3.0-flash",
+          "kind": "validation",
+          "reason": "guion 3: falta Brighton & Hove Albion FC; guion 4: falta Fulham FC; guion 5: falta Fulham FC; guion 5: falta Brighton & Hove Albion FC; guion 6: falta Brighton & Hove Albion FC; guion 8: falta Brighton & Hove Albion FC; guion 8: 53 palabras, mínimo 55; guion 10: falta Fulham FC",
+          "truncated": false,
+          "usage": {
+            "inputTokens": 7894,
+            "outputTokens": 2785
+          },
+          "retryAfterMs": 0,
+          "latencyMs": 8285
+        }
+      ],
+      "ok": null,
+      "usage": {
+        "inputTokens": 10433,
+        "outputTokens": 968
+      },
+      "truncated": false,
+      "maxTokens": 131072,
+      "batchSize": 1,
+      "callId": null
     }
   ]
 }
