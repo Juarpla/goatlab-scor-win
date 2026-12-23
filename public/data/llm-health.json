@@ -1,60 +1,6 @@
 {
-  "updatedAt": "2026-12-23T13:38:21.391Z",
+  "updatedAt": "2026-12-23T13:50:12.175Z",
   "runs": [
-    {
-      "at": "2026-12-16T17:02:12.500Z",
-      "matchId": "fd-560696",
-      "attempts": 1,
-      "failures": [],
-      "ok": {
-        "provider": "AGNES",
-        "model": "agnes-3.0-flash"
-      },
-      "usage": {
-        "inputTokens": 2257,
-        "outputTokens": 1516
-      },
-      "charged": true,
-      "truncated": false,
-      "maxTokens": 40000,
-      "batchSize": 2,
-      "callId": "e860a4c9-47de-4fa9-b09a-3b657d3cd71e"
-    },
-    {
-      "at": "2026-12-16T17:02:12.500Z",
-      "matchId": "fd-560692",
-      "attempts": 1,
-      "failures": [],
-      "ok": {
-        "provider": "AGNES",
-        "model": "agnes-3.0-flash"
-      },
-      "usage": null,
-      "charged": false,
-      "truncated": false,
-      "maxTokens": 40000,
-      "batchSize": 2,
-      "callId": "e860a4c9-47de-4fa9-b09a-3b657d3cd71e"
-    },
-    {
-      "at": "2026-12-16T17:02:35.118Z",
-      "matchId": "fd-560698",
-      "attempts": 1,
-      "failures": [],
-      "ok": {
-        "provider": "AGNES",
-        "model": "agnes-3.0-flash"
-      },
-      "usage": {
-        "inputTokens": 2262,
-        "outputTokens": 2369
-      },
-      "charged": true,
-      "truncated": false,
-      "maxTokens": 40000,
-      "batchSize": 2,
-      "callId": "d4223b9f-d162-40ab-85e1-87634ab41800"
-    },
     {
       "at": "2026-12-16T17:02:35.118Z",
       "matchId": "fd-564791",
@@ -7355,6 +7301,97 @@
       "maxTokens": 40000,
       "batchSize": 2,
       "callId": "21aff406-cc87-4a33-b3fb-1439c536bc1e"
+    },
+    {
+      "at": "2026-12-23T13:49:41.252Z",
+      "matchId": "fd-560711",
+      "attempts": 1,
+      "failures": [
+        {
+          "provider": "AGNES",
+          "model": "agnes-3.0-flash",
+          "kind": "validation",
+          "reason": "Análisis inválido",
+          "truncated": false,
+          "usage": {
+            "inputTokens": 1478,
+            "outputTokens": 1107
+          },
+          "retryAfterMs": 0,
+          "latencyMs": 11404
+        },
+        {
+          "provider": "MISTRAL",
+          "model": "codestral-2508",
+          "kind": "validation",
+          "reason": "Análisis inválido",
+          "truncated": false,
+          "usage": {
+            "inputTokens": 1440,
+            "outputTokens": 1415
+          },
+          "retryAfterMs": 0,
+          "latencyMs": 6400
+        },
+        {
+          "provider": "WORKERS_AI",
+          "model": "@cf/zai-org/glm-4.7-flash",
+          "kind": "validation",
+          "reason": "Análisis inválido",
+          "truncated": false,
+          "usage": {
+            "inputTokens": 1336,
+            "outputTokens": 4914
+          },
+          "retryAfterMs": 0,
+          "latencyMs": 44886
+        }
+      ],
+      "ok": null,
+      "usage": {
+        "inputTokens": 1336,
+        "outputTokens": 4914
+      },
+      "truncated": false,
+      "maxTokens": 15000,
+      "batchSize": 1,
+      "callId": null
+    },
+    {
+      "at": "2026-12-23T13:49:53.492Z",
+      "matchId": "fd-560709",
+      "attempts": 1,
+      "failures": [],
+      "ok": {
+        "provider": "AGNES",
+        "model": "agnes-3.0-flash"
+      },
+      "usage": {
+        "inputTokens": 1455,
+        "outputTokens": 1123
+      },
+      "truncated": false,
+      "maxTokens": 15000,
+      "batchSize": 1,
+      "callId": "7d2329df-5727-4cb9-9e02-bdde6be91008"
+    },
+    {
+      "at": "2026-12-23T13:50:06.330Z",
+      "matchId": "fd-560710",
+      "attempts": 1,
+      "failures": [],
+      "ok": {
+        "provider": "AGNES",
+        "model": "agnes-3.0-flash"
+      },
+      "usage": {
+        "inputTokens": 1433,
+        "outputTokens": 1376
+      },
+      "truncated": false,
+      "maxTokens": 15000,
+      "batchSize": 1,
+      "callId": "3866a8a4-36c3-44ca-ac6b-8ca7ceb0449a"
     }
   ]
 }
