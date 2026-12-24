@@ -1,0 +1,627 @@
+{
+  "id": "fd-560713",
+  "home": "Coventry City FC",
+  "away": "Brentford FC",
+  "competition": "premier",
+  "kickoff": "2026-12-30T19:30:00Z",
+  "updatedAt": "2026-12-24T13:39:24.934Z",
+  "schemaVersion": 5,
+  "inputs": {
+    "lambdas": {
+      "home": 1.17,
+      "away": 2.147
+    },
+    "lambdaSource": "Poisson",
+    "lambdasBlend": {
+      "home": 1.45,
+      "away": 1.824
+    },
+    "firstGoalSource": "Blend Poisson+xG",
+    "sample": {
+      "home": 6,
+      "away": 6
+    },
+    "standings": {
+      "Coventry City FC": {
+        "position": 15,
+        "team": "Coventry City FC",
+        "played": 16,
+        "won": 5,
+        "drawn": 1,
+        "lost": 10,
+        "goalsFor": 17,
+        "goalsAgainst": 34,
+        "goalDifference": -17,
+        "points": 16,
+        "form": null
+      },
+      "Brentford FC": {
+        "position": 6,
+        "team": "Brentford FC",
+        "played": 16,
+        "won": 6,
+        "drawn": 7,
+        "lost": 3,
+        "goalsFor": 29,
+        "goalsAgainst": 17,
+        "goalDifference": 12,
+        "points": 25,
+        "form": null
+      }
+    },
+    "scorers": {
+      "updatedAt": "2026-12-24T13:38:58.605Z",
+      "provider": "Bzzoiro + Football-Data.org",
+      "fallbackSource": null,
+      "scorerSource": "leaderboard"
+    },
+    "resultsWindowDays": 180,
+    "weather": {
+      "sampledAt": "2026-12-30T19:30:00Z",
+      "source": "bzzoiro"
+    },
+    "discipline": {
+      "updatedAt": "2026-12-24T13:38:58.605Z",
+      "provider": "Bzzoiro + Football-Data.org"
+    },
+    "history": {
+      "rows": 600
+    },
+    "venue": null
+  },
+  "markets": {
+    "oneX2": {
+      "home": 0.191,
+      "draw": 0.222,
+      "away": 0.587
+    },
+    "doubleChance": {
+      "12": 0.778,
+      "1X": 0.413,
+      "X2": 0.809
+    },
+    "dnb": {
+      "home": 0.245,
+      "away": 0.755
+    },
+    "totals": {
+      "over15": 0.853,
+      "under15": 0.147,
+      "over25": 0.644,
+      "under25": 0.356,
+      "over35": 0.423,
+      "under35": 0.577
+    },
+    "btts": {
+      "yes": 0.618,
+      "no": 0.382
+    },
+    "cleanSheet": {
+      "home": 0.117,
+      "away": 0.31
+    },
+    "exactScores": [
+      {
+        "home": 1,
+        "away": 1,
+        "p": 0.1
+      },
+      {
+        "home": 1,
+        "away": 2,
+        "p": 0.098
+      },
+      {
+        "home": 0,
+        "away": 2,
+        "p": 0.084
+      },
+      {
+        "home": 1,
+        "away": 3,
+        "p": 0.07
+      },
+      {
+        "home": 0,
+        "away": 1,
+        "p": 0.069
+      }
+    ]
+  },
+  "firstGoal": {
+    "lambdaTotal": 3.27,
+    "noGoal": 0.038,
+    "bands": [
+      {
+        "from": 0,
+        "to": 15,
+        "p": 0.421
+      },
+      {
+        "from": 15,
+        "to": 30,
+        "p": 0.244
+      },
+      {
+        "from": 30,
+        "to": 45,
+        "p": 0.141
+      },
+      {
+        "from": 45,
+        "to": 60,
+        "p": 0.082
+      },
+      {
+        "from": 60,
+        "to": 75,
+        "p": 0.047
+      },
+      {
+        "from": 75,
+        "to": 90,
+        "p": 0.027
+      }
+    ],
+    "firstHome": 0.426,
+    "firstAway": 0.536
+  },
+  "scorers": {
+    "home": [
+      {
+        "player": "Jack Rudoni",
+        "goals": 4,
+        "matches": 16,
+        "share": 0.235,
+        "rate": 0.34,
+        "anytime": 0.289,
+        "first": 0.104
+      }
+    ],
+    "away": [
+      {
+        "player": "Keane Lewis-Potter",
+        "goals": 5,
+        "matches": 16,
+        "share": 0.172,
+        "rate": 0.31,
+        "anytime": 0.269,
+        "first": 0.096
+      },
+      {
+        "player": "Kevin Schade",
+        "goals": 4,
+        "matches": 16,
+        "share": 0.138,
+        "rate": 0.25,
+        "anytime": 0.223,
+        "first": 0.077
+      },
+      {
+        "player": "Dango Ouattara",
+        "goals": 3,
+        "matches": 16,
+        "share": 0.103,
+        "rate": 0.19,
+        "anytime": 0.171,
+        "first": 0.057
+      }
+    ]
+  },
+  "hasScorers": true,
+  "method": "poisson-blend-v1",
+  "provider": {
+    "oneX2": {
+      "home": 0.247,
+      "draw": 0.24100000000000002,
+      "away": 0.513,
+      "predicted": "A"
+    },
+    "xg": {
+      "home": 1.73,
+      "away": 1.5
+    },
+    "over15": 0.797,
+    "over25": 0.595,
+    "over35": 0.391,
+    "btts": 0.603,
+    "score": "1-1",
+    "cornersOver95": 0.48,
+    "recommendations": {
+      "favorite": "A",
+      "favoriteProb": 0.513,
+      "over25": false,
+      "btts": false
+    },
+    "confidence": 0.5127,
+    "model": "dc-blend-v1",
+    "capturedAt": "2026-12-24T13:39:13.290Z",
+    "source": "Bzzoiro"
+  },
+  "afPrediction": null,
+  "afOdds": null,
+  "xgMarkets": {
+    "oneX2": {
+      "home": 0.423,
+      "draw": 0.252,
+      "away": 0.325
+    },
+    "doubleChance": {
+      "12": 0.748,
+      "1X": 0.675,
+      "X2": 0.577
+    },
+    "dnb": {
+      "home": 0.565,
+      "away": 0.435
+    },
+    "totals": {
+      "over15": 0.843,
+      "under15": 0.157,
+      "over25": 0.626,
+      "under25": 0.374,
+      "over35": 0.404,
+      "under35": 0.596
+    },
+    "btts": {
+      "yes": 0.649,
+      "no": 0.351
+    },
+    "cleanSheet": {
+      "home": 0.223,
+      "away": 0.177
+    },
+    "exactScores": [
+      {
+        "home": 1,
+        "away": 1,
+        "p": 0.111,
+        "share": 0.27543424317617865
+      },
+      {
+        "home": 2,
+        "away": 1,
+        "p": 0.089,
+        "share": 0.22084367245657566
+      },
+      {
+        "home": 1,
+        "away": 2,
+        "p": 0.077,
+        "share": 0.19106699751861042
+      },
+      {
+        "home": 2,
+        "away": 2,
+        "p": 0.067,
+        "share": 0.1662531017369727
+      },
+      {
+        "home": 2,
+        "away": 0,
+        "p": 0.059,
+        "share": 0.14640198511166252
+      }
+    ],
+    "providerPick": {
+      "home": 1,
+      "away": 1
+    },
+    "method": "poisson-xg-bzzoiro-v1",
+    "source": "derivado-xG-Bzzoiro"
+  },
+  "market": null,
+  "h2h": {
+    "totalMatches": 6,
+    "homeWins": 1,
+    "draws": 1,
+    "awayWins": 4,
+    "avgTotalGoals": 2.5,
+    "recent": [
+      {
+        "eventId": 322563,
+        "date": "2021-02-20T12:30:00+00:00",
+        "home": "Coventry City",
+        "away": "Brentford",
+        "homeTeamId": 203,
+        "awayTeamId": 16,
+        "homeScore": 2,
+        "awayScore": 0
+      },
+      {
+        "eventId": 322235,
+        "date": "2020-10-17T14:00:00+00:00",
+        "home": "Brentford",
+        "away": "Coventry City",
+        "homeTeamId": 16,
+        "awayTeamId": 203,
+        "homeScore": 2,
+        "awayScore": 0
+      },
+      {
+        "eventId": 412330,
+        "date": "2014-03-22T15:00:00+00:00",
+        "home": "Brentford",
+        "away": "Coventry City",
+        "homeTeamId": 16,
+        "awayTeamId": 203,
+        "homeScore": 3,
+        "awayScore": 1
+      },
+      {
+        "eventId": 411951,
+        "date": "2013-09-29T14:00:00+00:00",
+        "home": "Coventry City",
+        "away": "Brentford",
+        "homeTeamId": 203,
+        "awayTeamId": 16,
+        "homeScore": 0,
+        "awayScore": 2
+      },
+      {
+        "eventId": 426763,
+        "date": "2013-04-06T14:00:00+00:00",
+        "home": "Coventry City",
+        "away": "Brentford",
+        "homeTeamId": 203,
+        "awayTeamId": 16,
+        "homeScore": 1,
+        "awayScore": 1
+      }
+    ],
+    "source": "Bzzoiro"
+  },
+  "discipline": {
+    "method": "stats-ratings-v1",
+    "home": {
+      "yellowOver35": null,
+      "redAnytime": null,
+      "foulsAvg": null
+    },
+    "away": {
+      "yellowOver35": null,
+      "redAnytime": null,
+      "foulsAvg": null
+    },
+    "sample": {
+      "scorers": 50,
+      "historyRows": 600
+    },
+    "source": "GoatLab",
+    "expectedTotal": 3.5
+  },
+  "setPieces": {
+    "method": "stats-ratings-v1",
+    "cornersOver95": null,
+    "shots": null,
+    "xgTotal": null,
+    "sample": {
+      "historyRows": 600
+    },
+    "source": "GoatLab",
+    "expectedTotal": 9.8
+  },
+  "statsForecast": {
+    "method": "stats-ratings-v2",
+    "home": {
+      "shots": 14.37,
+      "shotsOnTarget": 4.51,
+      "xg": 1.73,
+      "corners": 4.69,
+      "fouls": 10.85,
+      "yellowCards": 1.94,
+      "redCards": 0.09,
+      "offsides": 1.66,
+      "possession": 48.02
+    },
+    "away": {
+      "shots": 14.65,
+      "shotsOnTarget": 4.55,
+      "xg": 1.5,
+      "corners": 5.07,
+      "fouls": 10.85,
+      "yellowCards": 1.6,
+      "redCards": 0.21,
+      "offsides": 2.12,
+      "possession": 51.98
+    },
+    "sample": {
+      "home": 10,
+      "away": 10
+    },
+    "coverage": {
+      "home": {
+        "possession": 10,
+        "shots": 10,
+        "shotsOnTarget": 10,
+        "xg": 10,
+        "corners": 10,
+        "fouls": 10,
+        "yellowCards": 10,
+        "redCards": 9,
+        "offsides": 9
+      },
+      "away": {
+        "possession": 10,
+        "shots": 10,
+        "shotsOnTarget": 10,
+        "xg": 10,
+        "corners": 10,
+        "fouls": 10,
+        "yellowCards": 10,
+        "redCards": 10,
+        "offsides": 10
+      }
+    },
+    "league": {
+      "possession": 50,
+      "shots": 13.9,
+      "shotsOnTarget": 4.46,
+      "xg": 1.48,
+      "corners": 4.93,
+      "fouls": 11.44,
+      "yellowCards": 2.1,
+      "redCards": 0.15,
+      "offsides": 1.86
+    },
+    "sources": {
+      "home": {
+        "shots": "Bzzoiro",
+        "shotsOnTarget": "Bzzoiro",
+        "xg": "Bzzoiro",
+        "corners": "Bzzoiro",
+        "fouls": "Bzzoiro",
+        "yellowCards": "Bzzoiro",
+        "redCards": "Bzzoiro",
+        "offsides": "Bzzoiro",
+        "possession": "Bzzoiro"
+      },
+      "away": {
+        "shots": "Bzzoiro",
+        "shotsOnTarget": "Bzzoiro",
+        "xg": "Bzzoiro",
+        "corners": "Bzzoiro",
+        "fouls": "Bzzoiro",
+        "yellowCards": "Bzzoiro",
+        "redCards": "Bzzoiro",
+        "offsides": "Bzzoiro",
+        "possession": "Bzzoiro"
+      }
+    },
+    "origins": [
+      "Bzzoiro"
+    ],
+    "xgSource": "Bzzoiro",
+    "shortSample": false,
+    "source": "Bzzoiro"
+  },
+  "dominance": {
+    "method": "dominance-v1",
+    "cornersDuel": {
+      "home": 0.388,
+      "draw": 0.129,
+      "away": 0.484
+    },
+    "cardsDuel": {
+      "home": 0.46,
+      "draw": 0.218,
+      "away": 0.322
+    },
+    "lastGoal": {
+      "home": 0.426,
+      "away": 0.536,
+      "noGoal": 0.038
+    },
+    "cornerRace": {
+      "3": {
+        "home": 0.464,
+        "away": 0.536
+      },
+      "5": {
+        "home": 0.452,
+        "away": 0.548
+      },
+      "7": {
+        "home": 0.443,
+        "away": 0.557
+      }
+    },
+    "cornerMargin": {
+      "home3plus": 0.175,
+      "home12": 0.213,
+      "level": 0.129,
+      "away12": 0.239,
+      "away3plus": 0.245
+    },
+    "source": "GoatLab"
+  },
+  "weatherVenue": {
+    "weather": {
+      "temp": null,
+      "precipitation": null,
+      "weathercode": null,
+      "wind": 13.9,
+      "condition": "clear",
+      "sampledAt": "2026-12-30T19:30:00Z",
+      "source": "bzzoiro"
+    },
+    "venue": {
+      "stadium": null,
+      "city": null,
+      "capacity": null,
+      "tz": null
+    },
+    "referee": null,
+    "pitch": null,
+    "attendance": null,
+    "derby": null,
+    "neutral": null,
+    "travelKm": null
+  },
+  "availability": {
+    "status": null,
+    "unavailablePlayers": null,
+    "source": null
+  },
+  "context": {
+    "home": {
+      "team": "Coventry City FC",
+      "recentSample": 5,
+      "debut": false,
+      "cleanSheets": {
+        "value": 1,
+        "sample": 5
+      },
+      "biggestWin": {
+        "value": 2,
+        "sample": 5
+      },
+      "unbeaten": {
+        "value": 1,
+        "sample": 5
+      },
+      "season": {
+        "position": 15,
+        "played": 16,
+        "gf": 17,
+        "ga": 34,
+        "provider": null
+      },
+      "player": {
+        "name": "Jack Rudoni",
+        "detail": "4 goles en 16 partidos",
+        "source": "líder del equipo en la temporada"
+      }
+    },
+    "away": {
+      "team": "Brentford FC",
+      "recentSample": 5,
+      "debut": false,
+      "cleanSheets": {
+        "value": 2,
+        "sample": 5
+      },
+      "biggestWin": {
+        "value": 4,
+        "sample": 5
+      },
+      "unbeaten": {
+        "value": 0,
+        "sample": 5
+      },
+      "season": {
+        "position": 6,
+        "played": 16,
+        "gf": 29,
+        "ga": 17,
+        "provider": null
+      },
+      "player": {
+        "name": "Keane Lewis-Potter",
+        "detail": "5 goles en 16 partidos",
+        "source": "líder del equipo en la temporada"
+      }
+    }
+  },
+  "llmReview": null
+}
