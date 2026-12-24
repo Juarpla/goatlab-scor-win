@@ -13505,68 +13505,86 @@
     "summary": [
       {
         "kind": "panorama",
-        "title": "El Clásico del Sur: Arsenal vs Crystal Palace",
+        "title": "Contexto del cruce en la Premier League",
         "bullets": [
-          "El encuentro se disputa el 27 de diciembre de 2026 en la Premier League.",
-          "Arsenal lidera la tabla con 37 puntos, mientras que Crystal Palace es 18º con 22.",
-          "El historial reciente muestra cruces parejos con victorias alternas."
+          "El partido corresponde a la jornada 18 de la Premier League, programado para el 27 de diciembre de 2026.",
+          "Se disputa en el Estadio de Crystal Palace, con una temperatura estimada de 19 grados y sin incidencias climáticas destacadas.",
+          "Ambos equipos llegan con dinámicas distintas en la tabla, donde el Arsenal ostenta la primera posición."
         ],
         "stats": [
           {
-            "value": "37",
-            "label": "Puntos Arsenal"
-          },
-          {
-            "value": "22",
-            "label": "Puntos Crystal Palace"
+            "value": "19",
+            "label": "Temp. media"
           }
         ]
       },
       {
         "kind": "modelos",
-        "title": "Proyecciones de GoLab y Bzzoiro",
+        "title": "Lectura de probabilidades y goles",
         "bullets": [
-          "El modelo Poisson de GoLab asigna un 77.1% a la victoria local y un 21.9% al empate.",
-          "CatBoost Bzzoiro proyecta un 54.1% de probabilidad para Crystal Palace (0.541).",
-          "Bzzoiro estima un 65.5% de probabilidad de resultado A y sin goles totales."
+          "El modelo Poisson GoatLab estima una probabilidad del 40.5% para un empate y del 21.9% para una victoria local.",
+          "CatBoost Bzzoiro proyecta un resultado más definido, con un 66% de probabilidad a favor del Arsenal y una media de 1.15 goles locales frente a 1.64 visitantes.",
+          "La estimación Bzzoiro sugiere que no anotarían ambos equipos (no) y descarta el empate como escenario principal, apuntando a un 1-1 como marcador de referencia menor."
         ],
         "stats": [
           {
-            "value": "77.1%",
-            "label": "Victoria Local (GoLab)"
-          },
-          {
-            "value": "65.5%",
-            "label": "Prob. A (Bzzoiro)"
+            "value": "1.15",
+            "label": "Media goles local B"
           }
         ]
       },
       {
         "kind": "historial",
-        "title": "Cruces Previos entre ambos clubes",
+        "title": "Balance en cruces directos",
         "bullets": [
-          "El historial de 36 partidos registra 4 victorias de Crystal Palace y 22 de Arsenal.",
-          "Los últimos cinco enfrentamientos muestran un 40.5% de empates y 3.08 goles por juego.",
-          "Arsenal ganó la última visita de 2026 por 2-1, tras un empate 1-1 en 2025."
+          "En los últimos 36 enfrentamientos directos, el Arsenal ha ganado 22 partidos, mientras que Crystal Palace sumó 4 victorias y se registraron 10 empates.",
+          "La media histórica de goles en estos duelos se sitúa en 3.08 goles por partido.",
+          "El último cruce en mayo de 2026 finalizó con victoria visitante por 1-2 a favor del Arsenal."
         ],
         "stats": [
           {
-            "value": "40.5%",
-            "label": "Porcentaje de Empates"
+            "value": "22",
+            "label": "Victorias Arsenal"
           },
           {
             "value": "3.08",
-            "label": "Goles Promedio"
+            "label": "Media goles"
+          },
+          {
+            "value": "36",
+            "label": "Cruces totales"
           }
         ]
       },
       {
-        "kind": "goleadores",
-        "title": "Artilleros Destacados del Equipo",
+        "kind": "tabla",
+        "title": "Posición en la clasificación",
         "bullets": [
-          "Kai Havertz (Arsenal) lidera con 6 goles en 16 partidos.",
-          "Jean-Philippe Mateta (Crystal Palace) suma 5 goles en 8 partidos.",
-          "Martin Ødegaard aporta 5 goles en 16 encuentros por Arsenal."
+          "Arsenal lidera la tabla con 37 puntos, habiendo jugado 16 encuentros y anotando 28 goles.",
+          "Crystal Palace ocupa la posición 18 con 16 puntos, 12 jugados y 38 goles a favor, mostrando una diferencia de goles negativa de 14."
+        ],
+        "stats": [
+          {
+            "value": "1",
+            "label": "Puesto Arsenal"
+          },
+          {
+            "value": "37",
+            "label": "Pts Arsenal"
+          },
+          {
+            "value": "18",
+            "label": "Puesto Palace"
+          }
+        ]
+      },
+      {
+        "kind": "forma",
+        "title": "Rendimiento reciente y goleadores",
+        "bullets": [
+          "Arsenal ha empatado sus últimos tres encuentros de liga y copa (1-1, 1-1, 2-4 ante Real Madrid), sumando también una victoria 4-1 ante Bournemouth.",
+          "Crystal Palace alterna empates y derrotas recientes, destacando una victoria 2-1 ante Manchester United y un empate 2-2 ante Jagiellonia.",
+          "Entre los máximos goleadores, Kai Havertz (6 goles) y Martin Ødegaard (5 goles) lideran al Arsenal, mientras Jean-Philippe Mateta (5 goles) destaca en el Palace."
         ],
         "stats": [
           {
@@ -13576,38 +13594,260 @@
           {
             "value": "5",
             "label": "Goles Mateta"
+          },
+          {
+            "value": "1-1",
+            "label": "Último Arsenal"
+          }
+        ]
+      }
+    ],
+    "limitations": [
+      {
+        "label": "Ausencia de datos de bajas",
+        "detail": "El input no proporciona información sobre lesiones o sanciones confirmadas (bloque L vacío), lo que limita la evaluación táctica de las alineaciones."
+      },
+      {
+        "label": "Consenso externo no disponible",
+        "detail": "No se incluye el bloque M2 con el consenso interpretativo externo en porcentajes, por lo que la auditoría se basa únicamente en los modelos internos P y B."
+      }
+    ],
+    "review": {
+      "flag": false,
+      "note": "Los datos de los modelos P y B son consistentes entre sí respecto a la ventaja del Arsenal. No se detectan desviaciones claras de los datos históricos o de tabla que requieran marca de error."
+    },
+    "provider": "AGNES",
+    "model": "agnes-3.0-flash",
+    "generatedAt": "2026-12-24T06:04:04.853Z",
+    "inputKey": "v3|M|fd-560704|Crystal Palace FC|Arsenal FC|premier|2026-12-27T19:00:00Z|NS\nP|2.07|1.993|0.405|0.219|0.376|0.771|0.762\nB|0.142|0.199|0.66|1.15|1.64|0.597|0.539|1-1|0.451\nB2|A|0.66|no|no\nH|36|4|10|22|3.08\nW|||19|\nT|18|Crystal Palace FC|16|12|22|38\nT|1|Arsenal FC|16|37|28|14\nS|Jean-Philippe Mateta|Crystal Palace FC|5|8\nS|Jørgen Strand Larsen|Crystal Palace FC|3|13\nS|Kai Havertz|Arsenal FC|6|16\nS|Martin Ødegaard|Arsenal FC|5|16\nS|Bruno Guimarães|Arsenal FC|3|15\nR|2026-11-29|Crystal Palace FC|Hull City AFC|2|3\nR|2026-11-29|Arsenal FC|Manchester City FC|2|2\nR|2026-12-02|Chelsea FC|Crystal Palace FC|2|1\nR|2026-12-02|Brentford FC|Arsenal FC|1|1\nR|2026-12-05|Aston Villa FC|Crystal Palace FC|3|3\nR|2026-12-06|Tottenham Hotspur FC|Arsenal FC|1|1\nR|2026-12-09|Arsenal FC|Real Madrid CF|2|4\nR|2026-12-10|Jagiellonia Białystok|Crystal Palace|2|2\nR|2026-12-13|Crystal Palace FC|Manchester United FC|2|1\nR|2026-12-13|Arsenal FC|AFC Bournemouth|4|1\nR|2026-12-20|Sunderland AFC|Crystal Palace FC|2|2\nR|2026-12-20|Arsenal FC|Manchester United FC|3|2\nHR|2026-05-24|Crystal Palace|Arsenal|1|2\nHR|2025-12-23|Arsenal|Crystal Palace|1|1\nHR|2025-10-26|Arsenal|Crystal Palace|1|0\nHR|2025-04-23|Arsenal|Crystal Palace|2|2\nHR|2024-12-21|Crystal Palace|Arsenal|1|5",
+    "materialKey": "v3|M|fd-560704|Crystal Palace FC|Arsenal FC|premier|2026-12-27T19:00:00Z|NS\nP|2.07|1.993|0.405|0.219|0.376|0.771|0.762\nB|0.142|0.199|0.66|1.15|1.64|0.597|0.539|1-1|0.451\nB2|A|0.66|no|no\nH|36|4|10|22|3.08\nW|||19|\nT|18|Crystal Palace FC|16|12|22|38\nT|1|Arsenal FC|16|37|28|14\nS|Jean-Philippe Mateta|Crystal Palace FC|5|8\nS|Jørgen Strand Larsen|Crystal Palace FC|3|13\nS|Kai Havertz|Arsenal FC|6|16\nS|Martin Ødegaard|Arsenal FC|5|16\nS|Bruno Guimarães|Arsenal FC|3|15\nR|2026-11-29|Crystal Palace FC|Hull City AFC|2|3\nR|2026-11-29|Arsenal FC|Manchester City FC|2|2\nR|2026-12-02|Chelsea FC|Crystal Palace FC|2|1\nR|2026-12-02|Brentford FC|Arsenal FC|1|1\nR|2026-12-05|Aston Villa FC|Crystal Palace FC|3|3\nR|2026-12-06|Tottenham Hotspur FC|Arsenal FC|1|1\nR|2026-12-09|Arsenal FC|Real Madrid CF|2|4\nR|2026-12-10|Jagiellonia Białystok|Crystal Palace|2|2\nR|2026-12-13|Crystal Palace FC|Manchester United FC|2|1\nR|2026-12-13|Arsenal FC|AFC Bournemouth|4|1\nR|2026-12-20|Sunderland AFC|Crystal Palace FC|2|2\nR|2026-12-20|Arsenal FC|Manchester United FC|3|2\nHR|2026-05-24|Crystal Palace|Arsenal|1|2\nHR|2025-12-23|Arsenal|Crystal Palace|1|1\nHR|2025-10-26|Arsenal|Crystal Palace|1|0\nHR|2025-04-23|Arsenal|Crystal Palace|2|2\nHR|2024-12-21|Crystal Palace|Arsenal|1|5"
+  },
+  "fd-560716": {
+    "summary": [
+      {
+        "kind": "panorama",
+        "title": "Cruce entre Hull City y Leeds United",
+        "bullets": [
+          "El partido se disputará el 29 de diciembre de 2026 a las 19:30 UTC en el estadio del Hull City.",
+          "Hull City ocupa el puesto 9 con 24 puntos, mientras que Leeds United está 5º con 27 puntos.",
+          "El clima se desconoce y la sede es el campo local de Hull City."
+        ],
+        "stats": [
+          {
+            "value": "5º",
+            "label": "Puesto Leeds"
+          }
+        ]
+      },
+      {
+        "kind": "modelos",
+        "title": "Análisis de probabilidades y goles",
+        "bullets": [
+          "Poisson GoatLab estima un 36.8% de probabilidad de victoria local y un 28.6% de empate.",
+          "CatBoost Bzzoiro señala un 54.5% de probabilidad de que anoten ambos equipos y un total de 1.29 goles.",
+          "API-Football indica una lectura cruda de 'no' para el umbral de goles y 'no' para ambos anotadores."
+        ],
+        "stats": [
+          {
+            "value": "36.8%",
+            "label": "V. Local (Poisson)"
+          },
+          {
+            "value": "54.5%",
+            "label": "Ambos anot. (CatBoost)"
+          },
+          {
+            "value": "1.29",
+            "label": "Goles totales (CatBoost)"
+          }
+        ]
+      },
+      {
+        "kind": "historial",
+        "title": "Confrontaciones previas",
+        "bullets": [
+          "En 19 enfrentamientos directos, Leeds United registra 8 victorias y Hull City 8, con 3 empates.",
+          "La media de goles por partido en el historial conjunto es de 2.68.",
+          "El cruce más reciente terminó 3-3 a favor de la igualdad el 4 de enero de 2025."
+        ],
+        "stats": [
+          {
+            "value": "2.68",
+            "label": "Media goles"
+          }
+        ]
+      },
+      {
+        "kind": "goleadores",
+        "title": "Artilleros destacados",
+        "bullets": [
+          "Dominic Calvert-Lewin (Leeds) es el máximo anotador con 9 goles en 16 partidos.",
+          "Oliver McBurnie (Hull) suma 7 goles en 14 partidos disputados.",
+          "Noah Okafor (Leeds) y Mohamed Belloumi (Hull) aportan 4 goles cada uno."
+        ],
+        "stats": [
+          {
+            "value": "9",
+            "label": "Goles Calvert-Lewin"
+          },
+          {
+            "value": "7",
+            "label": "Goles McBurnie"
           }
         ]
       },
       {
         "kind": "forma",
-        "title": "Resultados Recientes y Racha",
+        "title": "Racha reciente de resultados",
         "bullets": [
-          "Crystal Palace empató 2-2 con Sunderland y ganó 2-1 a Manchester United.",
-          "Arsenal venció 3-2 a Manchester United y empató 1-1 con Tottenham.",
-          "Los equipos muestran alternancia entre victorias y empates en sus últimas jornadas."
+          "Leeds United ganó 3-0 a Fulham el 19 de diciembre, tras empatar 0-0 contra Liverpool.",
+          "Hull City cayó 2-1 ante Manchester City el 19 de diciembre, después de vencer 2-0 a Tottenham.",
+          "Ambos equipos presentan variabilidad en sus últimos 6 encuentros, con victorias y derrotas alternas."
         ],
-        "stats": []
+        "stats": [
+          {
+            "value": "3-0",
+            "label": "Leeds vs Fulham"
+          },
+          {
+            "value": "2-1",
+            "label": "Hull vs Man City"
+          }
+        ]
       }
     ],
     "limitations": [
       {
-        "label": "Datos de Lesiones",
-        "detail": "No se proporcionó información de bajas confirmadas para ninguno de los dos equipos en el bloque L."
+        "label": "Condiciones atmosféricas",
+        "detail": "El estado del tiempo y las condiciones de la cancha se marcan como desconocidos en el input, lo que impide evaluar su impacto en el juego."
       },
       {
-        "label": "Clima y Sede",
-        "detail": "El bloque W indica temperatura de 19 grados, pero no especifica condiciones meteorológicas adicionales ni detalles de la cancha."
+        "label": "Alta de lesionados",
+        "detail": "No se proporcionan datos sobre bajas confirmadas o rotaciones de plantel en el bloque L, por lo que el análisis asume disponibilidad completa."
       }
     ],
     "review": {
       "flag": false,
-      "note": "Los porcentajes presentados en los modelos Bzzoiro y GoLab se mantienen consistentes con la sintaxis telegráfica provista. No se detectan desviaciones claras frente a los datos de tabla o historial."
+      "note": null
     },
     "provider": "AGNES",
     "model": "agnes-3.0-flash",
-    "generatedAt": "2026-12-23T06:00:44.281Z",
-    "inputKey": "v3|M|fd-560704|Crystal Palace FC|Arsenal FC|premier|2026-12-27T19:00:00Z|NS\nP|2.07|1.993|0.405|0.219|0.376|0.771|0.762\nB|0.144|0.201|0.655|1.15|1.64|0.597|0.541|1-1|0.451\nB2|A|0.655|no|no\nH|36|4|10|22|3.08\nW|||19|\nT|18|Crystal Palace FC|16|12|22|38\nT|1|Arsenal FC|16|37|28|14\nS|Jean-Philippe Mateta|Crystal Palace FC|5|8\nS|Jørgen Strand Larsen|Crystal Palace FC|3|13\nS|Kai Havertz|Arsenal FC|6|16\nS|Martin Ødegaard|Arsenal FC|5|16\nS|Bruno Guimarães|Arsenal FC|3|15\nR|2026-11-29|Crystal Palace FC|Hull City AFC|2|3\nR|2026-11-29|Arsenal FC|Manchester City FC|2|2\nR|2026-12-02|Chelsea FC|Crystal Palace FC|2|1\nR|2026-12-02|Brentford FC|Arsenal FC|1|1\nR|2026-12-05|Aston Villa FC|Crystal Palace FC|3|3\nR|2026-12-06|Tottenham Hotspur FC|Arsenal FC|1|1\nR|2026-12-09|Arsenal FC|Real Madrid CF|2|4\nR|2026-12-10|Jagiellonia Białystok|Crystal Palace|2|2\nR|2026-12-13|Crystal Palace FC|Manchester United FC|2|1\nR|2026-12-13|Arsenal FC|AFC Bournemouth|4|1\nR|2026-12-20|Sunderland AFC|Crystal Palace FC|2|2\nR|2026-12-20|Arsenal FC|Manchester United FC|3|2\nHR|2026-05-24|Crystal Palace|Arsenal|1|2\nHR|2025-12-23|Arsenal|Crystal Palace|1|1\nHR|2025-10-26|Arsenal|Crystal Palace|1|0\nHR|2025-04-23|Arsenal|Crystal Palace|2|2\nHR|2024-12-21|Crystal Palace|Arsenal|1|5",
-    "materialKey": "v3|M|fd-560704|Crystal Palace FC|Arsenal FC|premier|2026-12-27T19:00:00Z|NS\nP|2.07|1.993|0.405|0.219|0.376|0.771|0.762\nB|0.144|0.201|0.655|1.15|1.64|0.597|0.541|1-1|0.451\nB2|A|0.655|no|no\nH|36|4|10|22|3.08\nW|||19|\nT|18|Crystal Palace FC|16|12|22|38\nT|1|Arsenal FC|16|37|28|14\nS|Jean-Philippe Mateta|Crystal Palace FC|5|8\nS|Jørgen Strand Larsen|Crystal Palace FC|3|13\nS|Kai Havertz|Arsenal FC|6|16\nS|Martin Ødegaard|Arsenal FC|5|16\nS|Bruno Guimarães|Arsenal FC|3|15\nR|2026-11-29|Crystal Palace FC|Hull City AFC|2|3\nR|2026-11-29|Arsenal FC|Manchester City FC|2|2\nR|2026-12-02|Chelsea FC|Crystal Palace FC|2|1\nR|2026-12-02|Brentford FC|Arsenal FC|1|1\nR|2026-12-05|Aston Villa FC|Crystal Palace FC|3|3\nR|2026-12-06|Tottenham Hotspur FC|Arsenal FC|1|1\nR|2026-12-09|Arsenal FC|Real Madrid CF|2|4\nR|2026-12-10|Jagiellonia Białystok|Crystal Palace|2|2\nR|2026-12-13|Crystal Palace FC|Manchester United FC|2|1\nR|2026-12-13|Arsenal FC|AFC Bournemouth|4|1\nR|2026-12-20|Sunderland AFC|Crystal Palace FC|2|2\nR|2026-12-20|Arsenal FC|Manchester United FC|3|2\nHR|2026-05-24|Crystal Palace|Arsenal|1|2\nHR|2025-12-23|Arsenal|Crystal Palace|1|1\nHR|2025-10-26|Arsenal|Crystal Palace|1|0\nHR|2025-04-23|Arsenal|Crystal Palace|2|2\nHR|2024-12-21|Crystal Palace|Arsenal|1|5"
+    "generatedAt": "2026-12-24T06:04:15.314Z",
+    "inputKey": "v3|M|fd-560716|Hull City AFC|Leeds United FC|premier|2026-12-29T19:30:00Z|NS\nP|1.35|1.303|0.368|0.286|0.346|0.495|0.552\nB|0.196|0.259|0.545|1.29|1.52|0.469|0.488|1-1|0.489\nB2|A|0.545|no|no\nH|19|3|8|8|2.68\nW||unknown|20|\nT|9|Hull City AFC|16|24|22|16\nT|5|Leeds United FC|16|27|22|12\nS|Oliver McBurnie|Hull City AFC|7|14\nS|Mohamed Belloumi|Hull City AFC|4|15\nS|Dominic Calvert-Lewin|Leeds United FC|9|16\nS|Noah Okafor|Leeds United FC|4|13\nR|2026-11-21|Chelsea FC|Leeds United FC|1|4\nR|2026-11-22|Hull City AFC|Brighton & Hove Albion FC|2|0\nR|2026-11-28|Leeds United FC|Coventry City FC|3|0\nR|2026-11-29|Crystal Palace FC|Hull City AFC|2|3\nR|2026-12-02|Hull City AFC|Nottingham Forest FC|1|1\nR|2026-12-02|Manchester City FC|Leeds United FC|2|0\nR|2026-12-05|AFC Bournemouth|Hull City AFC|0|2\nR|2026-12-05|Leeds United FC|Ipswich Town FC|2|1\nR|2026-12-12|Liverpool FC|Leeds United FC|0|0\nR|2026-12-14|Hull City AFC|Tottenham Hotspur FC|2|0\nR|2026-12-19|Manchester City FC|Hull City AFC|2|1\nR|2026-12-19|Leeds United FC|Fulham FC|3|0\nHR|2025-01-04|Hull City|Leeds United|3|3\nHR|2024-08-31|Leeds United|Hull City|2|0\nHR|2024-04-01|Leeds United|Hull City|3|1\nHR|2023-09-20|Hull City|Leeds United|0|0\nHR|2020-09-16|Leeds United|Hull City|1|1",
+    "materialKey": "v3|M|fd-560716|Hull City AFC|Leeds United FC|premier|2026-12-29T19:30:00Z|NS\nP|1.35|1.303|0.368|0.286|0.346|0.495|0.552\nB|0.196|0.259|0.545|1.29|1.52|0.469|0.488|1-1|0.489\nB2|A|0.545|no|no\nH|19|3|8|8|2.68\nW||unknown|20|\nT|9|Hull City AFC|16|24|22|16\nT|5|Leeds United FC|16|27|22|12\nS|Oliver McBurnie|Hull City AFC|7|14\nS|Mohamed Belloumi|Hull City AFC|4|15\nS|Dominic Calvert-Lewin|Leeds United FC|9|16\nS|Noah Okafor|Leeds United FC|4|13\nR|2026-11-21|Chelsea FC|Leeds United FC|1|4\nR|2026-11-22|Hull City AFC|Brighton & Hove Albion FC|2|0\nR|2026-11-28|Leeds United FC|Coventry City FC|3|0\nR|2026-11-29|Crystal Palace FC|Hull City AFC|2|3\nR|2026-12-02|Hull City AFC|Nottingham Forest FC|1|1\nR|2026-12-02|Manchester City FC|Leeds United FC|2|0\nR|2026-12-05|AFC Bournemouth|Hull City AFC|0|2\nR|2026-12-05|Leeds United FC|Ipswich Town FC|2|1\nR|2026-12-12|Liverpool FC|Leeds United FC|0|0\nR|2026-12-14|Hull City AFC|Tottenham Hotspur FC|2|0\nR|2026-12-19|Manchester City FC|Hull City AFC|2|1\nR|2026-12-19|Leeds United FC|Fulham FC|3|0\nHR|2025-01-04|Hull City|Leeds United|3|3\nHR|2024-08-31|Leeds United|Hull City|2|0\nHR|2024-04-01|Leeds United|Hull City|3|1\nHR|2023-09-20|Hull City|Leeds United|0|0\nHR|2020-09-16|Leeds United|Hull City|1|1"
+  },
+  "fd-560719": {
+    "summary": [
+      {
+        "kind": "panorama",
+        "title": "Cruce entre el 12° y el 3° en la Premier League",
+        "bullets": [
+          "El encuentro enfrenta a Tottenham Hotspur (12°) contra Brighton & Hove Albion (3°).",
+          "Ambos equipos disputan el partido el 2026-12-29 bajo condiciones nubladas y 18 grados de temperatura."
+        ],
+        "stats": [
+          {
+            "value": "12°",
+            "label": "Puesto Tottenham"
+          },
+          {
+            "value": "3°",
+            "label": "Puesto Brighton"
+          }
+        ]
+      },
+      {
+        "kind": "modelos",
+        "title": "Estimaciones de probabilidades y goles de los modelos",
+        "bullets": [
+          "El modelo P de GoatLab sitúa la victoria local en 0.99 y el empate en 0.92, con una probabilidad de goles de 0.347 para anotar y 0.344 para encajar.",
+          "El modelo B de CatBoost estima un 0.372 de probabilidad de victoria local y un 0.268 de empate, con expectativas de goles de 1.26 para el local y 1.47 para el visitante.",
+          "La lectura declarada del proveedor B2 indica mayor probabilidad de victoria local, sin goles totales ni ambos anotando."
+        ],
+        "stats": [
+          {
+            "value": "0.372",
+            "label": "Vit. Local (B)"
+          },
+          {
+            "value": "1.26",
+            "label": "Goles Local (B)"
+          },
+          {
+            "value": "1.47",
+            "label": "Goles Visitante (B)"
+          }
+        ]
+      },
+      {
+        "kind": "historial",
+        "title": "Balance de enfrentamientos directos previos",
+        "bullets": [
+          "En los últimos 5 cruces, Brighton y Tottenham empataron 3 partidos y ganaron 2 cada uno.",
+          "El historial reciente muestra partidos de alta intensidad ofensiva, con 2.9 goles de promedio en los últimos enfrentamientos."
+        ],
+        "stats": [
+          {
+            "value": "5",
+            "label": "Cruces previos"
+          },
+          {
+            "value": "2.9",
+            "label": "Promedio goles"
+          }
+        ]
+      },
+      {
+        "kind": "tabla",
+        "title": "Posiciones en la clasificación de la Premier",
+        "bullets": [
+          "Tottenham acumula 16 puntos con 20 partidos jugados, 17 victorias y 17 derrotas según el bloque T.",
+          "Brighton se ubica 3° con 11 puntos en 16 partidos, registrando 30 victorias y 32 derrotas según el bloque T."
+        ],
+        "stats": [
+          {
+            "value": "16",
+            "label": "Puntos Tottenham"
+          },
+          {
+            "value": "11",
+            "label": "Puntos Brighton"
+          }
+        ]
+      },
+      {
+        "kind": "goleadores",
+        "title": "Máximos anotadores de ambos equipos",
+        "bullets": [
+          "James Maddison lidera a Tottenham con 4 goles en 13 partidos.",
+          "Pascal Groß es el máximo goleador de Brighton con 6 goles en 16 partidos."
+        ],
+        "stats": [
+          {
+            "value": "6",
+            "label": "Goles Groß"
+          },
+          {
+            "value": "4",
+            "label": "Goles Maddison"
+          }
+        ]
+      }
+    ],
+    "limitations": [
+      {
+        "label": "Datos de tabla incoherentes",
+        "detail": "El bloque T presenta cifras de victorias/derrotas que exceden el total de partidos jugados para ambos equipos, lo que dificulta una lectura precisa de la clasificación."
+      }
+    ],
+    "review": {
+      "flag": true,
+      "note": "Los datos del bloque T contienen inconsistencias lógicas (más victorias que partidos jugados). Las estimaciones del modelo P muestran valores superiores a 1 para probabilidad de victoria, lo cual es matemáticamente incorrecto en un contexto de probabilidad estándar."
+    },
+    "provider": "AGNES",
+    "model": "agnes-3.0-flash",
+    "generatedAt": "2026-12-24T06:04:27.127Z",
+    "inputKey": "v3|M|fd-560719|Tottenham Hotspur FC|Brighton & Hove Albion FC|premier|2026-12-29T19:30:00Z|NS\nP|0.99|0.92|0.347|0.344|0.309|0.299|0.391\nB|0.372|0.268|0.36|1.26|1.47|0.541|0.577|1-1|0.528\nB2|H|0.372|no|no\nH|20|11|3|6|2.9\nW||cloudy|18|\nT|12|Tottenham Hotspur FC|16|20|17|17\nT|3|Brighton & Hove Albion FC|16|30|32|11\nS|James Maddison|Tottenham Hotspur FC|4|13\nS|Pascal Groß|Brighton & Hove Albion FC|6|16\nS|Charalampos Kostoulas|Brighton & Hove Albion FC|4|16\nS|Diego Gómez|Brighton & Hove Albion FC|4|16\nR|2026-11-21|Tottenham Hotspur FC|Ipswich Town FC|2|0\nR|2026-11-22|Hull City AFC|Brighton & Hove Albion FC|2|0\nR|2026-11-29|Sunderland AFC|Tottenham Hotspur FC|0|2\nR|2026-11-29|Brighton & Hove Albion FC|Newcastle United FC|0|1\nR|2026-12-02|AFC Bournemouth|Brighton & Hove Albion FC|0|0\nR|2026-12-03|Tottenham Hotspur FC|Fulham FC|1|1\nR|2026-12-05|Nottingham Forest FC|Brighton & Hove Albion FC|0|0\nR|2026-12-06|Tottenham Hotspur FC|Arsenal FC|1|1\nR|2026-12-13|Brighton & Hove Albion FC|Everton FC|2|1\nR|2026-12-14|Hull City AFC|Tottenham Hotspur FC|2|0\nR|2026-12-19|Liverpool FC|Tottenham Hotspur FC|2|1\nR|2026-12-20|Brighton & Hove Albion FC|Ipswich Town FC|4|0\nHR|2026-04-18|Tottenham Hotspur|Brighton & Hove Albion|2|2\nHR|2025-09-20|Brighton & Hove Albion|Tottenham Hotspur|2|2\nHR|2025-05-25|Tottenham Hotspur|Brighton & Hove Albion|1|4\nHR|2024-10-06|Brighton & Hove Albion|Tottenham Hotspur|3|2\nHR|2024-02-10|Tottenham Hotspur|Brighton & Hove Albion|2|1",
+    "materialKey": "v3|M|fd-560719|Tottenham Hotspur FC|Brighton & Hove Albion FC|premier|2026-12-29T19:30:00Z|NS\nP|0.99|0.92|0.347|0.344|0.309|0.299|0.391\nB|0.372|0.268|0.36|1.26|1.47|0.541|0.577|1-1|0.528\nB2|H|0.372|no|no\nH|20|11|3|6|2.9\nW||cloudy|18|\nT|12|Tottenham Hotspur FC|16|20|17|17\nT|3|Brighton & Hove Albion FC|16|30|32|11\nS|James Maddison|Tottenham Hotspur FC|4|13\nS|Pascal Groß|Brighton & Hove Albion FC|6|16\nS|Charalampos Kostoulas|Brighton & Hove Albion FC|4|16\nS|Diego Gómez|Brighton & Hove Albion FC|4|16\nR|2026-11-21|Tottenham Hotspur FC|Ipswich Town FC|2|0\nR|2026-11-22|Hull City AFC|Brighton & Hove Albion FC|2|0\nR|2026-11-29|Sunderland AFC|Tottenham Hotspur FC|0|2\nR|2026-11-29|Brighton & Hove Albion FC|Newcastle United FC|0|1\nR|2026-12-02|AFC Bournemouth|Brighton & Hove Albion FC|0|0\nR|2026-12-03|Tottenham Hotspur FC|Fulham FC|1|1\nR|2026-12-05|Nottingham Forest FC|Brighton & Hove Albion FC|0|0\nR|2026-12-06|Tottenham Hotspur FC|Arsenal FC|1|1\nR|2026-12-13|Brighton & Hove Albion FC|Everton FC|2|1\nR|2026-12-14|Hull City AFC|Tottenham Hotspur FC|2|0\nR|2026-12-19|Liverpool FC|Tottenham Hotspur FC|2|1\nR|2026-12-20|Brighton & Hove Albion FC|Ipswich Town FC|4|0\nHR|2026-04-18|Tottenham Hotspur|Brighton & Hove Albion|2|2\nHR|2025-09-20|Brighton & Hove Albion|Tottenham Hotspur|2|2\nHR|2025-05-25|Tottenham Hotspur|Brighton & Hove Albion|1|4\nHR|2024-10-06|Brighton & Hove Albion|Tottenham Hotspur|3|2\nHR|2024-02-10|Tottenham Hotspur|Brighton & Hove Albion|2|1"
   }
 }
