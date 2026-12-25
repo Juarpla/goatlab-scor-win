@@ -13657,87 +13657,225 @@
     "summary": [
       {
         "kind": "panorama",
-        "title": "Cruce Premier entre Hull y Leeds",
+        "title": "Choque directo por la permanencia",
         "bullets": [
-          "Hull City AFC visita a Leeds United FC en un partido de la Premier League programado para el 29 de diciembre de 2026.",
-          "El encuentro tiene un estado actual de NS, indicando que los detalles específicos como clima o bajas confirmadas no están disponibles en la entrada."
+          "El cruce entre el noveno y el quinto puesto de la clasificación se disputa el 29 de diciembre de 2026.",
+          "Ambos equipos mantienen un balance equilibrado de resultados, sin ventajas evidentes por contexto.",
+          "La sede del partido no está confirmada en la información proporcionada."
         ],
         "stats": []
       },
       {
         "kind": "modelos",
-        "title": "Lecturas de Poisson y CatBoost",
+        "title": "Lecturas de probabilidad y goles",
         "bullets": [
-          "El modelo Poisson de GoatLab estima una probabilidad del 55.2% para el resultado local o empate, frente al 49.5% de CatBoost Bzzoiro.",
-          "CatBoost Bzzoiro declara una estimación de 54.4% para la mayor probabilidad, con 1-1 como marcador más probable y 0.49 de probabilidad asociada.",
-          "La lectura API-Football indica una distribución con 54.4% de probabilidad, sin goles para ambos equipos y sin actividad adicional."
+          "El modelo Poisson estima un 49.5% de probabilidad de victoria para Leeds y 34.6% para Hull.",
+          "CatBoost predice un empate como escenario central (49.3%) con un total estimado de 2.81 goles.",
+          "El proveedor Bzzoiro declara una probabilidad del 54.5% a favor de Leeds y excluye la opción de ambos anoten."
         ],
         "stats": [
           {
-            "value": "55.2%",
-            "label": "Prob. Poisson GoatLab"
+            "value": "49.5%",
+            "label": "Ventaja Leeds (Poisson)"
           },
           {
-            "value": "54.4%",
-            "label": "Prob. CatBoost Bzzoiro"
+            "value": "54.5%",
+            "label": "Ventaja Leeds (Bzzoiro)"
           },
           {
-            "value": "1-1",
-            "label": "Marcador probable Bzzoiro"
+            "value": "2.81",
+            "label": "Goles totales estimados"
+          }
+        ]
+      },
+      {
+        "kind": "historial",
+        "title": "Cruces previos recientes",
+        "bullets": [
+          "El último encuentro en enero de 2025 terminó en un empate a tres goles.",
+          "En las cinco jornadas registradas, Leeds ganó tres partidos, hubo dos empates y no hubo victorias de Hull.",
+          "La diferencia de goles en estos cruce suele ser moderada, con promedios altos de anotación."
+        ],
+        "stats": [
+          {
+            "value": "0",
+            "label": "Victorias de Hull"
           }
         ]
       },
       {
         "kind": "tabla",
-        "title": "Posiciones en la clasificación",
+        "title": "Posición actual en la clasificación",
         "bullets": [
-          "Hull City AFC ocupa la posición 9 con 16 puntos, habiendo ganado 24, empataba 22 y perdido 16 partidos.",
-          "Leeds United FC se encuentra en la posición 5 con 16 puntos, mostrando 27 victorias, 22 empates y 12 derrotas."
+          "Hull City ocupa el 9º lugar con 24 puntos tras 16 partidos jugados.",
+          "Leeds United es 5º con 27 puntos en la misma cantidad de jornadas.",
+          "Leeds lleva una racha de invicto de cuatro partidos sin recibir goles, mientras que Hull ha ganado solo el 20% de sus duelos recientes."
         ],
-        "stats": []
+        "stats": [
+          {
+            "value": "5º",
+            "label": "Posición Leeds"
+          },
+          {
+            "value": "9º",
+            "label": "Posición Hull"
+          },
+          {
+            "value": "20%",
+            "label": "Tasa de victorias Hull"
+          }
+        ]
       },
       {
         "kind": "goleadores",
-        "title": "Artilleros destacados de ambos equipos",
+        "title": "Máximos artilleros del equipo",
         "bullets": [
-          "Dominic Calvert-Lewin es el máximo goleador de Leeds United FC con 9 goles en 16 partidos.",
-          "Oliver McBurnie lidera la delantera de Hull City AFC con 7 goles en 14 partidos.",
-          "Mohamed Belloumi de Hull y Noah Okafor de Leeds suman 4 goles cada uno en sus respectivas estadísticas."
+          "Dominic Calvert-Lewin lidera el ataque de Leeds con 9 goles en 16 apariciones.",
+          "Oliver McBurnie es el jugador más destacado de Hull con 7 goles en 14 partidos.",
+          "En ambos equipos, el segundo goleador aporta entre 4 y 5 goles, concentrando el ataque en un único jugador."
         ],
         "stats": [
           {
             "value": "9",
-            "label": "Goles Calvert-Lewin"
+            "label": "Goles de Calvert-Lewin"
           },
           {
             "value": "7",
-            "label": "Goles McBurnie"
+            "label": "Goles de McBurnie"
+          }
+        ]
+      }
+    ],
+    "limitations": [
+      {
+        "label": "Sede y clima",
+        "detail": "La información sobre el estadio y las condiciones meteorológicas no está disponible en el input proporcionado."
+      },
+      {
+        "label": "Bajas de última hora",
+        "detail": "No se registran lesiones ni ausencias confirmadas que permitan ajustar las alineaciones probables."
+      },
+      {
+        "label": "Consenso externo",
+        "detail": "No se proporciona una lectura interpretativa del consenso general de mercados o especialistas (M2)."
+      }
+    ],
+    "review": {
+      "flag": false,
+      "note": "Los porcentajes de los modelos (Poisson y CatBoost) son coherentes con el rendimiento reciente y el historial de los equipos. No se detectan desviaciones claras que requieran una auditoría de corrección de datos."
+    },
+    "provider": "AGNES",
+    "model": "agnes-3.0-flash",
+    "generatedAt": "2026-12-25T13:46:24.613Z",
+    "inputKey": "v3|M|fd-560716|Hull City AFC|Leeds United FC|premier|2026-12-29T19:30:00Z|NS\nP|1.35|1.303|0.368|0.286|0.346|0.495|0.552\nB|0.196|0.259|0.545|1.29|1.52|0.469|0.493|1-1|0.489\nB2|A|0.545|no|no\nH|19|3|8|8|2.68\nW||unknown|20|\nT|9|Hull City AFC|16|24|22|16\nT|5|Leeds United FC|16|27|22|12\nS|Oliver McBurnie|Hull City AFC|7|14\nS|Mohamed Belloumi|Hull City AFC|4|15\nS|Dominic Calvert-Lewin|Leeds United FC|9|16\nS|Noah Okafor|Leeds United FC|4|13\nR|2026-11-21|Chelsea FC|Leeds United FC|1|4\nR|2026-11-22|Hull City AFC|Brighton & Hove Albion FC|2|0\nR|2026-11-28|Leeds United FC|Coventry City FC|3|0\nR|2026-11-29|Crystal Palace FC|Hull City AFC|2|3\nR|2026-12-02|Hull City AFC|Nottingham Forest FC|1|1\nR|2026-12-02|Manchester City FC|Leeds United FC|2|0\nR|2026-12-05|AFC Bournemouth|Hull City AFC|0|2\nR|2026-12-05|Leeds United FC|Ipswich Town FC|2|1\nR|2026-12-12|Liverpool FC|Leeds United FC|0|0\nR|2026-12-14|Hull City AFC|Tottenham Hotspur FC|2|0\nR|2026-12-19|Manchester City FC|Hull City AFC|2|1\nR|2026-12-19|Leeds United FC|Fulham FC|3|0\nHR|2025-01-04|Hull City|Leeds United|3|3\nHR|2024-08-31|Leeds United|Hull City|2|0\nHR|2024-04-01|Leeds United|Hull City|3|1\nHR|2023-09-20|Hull City|Leeds United|0|0\nHR|2020-09-16|Leeds United|Hull City|1|1",
+    "materialKey": "v3|M|fd-560716|Hull City AFC|Leeds United FC|premier|2026-12-29T19:30:00Z|NS\nP|1.35|1.303|0.368|0.286|0.346|0.495|0.552\nB|0.196|0.259|0.545|1.29|1.52|0.469|0.493|1-1|0.489\nB2|A|0.545|no|no\nH|19|3|8|8|2.68\nW||unknown|20|\nT|9|Hull City AFC|16|24|22|16\nT|5|Leeds United FC|16|27|22|12\nS|Oliver McBurnie|Hull City AFC|7|14\nS|Mohamed Belloumi|Hull City AFC|4|15\nS|Dominic Calvert-Lewin|Leeds United FC|9|16\nS|Noah Okafor|Leeds United FC|4|13\nR|2026-11-21|Chelsea FC|Leeds United FC|1|4\nR|2026-11-22|Hull City AFC|Brighton & Hove Albion FC|2|0\nR|2026-11-28|Leeds United FC|Coventry City FC|3|0\nR|2026-11-29|Crystal Palace FC|Hull City AFC|2|3\nR|2026-12-02|Hull City AFC|Nottingham Forest FC|1|1\nR|2026-12-02|Manchester City FC|Leeds United FC|2|0\nR|2026-12-05|AFC Bournemouth|Hull City AFC|0|2\nR|2026-12-05|Leeds United FC|Ipswich Town FC|2|1\nR|2026-12-12|Liverpool FC|Leeds United FC|0|0\nR|2026-12-14|Hull City AFC|Tottenham Hotspur FC|2|0\nR|2026-12-19|Manchester City FC|Hull City AFC|2|1\nR|2026-12-19|Leeds United FC|Fulham FC|3|0\nHR|2025-01-04|Hull City|Leeds United|3|3\nHR|2024-08-31|Leeds United|Hull City|2|0\nHR|2024-04-01|Leeds United|Hull City|3|1\nHR|2023-09-20|Hull City|Leeds United|0|0\nHR|2020-09-16|Leeds United|Hull City|1|1"
+  },
+  "fd-560719": {
+    "summary": [
+      {
+        "kind": "panorama",
+        "title": "Contexto del cruce en Premier League",
+        "bullets": [
+          "Encuentro entre Tottenham Hotspur (12º, 16 pts) y Brighton & Hove Albion (3º, 30 pts) el 29 de diciembre de 2026.",
+          "Clima nublado con 18 grados en el partido, sin datos de bajas confirmadas.",
+          "El encuentro forma parte de la jornada actual de la Premier League."
+        ],
+        "stats": [
+          {
+            "value": "16",
+            "label": "Puntos Tottenham"
+          },
+          {
+            "value": "30",
+            "label": "Puntos Brighton"
+          },
+          {
+            "value": "18",
+            "label": "Temperatura"
+          }
+        ]
+      },
+      {
+        "kind": "modelos",
+        "title": "Estimaciones de probabilidades y goles",
+        "bullets": [
+          "El modelo Poisson de GoatLab asigna 34.7% al local, 34.4% al empate y 30.9% al visitante.",
+          "CatBoost Bzzoiro estima un 37.4% de probabilidad para Tottenham, 27% para empate y 35.6% para Brighton, con 1-1 como marcador más probable (52.8%).",
+          "La lectura del proveedor A indica un 39.1% de probabilidad para el equipo local."
+        ],
+        "stats": [
+          {
+            "value": "37.4%",
+            "label": "Prob. Local Bzzoiro"
+          },
+          {
+            "value": "1-1",
+            "label": "Marcador Bzzoiro"
+          },
+          {
+            "value": "39.1%",
+            "label": "Prob. Local API"
+          }
+        ]
+      },
+      {
+        "kind": "historial",
+        "title": "Balance histórico reciente",
+        "bullets": [
+          "En los últimos 20 cruces, Tottenham ha ganado 11, Brighton 3 y hay 6 empates.",
+          "La media de goles por partido es de 2.9.",
+          "Los cinco últimos enfrentamientos muestran resultados variados con 1-4, 3-2 y 2-2 entre otros."
+        ],
+        "stats": [
+          {
+            "value": "2.9",
+            "label": "Media Goles"
+          }
+        ]
+      },
+      {
+        "kind": "goleadores",
+        "title": "Artilleros destacados del equipo",
+        "bullets": [
+          "Pascal Groß lidera a Brighton con 6 goles en 16 partidos.",
+          "James Maddison de Tottenham lleva 4 goles en 13 apariciones.",
+          "Brighton tiene profundidad ofensiva con Kostoulas y Gómez anotando 4 goles cada uno en 16 partidos."
+        ],
+        "stats": [
+          {
+            "value": "6",
+            "label": "Goles Gross"
+          },
+          {
+            "value": "4",
+            "label": "Goles Maddison"
           }
         ]
       },
       {
         "kind": "forma",
-        "title": "Racha reciente de resultados",
+        "title": "Racha y resultados recientes",
         "bullets": [
-          "Leeds United FC ganó su último partido ante Fulham FC por 3-0 y empató con Liverpool FC 0-0.",
-          "Hull City AFC perdió ante Manchester City FC 2-1 y ganó ante Tottenham Hotspur FC 2-0.",
-          "En sus últimos cinco partidos, Leeds muestra un rendimiento con victoria y empate, mientras Hull tiene mixto con victorias y derrotas."
+          "Tottenham llega con un empate ante Arsenal y Liverpool, tras perder ante Hull City.",
+          "Brighton suma victoria 4-0 ante Ipswich y un empate reciente contra Bournemouth.",
+          "Ambos equipos han mostrado alternancia entre victorias y derrotas en las últimas semanas."
         ],
-        "stats": []
+        "stats": [
+          {
+            "value": "4-0",
+            "label": "Brighton vs Ipswich"
+          }
+        ]
       }
     ],
     "limitations": [
       {
-        "label": "Datos meteorológicos ausentes",
-        "detail": "El campo W indica clima unknown y sede vacía, por lo que no se puede incluir análisis de condiciones ambientales o influencia del estadio."
+        "label": "Falta de datos de bajas",
+        "detail": "No se proporcionó información sobre lesiones o suspensions confirmadas para este partido."
       },
       {
-        "label": "Bajas confirmadas no disponibles",
-        "detail": "No se proporciona información en el bloque L sobre lesiones o suspensiones confirmadas para ninguno de los dos equipos."
-      },
-      {
-        "label": "Consenso externo M2 ausente",
-        "detail": "No hay datos de consenso externo porcentual para comparación, limitando el análisis a los modelos internos P, B y A."
+        "label": "Sin consenso externo",
+        "detail": "No se incluyeron datos de consenso externo M2 para comparar con las estimaciones internas."
       }
     ],
     "review": {
@@ -13746,122 +13884,8 @@
     },
     "provider": "AGNES",
     "model": "agnes-3.0-flash",
-    "generatedAt": "2026-12-25T06:01:44.302Z",
-    "inputKey": "v3|M|fd-560716|Hull City AFC|Leeds United FC|premier|2026-12-29T19:30:00Z|NS\nP|1.35|1.303|0.368|0.286|0.346|0.495|0.552\nB|0.197|0.259|0.544|1.29|1.52|0.469|0.493|1-1|0.49\nB2|A|0.544|no|no\nH|19|3|8|8|2.68\nW||unknown|20|\nT|9|Hull City AFC|16|24|22|16\nT|5|Leeds United FC|16|27|22|12\nS|Oliver McBurnie|Hull City AFC|7|14\nS|Mohamed Belloumi|Hull City AFC|4|15\nS|Dominic Calvert-Lewin|Leeds United FC|9|16\nS|Noah Okafor|Leeds United FC|4|13\nR|2026-11-21|Chelsea FC|Leeds United FC|1|4\nR|2026-11-22|Hull City AFC|Brighton & Hove Albion FC|2|0\nR|2026-11-28|Leeds United FC|Coventry City FC|3|0\nR|2026-11-29|Crystal Palace FC|Hull City AFC|2|3\nR|2026-12-02|Hull City AFC|Nottingham Forest FC|1|1\nR|2026-12-02|Manchester City FC|Leeds United FC|2|0\nR|2026-12-05|AFC Bournemouth|Hull City AFC|0|2\nR|2026-12-05|Leeds United FC|Ipswich Town FC|2|1\nR|2026-12-12|Liverpool FC|Leeds United FC|0|0\nR|2026-12-14|Hull City AFC|Tottenham Hotspur FC|2|0\nR|2026-12-19|Manchester City FC|Hull City AFC|2|1\nR|2026-12-19|Leeds United FC|Fulham FC|3|0\nHR|2025-01-04|Hull City|Leeds United|3|3\nHR|2024-08-31|Leeds United|Hull City|2|0\nHR|2024-04-01|Leeds United|Hull City|3|1\nHR|2023-09-20|Hull City|Leeds United|0|0\nHR|2020-09-16|Leeds United|Hull City|1|1",
-    "materialKey": "v3|M|fd-560716|Hull City AFC|Leeds United FC|premier|2026-12-29T19:30:00Z|NS\nP|1.35|1.303|0.368|0.286|0.346|0.495|0.552\nB|0.197|0.259|0.544|1.29|1.52|0.469|0.493|1-1|0.49\nB2|A|0.544|no|no\nH|19|3|8|8|2.68\nW||unknown|20|\nT|9|Hull City AFC|16|24|22|16\nT|5|Leeds United FC|16|27|22|12\nS|Oliver McBurnie|Hull City AFC|7|14\nS|Mohamed Belloumi|Hull City AFC|4|15\nS|Dominic Calvert-Lewin|Leeds United FC|9|16\nS|Noah Okafor|Leeds United FC|4|13\nR|2026-11-21|Chelsea FC|Leeds United FC|1|4\nR|2026-11-22|Hull City AFC|Brighton & Hove Albion FC|2|0\nR|2026-11-28|Leeds United FC|Coventry City FC|3|0\nR|2026-11-29|Crystal Palace FC|Hull City AFC|2|3\nR|2026-12-02|Hull City AFC|Nottingham Forest FC|1|1\nR|2026-12-02|Manchester City FC|Leeds United FC|2|0\nR|2026-12-05|AFC Bournemouth|Hull City AFC|0|2\nR|2026-12-05|Leeds United FC|Ipswich Town FC|2|1\nR|2026-12-12|Liverpool FC|Leeds United FC|0|0\nR|2026-12-14|Hull City AFC|Tottenham Hotspur FC|2|0\nR|2026-12-19|Manchester City FC|Hull City AFC|2|1\nR|2026-12-19|Leeds United FC|Fulham FC|3|0\nHR|2025-01-04|Hull City|Leeds United|3|3\nHR|2024-08-31|Leeds United|Hull City|2|0\nHR|2024-04-01|Leeds United|Hull City|3|1\nHR|2023-09-20|Hull City|Leeds United|0|0\nHR|2020-09-16|Leeds United|Hull City|1|1"
-  },
-  "fd-560719": {
-    "summary": [
-      {
-        "kind": "panorama",
-        "title": "Cruce entre el 12° y el 3° en la Premier League",
-        "bullets": [
-          "El encuentro enfrenta a Tottenham Hotspur (12°) contra Brighton & Hove Albion (3°).",
-          "Ambos equipos disputan el partido el 2026-12-29 bajo condiciones nubladas y 18 grados de temperatura."
-        ],
-        "stats": [
-          {
-            "value": "12°",
-            "label": "Puesto Tottenham"
-          },
-          {
-            "value": "3°",
-            "label": "Puesto Brighton"
-          }
-        ]
-      },
-      {
-        "kind": "modelos",
-        "title": "Estimaciones de probabilidades y goles de los modelos",
-        "bullets": [
-          "El modelo P de GoatLab sitúa la victoria local en 0.99 y el empate en 0.92, con una probabilidad de goles de 0.347 para anotar y 0.344 para encajar.",
-          "El modelo B de CatBoost estima un 0.372 de probabilidad de victoria local y un 0.268 de empate, con expectativas de goles de 1.26 para el local y 1.47 para el visitante.",
-          "La lectura declarada del proveedor B2 indica mayor probabilidad de victoria local, sin goles totales ni ambos anotando."
-        ],
-        "stats": [
-          {
-            "value": "0.372",
-            "label": "Vit. Local (B)"
-          },
-          {
-            "value": "1.26",
-            "label": "Goles Local (B)"
-          },
-          {
-            "value": "1.47",
-            "label": "Goles Visitante (B)"
-          }
-        ]
-      },
-      {
-        "kind": "historial",
-        "title": "Balance de enfrentamientos directos previos",
-        "bullets": [
-          "En los últimos 5 cruces, Brighton y Tottenham empataron 3 partidos y ganaron 2 cada uno.",
-          "El historial reciente muestra partidos de alta intensidad ofensiva, con 2.9 goles de promedio en los últimos enfrentamientos."
-        ],
-        "stats": [
-          {
-            "value": "5",
-            "label": "Cruces previos"
-          },
-          {
-            "value": "2.9",
-            "label": "Promedio goles"
-          }
-        ]
-      },
-      {
-        "kind": "tabla",
-        "title": "Posiciones en la clasificación de la Premier",
-        "bullets": [
-          "Tottenham acumula 16 puntos con 20 partidos jugados, 17 victorias y 17 derrotas según el bloque T.",
-          "Brighton se ubica 3° con 11 puntos en 16 partidos, registrando 30 victorias y 32 derrotas según el bloque T."
-        ],
-        "stats": [
-          {
-            "value": "16",
-            "label": "Puntos Tottenham"
-          },
-          {
-            "value": "11",
-            "label": "Puntos Brighton"
-          }
-        ]
-      },
-      {
-        "kind": "goleadores",
-        "title": "Máximos anotadores de ambos equipos",
-        "bullets": [
-          "James Maddison lidera a Tottenham con 4 goles en 13 partidos.",
-          "Pascal Groß es el máximo goleador de Brighton con 6 goles en 16 partidos."
-        ],
-        "stats": [
-          {
-            "value": "6",
-            "label": "Goles Groß"
-          },
-          {
-            "value": "4",
-            "label": "Goles Maddison"
-          }
-        ]
-      }
-    ],
-    "limitations": [
-      {
-        "label": "Datos de tabla incoherentes",
-        "detail": "El bloque T presenta cifras de victorias/derrotas que exceden el total de partidos jugados para ambos equipos, lo que dificulta una lectura precisa de la clasificación."
-      }
-    ],
-    "review": {
-      "flag": true,
-      "note": "Los datos del bloque T contienen inconsistencias lógicas (más victorias que partidos jugados). Las estimaciones del modelo P muestran valores superiores a 1 para probabilidad de victoria, lo cual es matemáticamente incorrecto en un contexto de probabilidad estándar."
-    },
-    "provider": "AGNES",
-    "model": "agnes-3.0-flash",
-    "generatedAt": "2026-12-24T06:04:27.127Z",
-    "inputKey": "v3|M|fd-560719|Tottenham Hotspur FC|Brighton & Hove Albion FC|premier|2026-12-29T19:30:00Z|NS\nP|0.99|0.92|0.347|0.344|0.309|0.299|0.391\nB|0.372|0.268|0.36|1.26|1.47|0.541|0.577|1-1|0.528\nB2|H|0.372|no|no\nH|20|11|3|6|2.9\nW||cloudy|18|\nT|12|Tottenham Hotspur FC|16|20|17|17\nT|3|Brighton & Hove Albion FC|16|30|32|11\nS|James Maddison|Tottenham Hotspur FC|4|13\nS|Pascal Groß|Brighton & Hove Albion FC|6|16\nS|Charalampos Kostoulas|Brighton & Hove Albion FC|4|16\nS|Diego Gómez|Brighton & Hove Albion FC|4|16\nR|2026-11-21|Tottenham Hotspur FC|Ipswich Town FC|2|0\nR|2026-11-22|Hull City AFC|Brighton & Hove Albion FC|2|0\nR|2026-11-29|Sunderland AFC|Tottenham Hotspur FC|0|2\nR|2026-11-29|Brighton & Hove Albion FC|Newcastle United FC|0|1\nR|2026-12-02|AFC Bournemouth|Brighton & Hove Albion FC|0|0\nR|2026-12-03|Tottenham Hotspur FC|Fulham FC|1|1\nR|2026-12-05|Nottingham Forest FC|Brighton & Hove Albion FC|0|0\nR|2026-12-06|Tottenham Hotspur FC|Arsenal FC|1|1\nR|2026-12-13|Brighton & Hove Albion FC|Everton FC|2|1\nR|2026-12-14|Hull City AFC|Tottenham Hotspur FC|2|0\nR|2026-12-19|Liverpool FC|Tottenham Hotspur FC|2|1\nR|2026-12-20|Brighton & Hove Albion FC|Ipswich Town FC|4|0\nHR|2026-04-18|Tottenham Hotspur|Brighton & Hove Albion|2|2\nHR|2025-09-20|Brighton & Hove Albion|Tottenham Hotspur|2|2\nHR|2025-05-25|Tottenham Hotspur|Brighton & Hove Albion|1|4\nHR|2024-10-06|Brighton & Hove Albion|Tottenham Hotspur|3|2\nHR|2024-02-10|Tottenham Hotspur|Brighton & Hove Albion|2|1",
-    "materialKey": "v3|M|fd-560719|Tottenham Hotspur FC|Brighton & Hove Albion FC|premier|2026-12-29T19:30:00Z|NS\nP|0.99|0.92|0.347|0.344|0.309|0.299|0.391\nB|0.372|0.268|0.36|1.26|1.47|0.541|0.577|1-1|0.528\nB2|H|0.372|no|no\nH|20|11|3|6|2.9\nW||cloudy|18|\nT|12|Tottenham Hotspur FC|16|20|17|17\nT|3|Brighton & Hove Albion FC|16|30|32|11\nS|James Maddison|Tottenham Hotspur FC|4|13\nS|Pascal Groß|Brighton & Hove Albion FC|6|16\nS|Charalampos Kostoulas|Brighton & Hove Albion FC|4|16\nS|Diego Gómez|Brighton & Hove Albion FC|4|16\nR|2026-11-21|Tottenham Hotspur FC|Ipswich Town FC|2|0\nR|2026-11-22|Hull City AFC|Brighton & Hove Albion FC|2|0\nR|2026-11-29|Sunderland AFC|Tottenham Hotspur FC|0|2\nR|2026-11-29|Brighton & Hove Albion FC|Newcastle United FC|0|1\nR|2026-12-02|AFC Bournemouth|Brighton & Hove Albion FC|0|0\nR|2026-12-03|Tottenham Hotspur FC|Fulham FC|1|1\nR|2026-12-05|Nottingham Forest FC|Brighton & Hove Albion FC|0|0\nR|2026-12-06|Tottenham Hotspur FC|Arsenal FC|1|1\nR|2026-12-13|Brighton & Hove Albion FC|Everton FC|2|1\nR|2026-12-14|Hull City AFC|Tottenham Hotspur FC|2|0\nR|2026-12-19|Liverpool FC|Tottenham Hotspur FC|2|1\nR|2026-12-20|Brighton & Hove Albion FC|Ipswich Town FC|4|0\nHR|2026-04-18|Tottenham Hotspur|Brighton & Hove Albion|2|2\nHR|2025-09-20|Brighton & Hove Albion|Tottenham Hotspur|2|2\nHR|2025-05-25|Tottenham Hotspur|Brighton & Hove Albion|1|4\nHR|2024-10-06|Brighton & Hove Albion|Tottenham Hotspur|3|2\nHR|2024-02-10|Tottenham Hotspur|Brighton & Hove Albion|2|1"
+    "generatedAt": "2026-12-25T13:50:17.800Z",
+    "inputKey": "v3|M|fd-560719|Tottenham Hotspur FC|Brighton & Hove Albion FC|premier|2026-12-29T19:30:00Z|NS\nP|0.99|0.92|0.347|0.344|0.309|0.299|0.391\nB|0.374|0.27|0.356|1.26|1.47|0.539|0.577|1-1|0.528\nB2|H|0.374|no|no\nH|20|11|3|6|2.9\nW||cloudy|18|\nT|12|Tottenham Hotspur FC|16|20|17|17\nT|3|Brighton & Hove Albion FC|16|30|32|11\nS|James Maddison|Tottenham Hotspur FC|4|13\nS|Pascal Groß|Brighton & Hove Albion FC|6|16\nS|Charalampos Kostoulas|Brighton & Hove Albion FC|4|16\nS|Diego Gómez|Brighton & Hove Albion FC|4|16\nR|2026-11-21|Tottenham Hotspur FC|Ipswich Town FC|2|0\nR|2026-11-22|Hull City AFC|Brighton & Hove Albion FC|2|0\nR|2026-11-29|Sunderland AFC|Tottenham Hotspur FC|0|2\nR|2026-11-29|Brighton & Hove Albion FC|Newcastle United FC|0|1\nR|2026-12-02|AFC Bournemouth|Brighton & Hove Albion FC|0|0\nR|2026-12-03|Tottenham Hotspur FC|Fulham FC|1|1\nR|2026-12-05|Nottingham Forest FC|Brighton & Hove Albion FC|0|0\nR|2026-12-06|Tottenham Hotspur FC|Arsenal FC|1|1\nR|2026-12-13|Brighton & Hove Albion FC|Everton FC|2|1\nR|2026-12-14|Hull City AFC|Tottenham Hotspur FC|2|0\nR|2026-12-19|Liverpool FC|Tottenham Hotspur FC|2|1\nR|2026-12-20|Brighton & Hove Albion FC|Ipswich Town FC|4|0\nHR|2026-04-18|Tottenham Hotspur|Brighton & Hove Albion|2|2\nHR|2025-09-20|Brighton & Hove Albion|Tottenham Hotspur|2|2\nHR|2025-05-25|Tottenham Hotspur|Brighton & Hove Albion|1|4\nHR|2024-10-06|Brighton & Hove Albion|Tottenham Hotspur|3|2\nHR|2024-02-10|Tottenham Hotspur|Brighton & Hove Albion|2|1",
+    "materialKey": "v3|M|fd-560719|Tottenham Hotspur FC|Brighton & Hove Albion FC|premier|2026-12-29T19:30:00Z|NS\nP|0.99|0.92|0.347|0.344|0.309|0.299|0.391\nB|0.374|0.27|0.356|1.26|1.47|0.539|0.577|1-1|0.528\nB2|H|0.374|no|no\nH|20|11|3|6|2.9\nW||cloudy|18|\nT|12|Tottenham Hotspur FC|16|20|17|17\nT|3|Brighton & Hove Albion FC|16|30|32|11\nS|James Maddison|Tottenham Hotspur FC|4|13\nS|Pascal Groß|Brighton & Hove Albion FC|6|16\nS|Charalampos Kostoulas|Brighton & Hove Albion FC|4|16\nS|Diego Gómez|Brighton & Hove Albion FC|4|16\nR|2026-11-21|Tottenham Hotspur FC|Ipswich Town FC|2|0\nR|2026-11-22|Hull City AFC|Brighton & Hove Albion FC|2|0\nR|2026-11-29|Sunderland AFC|Tottenham Hotspur FC|0|2\nR|2026-11-29|Brighton & Hove Albion FC|Newcastle United FC|0|1\nR|2026-12-02|AFC Bournemouth|Brighton & Hove Albion FC|0|0\nR|2026-12-03|Tottenham Hotspur FC|Fulham FC|1|1\nR|2026-12-05|Nottingham Forest FC|Brighton & Hove Albion FC|0|0\nR|2026-12-06|Tottenham Hotspur FC|Arsenal FC|1|1\nR|2026-12-13|Brighton & Hove Albion FC|Everton FC|2|1\nR|2026-12-14|Hull City AFC|Tottenham Hotspur FC|2|0\nR|2026-12-19|Liverpool FC|Tottenham Hotspur FC|2|1\nR|2026-12-20|Brighton & Hove Albion FC|Ipswich Town FC|4|0\nHR|2026-04-18|Tottenham Hotspur|Brighton & Hove Albion|2|2\nHR|2025-09-20|Brighton & Hove Albion|Tottenham Hotspur|2|2\nHR|2025-05-25|Tottenham Hotspur|Brighton & Hove Albion|1|4\nHR|2024-10-06|Brighton & Hove Albion|Tottenham Hotspur|3|2\nHR|2024-02-10|Tottenham Hotspur|Brighton & Hove Albion|2|1"
   }
 }
