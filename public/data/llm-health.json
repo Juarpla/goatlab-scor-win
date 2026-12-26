@@ -1,22 +1,6 @@
 {
-  "updatedAt": "2026-12-26T12:52:13.152Z",
+  "updatedAt": "2026-12-26T13:03:36.843Z",
   "runs": [
-    {
-      "at": "2026-12-19T11:53:34.232Z",
-      "matchId": "fd-560692",
-      "attempts": 1,
-      "failures": [],
-      "ok": {
-        "provider": "AGNES",
-        "model": "agnes-3.0-flash"
-      },
-      "usage": null,
-      "charged": false,
-      "truncated": false,
-      "maxTokens": 40000,
-      "batchSize": 2,
-      "callId": "0a710b16-7726-4ee9-ac2d-4d3188d7eeb0"
-    },
     {
       "at": "2026-12-19T11:53:51.300Z",
       "matchId": "fd-560698",
@@ -7316,6 +7300,124 @@
       "maxTokens": 40000,
       "batchSize": 2,
       "callId": "697bca51-e2b0-4025-89a5-0ae49950ebec"
+    },
+    {
+      "at": "2026-12-26T13:03:36.841Z",
+      "task": "shorts",
+      "matchId": "coventry-city-vs-chelsea-2026-12-27",
+      "attempts": 2,
+      "failures": [
+        {
+          "provider": "AGNES",
+          "model": "agnes-3.0-flash",
+          "kind": "validation",
+          "reason": "guion 2: falta Coventry City FC; guion 2: falta Chelsea FC; guion 4: falta Chelsea FC; guion 5: 5 cifras, máximo 3; guion 6: el cero no se escribe en dígitos; guion 8: falta Chelsea FC; guion 8: el cero no se escribe en dígitos; guion 8: el cero no se escribe en dígitos",
+          "truncated": false,
+          "usage": {
+            "inputTokens": 7843,
+            "outputTokens": 2847
+          },
+          "retryAfterMs": 0,
+          "latencyMs": 9172
+        },
+        {
+          "provider": "AGNES",
+          "model": "agnes-3.0-flash",
+          "kind": "validation",
+          "reason": "guion 6: el cero no se escribe en dígitos; guion 8: 4 cifras, máximo 3; guion 9: 4 cifras, máximo 3",
+          "truncated": false,
+          "usage": {
+            "inputTokens": 10209,
+            "outputTokens": 1135
+          },
+          "retryAfterMs": 0,
+          "latencyMs": 3959
+        },
+        {
+          "provider": "AGNES",
+          "model": "agnes-3.0-flash",
+          "kind": "validation",
+          "reason": "guion 8: 4 cifras, máximo 3; guion 9: 4 cifras, máximo 3",
+          "truncated": false,
+          "usage": {
+            "inputTokens": 10028,
+            "outputTokens": 858
+          },
+          "retryAfterMs": 0,
+          "latencyMs": 2259
+        },
+        {
+          "provider": "MISTRAL",
+          "model": "ministral-8b-2512",
+          "kind": "validation",
+          "reason": "guion 1: 4 cifras, máximo 3; guion 2: falta Coventry City FC; guion 5: proyección fuera de rango; guion 5: 5 cifras, máximo 3; guion 6: artículo delante de Coventry City FC; guion 6: proyección fuera de rango; guion 6: el cero no se escribe en dígitos; guion 6: 4 cifras, máximo 3",
+          "truncated": false,
+          "usage": {
+            "inputTokens": 7990,
+            "outputTokens": 2352
+          },
+          "retryAfterMs": 0,
+          "latencyMs": 22165
+        },
+        {
+          "provider": "MISTRAL",
+          "model": "ministral-8b-2512",
+          "kind": "validation",
+          "reason": "guion 1: 4 cifras, máximo 3; guion 2: 4 cifras, máximo 3; guion 5: proyección fuera de rango; guion 5: 5 cifras, máximo 3; guion 6: proyección fuera de rango; guion 7: 4 cifras, máximo 3; guion 8: 6 cifras, máximo 3",
+          "truncated": false,
+          "usage": {
+            "inputTokens": 10646,
+            "outputTokens": 1669
+          },
+          "retryAfterMs": 0,
+          "latencyMs": 15776
+        },
+        {
+          "provider": "MISTRAL",
+          "model": "ministral-8b-2512",
+          "kind": "validation",
+          "reason": "guion 1: 6 cifras, máximo 3; guion 2: 4 cifras, máximo 3; guion 5: proyección fuera de rango; guion 5: 5 cifras, máximo 3; guion 6: proyección fuera de rango; guion 7: 4 cifras, máximo 3; guion 8: 6 cifras, máximo 3",
+          "truncated": false,
+          "usage": {
+            "inputTokens": 10664,
+            "outputTokens": 1475
+          },
+          "retryAfterMs": 0,
+          "latencyMs": 13878
+        },
+        {
+          "provider": "WORKERS_AI",
+          "model": "@cf/zai-org/glm-4.7-flash",
+          "kind": "validation",
+          "reason": "guion 1: proyección fuera de rango; guion 1: 6 cifras, máximo 3; guion 2: 5 cifras, máximo 3; guion 3: 5 cifras, máximo 3; guion 4: falta Chelsea FC; guion 5: 4 cifras, máximo 3; guion 6: proyección fuera de rango; guion 6: el cero no se escribe en dígitos",
+          "truncated": false,
+          "usage": {
+            "inputTokens": 7302,
+            "outputTokens": 8015
+          },
+          "retryAfterMs": 0,
+          "latencyMs": 36409
+        },
+        {
+          "provider": "WORKERS_AI",
+          "model": "@cf/zai-org/glm-4.7-flash",
+          "kind": "transport",
+          "reason": "HTTP 408",
+          "truncated": false,
+          "usage": null,
+          "retryAfterMs": 0,
+          "latencyMs": 235276
+        }
+      ],
+      "ok": null,
+      "usage": {
+        "inputTokens": 11205,
+        "outputTokens": 2184
+      },
+      "truncated": false,
+      "maxTokens": 131072,
+      "batchSize": 1,
+      "callId": null
     }
   ]
 }
