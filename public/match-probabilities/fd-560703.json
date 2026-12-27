@@ -4,7 +4,7 @@
   "away": "Nottingham Forest FC",
   "competition": "premier",
   "kickoff": "2026-12-27T16:30:00Z",
-  "updatedAt": "2026-12-27T05:44:58.120Z",
+  "updatedAt": "2026-12-27T12:59:22.392Z",
   "schemaVersion": 5,
   "inputs": {
     "lambdas": {
@@ -50,7 +50,7 @@
       }
     },
     "scorers": {
-      "updatedAt": "2026-12-26T12:48:08.002Z",
+      "updatedAt": "2026-12-27T12:59:01.919Z",
       "provider": "Bzzoiro + Football-Data.org",
       "fallbackSource": null,
       "scorerSource": "leaderboard"
@@ -61,7 +61,7 @@
       "source": "bzzoiro"
     },
     "discipline": {
-      "updatedAt": "2026-12-26T12:48:08.002Z",
+      "updatedAt": "2026-12-27T12:59:01.919Z",
       "provider": "Bzzoiro + Football-Data.org"
     },
     "history": {
@@ -188,15 +188,6 @@
         "rate": 0.37,
         "anytime": 0.308,
         "first": 0.121
-      },
-      {
-        "player": "Matheus Cunha",
-        "goals": 3,
-        "matches": 15,
-        "share": 0.143,
-        "rate": 0.22,
-        "anytime": 0.198,
-        "first": 0.073
       }
     ],
     "away": [
@@ -224,30 +215,30 @@
   "method": "poisson-blend-v1",
   "provider": {
     "oneX2": {
-      "home": 0.46,
-      "draw": 0.255,
-      "away": 0.28600000000000003,
+      "home": 0.457,
+      "draw": 0.259,
+      "away": 0.284,
       "predicted": "H"
     },
     "xg": {
       "home": 1.65,
       "away": 1.38
     },
-    "over15": 0.794,
-    "over25": 0.586,
-    "over35": 0.371,
-    "btts": 0.609,
+    "over15": 0.7879999999999999,
+    "over25": 0.578,
+    "over35": 0.363,
+    "btts": 0.606,
     "score": "1-1",
     "cornersOver95": 0.467,
     "recommendations": {
       "favorite": "H",
-      "favoriteProb": 0.46,
+      "favoriteProb": 0.457,
       "over25": false,
       "btts": false
     },
-    "confidence": 0.4597,
+    "confidence": 0.4574,
     "model": "dc-blend-v1",
-    "capturedAt": "2026-12-27T05:44:54.224Z",
+    "capturedAt": "2026-12-27T12:59:10.923Z",
     "source": "Bzzoiro"
   },
   "afPrediction": null,
@@ -417,24 +408,24 @@
     "method": "stats-ratings-v2",
     "home": {
       "shots": 14.13,
-      "shotsOnTarget": 4.65,
+      "shotsOnTarget": 4.64,
       "xg": 1.65,
-      "corners": 4.77,
+      "corners": 4.78,
       "fouls": 11.41,
       "yellowCards": 2.16,
-      "redCards": 0.15,
+      "redCards": 0.14,
       "offsides": 1.58,
       "possession": 52.47
     },
     "away": {
-      "shots": 14.48,
+      "shots": 14.47,
       "shotsOnTarget": 4.96,
       "xg": 1.38,
-      "corners": 4.65,
-      "fouls": 12.47,
-      "yellowCards": 2.01,
-      "redCards": 0.06,
-      "offsides": 1.61,
+      "corners": 4.66,
+      "fouls": 12.48,
+      "yellowCards": 2,
+      "redCards": 0.05,
+      "offsides": 1.62,
       "possession": 47.53
     },
     "sample": {
@@ -467,14 +458,14 @@
     },
     "league": {
       "possession": 50,
-      "shots": 13.94,
-      "shotsOnTarget": 4.48,
+      "shots": 13.92,
+      "shotsOnTarget": 4.47,
       "xg": 1.49,
-      "corners": 4.9,
-      "fouls": 11.5,
+      "corners": 4.92,
+      "fouls": 11.52,
       "yellowCards": 2.1,
-      "redCards": 0.15,
-      "offsides": 1.84
+      "redCards": 0.14,
+      "offsides": 1.86
     },
     "sources": {
       "home": {
@@ -515,9 +506,9 @@
       "away": 0.419
     },
     "cardsDuel": {
-      "home": 0.427,
+      "home": 0.429,
       "draw": 0.202,
-      "away": 0.371
+      "away": 0.369
     },
     "lastGoal": {
       "home": 0.484,
@@ -539,10 +530,10 @@
       }
     },
     "cornerMargin": {
-      "home3plus": 0.215,
+      "home3plus": 0.216,
       "home12": 0.234,
       "level": 0.132,
-      "away12": 0.226,
+      "away12": 0.225,
       "away3plus": 0.193
     },
     "source": "GoatLab"
@@ -636,10 +627,10 @@
     }
   },
   "llmReview": {
-    "flag": false,
-    "note": "Los datos proporcionados en el input son consistentes y no presentan desviaciones claras frente a las estadísticas reportadas por los modelos GoatLab y Bzzoiro. Las lecturas de API-Football (A) no están presentes en el input, por lo que se limitó el análisis a los datos declarados de B y B2.",
+    "flag": true,
+    "note": "Hay una discrepancia aparente en la sección B2 para fd-560703: la columna 'ambos anotan' de B tiene 0.578 (alto), pero B2 declara 'no' para ambos anotan. Se marca flag para auditoría de consistencia interna de los datos de proveedores.",
     "provider": "AGNES",
     "model": "agnes-3.0-flash",
-    "generatedAt": "2026-12-27T05:49:03.071Z"
+    "generatedAt": "2026-12-27T12:59:38.900Z"
   }
 }

@@ -1,0 +1,636 @@
+{
+  "id": "fd-560725",
+  "home": "Arsenal FC",
+  "away": "Ipswich Town FC",
+  "competition": "premier",
+  "kickoff": "2027-01-02T15:00:00Z",
+  "updatedAt": "2026-12-27T12:59:22.392Z",
+  "schemaVersion": 5,
+  "inputs": {
+    "lambdas": {
+      "home": 2.34,
+      "away": 1.073
+    },
+    "lambdaSource": "Poisson",
+    "lambdasBlend": {
+      "home": 2.2,
+      "away": 1.002
+    },
+    "firstGoalSource": "Blend Poisson+xG",
+    "sample": {
+      "home": 6,
+      "away": 6
+    },
+    "standings": {
+      "Arsenal FC": {
+        "position": 1,
+        "team": "Arsenal FC",
+        "played": 16,
+        "won": 11,
+        "drawn": 4,
+        "lost": 1,
+        "goalsFor": 28,
+        "goalsAgainst": 14,
+        "goalDifference": 14,
+        "points": 37,
+        "form": null
+      },
+      "Ipswich Town FC": {
+        "position": 18,
+        "team": "Ipswich Town FC",
+        "played": 17,
+        "won": 3,
+        "drawn": 4,
+        "lost": 10,
+        "goalsFor": 18,
+        "goalsAgainst": 35,
+        "goalDifference": -17,
+        "points": 13,
+        "form": null
+      }
+    },
+    "scorers": {
+      "updatedAt": "2026-12-27T12:59:01.919Z",
+      "provider": "Bzzoiro + Football-Data.org",
+      "fallbackSource": null,
+      "scorerSource": "leaderboard"
+    },
+    "resultsWindowDays": 180,
+    "weather": {
+      "sampledAt": "2027-01-02T15:00:00Z",
+      "source": "bzzoiro"
+    },
+    "discipline": {
+      "updatedAt": "2026-12-27T12:59:01.919Z",
+      "provider": "Bzzoiro + Football-Data.org"
+    },
+    "history": {
+      "rows": 600
+    },
+    "venue": {
+      "city": "Londres",
+      "tz": "Europe/London"
+    }
+  },
+  "markets": {
+    "oneX2": {
+      "home": 0.648,
+      "draw": 0.201,
+      "away": 0.151
+    },
+    "doubleChance": {
+      "12": 0.799,
+      "1X": 0.849,
+      "X2": 0.352
+    },
+    "dnb": {
+      "home": 0.811,
+      "away": 0.189
+    },
+    "totals": {
+      "over15": 0.863,
+      "under15": 0.137,
+      "over25": 0.663,
+      "under25": 0.337,
+      "over35": 0.444,
+      "under35": 0.556
+    },
+    "btts": {
+      "yes": 0.603,
+      "no": 0.397
+    },
+    "cleanSheet": {
+      "home": 0.342,
+      "away": 0.096
+    },
+    "exactScores": [
+      {
+        "home": 2,
+        "away": 1,
+        "p": 0.097
+      },
+      {
+        "home": 1,
+        "away": 1,
+        "p": 0.091
+      },
+      {
+        "home": 2,
+        "away": 0,
+        "p": 0.09
+      },
+      {
+        "home": 3,
+        "away": 1,
+        "p": 0.075
+      },
+      {
+        "home": 3,
+        "away": 0,
+        "p": 0.07
+      }
+    ]
+  },
+  "firstGoal": {
+    "lambdaTotal": 3.2,
+    "noGoal": 0.041,
+    "bands": [
+      {
+        "from": 0,
+        "to": 15,
+        "p": 0.414
+      },
+      {
+        "from": 15,
+        "to": 30,
+        "p": 0.243
+      },
+      {
+        "from": 30,
+        "to": 45,
+        "p": 0.142
+      },
+      {
+        "from": 45,
+        "to": 60,
+        "p": 0.083
+      },
+      {
+        "from": 60,
+        "to": 75,
+        "p": 0.049
+      },
+      {
+        "from": 75,
+        "to": 90,
+        "p": 0.029
+      }
+    ],
+    "firstHome": 0.659,
+    "firstAway": 0.3
+  },
+  "scorers": {
+    "home": [
+      {
+        "player": "Kai Havertz",
+        "goals": 6,
+        "matches": 16,
+        "share": 0.214,
+        "rate": 0.47,
+        "anytime": 0.375,
+        "first": 0.147
+      },
+      {
+        "player": "Martin Ødegaard",
+        "goals": 5,
+        "matches": 16,
+        "share": 0.179,
+        "rate": 0.39,
+        "anytime": 0.326,
+        "first": 0.123
+      },
+      {
+        "player": "Bruno Guimarães",
+        "goals": 3,
+        "matches": 15,
+        "share": 0.107,
+        "rate": 0.24,
+        "anytime": 0.21,
+        "first": 0.074
+      }
+    ],
+    "away": [
+      {
+        "player": "Emersonn",
+        "goals": 3,
+        "matches": 16,
+        "share": 0.167,
+        "rate": 0.17,
+        "anytime": 0.154,
+        "first": 0.052
+      },
+      {
+        "player": "Leif Davis",
+        "goals": 3,
+        "matches": 17,
+        "share": 0.167,
+        "rate": 0.17,
+        "anytime": 0.154,
+        "first": 0.052
+      }
+    ]
+  },
+  "hasScorers": true,
+  "method": "poisson-blend-v1",
+  "provider": {
+    "oneX2": {
+      "home": 0.8140000000000001,
+      "draw": 0.121,
+      "away": 0.065,
+      "predicted": "H"
+    },
+    "xg": {
+      "home": 2.06,
+      "away": 0.93
+    },
+    "over15": 0.833,
+    "over25": 0.6809999999999999,
+    "over35": 0.457,
+    "btts": 0.523,
+    "score": "2-0",
+    "cornersOver95": 0.455,
+    "recommendations": {
+      "favorite": "H",
+      "favoriteProb": 0.814,
+      "over25": false,
+      "btts": false
+    },
+    "confidence": 0.8142,
+    "model": "dc-blend-v1",
+    "capturedAt": "2026-12-27T12:59:16.377Z",
+    "source": "Bzzoiro"
+  },
+  "afPrediction": null,
+  "afOdds": null,
+  "xgMarkets": {
+    "oneX2": {
+      "home": 0.625,
+      "draw": 0.223,
+      "away": 0.152
+    },
+    "doubleChance": {
+      "12": 0.777,
+      "1X": 0.848,
+      "X2": 0.375
+    },
+    "dnb": {
+      "home": 0.805,
+      "away": 0.195
+    },
+    "totals": {
+      "over15": 0.809,
+      "under15": 0.191,
+      "over25": 0.574,
+      "under25": 0.426,
+      "over35": 0.35,
+      "under35": 0.65
+    },
+    "btts": {
+      "yes": 0.538,
+      "no": 0.462
+    },
+    "cleanSheet": {
+      "home": 0.395,
+      "away": 0.127
+    },
+    "exactScores": [
+      {
+        "home": 2,
+        "away": 0,
+        "p": 0.133,
+        "share": 0.26336633663366343
+      },
+      {
+        "home": 1,
+        "away": 1,
+        "p": 0.106,
+        "share": 0.20990099009900995
+      },
+      {
+        "home": 2,
+        "away": 1,
+        "p": 0.099,
+        "share": 0.1960396039603961
+      },
+      {
+        "home": 1,
+        "away": 0,
+        "p": 0.094,
+        "share": 0.18613861386138617
+      },
+      {
+        "home": 3,
+        "away": 0,
+        "p": 0.073,
+        "share": 0.14455445544554457
+      }
+    ],
+    "providerPick": {
+      "home": 2,
+      "away": 0
+    },
+    "method": "poisson-xg-bzzoiro-v1",
+    "source": "derivado-xG-Bzzoiro"
+  },
+  "market": null,
+  "h2h": {
+    "totalMatches": 15,
+    "homeWins": 12,
+    "draws": 2,
+    "awayWins": 1,
+    "avgTotalGoals": 2.8,
+    "recent": [
+      {
+        "eventId": 601548,
+        "date": "2026-09-15T19:00:00+00:00",
+        "home": "Ipswich Town",
+        "away": "Arsenal",
+        "homeTeamId": 200,
+        "awayTeamId": 18,
+        "homeScore": 2,
+        "awayScore": 4
+      },
+      {
+        "eventId": 306978,
+        "date": "2025-04-20T13:00:00+00:00",
+        "home": "Ipswich Town",
+        "away": "Arsenal",
+        "homeTeamId": 200,
+        "awayTeamId": 18,
+        "homeScore": 0,
+        "awayScore": 4
+      },
+      {
+        "eventId": 306831,
+        "date": "2024-12-27T20:15:00+00:00",
+        "home": "Arsenal",
+        "away": "Ipswich Town",
+        "homeTeamId": 18,
+        "awayTeamId": 200,
+        "homeScore": 1,
+        "awayScore": 0
+      },
+      {
+        "eventId": 448250,
+        "date": "2011-01-25T19:45:00+00:00",
+        "home": "Arsenal",
+        "away": "Ipswich Town",
+        "homeTeamId": 18,
+        "awayTeamId": 200,
+        "homeScore": 3,
+        "awayScore": 0
+      },
+      {
+        "eventId": 448249,
+        "date": "2011-01-12T19:45:00+00:00",
+        "home": "Ipswich Town",
+        "away": "Arsenal",
+        "homeTeamId": 200,
+        "awayTeamId": 18,
+        "homeScore": 1,
+        "awayScore": 0
+      }
+    ],
+    "source": "Bzzoiro"
+  },
+  "discipline": {
+    "method": "stats-ratings-v1",
+    "home": {
+      "yellowOver35": null,
+      "redAnytime": null,
+      "foulsAvg": null
+    },
+    "away": {
+      "yellowOver35": null,
+      "redAnytime": null,
+      "foulsAvg": null
+    },
+    "sample": {
+      "scorers": 50,
+      "historyRows": 600
+    },
+    "source": "GoatLab",
+    "expectedTotal": 4
+  },
+  "setPieces": {
+    "method": "stats-ratings-v1",
+    "cornersOver95": null,
+    "shots": null,
+    "xgTotal": null,
+    "sample": {
+      "historyRows": 600
+    },
+    "source": "GoatLab",
+    "expectedTotal": 9.5
+  },
+  "statsForecast": {
+    "method": "stats-ratings-v2",
+    "home": {
+      "shots": 15.33,
+      "shotsOnTarget": 4.89,
+      "xg": 2.06,
+      "corners": 5.3,
+      "fouls": 10.91,
+      "yellowCards": 1.81,
+      "redCards": 0.06,
+      "offsides": 1.94,
+      "possession": 53.15
+    },
+    "away": {
+      "shots": 12.61,
+      "shotsOnTarget": 3.7,
+      "xg": 0.93,
+      "corners": 4.17,
+      "fouls": 11.72,
+      "yellowCards": 2.19,
+      "redCards": 0.06,
+      "offsides": 1.88,
+      "possession": 46.85
+    },
+    "sample": {
+      "home": 10,
+      "away": 10
+    },
+    "coverage": {
+      "home": {
+        "possession": 10,
+        "shots": 10,
+        "shotsOnTarget": 10,
+        "xg": 10,
+        "corners": 10,
+        "fouls": 10,
+        "yellowCards": 10,
+        "redCards": 10,
+        "offsides": 10
+      },
+      "away": {
+        "possession": 10,
+        "shots": 10,
+        "shotsOnTarget": 10,
+        "xg": 10,
+        "corners": 10,
+        "fouls": 10,
+        "yellowCards": 10,
+        "redCards": 9,
+        "offsides": 10
+      }
+    },
+    "league": {
+      "possession": 50,
+      "shots": 13.89,
+      "shotsOnTarget": 4.46,
+      "xg": 1.49,
+      "corners": 4.96,
+      "fouls": 11.43,
+      "yellowCards": 2.09,
+      "redCards": 0.14,
+      "offsides": 1.85
+    },
+    "sources": {
+      "home": {
+        "shots": "Bzzoiro",
+        "shotsOnTarget": "Bzzoiro",
+        "xg": "Bzzoiro",
+        "corners": "Bzzoiro",
+        "fouls": "Bzzoiro",
+        "yellowCards": "Bzzoiro",
+        "redCards": "Bzzoiro",
+        "offsides": "Bzzoiro",
+        "possession": "Bzzoiro"
+      },
+      "away": {
+        "shots": "Bzzoiro",
+        "shotsOnTarget": "Bzzoiro",
+        "xg": "Bzzoiro",
+        "corners": "Bzzoiro",
+        "fouls": "Bzzoiro",
+        "yellowCards": "Bzzoiro",
+        "redCards": "Bzzoiro",
+        "offsides": "Bzzoiro",
+        "possession": "Bzzoiro"
+      }
+    },
+    "origins": [
+      "Bzzoiro"
+    ],
+    "xgSource": "Bzzoiro",
+    "shortSample": false,
+    "source": "Bzzoiro"
+  },
+  "dominance": {
+    "method": "dominance-v1",
+    "cornersDuel": {
+      "home": 0.58,
+      "draw": 0.123,
+      "away": 0.297
+    },
+    "cardsDuel": {
+      "home": 0.325,
+      "draw": 0.204,
+      "away": 0.471
+    },
+    "lastGoal": {
+      "home": 0.659,
+      "away": 0.3,
+      "noGoal": 0.041
+    },
+    "cornerRace": {
+      "3": {
+        "home": 0.611,
+        "away": 0.389
+      },
+      "5": {
+        "home": 0.644,
+        "away": 0.356
+      },
+      "7": {
+        "home": 0.67,
+        "away": 0.33
+      }
+    },
+    "cornerMargin": {
+      "home3plus": 0.323,
+      "home12": 0.257,
+      "level": 0.123,
+      "away12": 0.181,
+      "away3plus": 0.116
+    },
+    "source": "GoatLab"
+  },
+  "weatherVenue": {
+    "weather": {
+      "temp": null,
+      "precipitation": null,
+      "weathercode": null,
+      "wind": 15.9,
+      "condition": null,
+      "sampledAt": "2027-01-02T15:00:00Z",
+      "source": "bzzoiro"
+    },
+    "venue": {
+      "stadium": "Emirates Stadium",
+      "city": "Londres",
+      "capacity": 60704,
+      "tz": "Europe/London"
+    },
+    "referee": null,
+    "pitch": null,
+    "attendance": null,
+    "derby": null,
+    "neutral": null,
+    "travelKm": null
+  },
+  "availability": {
+    "status": null,
+    "unavailablePlayers": null,
+    "source": null
+  },
+  "context": {
+    "home": {
+      "team": "Arsenal FC",
+      "recentSample": 5,
+      "debut": false,
+      "cleanSheets": {
+        "value": 0,
+        "sample": 5
+      },
+      "biggestWin": {
+        "value": 3,
+        "sample": 5
+      },
+      "unbeaten": {
+        "value": 5,
+        "sample": 5
+      },
+      "season": {
+        "position": 1,
+        "played": 16,
+        "gf": 28,
+        "ga": 14,
+        "provider": null
+      },
+      "player": {
+        "name": "Kai Havertz",
+        "detail": "6 goles en 16 partidos",
+        "source": "líder del equipo en la temporada"
+      }
+    },
+    "away": {
+      "team": "Ipswich Town FC",
+      "recentSample": 5,
+      "debut": false,
+      "cleanSheets": {
+        "value": 1,
+        "sample": 5
+      },
+      "biggestWin": null,
+      "unbeaten": {
+        "value": 1,
+        "sample": 5
+      },
+      "season": {
+        "position": 18,
+        "played": 17,
+        "gf": 18,
+        "ga": 35,
+        "provider": null
+      },
+      "player": {
+        "name": "Emersonn",
+        "detail": "3 goles en 16 partidos",
+        "source": "líder del equipo en la temporada"
+      }
+    }
+  },
+  "llmReview": null
+}

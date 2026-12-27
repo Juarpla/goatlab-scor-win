@@ -1,0 +1,630 @@
+{
+  "id": "fd-564799",
+  "home": "Real Sociedad de Fútbol",
+  "away": "CA Osasuna",
+  "competition": "laliga",
+  "kickoff": "2027-01-02T17:30:00Z",
+  "updatedAt": "2026-12-27T12:59:22.392Z",
+  "schemaVersion": 5,
+  "inputs": {
+    "lambdas": {
+      "home": 1.62,
+      "away": 1.687
+    },
+    "lambdaSource": "Poisson",
+    "lambdasBlend": {
+      "home": 1.735,
+      "away": 1.499
+    },
+    "firstGoalSource": "Blend Poisson+xG",
+    "sample": {
+      "home": 6,
+      "away": 6
+    },
+    "standings": {
+      "Real Sociedad de Fútbol": {
+        "position": 8,
+        "team": "Real Sociedad de Fútbol",
+        "played": 18,
+        "won": 8,
+        "drawn": 1,
+        "lost": 9,
+        "goalsFor": 28,
+        "goalsAgainst": 37,
+        "goalDifference": -9,
+        "points": 25,
+        "form": null
+      },
+      "CA Osasuna": {
+        "position": 14,
+        "team": "CA Osasuna",
+        "played": 17,
+        "won": 5,
+        "drawn": 4,
+        "lost": 8,
+        "goalsFor": 17,
+        "goalsAgainst": 32,
+        "goalDifference": -15,
+        "points": 19,
+        "form": null
+      }
+    },
+    "scorers": {
+      "updatedAt": "2026-12-27T12:58:48.530Z",
+      "provider": "Bzzoiro + Football-Data.org",
+      "fallbackSource": null,
+      "scorerSource": "leaderboard"
+    },
+    "resultsWindowDays": 180,
+    "weather": {
+      "sampledAt": "2027-01-02T17:30:00Z",
+      "source": "bzzoiro"
+    },
+    "discipline": {
+      "updatedAt": "2026-12-27T12:58:48.530Z",
+      "provider": "Bzzoiro + Football-Data.org"
+    },
+    "history": {
+      "rows": 600
+    },
+    "venue": {
+      "city": "San Sebastián",
+      "tz": "Europe/Madrid"
+    }
+  },
+  "markets": {
+    "oneX2": {
+      "home": 0.361,
+      "draw": 0.25,
+      "away": 0.389
+    },
+    "doubleChance": {
+      "12": 0.75,
+      "1X": 0.611,
+      "X2": 0.639
+    },
+    "dnb": {
+      "home": 0.481,
+      "away": 0.519
+    },
+    "totals": {
+      "over15": 0.852,
+      "under15": 0.148,
+      "over25": 0.642,
+      "under25": 0.358,
+      "over35": 0.421,
+      "under35": 0.579
+    },
+    "btts": {
+      "yes": 0.664,
+      "no": 0.336
+    },
+    "cleanSheet": {
+      "home": 0.185,
+      "away": 0.198
+    },
+    "exactScores": [
+      {
+        "home": 1,
+        "away": 1,
+        "p": 0.11
+      },
+      {
+        "home": 1,
+        "away": 2,
+        "p": 0.084
+      },
+      {
+        "home": 2,
+        "away": 1,
+        "p": 0.081
+      },
+      {
+        "home": 2,
+        "away": 2,
+        "p": 0.068
+      },
+      {
+        "home": 0,
+        "away": 2,
+        "p": 0.052
+      }
+    ]
+  },
+  "firstGoal": {
+    "lambdaTotal": 3.23,
+    "noGoal": 0.039,
+    "bands": [
+      {
+        "from": 0,
+        "to": 15,
+        "p": 0.417
+      },
+      {
+        "from": 15,
+        "to": 30,
+        "p": 0.243
+      },
+      {
+        "from": 30,
+        "to": 45,
+        "p": 0.142
+      },
+      {
+        "from": 45,
+        "to": 60,
+        "p": 0.083
+      },
+      {
+        "from": 60,
+        "to": 75,
+        "p": 0.048
+      },
+      {
+        "from": 75,
+        "to": 90,
+        "p": 0.028
+      }
+    ],
+    "firstHome": 0.515,
+    "firstAway": 0.445
+  },
+  "scorers": {
+    "home": [
+      {
+        "player": "Luka Sučić",
+        "goals": 6,
+        "matches": 18,
+        "share": 0.214,
+        "rate": 0.37,
+        "anytime": 0.31,
+        "first": 0.115
+      },
+      {
+        "player": "Mikel Oyarzabal",
+        "goals": 4,
+        "matches": 17,
+        "share": 0.143,
+        "rate": 0.25,
+        "anytime": 0.22,
+        "first": 0.077
+      },
+      {
+        "player": "Orri Óskarsson",
+        "goals": 4,
+        "matches": 16,
+        "share": 0.143,
+        "rate": 0.25,
+        "anytime": 0.22,
+        "first": 0.077
+      }
+    ],
+    "away": [
+      {
+        "player": "Ante Budimir",
+        "goals": 10,
+        "matches": 17,
+        "share": 0.588,
+        "rate": 0.88,
+        "anytime": 0.586,
+        "first": 0.273
+      }
+    ]
+  },
+  "hasScorers": true,
+  "method": "poisson-blend-v1",
+  "provider": {
+    "oneX2": {
+      "home": 0.565,
+      "draw": 0.233,
+      "away": 0.201,
+      "predicted": "H"
+    },
+    "xg": {
+      "home": 1.85,
+      "away": 1.31
+    },
+    "over15": 0.8109999999999999,
+    "over25": 0.573,
+    "over35": 0.374,
+    "btts": 0.589,
+    "score": "1-1",
+    "cornersOver95": 0.5379999999999999,
+    "recommendations": {
+      "favorite": "H",
+      "favoriteProb": 0.565,
+      "over25": false,
+      "btts": false
+    },
+    "confidence": 0.5652,
+    "model": "dc-blend-v1",
+    "capturedAt": "2026-12-27T12:59:17.823Z",
+    "source": "Bzzoiro"
+  },
+  "afPrediction": null,
+  "afOdds": null,
+  "xgMarkets": {
+    "oneX2": {
+      "home": 0.491,
+      "draw": 0.248,
+      "away": 0.261
+    },
+    "doubleChance": {
+      "12": 0.752,
+      "1X": 0.739,
+      "X2": 0.509
+    },
+    "dnb": {
+      "home": 0.652,
+      "away": 0.348
+    },
+    "totals": {
+      "over15": 0.834,
+      "under15": 0.166,
+      "over25": 0.612,
+      "under25": 0.388,
+      "over35": 0.388,
+      "under35": 0.612
+    },
+    "btts": {
+      "yes": 0.626,
+      "no": 0.374
+    },
+    "cleanSheet": {
+      "home": 0.27,
+      "away": 0.157
+    },
+    "exactScores": [
+      {
+        "home": 1,
+        "away": 1,
+        "p": 0.119,
+        "share": 0.2819905213270142
+      },
+      {
+        "home": 2,
+        "away": 1,
+        "p": 0.095,
+        "share": 0.2251184834123223
+      },
+      {
+        "home": 2,
+        "away": 0,
+        "p": 0.073,
+        "share": 0.1729857819905213
+      },
+      {
+        "home": 1,
+        "away": 0,
+        "p": 0.068,
+        "share": 0.16113744075829387
+      },
+      {
+        "home": 1,
+        "away": 2,
+        "p": 0.067,
+        "share": 0.15876777251184834
+      }
+    ],
+    "providerPick": {
+      "home": 1,
+      "away": 1
+    },
+    "method": "poisson-xg-bzzoiro-v1",
+    "source": "derivado-xG-Bzzoiro"
+  },
+  "market": null,
+  "h2h": {
+    "totalMatches": 70,
+    "homeWins": 37,
+    "draws": 16,
+    "awayWins": 17,
+    "avgTotalGoals": 2.157142857142857,
+    "recent": [
+      {
+        "eventId": 970,
+        "date": "2026-03-15T20:00:00+00:00",
+        "home": "Real Sociedad",
+        "away": "Osasuna",
+        "homeTeamId": 48,
+        "awayTeamId": 58,
+        "homeScore": 3,
+        "awayScore": 1
+      },
+      {
+        "eventId": 203330,
+        "date": "2026-01-13T20:00:00+00:00",
+        "home": "Real Sociedad",
+        "away": "Osasuna",
+        "homeTeamId": 48,
+        "awayTeamId": 58,
+        "homeScore": 2,
+        "awayScore": 2
+      },
+      {
+        "eventId": 814,
+        "date": "2025-11-22T17:30:00+00:00",
+        "home": "Osasuna",
+        "away": "Real Sociedad",
+        "homeTeamId": 58,
+        "awayTeamId": 48,
+        "homeScore": 1,
+        "awayScore": 3
+      },
+      {
+        "eventId": 231634,
+        "date": "2025-02-06T18:30:00+00:00",
+        "home": "Real Sociedad",
+        "away": "Osasuna",
+        "homeTeamId": 48,
+        "awayTeamId": 58,
+        "homeScore": 2,
+        "awayScore": 0
+      },
+      {
+        "eventId": 305571,
+        "date": "2025-02-02T17:30:00+00:00",
+        "home": "Osasuna",
+        "away": "Real Sociedad",
+        "homeTeamId": 58,
+        "awayTeamId": 48,
+        "homeScore": 2,
+        "awayScore": 1
+      }
+    ],
+    "source": "Bzzoiro"
+  },
+  "discipline": {
+    "method": "stats-ratings-v1",
+    "home": {
+      "yellowOver35": null,
+      "redAnytime": null,
+      "foulsAvg": null
+    },
+    "away": {
+      "yellowOver35": null,
+      "redAnytime": null,
+      "foulsAvg": null
+    },
+    "sample": {
+      "scorers": 51,
+      "historyRows": 600
+    },
+    "source": "GoatLab",
+    "expectedTotal": 4.5
+  },
+  "setPieces": {
+    "method": "stats-ratings-v1",
+    "cornersOver95": null,
+    "shots": null,
+    "xgTotal": null,
+    "sample": {
+      "historyRows": 600
+    },
+    "source": "GoatLab",
+    "expectedTotal": 10.6
+  },
+  "statsForecast": {
+    "method": "stats-ratings-v2",
+    "home": {
+      "shots": 14.59,
+      "shotsOnTarget": 4.45,
+      "xg": 1.85,
+      "corners": 5.73,
+      "fouls": 12.03,
+      "yellowCards": 2.28,
+      "redCards": 0.12,
+      "offsides": 1.96,
+      "possession": 52.81
+    },
+    "away": {
+      "shots": 13.93,
+      "shotsOnTarget": 4.64,
+      "xg": 1.31,
+      "corners": 4.85,
+      "fouls": 12.6,
+      "yellowCards": 2.21,
+      "redCards": 0.21,
+      "offsides": 1.87,
+      "possession": 47.19
+    },
+    "sample": {
+      "home": 10,
+      "away": 10
+    },
+    "coverage": {
+      "home": {
+        "possession": 10,
+        "shots": 10,
+        "shotsOnTarget": 10,
+        "xg": 10,
+        "corners": 10,
+        "fouls": 10,
+        "yellowCards": 10,
+        "redCards": 10,
+        "offsides": 10
+      },
+      "away": {
+        "possession": 10,
+        "shots": 10,
+        "shotsOnTarget": 10,
+        "xg": 10,
+        "corners": 10,
+        "fouls": 10,
+        "yellowCards": 10,
+        "redCards": 10,
+        "offsides": 10
+      }
+    },
+    "league": {
+      "possession": 50,
+      "shots": 13.82,
+      "shotsOnTarget": 4.7,
+      "xg": 1.5,
+      "corners": 4.94,
+      "fouls": 12.42,
+      "yellowCards": 2.32,
+      "redCards": 0.23,
+      "offsides": 2.14
+    },
+    "sources": {
+      "home": {
+        "shots": "Bzzoiro",
+        "shotsOnTarget": "Bzzoiro",
+        "xg": "Bzzoiro",
+        "corners": "Bzzoiro",
+        "fouls": "Bzzoiro",
+        "yellowCards": "Bzzoiro",
+        "redCards": "Bzzoiro",
+        "offsides": "Bzzoiro",
+        "possession": "Bzzoiro"
+      },
+      "away": {
+        "shots": "Bzzoiro",
+        "shotsOnTarget": "Bzzoiro",
+        "xg": "Bzzoiro",
+        "corners": "Bzzoiro",
+        "fouls": "Bzzoiro",
+        "yellowCards": "Bzzoiro",
+        "redCards": "Bzzoiro",
+        "offsides": "Bzzoiro",
+        "possession": "Bzzoiro"
+      }
+    },
+    "origins": [
+      "Bzzoiro"
+    ],
+    "xgSource": "Bzzoiro",
+    "shortSample": false,
+    "source": "Bzzoiro"
+  },
+  "dominance": {
+    "method": "dominance-v1",
+    "cornersDuel": {
+      "home": 0.545,
+      "draw": 0.12,
+      "away": 0.335
+    },
+    "cardsDuel": {
+      "home": 0.416,
+      "draw": 0.194,
+      "away": 0.39
+    },
+    "lastGoal": {
+      "home": 0.515,
+      "away": 0.445,
+      "noGoal": 0.039
+    },
+    "cornerRace": {
+      "3": {
+        "home": 0.578,
+        "away": 0.422
+      },
+      "5": {
+        "home": 0.601,
+        "away": 0.399
+      },
+      "7": {
+        "home": 0.62,
+        "away": 0.38
+      }
+    },
+    "cornerMargin": {
+      "home3plus": 0.305,
+      "home12": 0.24,
+      "level": 0.12,
+      "away12": 0.188,
+      "away3plus": 0.146
+    },
+    "source": "GoatLab"
+  },
+  "weatherVenue": {
+    "weather": {
+      "temp": null,
+      "precipitation": null,
+      "weathercode": null,
+      "wind": 1.9,
+      "condition": "unknown",
+      "sampledAt": "2027-01-02T17:30:00Z",
+      "source": "bzzoiro"
+    },
+    "venue": {
+      "stadium": "Reale Arena",
+      "city": "San Sebastián",
+      "capacity": 39500,
+      "tz": "Europe/Madrid"
+    },
+    "referee": null,
+    "pitch": null,
+    "attendance": null,
+    "derby": null,
+    "neutral": null,
+    "travelKm": null
+  },
+  "availability": {
+    "status": null,
+    "unavailablePlayers": null,
+    "source": null
+  },
+  "context": {
+    "home": {
+      "team": "Real Sociedad de Fútbol",
+      "recentSample": 5,
+      "debut": false,
+      "cleanSheets": {
+        "value": 1,
+        "sample": 5
+      },
+      "biggestWin": {
+        "value": 2,
+        "sample": 5
+      },
+      "unbeaten": {
+        "value": 0,
+        "sample": 5
+      },
+      "season": {
+        "position": 8,
+        "played": 18,
+        "gf": 28,
+        "ga": 37,
+        "provider": null
+      },
+      "player": {
+        "name": "Luka Sučić",
+        "detail": "6 goles en 18 partidos",
+        "source": "líder del equipo en la temporada"
+      }
+    },
+    "away": {
+      "team": "CA Osasuna",
+      "recentSample": 5,
+      "debut": false,
+      "cleanSheets": {
+        "value": 2,
+        "sample": 5
+      },
+      "biggestWin": {
+        "value": 2,
+        "sample": 5
+      },
+      "unbeaten": {
+        "value": 0,
+        "sample": 5
+      },
+      "season": {
+        "position": 14,
+        "played": 17,
+        "gf": 17,
+        "ga": 32,
+        "provider": null
+      },
+      "player": {
+        "name": "Ante Budimir",
+        "detail": "10 goles en 17 partidos",
+        "source": "líder del equipo en la temporada"
+      }
+    }
+  },
+  "llmReview": null
+}
