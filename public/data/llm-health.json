@@ -1,77 +1,6 @@
 {
-  "updatedAt": "2026-12-27T13:07:23.793Z",
+  "updatedAt": "2026-12-27T13:15:43.616Z",
   "runs": [
-    {
-      "at": "2026-12-20T11:57:33.633Z",
-      "matchId": "fd-560699",
-      "attempts": 1,
-      "failures": [],
-      "ok": {
-        "provider": "AGNES",
-        "model": "agnes-3.0-flash"
-      },
-      "usage": null,
-      "charged": false,
-      "truncated": false,
-      "maxTokens": 40000,
-      "batchSize": 2,
-      "callId": "d0f13cac-ed57-4051-8da0-d19ecf0dced1"
-    },
-    {
-      "at": "2026-12-20T11:57:55.951Z",
-      "matchId": "fd-564789",
-      "attempts": 1,
-      "failures": [],
-      "ok": {
-        "provider": "AGNES",
-        "model": "agnes-3.0-flash"
-      },
-      "usage": {
-        "inputTokens": 1440,
-        "outputTokens": 1133
-      },
-      "truncated": false,
-      "maxTokens": 15000,
-      "batchSize": 1,
-      "callId": "7179dd2a-6f9e-49a7-8cdf-041fb1eb73db"
-    },
-    {
-      "at": "2026-12-20T11:58:06.163Z",
-      "matchId": "fd-564790",
-      "attempts": 1,
-      "failures": [],
-      "ok": {
-        "provider": "AGNES",
-        "model": "agnes-3.0-flash"
-      },
-      "usage": {
-        "inputTokens": 1461,
-        "outputTokens": 1198
-      },
-      "truncated": false,
-      "maxTokens": 15000,
-      "batchSize": 1,
-      "callId": "62bc9d6d-8155-4584-94c7-3ac19d1168ce"
-    },
-    {
-      "at": "2026-12-20T11:58:13.398Z",
-      "matchId": "fd-564789",
-      "attempts": 1,
-      "failures": [],
-      "ok": {
-        "provider": "AGNES",
-        "model": "agnes-3.0-flash"
-      },
-      "usage": {
-        "inputTokens": 2287,
-        "outputTokens": 2279
-      },
-      "charged": true,
-      "truncated": false,
-      "maxTokens": 40000,
-      "batchSize": 2,
-      "callId": "c6b2ffd9-0a0f-43b7-b890-f2d0a5515ef0"
-    },
     {
       "at": "2026-12-20T11:58:13.398Z",
       "matchId": "fd-564790",
@@ -7386,6 +7315,205 @@
       "maxTokens": 40000,
       "batchSize": 2,
       "callId": "0e3c69b7-d0e0-438e-9bef-9e95868bbb1b"
+    },
+    {
+      "at": "2026-12-27T13:15:17.194Z",
+      "task": "shorts",
+      "matchId": "rayo-vallecano-vs-atletico-madrid-2027-01-02",
+      "attempts": 1,
+      "failures": [
+        {
+          "provider": "AGNES",
+          "model": "agnes-3.0-flash",
+          "kind": "validation",
+          "reason": "guion 1: artículo delante de Club Atlético de Madrid; guion 2: falta Rayo Vallecano de Madrid; guion 2: artículo delante de Club Atlético de Madrid; guion 3: artículo delante de Club Atlético de Madrid; guion 4: artículo delante de Club Atlético de Madrid; guion 5: falta Rayo Vallecano de Madrid; guion 5: artículo delante de Club Atlético de Madrid; guion 6: artículo delante de Club Atlético de Madrid",
+          "truncated": false,
+          "usage": {
+            "inputTokens": 7768,
+            "outputTokens": 2786
+          },
+          "retryAfterMs": 0,
+          "latencyMs": 7782
+        },
+        {
+          "provider": "AGNES",
+          "model": "agnes-3.0-flash",
+          "kind": "validation",
+          "reason": "guion 2: falta Rayo Vallecano de Madrid; guion 5: falta Rayo Vallecano de Madrid; guion 6: falta Club Atlético de Madrid; guion 7: falta Rayo Vallecano de Madrid",
+          "truncated": false,
+          "usage": {
+            "inputTokens": 9942,
+            "outputTokens": 1743
+          },
+          "retryAfterMs": 0,
+          "latencyMs": 5351
+        }
+      ],
+      "ok": {
+        "provider": "AGNES",
+        "model": "agnes-3.0-flash",
+        "latencyMs": 2041
+      },
+      "usage": {
+        "inputTokens": 9768,
+        "outputTokens": 780
+      },
+      "truncated": false,
+      "maxTokens": 131072,
+      "batchSize": 1,
+      "callId": "2dc5c394-2b77-475f-8ef3-f95b0396d98b"
+    },
+    {
+      "at": "2026-12-27T13:15:27.424Z",
+      "task": "shorts",
+      "matchId": "espanyol-vs-barcelona-2027-01-02",
+      "attempts": 2,
+      "failures": [
+        {
+          "provider": "AGNES",
+          "model": "agnes-3.0-flash",
+          "kind": "validation",
+          "reason": "hacen falta 10 guiones; falta la entrada de la descripción",
+          "truncated": false,
+          "usage": {
+            "inputTokens": 7840,
+            "outputTokens": 13073
+          },
+          "retryAfterMs": 0,
+          "latencyMs": 38415
+        },
+        {
+          "provider": "AGNES",
+          "model": "agnes-3.0-flash",
+          "kind": "validation",
+          "reason": "guion 1: 5 cifras, máximo 3; guion 2: falta RCD Espanyol de Barcelona; guion 3: 5 cifras, máximo 3; guion 4: falta FC Barcelona; guion 8: falta FC Barcelona; guion 10: 4 cifras, máximo 3",
+          "truncated": false,
+          "usage": {
+            "inputTokens": 8013,
+            "outputTokens": 2496
+          },
+          "retryAfterMs": 0,
+          "latencyMs": 7379
+        },
+        {
+          "provider": "AGNES",
+          "model": "agnes-3.0-flash",
+          "kind": "validation",
+          "reason": "guion 1: falta RCD Espanyol de Barcelona; guion 1: proyección fuera de rango; guion 1: 5 cifras, máximo 3",
+          "truncated": false,
+          "usage": {
+            "inputTokens": 10200,
+            "outputTokens": 1687
+          },
+          "retryAfterMs": 0,
+          "latencyMs": 4433
+        },
+        {
+          "provider": "MISTRAL",
+          "model": "ministral-8b-2512",
+          "kind": "validation",
+          "reason": "guion 1: 6 cifras, máximo 3; guion 2: falta RCD Espanyol de Barcelona; guion 2: 5 cifras, máximo 3; guion 6: falta RCD Espanyol de Barcelona; guion 6: 4 cifras, máximo 3; guion 7: 5 cifras, máximo 3; guion 8: 5 cifras, máximo 3; guion 9: falta RCD Espanyol de Barcelona",
+          "truncated": false,
+          "usage": {
+            "inputTokens": 7955,
+            "outputTokens": 2656
+          },
+          "retryAfterMs": 0,
+          "latencyMs": 36509
+        },
+        {
+          "provider": "MISTRAL",
+          "model": "ministral-8b-2512",
+          "kind": "validation",
+          "reason": "guion 1: 4 cifras, máximo 3; guion 2: 4 cifras, máximo 3; guion 6: 4 cifras, máximo 3; guion 7: 5 cifras, máximo 3; guion 8: 5 cifras, máximo 3; guion 10: 4 cifras, máximo 3",
+          "truncated": false,
+          "usage": {
+            "inputTokens": 11059,
+            "outputTokens": 1798
+          },
+          "retryAfterMs": 0,
+          "latencyMs": 18956
+        },
+        {
+          "provider": "MISTRAL",
+          "model": "ministral-8b-2512",
+          "kind": "validation",
+          "reason": "guion 1: cifra 20 no está en los hechos; guion 1: 5 cifras, máximo 3; guion 2: falta RCD Espanyol de Barcelona; guion 2: cifra 63 no está en los hechos; guion 2: 4 cifras, máximo 3; guion 2: porcentajes bloqueados: evaluation.published es false; guion 6: falta RCD Espanyol de Barcelona; guion 6: 4 cifras, máximo 3",
+          "truncated": false,
+          "usage": {
+            "inputTokens": 10930,
+            "outputTokens": 1526
+          },
+          "retryAfterMs": 0,
+          "latencyMs": 15830
+        },
+        {
+          "provider": "WORKERS_AI",
+          "model": "@cf/zai-org/glm-4.7-flash",
+          "kind": "transport",
+          "reason": "HTTP 408",
+          "truncated": false,
+          "usage": null,
+          "retryAfterMs": 0,
+          "latencyMs": 235154
+        },
+        {
+          "provider": "AGNES",
+          "model": "agnes-3.0-flash",
+          "kind": "validation",
+          "reason": "guion 2: falta RCD Espanyol de Barcelona; guion 2: falta FC Barcelona; guion 3: falta RCD Espanyol de Barcelona; guion 3: falta FC Barcelona; guion 4: falta FC Barcelona; guion 5: falta RCD Espanyol de Barcelona; guion 5: falta FC Barcelona; guion 5: 54 palabras, mínimo 55",
+          "truncated": false,
+          "usage": {
+            "inputTokens": 7840,
+            "outputTokens": 1674
+          },
+          "retryAfterMs": 0,
+          "latencyMs": 5596
+        }
+      ],
+      "ok": {
+        "provider": "AGNES",
+        "model": "agnes-3.0-flash",
+        "latencyMs": 4632
+      },
+      "usage": {
+        "inputTokens": 9944,
+        "outputTokens": 1717
+      },
+      "truncated": false,
+      "maxTokens": 131072,
+      "batchSize": 1,
+      "callId": "073c4107-7fec-4793-ad02-b0d68af271b0"
+    },
+    {
+      "at": "2026-12-27T13:15:33.927Z",
+      "task": "image-prompts",
+      "matchId": "espanyol-vs-barcelona-2027-01-02",
+      "instructionVersion": "12ad6002325eda4f8bc9df218cfac46afb8d94724c8d16596a588a4e395327f9",
+      "ok": {
+        "provider": "AGNES",
+        "model": "agnes-3.0-flash"
+      },
+      "failures": [],
+      "usage": {
+        "inputTokens": 2883,
+        "outputTokens": 1630
+      }
+    },
+    {
+      "at": "2026-12-27T13:15:43.616Z",
+      "task": "image-prompts",
+      "matchId": "rayo-vallecano-vs-atletico-madrid-2027-01-02",
+      "instructionVersion": "12ad6002325eda4f8bc9df218cfac46afb8d94724c8d16596a588a4e395327f9",
+      "ok": {
+        "provider": "AGNES",
+        "model": "agnes-3.0-flash"
+      },
+      "failures": [],
+      "usage": {
+        "inputTokens": 2554,
+        "outputTokens": 2223
+      }
     }
   ]
 }
