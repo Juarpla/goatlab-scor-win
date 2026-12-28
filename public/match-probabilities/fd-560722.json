@@ -4,7 +4,7 @@
   "away": "Aston Villa FC",
   "competition": "premier",
   "kickoff": "2027-01-02T17:30:00Z",
-  "updatedAt": "2026-12-28T06:31:51.777Z",
+  "updatedAt": "2026-12-28T16:08:29.773Z",
   "schemaVersion": 5,
   "inputs": {
     "lambdas": {
@@ -12,11 +12,8 @@
       "away": 2.07
     },
     "lambdaSource": "Poisson",
-    "lambdasBlend": {
-      "home": 1.235,
-      "away": 1.715
-    },
-    "firstGoalSource": "Blend Poisson+xG",
+    "lambdasBlend": null,
+    "firstGoalSource": "Poisson",
     "sample": {
       "home": 6,
       "away": 6
@@ -50,7 +47,7 @@
       }
     },
     "scorers": {
-      "updatedAt": "2026-12-27T12:59:01.919Z",
+      "updatedAt": "2026-12-28T16:07:32.107Z",
       "provider": "Bzzoiro + Football-Data.org",
       "fallbackSource": null,
       "scorerSource": "leaderboard"
@@ -61,7 +58,7 @@
       "source": "bzzoiro"
     },
     "discipline": {
-      "updatedAt": "2026-12-27T12:59:01.919Z",
+      "updatedAt": "2026-12-28T16:07:32.107Z",
       "provider": "Bzzoiro + Football-Data.org"
     },
     "history": {
@@ -132,42 +129,42 @@
     ]
   },
   "firstGoal": {
-    "lambdaTotal": 2.95,
-    "noGoal": 0.052,
+    "lambdaTotal": 2.88,
+    "noGoal": 0.056,
     "bands": [
       {
         "from": 0,
         "to": 15,
-        "p": 0.388
+        "p": 0.381
       },
       {
         "from": 15,
         "to": 30,
-        "p": 0.238
+        "p": 0.236
       },
       {
         "from": 30,
         "to": 45,
-        "p": 0.145
+        "p": 0.146
       },
       {
         "from": 45,
         "to": 60,
-        "p": 0.089
+        "p": 0.09
       },
       {
         "from": 60,
         "to": 75,
-        "p": 0.054
+        "p": 0.056
       },
       {
         "from": 75,
         "to": 90,
-        "p": 0.033
+        "p": 0.035
       }
     ],
-    "firstHome": 0.397,
-    "firstAway": 0.551
+    "firstHome": 0.265,
+    "firstAway": 0.678
   },
   "scorers": {
     "home": [
@@ -176,27 +173,27 @@
         "goals": 6,
         "matches": 17,
         "share": 0.273,
-        "rate": 0.34,
-        "anytime": 0.286,
-        "first": 0.114
+        "rate": 0.22,
+        "anytime": 0.198,
+        "first": 0.077
       },
       {
         "player": "Marcus Tavernier",
         "goals": 6,
         "matches": 17,
         "share": 0.273,
-        "rate": 0.34,
-        "anytime": 0.286,
-        "first": 0.114
+        "rate": 0.22,
+        "anytime": 0.198,
+        "first": 0.077
       },
       {
         "player": "Justin Kluivert",
         "goals": 3,
         "matches": 14,
         "share": 0.136,
-        "rate": 0.17,
-        "anytime": 0.155,
-        "first": 0.057
+        "rate": 0.11,
+        "anytime": 0.104,
+        "first": 0.038
       }
     ],
     "away": [
@@ -205,132 +202,50 @@
         "goals": 10,
         "matches": 16,
         "share": 0.323,
-        "rate": 0.55,
-        "anytime": 0.425,
-        "first": 0.188
+        "rate": 0.67,
+        "anytime": 0.488,
+        "first": 0.232
       },
       {
         "player": "Alysson",
         "goals": 8,
         "matches": 15,
         "share": 0.258,
-        "rate": 0.44,
-        "anytime": 0.358,
-        "first": 0.15
+        "rate": 0.53,
+        "anytime": 0.414,
+        "first": 0.185
       },
       {
         "player": "Johan Manzambi",
         "goals": 3,
         "matches": 14,
         "share": 0.097,
-        "rate": 0.17,
-        "anytime": 0.153,
-        "first": 0.056
+        "rate": 0.2,
+        "anytime": 0.182,
+        "first": 0.07
       }
     ]
   },
   "hasScorers": true,
-  "method": "poisson-blend-v1",
+  "method": "poisson-dixoncoles-v1",
   "provider": {
-    "oneX2": {
-      "home": 0.44799999999999995,
-      "draw": 0.25,
-      "away": 0.302,
-      "predicted": "H"
-    },
-    "xg": {
-      "home": 1.66,
-      "away": 1.36
-    },
-    "over15": 0.7929999999999999,
-    "over25": 0.5720000000000001,
-    "over35": 0.34600000000000003,
-    "btts": 0.579,
-    "score": "1-1",
-    "cornersOver95": 0.518,
-    "recommendations": {
-      "favorite": "H",
-      "favoriteProb": 0.448,
-      "over25": false,
-      "btts": false
-    },
-    "confidence": 0.4475,
-    "model": "dc-blend-v1",
-    "capturedAt": "2026-12-27T12:59:18.140Z",
-    "source": "Bzzoiro"
+    "oneX2": null,
+    "xg": null,
+    "over15": null,
+    "over25": null,
+    "over35": null,
+    "btts": null,
+    "score": null,
+    "cornersOver95": null,
+    "recommendations": null,
+    "confidence": null,
+    "model": null,
+    "capturedAt": null,
+    "source": null
   },
   "afPrediction": null,
   "afOdds": null,
-  "xgMarkets": {
-    "oneX2": {
-      "home": 0.435,
-      "draw": 0.261,
-      "away": 0.304
-    },
-    "doubleChance": {
-      "12": 0.739,
-      "1X": 0.696,
-      "X2": 0.565
-    },
-    "dnb": {
-      "home": 0.589,
-      "away": 0.411
-    },
-    "totals": {
-      "over15": 0.815,
-      "under15": 0.185,
-      "over25": 0.581,
-      "under25": 0.419,
-      "over35": 0.357,
-      "under35": 0.643
-    },
-    "btts": {
-      "yes": 0.613,
-      "no": 0.387
-    },
-    "cleanSheet": {
-      "home": 0.257,
-      "away": 0.19
-    },
-    "exactScores": [
-      {
-        "home": 1,
-        "away": 1,
-        "p": 0.114,
-        "share": 0.27338129496402874
-      },
-      {
-        "home": 2,
-        "away": 1,
-        "p": 0.091,
-        "share": 0.21822541966426856
-      },
-      {
-        "home": 1,
-        "away": 2,
-        "p": 0.075,
-        "share": 0.17985611510791363
-      },
-      {
-        "home": 1,
-        "away": 0,
-        "p": 0.07,
-        "share": 0.16786570743405277
-      },
-      {
-        "home": 2,
-        "away": 0,
-        "p": 0.067,
-        "share": 0.1606714628297362
-      }
-    ],
-    "providerPick": {
-      "home": 1,
-      "away": 1
-    },
-    "method": "poisson-xg-bzzoiro-v1",
-    "source": "derivado-xG-Bzzoiro"
-  },
+  "xgMarkets": null,
   "market": null,
   "h2h": {
     "totalMatches": 14,
@@ -409,7 +324,7 @@
       "historyRows": 600
     },
     "source": "GoatLab",
-    "expectedTotal": 4.3
+    "expectedTotal": 4.4
   },
   "setPieces": {
     "method": "stats-ratings-v1",
@@ -420,31 +335,31 @@
       "historyRows": 600
     },
     "source": "GoatLab",
-    "expectedTotal": 10.5
+    "expectedTotal": 10.4
   },
   "statsForecast": {
     "method": "stats-ratings-v2",
     "home": {
-      "shots": 15.05,
-      "shotsOnTarget": 4.77,
-      "xg": 1.66,
-      "corners": 5.76,
-      "fouls": 12.07,
-      "yellowCards": 2,
+      "shots": 14.42,
+      "shotsOnTarget": 4.72,
+      "xg": 1.53,
+      "corners": 5.63,
+      "fouls": 12.43,
+      "yellowCards": 2.01,
       "redCards": 0.08,
-      "offsides": 1.97,
-      "possession": 51.52
+      "offsides": 2.01,
+      "possession": 50.83
     },
     "away": {
-      "shots": 13.64,
-      "shotsOnTarget": 4.52,
-      "xg": 1.36,
-      "corners": 4.76,
-      "fouls": 11.54,
-      "yellowCards": 2.34,
+      "shots": 13.51,
+      "shotsOnTarget": 4.29,
+      "xg": 1.55,
+      "corners": 4.79,
+      "fouls": 11.8,
+      "yellowCards": 2.44,
       "redCards": 0.11,
-      "offsides": 2.07,
-      "possession": 48.48
+      "offsides": 1.93,
+      "possession": 49.17
     },
     "sample": {
       "home": 10,
@@ -476,12 +391,12 @@
     },
     "league": {
       "possession": 50,
-      "shots": 13.96,
-      "shotsOnTarget": 4.47,
-      "xg": 1.51,
-      "corners": 4.96,
-      "fouls": 11.45,
-      "yellowCards": 2.08,
+      "shots": 13.86,
+      "shotsOnTarget": 4.43,
+      "xg": 1.48,
+      "corners": 4.93,
+      "fouls": 11.47,
+      "yellowCards": 2.1,
       "redCards": 0.13,
       "offsides": 1.9
     },
@@ -519,40 +434,40 @@
   "dominance": {
     "method": "dominance-v1",
     "cornersDuel": {
-      "home": 0.56,
-      "draw": 0.119,
-      "away": 0.321
+      "home": 0.541,
+      "draw": 0.121,
+      "away": 0.338
     },
     "cardsDuel": {
-      "home": 0.339,
-      "draw": 0.196,
-      "away": 0.465
+      "home": 0.326,
+      "draw": 0.192,
+      "away": 0.483
     },
     "lastGoal": {
-      "home": 0.397,
-      "away": 0.551,
-      "noGoal": 0.052
+      "home": 0.265,
+      "away": 0.678,
+      "noGoal": 0.056
     },
     "cornerRace": {
       "3": {
-        "home": 0.589,
-        "away": 0.411
+        "home": 0.575,
+        "away": 0.425
       },
       "5": {
-        "home": 0.616,
-        "away": 0.384
+        "home": 0.598,
+        "away": 0.402
       },
       "7": {
-        "home": 0.637,
-        "away": 0.363
+        "home": 0.617,
+        "away": 0.383
       }
     },
     "cornerMargin": {
-      "home3plus": 0.318,
-      "home12": 0.242,
-      "level": 0.119,
-      "away12": 0.183,
-      "away3plus": 0.137
+      "home3plus": 0.3,
+      "home12": 0.241,
+      "level": 0.121,
+      "away12": 0.19,
+      "away3plus": 0.147
     },
     "source": "GoatLab"
   },

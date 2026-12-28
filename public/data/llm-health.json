@@ -1,719 +1,6 @@
 {
-  "updatedAt": "2026-12-28T06:39:41.681Z",
+  "updatedAt": "2026-12-28T16:12:20.806Z",
   "runs": [
-    {
-      "at": "2026-12-20T21:38:54.602Z",
-      "matchId": "fd-560701",
-      "attempts": 1,
-      "failures": [
-        {
-          "provider": "AGNES",
-          "model": "agnes-3.0-flash",
-          "kind": "validation",
-          "reason": "Análisis inválido",
-          "truncated": false,
-          "usage": {
-            "inputTokens": 1373,
-            "outputTokens": 1380
-          },
-          "retryAfterMs": 0,
-          "latencyMs": 5358
-        },
-        {
-          "provider": "MISTRAL",
-          "model": "codestral-2508",
-          "kind": "validation",
-          "reason": "Análisis inválido",
-          "truncated": false,
-          "usage": {
-            "inputTokens": 1367,
-            "outputTokens": 1205
-          },
-          "retryAfterMs": 0,
-          "latencyMs": 5716
-        },
-        {
-          "provider": "WORKERS_AI",
-          "model": "@cf/zai-org/glm-4.7-flash",
-          "kind": "validation",
-          "reason": "Análisis inválido",
-          "truncated": false,
-          "usage": {
-            "inputTokens": 1242,
-            "outputTokens": 9050
-          },
-          "retryAfterMs": 0,
-          "latencyMs": 65885
-        }
-      ],
-      "ok": null,
-      "usage": {
-        "inputTokens": 1242,
-        "outputTokens": 9050
-      },
-      "truncated": false,
-      "maxTokens": 15000,
-      "batchSize": 1,
-      "callId": null
-    },
-    {
-      "at": "2026-12-20T21:39:05.234Z",
-      "matchId": "fd-560702",
-      "attempts": 1,
-      "failures": [],
-      "ok": {
-        "provider": "AGNES",
-        "model": "agnes-3.0-flash"
-      },
-      "usage": {
-        "inputTokens": 1460,
-        "outputTokens": 634
-      },
-      "truncated": false,
-      "maxTokens": 15000,
-      "batchSize": 1,
-      "callId": "91126e13-b983-4fbf-ad48-126cde789980"
-    },
-    {
-      "at": "2026-12-20T21:57:53.696Z",
-      "task": "shorts",
-      "matchId": "tottenham-hotspur-vs-bournemouth-2026-12-26",
-      "attempts": 1,
-      "failures": [
-        {
-          "provider": "AGNES",
-          "model": "agnes-3.0-flash",
-          "kind": "validation",
-          "reason": "guion 1: 4 cifras, máximo 3; guion 2: 4 cifras, máximo 3; guion 3: 5 cifras, máximo 3; guion 5: falta AFC Bournemouth; guion 7: cifra 37 no está en los hechos; guion 8: falta AFC Bournemouth; guion 9: el cero no se escribe en dígitos; guion 9: 5 cifras, máximo 3",
-          "truncated": false,
-          "usage": {
-            "inputTokens": 7793,
-            "outputTokens": 1864
-          },
-          "retryAfterMs": 0,
-          "latencyMs": 6753
-        },
-        {
-          "provider": "AGNES",
-          "model": "agnes-3.0-flash",
-          "kind": "validation",
-          "reason": "guion 1: 4 cifras, máximo 3; guion 2: 4 cifras, máximo 3; guion 3: 5 cifras, máximo 3; guion 10: Marcus Tavernier va en un guion de jugadores",
-          "truncated": false,
-          "usage": {
-            "inputTokens": 10248,
-            "outputTokens": 2282
-          },
-          "retryAfterMs": 0,
-          "latencyMs": 5874
-        },
-        {
-          "provider": "AGNES",
-          "model": "agnes-3.0-flash",
-          "kind": "validation",
-          "reason": "guion 1: 4 cifras, máximo 3; guion 2: 5 cifras, máximo 3; guion 3: 4 cifras, máximo 3; guion 10: falta Tottenham Hotspur FC; guion 10: falta AFC Bournemouth",
-          "truncated": false,
-          "usage": {
-            "inputTokens": 10129,
-            "outputTokens": 1196
-          },
-          "retryAfterMs": 0,
-          "latencyMs": 3580
-        },
-        {
-          "provider": "MISTRAL",
-          "model": "ministral-8b-2512",
-          "kind": "validation",
-          "reason": "guion 1: 5 cifras, máximo 3; guion 2: falta AFC Bournemouth; guion 4: falta AFC Bournemouth; guion 5: 4 cifras, máximo 3; guion 8: falta AFC Bournemouth",
-          "truncated": false,
-          "usage": {
-            "inputTokens": 7925,
-            "outputTokens": 2323
-          },
-          "retryAfterMs": 0,
-          "latencyMs": 31656
-        },
-        {
-          "provider": "MISTRAL",
-          "model": "ministral-8b-2512",
-          "kind": "validation",
-          "reason": "guion 1: 4 cifras, máximo 3; guion 2: falta AFC Bournemouth; guion 4: proyección fuera de rango; guion 4: 4 cifras, máximo 3; guion 5: 52 palabras, mínimo 55; guion 8: 4 cifras, máximo 3",
-          "truncated": false,
-          "usage": {
-            "inputTokens": 10261,
-            "outputTokens": 1142
-          },
-          "retryAfterMs": 0,
-          "latencyMs": 16641
-        },
-        {
-          "provider": "MISTRAL",
-          "model": "ministral-8b-2512",
-          "kind": "validation",
-          "reason": "guion 1: 4 cifras, máximo 3; guion 4: proyección fuera de rango; guion 4: 4 cifras, máximo 3; guion 5: 5 cifras, máximo 3; guion 8: 4 cifras, máximo 3",
-          "truncated": false,
-          "usage": {
-            "inputTokens": 10338,
-            "outputTokens": 1225
-          },
-          "retryAfterMs": 0,
-          "latencyMs": 16813
-        },
-        {
-          "provider": "WORKERS_AI",
-          "model": "@cf/zai-org/glm-4.7-flash",
-          "kind": "validation",
-          "reason": "guion 1: el cero no se escribe en dígitos; guion 1: 5 cifras, máximo 3; guion 2: 7 cifras, máximo 3; guion 3: 6 cifras, máximo 3; guion 6: 4 cifras, máximo 3; guion 7: 4 cifras, máximo 3; guion 10: falta Tottenham Hotspur FC; guion 10: falta AFC Bournemouth",
-          "truncated": false,
-          "usage": {
-            "inputTokens": 7308,
-            "outputTokens": 7709
-          },
-          "retryAfterMs": 0,
-          "latencyMs": 69871
-        },
-        {
-          "provider": "WORKERS_AI",
-          "model": "@cf/zai-org/glm-4.7-flash",
-          "kind": "validation",
-          "reason": "guion 1: falta AFC Bournemouth; guion 1: 4 cifras, máximo 3; guion 3: 4 cifras, máximo 3; guion 10: falta Tottenham Hotspur FC; guion 10: falta AFC Bournemouth",
-          "truncated": false,
-          "usage": {
-            "inputTokens": 10247,
-            "outputTokens": 12079
-          },
-          "retryAfterMs": 0,
-          "latencyMs": 107799
-        }
-      ],
-      "ok": null,
-      "usage": {
-        "inputTokens": 9904,
-        "outputTokens": 6399
-      },
-      "truncated": false,
-      "maxTokens": 131072,
-      "batchSize": 1,
-      "callId": null
-    },
-    {
-      "at": "2026-12-20T22:05:32.519Z",
-      "task": "shorts",
-      "matchId": "hull-city-vs-liverpool-2026-12-26",
-      "attempts": 2,
-      "failures": [
-        {
-          "provider": "AGNES",
-          "model": "agnes-3.0-flash",
-          "kind": "validation",
-          "reason": "guion 3: 5 cifras, máximo 3; guion 4: 4 cifras, máximo 3; guion 6: el cero no se escribe en dígitos; guion 8: 5 cifras, máximo 3; guion 9: 7 cifras, máximo 3; guion 10: 4 cifras, máximo 3",
-          "truncated": false,
-          "usage": {
-            "inputTokens": 7800,
-            "outputTokens": 2485
-          },
-          "retryAfterMs": 0,
-          "latencyMs": 8109
-        },
-        {
-          "provider": "AGNES",
-          "model": "agnes-3.0-flash",
-          "kind": "validation",
-          "reason": "guion 4: 5 cifras, máximo 3; guion 9: 7 cifras, máximo 3; guion 10: 4 cifras, máximo 3",
-          "truncated": false,
-          "usage": {
-            "inputTokens": 10288,
-            "outputTokens": 1154
-          },
-          "retryAfterMs": 0,
-          "latencyMs": 3291
-        },
-        {
-          "provider": "AGNES",
-          "model": "agnes-3.0-flash",
-          "kind": "validation",
-          "reason": "guion 4: proyección fuera de rango",
-          "truncated": false,
-          "usage": {
-            "inputTokens": 10109,
-            "outputTokens": 527
-          },
-          "retryAfterMs": 0,
-          "latencyMs": 1848
-        },
-        {
-          "provider": "MISTRAL",
-          "model": "ministral-8b-2512",
-          "kind": "validation",
-          "reason": "guion 1: 4 cifras, máximo 3; guion 3: 5 cifras, máximo 3; guion 5: 6 cifras, máximo 3; guion 6: proyección fuera de rango; guion 6: el cero no se escribe en dígitos; guion 6: 4 cifras, máximo 3; guion 7: 4 cifras, máximo 3; guion 9: falta Liverpool FC",
-          "truncated": false,
-          "usage": {
-            "inputTokens": 7949,
-            "outputTokens": 2465
-          },
-          "retryAfterMs": 0,
-          "latencyMs": 52134
-        },
-        {
-          "provider": "MISTRAL",
-          "model": "ministral-8b-2512",
-          "kind": "validation",
-          "reason": "guion 5: 4 cifras, máximo 3; guion 7: 4 cifras, máximo 3; guion 9: proyección fuera de rango; guion 9: 4 cifras, máximo 3; guion 10: 4 cifras, máximo 3; descripción: 49 palabras superan el techo de 45",
-          "truncated": false,
-          "usage": {
-            "inputTokens": 10866,
-            "outputTokens": 1648
-          },
-          "retryAfterMs": 0,
-          "latencyMs": 32631
-        },
-        {
-          "provider": "MISTRAL",
-          "model": "ministral-8b-2512",
-          "kind": "validation",
-          "reason": "guion 9: proyección fuera de rango; guion 9: 4 cifras, máximo 3; descripción: 49 palabras superan el techo de 45",
-          "truncated": false,
-          "usage": {
-            "inputTokens": 10536,
-            "outputTokens": 1007
-          },
-          "retryAfterMs": 0,
-          "latencyMs": 21781
-        },
-        {
-          "provider": "WORKERS_AI",
-          "model": "@cf/zai-org/glm-4.7-flash",
-          "kind": "transport",
-          "reason": "HTTP 408",
-          "truncated": false,
-          "usage": null,
-          "retryAfterMs": 0,
-          "latencyMs": 235093
-        },
-        {
-          "provider": "AGNES",
-          "model": "agnes-3.0-flash",
-          "kind": "validation",
-          "reason": "guion 3: falta Liverpool FC; guion 3: 4 cifras, máximo 3; guion 4: proyección fuera de rango; guion 4: 5 cifras, máximo 3; guion 6: falta Liverpool FC; guion 6: proyección fuera de rango; guion 6: el cero no se escribe en dígitos; guion 6: 4 cifras, máximo 3",
-          "truncated": false,
-          "usage": {
-            "inputTokens": 7800,
-            "outputTokens": 2660
-          },
-          "retryAfterMs": 0,
-          "latencyMs": 8524
-        }
-      ],
-      "ok": null,
-      "usage": {
-        "inputTokens": 7274,
-        "outputTokens": 9552
-      },
-      "truncated": false,
-      "maxTokens": 131072,
-      "batchSize": 1,
-      "callId": null
-    },
-    {
-      "at": "2026-12-20T22:05:42.701Z",
-      "task": "shorts",
-      "matchId": "newcastle-united-vs-manchester-city-2026-12-26",
-      "attempts": 2,
-      "failures": [
-        {
-          "provider": "AGNES",
-          "model": "agnes-3.0-flash",
-          "kind": "validation",
-          "reason": "guion 2: falta Newcastle United FC; guion 2: 4 cifras, máximo 3; guion 3: 4 cifras, máximo 3; guion 5: 5 cifras, máximo 3; guion 8: falta Newcastle United FC; guion 9: 5 cifras, máximo 3; guion 10: 4 cifras, máximo 3",
-          "truncated": false,
-          "usage": {
-            "inputTokens": 7847,
-            "outputTokens": 2846
-          },
-          "retryAfterMs": 0,
-          "latencyMs": 8125
-        },
-        {
-          "provider": "AGNES",
-          "model": "agnes-3.0-flash",
-          "kind": "validation",
-          "reason": "guion 8: falta Newcastle United FC",
-          "truncated": false,
-          "usage": {
-            "inputTokens": 10266,
-            "outputTokens": 1097
-          },
-          "retryAfterMs": 0,
-          "latencyMs": 3447
-        },
-        {
-          "provider": "AGNES",
-          "model": "agnes-3.0-flash",
-          "kind": "validation",
-          "reason": "hacen falta 10 guiones",
-          "truncated": false,
-          "usage": {
-            "inputTokens": 9838,
-            "outputTokens": 279
-          },
-          "retryAfterMs": 0,
-          "latencyMs": 1136
-        },
-        {
-          "provider": "MISTRAL",
-          "model": "ministral-8b-2512",
-          "kind": "validation",
-          "reason": "guion 1: 4 cifras, máximo 3; guion 2: 5 cifras, máximo 3; guion 3: cifra 3.5 no está en los hechos; guion 3: 4 cifras, máximo 3; guion 5: 4 cifras, máximo 3; guion 6: 5 cifras, máximo 3; guion 7: 4 cifras, máximo 3; guion 8: 6 cifras, máximo 3",
-          "truncated": false,
-          "usage": {
-            "inputTokens": 7985,
-            "outputTokens": 2520
-          },
-          "retryAfterMs": 0,
-          "latencyMs": 51062
-        },
-        {
-          "provider": "MISTRAL",
-          "model": "ministral-8b-2512",
-          "kind": "validation",
-          "reason": "guion 1: 7 cifras, máximo 3; guion 2: 5 cifras, máximo 3; guion 3: falta Manchester City FC; guion 5: falta Manchester City FC; guion 6: falta Newcastle United FC; guion 6: 4 cifras, máximo 3; guion 7: 4 cifras, máximo 3; guion 8: falta Newcastle United FC",
-          "truncated": false,
-          "usage": {
-            "inputTokens": 11094,
-            "outputTokens": 2133
-          },
-          "retryAfterMs": 0,
-          "latencyMs": 47376
-        },
-        {
-          "provider": "MISTRAL",
-          "model": "ministral-8b-2512",
-          "kind": "validation",
-          "reason": "guion 1: 7 cifras, máximo 3; guion 2: 4 cifras, máximo 3; guion 3: falta Manchester City FC; guion 5: falta Manchester City FC; guion 6: falta Newcastle United FC; guion 6: 4 cifras, máximo 3; guion 7: 4 cifras, máximo 3; guion 8: 4 cifras, máximo 3",
-          "truncated": false,
-          "usage": {
-            "inputTokens": 10852,
-            "outputTokens": 1635
-          },
-          "retryAfterMs": 0,
-          "latencyMs": 38787
-        },
-        {
-          "provider": "WORKERS_AI",
-          "model": "@cf/zai-org/glm-4.7-flash",
-          "kind": "transport",
-          "reason": "HTTP 408",
-          "truncated": false,
-          "usage": null,
-          "retryAfterMs": 0,
-          "latencyMs": 235284
-        },
-        {
-          "provider": "AGNES",
-          "model": "agnes-3.0-flash",
-          "kind": "validation",
-          "reason": "guion 2: falta Newcastle United FC; guion 4: falta Manchester City FC; guion 5: 6 cifras, máximo 3; guion 6: falta Newcastle United FC; guion 7: 4 cifras, máximo 3; guion 8: falta Newcastle United FC; guion 8: 49 palabras, mínimo 55",
-          "truncated": false,
-          "usage": {
-            "inputTokens": 7847,
-            "outputTokens": 2244
-          },
-          "retryAfterMs": 0,
-          "latencyMs": 6592
-        }
-      ],
-      "ok": {
-        "provider": "AGNES",
-        "model": "agnes-3.0-flash",
-        "latencyMs": 3590
-      },
-      "usage": {
-        "inputTokens": 10039,
-        "outputTokens": 1107
-      },
-      "truncated": false,
-      "maxTokens": 131072,
-      "batchSize": 1,
-      "callId": "2512000e-86a0-4541-bb18-15e907fab8a6"
-    },
-    {
-      "at": "2026-12-20T22:05:48.793Z",
-      "task": "image-prompts",
-      "matchId": "hull-city-vs-liverpool-2026-12-26",
-      "instructionVersion": "12ad6002325eda4f8bc9df218cfac46afb8d94724c8d16596a588a4e395327f9",
-      "ok": {
-        "provider": "AGNES",
-        "model": "agnes-3.0-flash"
-      },
-      "failures": [],
-      "usage": {
-        "inputTokens": 2903,
-        "outputTokens": 1499
-      }
-    },
-    {
-      "at": "2026-12-20T22:06:03.318Z",
-      "task": "image-prompts",
-      "matchId": "newcastle-united-vs-manchester-city-2026-12-26",
-      "instructionVersion": "12ad6002325eda4f8bc9df218cfac46afb8d94724c8d16596a588a4e395327f9",
-      "ok": {
-        "provider": "MISTRAL",
-        "model": "codestral-2508"
-      },
-      "failures": [
-        {
-          "provider": "AGNES",
-          "model": "agnes-3.0-flash",
-          "kind": "validation",
-          "reason": "Se requieren 12 prompts",
-          "truncated": false,
-          "usage": {
-            "inputTokens": 2955,
-            "outputTokens": 1274
-          },
-          "retryAfterMs": 0,
-          "latencyMs": 5981
-        }
-      ],
-      "usage": {
-        "inputTokens": 2970,
-        "outputTokens": 1791
-      }
-    },
-    {
-      "at": "2026-12-20T22:06:11.850Z",
-      "task": "image-prompts",
-      "matchId": "tottenham-hotspur-vs-bournemouth-2026-12-26",
-      "instructionVersion": "12ad6002325eda4f8bc9df218cfac46afb8d94724c8d16596a588a4e395327f9",
-      "ok": {
-        "provider": "AGNES",
-        "model": "agnes-3.0-flash"
-      },
-      "failures": [],
-      "usage": {
-        "inputTokens": 2872,
-        "outputTokens": 2044
-      }
-    },
-    {
-      "at": "2026-12-21T05:40:48.290Z",
-      "matchId": "fd-564788",
-      "attempts": 1,
-      "failures": [],
-      "ok": {
-        "provider": "AGNES",
-        "model": "agnes-3.0-flash"
-      },
-      "usage": {
-        "inputTokens": 1496,
-        "outputTokens": 1130
-      },
-      "truncated": false,
-      "maxTokens": 15000,
-      "batchSize": 1,
-      "callId": "e2dc1200-c0e5-4ff0-8a9c-79d7580057d0"
-    },
-    {
-      "at": "2026-12-21T05:44:24.944Z",
-      "matchId": "fd-560701",
-      "attempts": 2,
-      "failures": [
-        {
-          "provider": "AGNES",
-          "model": "agnes-3.0-flash",
-          "kind": "validation",
-          "reason": "Análisis inválido",
-          "truncated": false,
-          "usage": {
-            "inputTokens": 1373,
-            "outputTokens": 1485
-          },
-          "retryAfterMs": 0,
-          "latencyMs": 5443
-        },
-        {
-          "provider": "MISTRAL",
-          "model": "codestral-2508",
-          "kind": "validation",
-          "reason": "Análisis inválido",
-          "truncated": false,
-          "usage": {
-            "inputTokens": 1367,
-            "outputTokens": 1205
-          },
-          "retryAfterMs": 0,
-          "latencyMs": 5640
-        },
-        {
-          "provider": "WORKERS_AI",
-          "model": "@cf/zai-org/glm-4.7-flash",
-          "kind": "transport",
-          "reason": "Respuesta truncada (techo 15000 tokens)",
-          "truncated": true,
-          "usage": {
-            "inputTokens": 1242,
-            "outputTokens": 15000
-          },
-          "retryAfterMs": 0,
-          "latencyMs": 158851
-        }
-      ],
-      "ok": {
-        "provider": "AGNES",
-        "model": "agnes-3.0-flash"
-      },
-      "usage": {
-        "inputTokens": 1373,
-        "outputTokens": 963
-      },
-      "truncated": false,
-      "maxTokens": 15000,
-      "batchSize": 1,
-      "callId": "172840fe-1bfc-4b9b-b943-c390b1930d73"
-    },
-    {
-      "at": "2026-12-21T05:44:35.033Z",
-      "matchId": "fd-560705",
-      "attempts": 1,
-      "failures": [],
-      "ok": {
-        "provider": "AGNES",
-        "model": "agnes-3.0-flash"
-      },
-      "usage": {
-        "inputTokens": 1438,
-        "outputTokens": 945
-      },
-      "truncated": false,
-      "maxTokens": 15000,
-      "batchSize": 1,
-      "callId": "8cc2a836-9f51-4fde-8f81-4d2c1f724304"
-    },
-    {
-      "at": "2026-12-21T05:46:25.130Z",
-      "task": "shorts",
-      "matchId": "hull-city-vs-liverpool-2026-12-26",
-      "attempts": 1,
-      "failures": [
-        {
-          "provider": "AGNES",
-          "model": "agnes-3.0-flash",
-          "kind": "validation",
-          "reason": "guion 1: 6 cifras, máximo 3; guion 2: falta Hull City AFC; guion 2: 5 cifras, máximo 3; guion 3: 4 cifras, máximo 3; guion 4: proyección fuera de rango; guion 4: 5 cifras, máximo 3; guion 5: falta Hull City AFC; guion 6: el cero no se escribe en dígitos",
-          "truncated": false,
-          "usage": {
-            "inputTokens": 7800,
-            "outputTokens": 2818
-          },
-          "retryAfterMs": 0,
-          "latencyMs": 12535
-        },
-        {
-          "provider": "AGNES",
-          "model": "agnes-3.0-flash",
-          "kind": "validation",
-          "reason": "guion 1: proyección fuera de rango; guion 4: proyección fuera de rango; guion 5: falta Hull City AFC; guion 6: el cero no se escribe en dígitos; guion 8: falta Liverpool FC; guion 8: proyección fuera de rango; guion 9: proyección fuera de rango",
-          "truncated": false,
-          "usage": {
-            "inputTokens": 10415,
-            "outputTokens": 2545
-          },
-          "retryAfterMs": 0,
-          "latencyMs": 7885
-        },
-        {
-          "provider": "AGNES",
-          "model": "agnes-3.0-flash",
-          "kind": "validation",
-          "reason": "guion 5: falta Hull City AFC",
-          "truncated": false,
-          "usage": {
-            "inputTokens": 9866,
-            "outputTokens": 1053
-          },
-          "retryAfterMs": 0,
-          "latencyMs": 3399
-        },
-        {
-          "provider": "MISTRAL",
-          "model": "ministral-8b-2512",
-          "kind": "validation",
-          "reason": "guion 6: el cero no se escribe en dígitos; guion 10: 4 cifras, máximo 3",
-          "truncated": false,
-          "usage": {
-            "inputTokens": 7949,
-            "outputTokens": 2400
-          },
-          "retryAfterMs": 0,
-          "latencyMs": 16533
-        }
-      ],
-      "ok": {
-        "provider": "MISTRAL",
-        "model": "ministral-8b-2512",
-        "latencyMs": 4700
-      },
-      "usage": {
-        "inputTokens": 10258,
-        "outputTokens": 578
-      },
-      "truncated": false,
-      "maxTokens": 131072,
-      "batchSize": 1,
-      "callId": "2154933d-00ba-4b05-a13a-a29250f924b6"
-    },
-    {
-      "at": "2026-12-21T05:46:38.290Z",
-      "task": "shorts",
-      "matchId": "tottenham-hotspur-vs-bournemouth-2026-12-26",
-      "attempts": 1,
-      "failures": [
-        {
-          "provider": "AGNES",
-          "model": "agnes-3.0-flash",
-          "kind": "validation",
-          "reason": "guion 1: 5 cifras, máximo 3; guion 2: falta Tottenham Hotspur FC; guion 2: falta AFC Bournemouth; guion 4: falta AFC Bournemouth; guion 4: proyección fuera de rango; guion 4: 4 cifras, máximo 3; guion 6: falta Tottenham Hotspur FC; guion 6: 4 cifras, máximo 3",
-          "truncated": false,
-          "usage": {
-            "inputTokens": 7793,
-            "outputTokens": 2443
-          },
-          "retryAfterMs": 0,
-          "latencyMs": 7543
-        }
-      ],
-      "ok": {
-        "provider": "AGNES",
-        "model": "agnes-3.0-flash",
-        "latencyMs": 5613
-      },
-      "usage": {
-        "inputTokens": 10304,
-        "outputTokens": 1563
-      },
-      "truncated": false,
-      "maxTokens": 131072,
-      "batchSize": 1,
-      "callId": "633c5594-055c-4b7d-b067-3dda9dc3ef58"
-    },
-    {
-      "at": "2026-12-21T14:49:57.291Z",
-      "matchId": "fd-564788",
-      "attempts": 1,
-      "failures": [],
-      "ok": {
-        "provider": "AGNES",
-        "model": "agnes-3.0-flash"
-      },
-      "usage": {
-        "inputTokens": 2322,
-        "outputTokens": 2238
-      },
-      "charged": true,
-      "truncated": false,
-      "maxTokens": 40000,
-      "batchSize": 2,
-      "callId": "aaa4916e-bb24-467a-b4a7-03786d5b9721"
-    },
     {
       "at": "2026-12-21T14:49:57.291Z",
       "matchId": "fd-560701",
@@ -7608,6 +6895,287 @@
       "maxTokens": 15000,
       "batchSize": 1,
       "callId": null
+    },
+    {
+      "at": "2026-12-28T16:09:25.691Z",
+      "matchId": "fd-560716",
+      "attempts": 1,
+      "failures": [],
+      "ok": {
+        "provider": "AGNES",
+        "model": "agnes-3.0-flash"
+      },
+      "usage": {
+        "inputTokens": 1442,
+        "outputTokens": 1162
+      },
+      "truncated": false,
+      "maxTokens": 15000,
+      "batchSize": 1,
+      "callId": "69069ffb-8dde-47f3-ade4-43ebd297779d"
+    },
+    {
+      "at": "2026-12-28T16:09:36.744Z",
+      "matchId": "fd-560719",
+      "attempts": 1,
+      "failures": [],
+      "ok": {
+        "provider": "AGNES",
+        "model": "agnes-3.0-flash"
+      },
+      "usage": {
+        "inputTokens": 1518,
+        "outputTokens": 1116
+      },
+      "truncated": false,
+      "maxTokens": 15000,
+      "batchSize": 1,
+      "callId": "bbf88fec-52f7-4c65-9b56-68b755d4ddd3"
+    },
+    {
+      "at": "2026-12-28T16:09:42.921Z",
+      "matchId": "fd-560716",
+      "attempts": 1,
+      "failures": [],
+      "ok": {
+        "provider": "AGNES",
+        "model": "agnes-3.0-flash"
+      },
+      "usage": {
+        "inputTokens": 2346,
+        "outputTokens": 1584
+      },
+      "charged": true,
+      "truncated": false,
+      "maxTokens": 40000,
+      "batchSize": 2,
+      "callId": "5fd3370a-052b-42c9-8adc-3c2e0236efdd"
+    },
+    {
+      "at": "2026-12-28T16:09:42.921Z",
+      "matchId": "fd-560719",
+      "attempts": 1,
+      "failures": [],
+      "ok": {
+        "provider": "AGNES",
+        "model": "agnes-3.0-flash"
+      },
+      "usage": null,
+      "charged": false,
+      "truncated": false,
+      "maxTokens": 40000,
+      "batchSize": 2,
+      "callId": "5fd3370a-052b-42c9-8adc-3c2e0236efdd"
+    },
+    {
+      "at": "2026-12-28T16:10:05.180Z",
+      "matchId": "fd-560720",
+      "attempts": 1,
+      "failures": [],
+      "ok": {
+        "provider": "AGNES",
+        "model": "agnes-3.0-flash"
+      },
+      "usage": {
+        "inputTokens": 2253,
+        "outputTokens": 1861
+      },
+      "charged": true,
+      "truncated": false,
+      "maxTokens": 40000,
+      "batchSize": 2,
+      "callId": "a14264ad-c6fc-474f-93e2-5dcffcfb5ca3"
+    },
+    {
+      "at": "2026-12-28T16:10:05.180Z",
+      "matchId": "fd-560712",
+      "attempts": 1,
+      "failures": [],
+      "ok": {
+        "provider": "AGNES",
+        "model": "agnes-3.0-flash"
+      },
+      "usage": null,
+      "charged": false,
+      "truncated": false,
+      "maxTokens": 40000,
+      "batchSize": 2,
+      "callId": "a14264ad-c6fc-474f-93e2-5dcffcfb5ca3"
+    },
+    {
+      "at": "2026-12-28T16:11:07.151Z",
+      "matchId": "fd-560721",
+      "attempts": 1,
+      "failures": [
+        {
+          "provider": "AGNES",
+          "model": "agnes-3.0-flash",
+          "kind": "validation",
+          "reason": "Análisis inválido",
+          "truncated": false,
+          "usage": {
+            "inputTokens": 1448,
+            "outputTokens": 1243
+          },
+          "retryAfterMs": 0,
+          "latencyMs": 4320
+        },
+        {
+          "provider": "MISTRAL",
+          "model": "codestral-2508",
+          "kind": "validation",
+          "reason": "Análisis inválido",
+          "truncated": false,
+          "usage": {
+            "inputTokens": 1413,
+            "outputTokens": 1419
+          },
+          "retryAfterMs": 0,
+          "latencyMs": 6708
+        },
+        {
+          "provider": "WORKERS_AI",
+          "model": "@cf/zai-org/glm-4.7-flash",
+          "kind": "validation",
+          "reason": "Análisis inválido",
+          "truncated": false,
+          "usage": {
+            "inputTokens": 1309,
+            "outputTokens": 4634
+          },
+          "retryAfterMs": 0,
+          "latencyMs": 34109
+        }
+      ],
+      "ok": null,
+      "usage": {
+        "inputTokens": 1309,
+        "outputTokens": 4634
+      },
+      "truncated": false,
+      "maxTokens": 15000,
+      "batchSize": 1,
+      "callId": null
+    },
+    {
+      "at": "2026-12-28T16:11:14.146Z",
+      "matchId": "fd-560721",
+      "attempts": 1,
+      "failures": [],
+      "ok": null,
+      "usage": {
+        "inputTokens": 2248,
+        "outputTokens": 1093
+      },
+      "charged": true,
+      "truncated": false,
+      "maxTokens": 40000,
+      "batchSize": 2,
+      "callId": "fd503adf-8e02-41ef-921b-d194d70a6984"
+    },
+    {
+      "at": "2026-12-28T16:11:14.146Z",
+      "matchId": "fd-560717",
+      "attempts": 1,
+      "failures": [],
+      "ok": {
+        "provider": "AGNES",
+        "model": "agnes-3.0-flash"
+      },
+      "usage": null,
+      "charged": false,
+      "truncated": false,
+      "maxTokens": 40000,
+      "batchSize": 2,
+      "callId": "fd503adf-8e02-41ef-921b-d194d70a6984"
+    },
+    {
+      "at": "2026-12-28T16:11:35.647Z",
+      "matchId": "fd-560713",
+      "attempts": 1,
+      "failures": [],
+      "ok": {
+        "provider": "AGNES",
+        "model": "agnes-3.0-flash"
+      },
+      "usage": {
+        "inputTokens": 2056,
+        "outputTokens": 2013
+      },
+      "charged": true,
+      "truncated": false,
+      "maxTokens": 40000,
+      "batchSize": 2,
+      "callId": "94c23cb2-733b-47ae-896a-9250bb173160"
+    },
+    {
+      "at": "2026-12-28T16:11:35.647Z",
+      "matchId": "fd-560715",
+      "attempts": 1,
+      "failures": [],
+      "ok": {
+        "provider": "AGNES",
+        "model": "agnes-3.0-flash"
+      },
+      "usage": null,
+      "charged": false,
+      "truncated": false,
+      "maxTokens": 40000,
+      "batchSize": 2,
+      "callId": "94c23cb2-733b-47ae-896a-9250bb173160"
+    },
+    {
+      "at": "2026-12-28T16:11:59.790Z",
+      "matchId": "fd-560718",
+      "attempts": 1,
+      "failures": [],
+      "ok": {
+        "provider": "AGNES",
+        "model": "agnes-3.0-flash"
+      },
+      "usage": {
+        "inputTokens": 1436,
+        "outputTokens": 1289
+      },
+      "truncated": false,
+      "maxTokens": 15000,
+      "batchSize": 1,
+      "callId": "221a14a0-0016-440a-891d-ec10132b318d"
+    },
+    {
+      "at": "2026-12-28T16:12:06.427Z",
+      "matchId": "fd-560718",
+      "attempts": 1,
+      "failures": [],
+      "ok": {
+        "provider": "AGNES",
+        "model": "agnes-3.0-flash"
+      },
+      "usage": {
+        "inputTokens": 2273,
+        "outputTokens": 1375
+      },
+      "charged": true,
+      "truncated": false,
+      "maxTokens": 40000,
+      "batchSize": 2,
+      "callId": "e4c93ff3-1529-4868-bb6a-8ef6feb55e1f"
+    },
+    {
+      "at": "2026-12-28T16:12:06.427Z",
+      "matchId": "fd-560714",
+      "attempts": 1,
+      "failures": [],
+      "ok": {
+        "provider": "AGNES",
+        "model": "agnes-3.0-flash"
+      },
+      "usage": null,
+      "charged": false,
+      "truncated": false,
+      "maxTokens": 40000,
+      "batchSize": 2,
+      "callId": "e4c93ff3-1529-4868-bb6a-8ef6feb55e1f"
     }
   ]
 }
