@@ -1,40 +1,6 @@
 {
-  "updatedAt": "2026-12-28T16:12:20.806Z",
+  "updatedAt": "2026-12-28T16:14:09.190Z",
   "runs": [
-    {
-      "at": "2026-12-21T14:49:57.291Z",
-      "matchId": "fd-560701",
-      "attempts": 1,
-      "failures": [],
-      "ok": {
-        "provider": "AGNES",
-        "model": "agnes-3.0-flash"
-      },
-      "usage": null,
-      "charged": false,
-      "truncated": false,
-      "maxTokens": 40000,
-      "batchSize": 2,
-      "callId": "aaa4916e-bb24-467a-b4a7-03786d5b9721"
-    },
-    {
-      "at": "2026-12-21T14:50:25.078Z",
-      "matchId": "fd-560702",
-      "attempts": 1,
-      "failures": [],
-      "ok": {
-        "provider": "AGNES",
-        "model": "agnes-3.0-flash"
-      },
-      "usage": {
-        "inputTokens": 1461,
-        "outputTokens": 1138
-      },
-      "truncated": false,
-      "maxTokens": 15000,
-      "batchSize": 1,
-      "callId": "5a77d277-6800-41ab-9024-59768899754c"
-    },
     {
       "at": "2026-12-21T14:50:37.383Z",
       "matchId": "fd-560705",
@@ -7176,6 +7142,68 @@
       "maxTokens": 40000,
       "batchSize": 2,
       "callId": "e4c93ff3-1529-4868-bb6a-8ef6feb55e1f"
+    },
+    {
+      "at": "2026-12-28T16:14:00.640Z",
+      "task": "shorts",
+      "matchId": "real-madrid-vs-getafe-2027-01-03",
+      "attempts": 1,
+      "failures": [
+        {
+          "provider": "AGNES",
+          "model": "agnes-3.0-flash",
+          "kind": "validation",
+          "reason": "guion 1: 51 palabras, mínimo 55; guion 6: 53 palabras, mínimo 55; guion 9: falta Getafe CF",
+          "truncated": false,
+          "usage": {
+            "inputTokens": 7855,
+            "outputTokens": 2677
+          },
+          "retryAfterMs": 0,
+          "latencyMs": 39926
+        },
+        {
+          "provider": "AGNES",
+          "model": "agnes-3.0-flash",
+          "kind": "validation",
+          "reason": "guion 1: 54 palabras, mínimo 55",
+          "truncated": false,
+          "usage": {
+            "inputTokens": 9749,
+            "outputTokens": 499
+          },
+          "retryAfterMs": 0,
+          "latencyMs": 1969
+        }
+      ],
+      "ok": {
+        "provider": "AGNES",
+        "model": "agnes-3.0-flash",
+        "latencyMs": 1447
+      },
+      "usage": {
+        "inputTokens": 9735,
+        "outputTokens": 201
+      },
+      "truncated": false,
+      "maxTokens": 131072,
+      "batchSize": 1,
+      "callId": "6a1546be-1444-4a87-a87c-0d72edcaa233"
+    },
+    {
+      "at": "2026-12-28T16:14:09.190Z",
+      "task": "image-prompts",
+      "matchId": "real-madrid-vs-getafe-2027-01-03",
+      "instructionVersion": "12ad6002325eda4f8bc9df218cfac46afb8d94724c8d16596a588a4e395327f9",
+      "ok": {
+        "provider": "AGNES",
+        "model": "agnes-3.0-flash"
+      },
+      "failures": [],
+      "usage": {
+        "inputTokens": 2863,
+        "outputTokens": 2254
+      }
     }
   ]
 }
