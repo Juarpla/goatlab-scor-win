@@ -1,76 +1,6 @@
 {
-  "updatedAt": "2026-12-28T22:32:41.687Z",
+  "updatedAt": "2026-12-29T07:18:57.059Z",
   "runs": [
-    {
-      "at": "2026-12-21T14:51:04.215Z",
-      "matchId": "fd-560708",
-      "attempts": 1,
-      "failures": [],
-      "ok": {
-        "provider": "AGNES",
-        "model": "agnes-3.0-flash"
-      },
-      "usage": {
-        "inputTokens": 2372,
-        "outputTokens": 2356
-      },
-      "charged": true,
-      "truncated": false,
-      "maxTokens": 40000,
-      "batchSize": 2,
-      "callId": "374a9952-0dc3-463e-baf0-890de4dbe6b4"
-    },
-    {
-      "at": "2026-12-21T14:51:04.215Z",
-      "matchId": "fd-560711",
-      "attempts": 1,
-      "failures": [],
-      "ok": {
-        "provider": "AGNES",
-        "model": "agnes-3.0-flash"
-      },
-      "usage": null,
-      "charged": false,
-      "truncated": false,
-      "maxTokens": 40000,
-      "batchSize": 2,
-      "callId": "374a9952-0dc3-463e-baf0-890de4dbe6b4"
-    },
-    {
-      "at": "2026-12-21T14:51:24.002Z",
-      "matchId": "fd-560709",
-      "attempts": 1,
-      "failures": [],
-      "ok": {
-        "provider": "AGNES",
-        "model": "agnes-3.0-flash"
-      },
-      "usage": {
-        "inputTokens": 2273,
-        "outputTokens": 1702
-      },
-      "charged": true,
-      "truncated": false,
-      "maxTokens": 40000,
-      "batchSize": 2,
-      "callId": "51650feb-d93b-4eb2-8b3d-a382f6b0155d"
-    },
-    {
-      "at": "2026-12-21T14:51:24.002Z",
-      "matchId": "fd-560710",
-      "attempts": 1,
-      "failures": [],
-      "ok": {
-        "provider": "AGNES",
-        "model": "agnes-3.0-flash"
-      },
-      "usage": null,
-      "charged": false,
-      "truncated": false,
-      "maxTokens": 40000,
-      "batchSize": 2,
-      "callId": "51650feb-d93b-4eb2-8b3d-a382f6b0155d"
-    },
     {
       "at": "2026-12-21T14:51:45.689Z",
       "matchId": "fd-560707",
@@ -7281,6 +7211,185 @@
       "maxTokens": 15000,
       "batchSize": 1,
       "callId": null
+    },
+    {
+      "at": "2026-12-29T07:13:54.974Z",
+      "task": "shorts",
+      "matchId": "fulham-vs-arsenal-2026-12-30",
+      "attempts": 1,
+      "failures": [
+        {
+          "provider": "AGNES",
+          "model": "agnes-3.0-flash",
+          "kind": "validation",
+          "reason": "guion 2: falta Fulham FC; guion 3: 4 cifras, máximo 3; guion 4: falta Arsenal FC; guion 6: falta Fulham FC; guion 6: el cero no se escribe en dígitos; guion 8: falta Arsenal FC; guion 9: falta Fulham FC",
+          "truncated": false,
+          "usage": {
+            "inputTokens": 7880,
+            "outputTokens": 2354
+          },
+          "retryAfterMs": 0,
+          "latencyMs": 7006
+        }
+      ],
+      "ok": {
+        "provider": "AGNES",
+        "model": "agnes-3.0-flash",
+        "latencyMs": 4369
+      },
+      "usage": {
+        "inputTokens": 9975,
+        "outputTokens": 1668
+      },
+      "truncated": false,
+      "maxTokens": 131072,
+      "batchSize": 1,
+      "callId": "3d2bacea-696d-4ad5-ab98-24012921599e"
+    },
+    {
+      "at": "2026-12-29T07:18:44.394Z",
+      "task": "shorts",
+      "matchId": "manchester-united-vs-sunderland-2026-12-30",
+      "attempts": 2,
+      "failures": [
+        {
+          "provider": "AGNES",
+          "model": "agnes-3.0-flash",
+          "kind": "validation",
+          "reason": "guion 1: 4 cifras, máximo 3; guion 2: artículo delante de Manchester United FC; guion 3: falta Sunderland AFC; guion 3: 4 cifras, máximo 3; guion 6: falta Manchester United FC; guion 6: falta Sunderland AFC; guion 6: el cero no se escribe en dígitos; guion 6: el cero no se escribe en dígitos",
+          "truncated": false,
+          "usage": {
+            "inputTokens": 7778,
+            "outputTokens": 2746
+          },
+          "retryAfterMs": 0,
+          "latencyMs": 8366
+        },
+        {
+          "provider": "AGNES",
+          "model": "agnes-3.0-flash",
+          "kind": "validation",
+          "reason": "guion 1: 4 cifras, máximo 3; guion 9: 4 cifras, máximo 3; guion 9: 54 palabras, mínimo 55",
+          "truncated": false,
+          "usage": {
+            "inputTokens": 10032,
+            "outputTokens": 1595
+          },
+          "retryAfterMs": 0,
+          "latencyMs": 4155
+        },
+        {
+          "provider": "AGNES",
+          "model": "agnes-3.0-flash",
+          "kind": "validation",
+          "reason": "guion 1: 4 cifras, máximo 3; guion 9: 4 cifras, máximo 3",
+          "truncated": false,
+          "usage": {
+            "inputTokens": 9847,
+            "outputTokens": 538
+          },
+          "retryAfterMs": 0,
+          "latencyMs": 1682
+        },
+        {
+          "provider": "MISTRAL",
+          "model": "ministral-8b-2512",
+          "kind": "validation",
+          "reason": "guion 3: 6 cifras, máximo 3; guion 5: falta Sunderland AFC; guion 5: 4 cifras, máximo 3; guion 6: el cero no se escribe en dígitos; guion 6: el cero no se escribe en dígitos; guion 7: 4 cifras, máximo 3; guion 9: falta Sunderland AFC; guion 10: falta Manchester United FC",
+          "truncated": false,
+          "usage": {
+            "inputTokens": 7910,
+            "outputTokens": 2709
+          },
+          "retryAfterMs": 0,
+          "latencyMs": 29953
+        },
+        {
+          "provider": "MISTRAL",
+          "model": "ministral-8b-2512",
+          "kind": "validation",
+          "reason": "guion 3: 5 cifras, máximo 3; guion 7: 4 cifras, máximo 3",
+          "truncated": false,
+          "usage": {
+            "inputTokens": 10514,
+            "outputTokens": 1530
+          },
+          "retryAfterMs": 0,
+          "latencyMs": 15722
+        },
+        {
+          "provider": "MISTRAL",
+          "model": "ministral-8b-2512",
+          "kind": "transport",
+          "reason": "HTTP 429",
+          "truncated": false,
+          "usage": null,
+          "retryAfterMs": 0,
+          "latencyMs": 279
+        },
+        {
+          "provider": "WORKERS_AI",
+          "model": "@cf/zai-org/glm-4.7-flash",
+          "kind": "validation",
+          "reason": "guion 2: 5 cifras, máximo 3; guion 3: cifra 60.8 no está en los hechos; guion 3: 4 cifras, máximo 3; guion 3: porcentajes bloqueados: evaluation.published es false; guion 4: proyección fuera de rango; guion 4: proyección fuera de rango; guion 4: 6 cifras, máximo 3; guion 5: 4 cifras, máximo 3",
+          "truncated": false,
+          "usage": {
+            "inputTokens": 7285,
+            "outputTokens": 9964
+          },
+          "retryAfterMs": 0,
+          "latencyMs": 52933
+        },
+        {
+          "provider": "WORKERS_AI",
+          "model": "@cf/zai-org/glm-4.7-flash",
+          "kind": "transport",
+          "reason": "HTTP 408",
+          "truncated": false,
+          "usage": null,
+          "retryAfterMs": 0,
+          "latencyMs": 235234
+        }
+      ],
+      "ok": null,
+      "usage": {
+        "inputTokens": 10441,
+        "outputTokens": 1273
+      },
+      "truncated": false,
+      "maxTokens": 131072,
+      "batchSize": 1,
+      "callId": null
+    },
+    {
+      "at": "2026-12-29T07:18:49.998Z",
+      "task": "image-prompts",
+      "matchId": "manchester-united-vs-sunderland-2026-12-30",
+      "instructionVersion": "12ad6002325eda4f8bc9df218cfac46afb8d94724c8d16596a588a4e395327f9",
+      "ok": {
+        "provider": "AGNES",
+        "model": "agnes-3.0-flash"
+      },
+      "failures": [],
+      "usage": {
+        "inputTokens": 2948,
+        "outputTokens": 1423
+      }
+    },
+    {
+      "at": "2026-12-29T07:18:57.059Z",
+      "task": "image-prompts",
+      "matchId": "fulham-vs-arsenal-2026-12-30",
+      "instructionVersion": "12ad6002325eda4f8bc9df218cfac46afb8d94724c8d16596a588a4e395327f9",
+      "ok": {
+        "provider": "AGNES",
+        "model": "agnes-3.0-flash"
+      },
+      "failures": [],
+      "usage": {
+        "inputTokens": 2862,
+        "outputTokens": 1581
+      }
     }
   ]
 }
