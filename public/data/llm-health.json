@@ -1,21 +1,6 @@
 {
-  "updatedAt": "2026-12-29T19:58:31.597Z",
+  "updatedAt": "2026-12-29T20:04:48.421Z",
   "runs": [
-    {
-      "at": "2026-12-22T01:06:24.344Z",
-      "task": "image-prompts",
-      "matchId": "aston-villa-vs-leeds-united-2026-12-26",
-      "instructionVersion": "12ad6002325eda4f8bc9df218cfac46afb8d94724c8d16596a588a4e395327f9",
-      "ok": {
-        "provider": "AGNES",
-        "model": "agnes-3.0-flash"
-      },
-      "failures": [],
-      "usage": {
-        "inputTokens": 2963,
-        "outputTokens": 1522
-      }
-    },
     {
       "at": "2026-12-22T01:06:28.819Z",
       "task": "image-prompts",
@@ -6703,6 +6688,128 @@
       "maxTokens": 15000,
       "batchSize": 1,
       "callId": "5bc66bed-958a-4c3c-8d6e-f357fd1635e6"
+    },
+    {
+      "at": "2026-12-29T20:04:48.418Z",
+      "task": "shorts",
+      "matchId": "manchester-united-vs-sunderland-2026-12-30",
+      "attempts": 2,
+      "failures": [
+        {
+          "provider": "AGNES",
+          "model": "agnes-3.0-flash",
+          "kind": "validation",
+          "reason": "guion 1: 4 cifras, máximo 3; guion 2: falta Manchester United FC; guion 4: falta Sunderland AFC; guion 5: falta Sunderland AFC; guion 6: falta Manchester United FC; guion 6: falta Sunderland AFC; guion 8: falta Sunderland AFC; guion 8: 52 palabras, mínimo 55",
+          "truncated": false,
+          "usage": {
+            "inputTokens": 7873,
+            "outputTokens": 2763
+          },
+          "retryAfterMs": 0,
+          "latencyMs": 9096
+        },
+        {
+          "provider": "AGNES",
+          "model": "agnes-3.0-flash",
+          "kind": "validation",
+          "reason": "guion 1: 4 cifras, máximo 3; guion 2: 4 cifras, máximo 3; guion 4: proyección fuera de rango; guion 4: proyección fuera de rango; guion 4: 4 cifras, máximo 3; guion 6: proyección fuera de rango; guion 6: proyección fuera de rango; guion 6: el cero no se escribe en dígitos",
+          "truncated": false,
+          "usage": {
+            "inputTokens": 10079,
+            "outputTokens": 2169
+          },
+          "retryAfterMs": 0,
+          "latencyMs": 5781
+        },
+        {
+          "provider": "AGNES",
+          "model": "agnes-3.0-flash",
+          "kind": "validation",
+          "reason": "guion 1: 4 cifras, máximo 3; guion 1: 54 palabras, mínimo 55; guion 4: 4 cifras, máximo 3; guion 6: el cero no se escribe en dígitos; guion 6: el cero no se escribe en dígitos; guion 6: 4 cifras, máximo 3; guion 8: 53 palabras, mínimo 55; guion 9: 4 cifras, máximo 3",
+          "truncated": false,
+          "usage": {
+            "inputTokens": 10309,
+            "outputTokens": 1672
+          },
+          "retryAfterMs": 0,
+          "latencyMs": 4566
+        },
+        {
+          "provider": "MISTRAL",
+          "model": "ministral-8b-2512",
+          "kind": "validation",
+          "reason": "guion 3: cifra 3.2 no está en los hechos; guion 3: 4 cifras, máximo 3; guion 5: falta Sunderland AFC; guion 5: proyección fuera de rango; guion 5: 4 cifras, máximo 3; guion 6: el cero no se escribe en dígitos; guion 6: el cero no se escribe en dígitos; guion 6: 6 cifras, máximo 3",
+          "truncated": false,
+          "usage": {
+            "inputTokens": 8004,
+            "outputTokens": 2622
+          },
+          "retryAfterMs": 0,
+          "latencyMs": 28205
+        },
+        {
+          "provider": "MISTRAL",
+          "model": "ministral-8b-2512",
+          "kind": "validation",
+          "reason": "guion 5: proyección fuera de rango; guion 6: 4 cifras, máximo 3; guion 7: 4 cifras, máximo 3; guion 9: golpe 1 (gancho): 15 palabras, rango 4–14; guion 9: 5 cifras, máximo 3; descripción: 75 palabras superan el techo de 45; descripción: vocabulario prohibido: apuestas?",
+          "truncated": false,
+          "usage": {
+            "inputTokens": 10959,
+            "outputTokens": 1542
+          },
+          "retryAfterMs": 0,
+          "latencyMs": 18235
+        },
+        {
+          "provider": "MISTRAL",
+          "model": "ministral-8b-2512",
+          "kind": "validation",
+          "reason": "guion 5: proyección fuera de rango; guion 6: proyección fuera de rango; guion 6: proyección fuera de rango; guion 9: golpe 1 (gancho): 15 palabras, rango 4–14; guion 9: 4 cifras, máximo 3; descripción: 75 palabras superan el techo de 45; descripción: vocabulario prohibido: apuestas?",
+          "truncated": false,
+          "usage": {
+            "inputTokens": 10755,
+            "outputTokens": 1049
+          },
+          "retryAfterMs": 0,
+          "latencyMs": 11246
+        },
+        {
+          "provider": "WORKERS_AI",
+          "model": "@cf/zai-org/glm-4.7-flash",
+          "kind": "transport",
+          "reason": "HTTP 408",
+          "truncated": false,
+          "usage": null,
+          "retryAfterMs": 0,
+          "latencyMs": 235313
+        },
+        {
+          "provider": "AGNES",
+          "model": "agnes-3.0-flash",
+          "kind": "validation",
+          "reason": "guion 1: 5 cifras, máximo 3; guion 2: artículo delante de Manchester United FC; guion 3: 7 cifras, máximo 3; guion 4: 4 cifras, máximo 3; guion 5: falta Sunderland AFC; guion 6: el cero no se escribe en dígitos; guion 6: el cero no se escribe en dígitos; guion 8: falta Sunderland AFC",
+          "truncated": false,
+          "usage": {
+            "inputTokens": 7873,
+            "outputTokens": 2907
+          },
+          "retryAfterMs": 0,
+          "latencyMs": 11416
+        }
+      ],
+      "ok": {
+        "provider": "AGNES",
+        "model": "agnes-3.0-flash",
+        "latencyMs": 5686
+      },
+      "usage": {
+        "inputTokens": 10378,
+        "outputTokens": 1521
+      },
+      "truncated": false,
+      "maxTokens": 131072,
+      "batchSize": 1,
+      "callId": "22576ffa-f282-4cfd-b89b-b95fdb3c5dfa"
     }
   ]
 }
