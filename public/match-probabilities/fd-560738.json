@@ -1,0 +1,636 @@
+{
+  "id": "fd-560738",
+  "home": "Everton FC",
+  "away": "Aston Villa FC",
+  "competition": "premier",
+  "kickoff": "2027-01-05T19:30:00Z",
+  "updatedAt": "2026-12-30T13:59:56.857Z",
+  "schemaVersion": 5,
+  "inputs": {
+    "lambdas": {
+      "home": 0.9,
+      "away": 1.993
+    },
+    "lambdaSource": "Poisson",
+    "lambdasBlend": {
+      "home": 1.12,
+      "away": 1.687
+    },
+    "firstGoalSource": "Blend Poisson+xG",
+    "sample": {
+      "home": 6,
+      "away": 6
+    },
+    "standings": {
+      "Everton FC": {
+        "position": 13,
+        "team": "Everton FC",
+        "played": 18,
+        "won": 4,
+        "drawn": 7,
+        "lost": 7,
+        "goalsFor": 18,
+        "goalsAgainst": 25,
+        "goalDifference": -7,
+        "points": 19,
+        "form": null
+      },
+      "Aston Villa FC": {
+        "position": 6,
+        "team": "Aston Villa FC",
+        "played": 17,
+        "won": 7,
+        "drawn": 7,
+        "lost": 3,
+        "goalsFor": 31,
+        "goalsAgainst": 23,
+        "goalDifference": 8,
+        "points": 28,
+        "form": null
+      }
+    },
+    "scorers": {
+      "updatedAt": "2026-12-30T13:59:37.633Z",
+      "provider": "Bzzoiro + Football-Data.org",
+      "fallbackSource": null,
+      "scorerSource": "leaderboard"
+    },
+    "resultsWindowDays": 180,
+    "weather": {
+      "sampledAt": "2027-01-05T19:30:00Z",
+      "source": "bzzoiro"
+    },
+    "discipline": {
+      "updatedAt": "2026-12-30T13:59:37.633Z",
+      "provider": "Bzzoiro + Football-Data.org"
+    },
+    "history": {
+      "rows": 600
+    },
+    "venue": {
+      "city": "Liverpool",
+      "tz": "Europe/London"
+    }
+  },
+  "markets": {
+    "oneX2": {
+      "home": 0.152,
+      "draw": 0.229,
+      "away": 0.618
+    },
+    "doubleChance": {
+      "12": 0.771,
+      "1X": 0.382,
+      "X2": 0.848
+    },
+    "dnb": {
+      "home": 0.198,
+      "away": 0.802
+    },
+    "totals": {
+      "over15": 0.794,
+      "under15": 0.206,
+      "over25": 0.552,
+      "under25": 0.448,
+      "over35": 0.329,
+      "under35": 0.671
+    },
+    "btts": {
+      "yes": 0.522,
+      "no": 0.478
+    },
+    "cleanSheet": {
+      "home": 0.136,
+      "away": 0.407
+    },
+    "exactScores": [
+      {
+        "home": 0,
+        "away": 2,
+        "p": 0.11
+      },
+      {
+        "home": 1,
+        "away": 1,
+        "p": 0.109
+      },
+      {
+        "home": 0,
+        "away": 1,
+        "p": 0.1
+      },
+      {
+        "home": 1,
+        "away": 2,
+        "p": 0.099
+      },
+      {
+        "home": 0,
+        "away": 3,
+        "p": 0.073
+      }
+    ]
+  },
+  "firstGoal": {
+    "lambdaTotal": 2.81,
+    "noGoal": 0.06,
+    "bands": [
+      {
+        "from": 0,
+        "to": 15,
+        "p": 0.374
+      },
+      {
+        "from": 15,
+        "to": 30,
+        "p": 0.234
+      },
+      {
+        "from": 30,
+        "to": 45,
+        "p": 0.147
+      },
+      {
+        "from": 45,
+        "to": 60,
+        "p": 0.092
+      },
+      {
+        "from": 60,
+        "to": 75,
+        "p": 0.058
+      },
+      {
+        "from": 75,
+        "to": 90,
+        "p": 0.036
+      }
+    ],
+    "firstHome": 0.375,
+    "firstAway": 0.565
+  },
+  "scorers": {
+    "home": [
+      {
+        "player": "Thierno Barry",
+        "goals": 7,
+        "matches": 18,
+        "share": 0.389,
+        "rate": 0.44,
+        "anytime": 0.353,
+        "first": 0.155
+      },
+      {
+        "player": "Kiernan Dewsbury-Hall",
+        "goals": 4,
+        "matches": 18,
+        "share": 0.222,
+        "rate": 0.25,
+        "anytime": 0.22,
+        "first": 0.088
+      }
+    ],
+    "away": [
+      {
+        "player": "Nicolas Jackson",
+        "goals": 10,
+        "matches": 16,
+        "share": 0.323,
+        "rate": 0.54,
+        "anytime": 0.42,
+        "first": 0.194
+      },
+      {
+        "player": "Alysson",
+        "goals": 8,
+        "matches": 15,
+        "share": 0.258,
+        "rate": 0.44,
+        "anytime": 0.353,
+        "first": 0.155
+      },
+      {
+        "player": "Johan Manzambi",
+        "goals": 3,
+        "matches": 14,
+        "share": 0.097,
+        "rate": 0.16,
+        "anytime": 0.151,
+        "first": 0.058
+      }
+    ]
+  },
+  "hasScorers": true,
+  "method": "poisson-blend-v1",
+  "provider": {
+    "oneX2": {
+      "home": 0.35100000000000003,
+      "draw": 0.27399999999999997,
+      "away": 0.375,
+      "predicted": "A"
+    },
+    "xg": {
+      "home": 1.34,
+      "away": 1.38
+    },
+    "over15": 0.7490000000000001,
+    "over25": 0.509,
+    "over35": 0.28300000000000003,
+    "btts": 0.5429999999999999,
+    "score": "1-1",
+    "cornersOver95": 0.503,
+    "recommendations": {
+      "favorite": "A",
+      "favoriteProb": 0.375,
+      "over25": false,
+      "btts": false
+    },
+    "confidence": 0.375,
+    "model": "dc-blend-v1",
+    "capturedAt": "2026-12-30T13:59:51.232Z",
+    "source": "Bzzoiro"
+  },
+  "afPrediction": null,
+  "afOdds": null,
+  "xgMarkets": {
+    "oneX2": {
+      "home": 0.35,
+      "draw": 0.281,
+      "away": 0.368
+    },
+    "doubleChance": {
+      "12": 0.719,
+      "1X": 0.632,
+      "X2": 0.65
+    },
+    "dnb": {
+      "home": 0.487,
+      "away": 0.513
+    },
+    "totals": {
+      "over15": 0.767,
+      "under15": 0.233,
+      "over25": 0.511,
+      "under25": 0.489,
+      "over35": 0.29,
+      "under35": 0.71
+    },
+    "btts": {
+      "yes": 0.565,
+      "no": 0.435
+    },
+    "cleanSheet": {
+      "home": 0.252,
+      "away": 0.262
+    },
+    "exactScores": [
+      {
+        "home": 1,
+        "away": 1,
+        "p": 0.105,
+        "share": 0.2453271028037383
+      },
+      {
+        "home": 1,
+        "away": 2,
+        "p": 0.084,
+        "share": 0.19626168224299065
+      },
+      {
+        "home": 2,
+        "away": 1,
+        "p": 0.082,
+        "share": 0.19158878504672897
+      },
+      {
+        "home": 0,
+        "away": 1,
+        "p": 0.079,
+        "share": 0.18457943925233644
+      },
+      {
+        "home": 0,
+        "away": 0,
+        "p": 0.078,
+        "share": 0.1822429906542056
+      }
+    ],
+    "providerPick": {
+      "home": 1,
+      "away": 1
+    },
+    "method": "poisson-xg-bzzoiro-v1",
+    "source": "derivado-xG-Bzzoiro"
+  },
+  "market": null,
+  "h2h": {
+    "totalMatches": 65,
+    "homeWins": 16,
+    "draws": 21,
+    "awayWins": 28,
+    "avgTotalGoals": 2.6,
+    "recent": [
+      {
+        "eventId": 209655,
+        "date": "2026-12-02T20:15:00+00:00",
+        "home": "Aston Villa",
+        "away": "Everton",
+        "homeTeamId": 3,
+        "awayTeamId": 20,
+        "homeScore": 2,
+        "awayScore": 1
+      },
+      {
+        "eventId": 220,
+        "date": "2026-01-18T16:30:00+00:00",
+        "home": "Aston Villa",
+        "away": "Everton",
+        "homeTeamId": 3,
+        "awayTeamId": 20,
+        "homeScore": 0,
+        "awayScore": 1
+      },
+      {
+        "eventId": 34,
+        "date": "2025-09-13T14:00:00+00:00",
+        "home": "Everton",
+        "away": "Aston Villa",
+        "homeTeamId": 20,
+        "awayTeamId": 3,
+        "homeScore": 0,
+        "awayScore": 0
+      },
+      {
+        "eventId": 306856,
+        "date": "2025-01-15T19:30:00+00:00",
+        "home": "Everton",
+        "away": "Aston Villa",
+        "homeTeamId": 20,
+        "awayTeamId": 3,
+        "homeScore": 0,
+        "awayScore": 1
+      },
+      {
+        "eventId": 306687,
+        "date": "2024-09-14T16:30:00+00:00",
+        "home": "Aston Villa",
+        "away": "Everton",
+        "homeTeamId": 3,
+        "awayTeamId": 20,
+        "homeScore": 3,
+        "awayScore": 2
+      }
+    ],
+    "source": "Bzzoiro"
+  },
+  "discipline": {
+    "method": "stats-ratings-v1",
+    "home": {
+      "yellowOver35": null,
+      "redAnytime": null,
+      "foulsAvg": null
+    },
+    "away": {
+      "yellowOver35": null,
+      "redAnytime": null,
+      "foulsAvg": null
+    },
+    "sample": {
+      "scorers": 50,
+      "historyRows": 600
+    },
+    "source": "GoatLab",
+    "expectedTotal": 4.2
+  },
+  "setPieces": {
+    "method": "stats-ratings-v1",
+    "cornersOver95": null,
+    "shots": null,
+    "xgTotal": null,
+    "sample": {
+      "historyRows": 600
+    },
+    "source": "GoatLab",
+    "expectedTotal": 10.1
+  },
+  "statsForecast": {
+    "method": "stats-ratings-v2",
+    "home": {
+      "shots": 13.7,
+      "shotsOnTarget": 4.15,
+      "xg": 1.34,
+      "corners": 5.12,
+      "fouls": 11.22,
+      "yellowCards": 2.03,
+      "redCards": 0.08,
+      "offsides": 2.17,
+      "possession": 49.75
+    },
+    "away": {
+      "shots": 14.36,
+      "shotsOnTarget": 4.53,
+      "xg": 1.38,
+      "corners": 4.99,
+      "fouls": 10.78,
+      "yellowCards": 2.16,
+      "redCards": 0.08,
+      "offsides": 1.63,
+      "possession": 50.25
+    },
+    "sample": {
+      "home": 10,
+      "away": 10
+    },
+    "coverage": {
+      "home": {
+        "possession": 10,
+        "shots": 10,
+        "shotsOnTarget": 10,
+        "xg": 10,
+        "corners": 10,
+        "fouls": 10,
+        "yellowCards": 10,
+        "redCards": 10,
+        "offsides": 9
+      },
+      "away": {
+        "possession": 10,
+        "shots": 10,
+        "shotsOnTarget": 10,
+        "xg": 10,
+        "corners": 10,
+        "fouls": 10,
+        "yellowCards": 10,
+        "redCards": 10,
+        "offsides": 10
+      }
+    },
+    "league": {
+      "possession": 50,
+      "shots": 13.79,
+      "shotsOnTarget": 4.41,
+      "xg": 1.47,
+      "corners": 4.9,
+      "fouls": 11.42,
+      "yellowCards": 2.09,
+      "redCards": 0.13,
+      "offsides": 1.9
+    },
+    "sources": {
+      "home": {
+        "shots": "Bzzoiro",
+        "shotsOnTarget": "Bzzoiro",
+        "xg": "Bzzoiro",
+        "corners": "Bzzoiro",
+        "fouls": "Bzzoiro",
+        "yellowCards": "Bzzoiro",
+        "redCards": "Bzzoiro",
+        "offsides": "Bzzoiro",
+        "possession": "Bzzoiro"
+      },
+      "away": {
+        "shots": "Bzzoiro",
+        "shotsOnTarget": "Bzzoiro",
+        "xg": "Bzzoiro",
+        "corners": "Bzzoiro",
+        "fouls": "Bzzoiro",
+        "yellowCards": "Bzzoiro",
+        "redCards": "Bzzoiro",
+        "offsides": "Bzzoiro",
+        "possession": "Bzzoiro"
+      }
+    },
+    "origins": [
+      "Bzzoiro"
+    ],
+    "xgSource": "Bzzoiro",
+    "shortSample": false,
+    "source": "Bzzoiro"
+  },
+  "dominance": {
+    "method": "dominance-v1",
+    "cornersDuel": {
+      "home": 0.453,
+      "draw": 0.127,
+      "away": 0.42
+    },
+    "cardsDuel": {
+      "home": 0.375,
+      "draw": 0.201,
+      "away": 0.424
+    },
+    "lastGoal": {
+      "home": 0.375,
+      "away": 0.565,
+      "noGoal": 0.06
+    },
+    "cornerRace": {
+      "3": {
+        "home": 0.512,
+        "away": 0.488
+      },
+      "5": {
+        "home": 0.516,
+        "away": 0.484
+      },
+      "7": {
+        "home": 0.519,
+        "away": 0.481
+      }
+    },
+    "cornerMargin": {
+      "home3plus": 0.225,
+      "home12": 0.228,
+      "level": 0.127,
+      "away12": 0.22,
+      "away3plus": 0.201
+    },
+    "source": "GoatLab"
+  },
+  "weatherVenue": {
+    "weather": {
+      "temp": null,
+      "precipitation": null,
+      "weathercode": null,
+      "wind": 11.2,
+      "condition": "rain",
+      "sampledAt": "2027-01-05T19:30:00Z",
+      "source": "bzzoiro"
+    },
+    "venue": {
+      "stadium": "Hill Dickinson Stadium",
+      "city": "Liverpool",
+      "capacity": 52888,
+      "tz": "Europe/London"
+    },
+    "referee": null,
+    "pitch": null,
+    "attendance": null,
+    "derby": null,
+    "neutral": null,
+    "travelKm": null
+  },
+  "availability": {
+    "status": null,
+    "unavailablePlayers": null,
+    "source": null
+  },
+  "context": {
+    "home": {
+      "team": "Everton FC",
+      "recentSample": 5,
+      "debut": false,
+      "cleanSheets": {
+        "value": 1,
+        "sample": 5
+      },
+      "biggestWin": null,
+      "unbeaten": {
+        "value": 1,
+        "sample": 5
+      },
+      "season": {
+        "position": 13,
+        "played": 18,
+        "gf": 18,
+        "ga": 25,
+        "provider": null
+      },
+      "player": {
+        "name": "Thierno Barry",
+        "detail": "7 goles en 18 partidos",
+        "source": "líder del equipo en la temporada"
+      }
+    },
+    "away": {
+      "team": "Aston Villa FC",
+      "recentSample": 5,
+      "debut": false,
+      "cleanSheets": {
+        "value": 3,
+        "sample": 5
+      },
+      "biggestWin": {
+        "value": 6,
+        "sample": 5
+      },
+      "unbeaten": {
+        "value": 5,
+        "sample": 5
+      },
+      "season": {
+        "position": 6,
+        "played": 17,
+        "gf": 31,
+        "ga": 23,
+        "provider": null
+      },
+      "player": {
+        "name": "Nicolas Jackson",
+        "detail": "10 goles en 16 partidos",
+        "source": "líder del equipo en la temporada"
+      }
+    }
+  },
+  "llmReview": null
+}

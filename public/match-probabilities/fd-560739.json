@@ -1,0 +1,639 @@
+{
+  "id": "fd-560739",
+  "home": "Sunderland AFC",
+  "away": "Liverpool FC",
+  "competition": "premier",
+  "kickoff": "2027-01-05T20:15:00Z",
+  "updatedAt": "2026-12-30T13:59:56.857Z",
+  "schemaVersion": 5,
+  "inputs": {
+    "lambdas": {
+      "home": 1.44,
+      "away": 1.15
+    },
+    "lambdaSource": "Poisson",
+    "lambdasBlend": {
+      "home": 1.315,
+      "away": 1.385
+    },
+    "firstGoalSource": "Blend Poisson+xG",
+    "sample": {
+      "home": 6,
+      "away": 6
+    },
+    "standings": {
+      "Sunderland AFC": {
+        "position": 15,
+        "team": "Sunderland AFC",
+        "played": 17,
+        "won": 4,
+        "drawn": 5,
+        "lost": 8,
+        "goalsFor": 16,
+        "goalsAgainst": 25,
+        "goalDifference": -9,
+        "points": 17,
+        "form": null
+      },
+      "Liverpool FC": {
+        "position": 5,
+        "team": "Liverpool FC",
+        "played": 17,
+        "won": 8,
+        "drawn": 6,
+        "lost": 3,
+        "goalsFor": 24,
+        "goalsAgainst": 17,
+        "goalDifference": 7,
+        "points": 30,
+        "form": null
+      }
+    },
+    "scorers": {
+      "updatedAt": "2026-12-30T13:59:37.633Z",
+      "provider": "Bzzoiro + Football-Data.org",
+      "fallbackSource": null,
+      "scorerSource": "leaderboard"
+    },
+    "resultsWindowDays": 180,
+    "weather": {
+      "sampledAt": "2027-01-05T20:15:00Z",
+      "source": "bzzoiro"
+    },
+    "discipline": {
+      "updatedAt": "2026-12-30T13:59:37.633Z",
+      "provider": "Bzzoiro + Football-Data.org"
+    },
+    "history": {
+      "rows": 600
+    },
+    "venue": {
+      "city": "Sunderland",
+      "tz": "Europe/London"
+    }
+  },
+  "markets": {
+    "oneX2": {
+      "home": 0.425,
+      "draw": 0.286,
+      "away": 0.289
+    },
+    "doubleChance": {
+      "12": 0.714,
+      "1X": 0.711,
+      "X2": 0.575
+    },
+    "dnb": {
+      "home": 0.595,
+      "away": 0.405
+    },
+    "totals": {
+      "over15": 0.743,
+      "under15": 0.257,
+      "over25": 0.479,
+      "under25": 0.521,
+      "over35": 0.262,
+      "under35": 0.738
+    },
+    "btts": {
+      "yes": 0.534,
+      "no": 0.466
+    },
+    "cleanSheet": {
+      "home": 0.317,
+      "away": 0.237
+    },
+    "exactScores": [
+      {
+        "home": 1,
+        "away": 1,
+        "p": 0.137
+      },
+      {
+        "home": 1,
+        "away": 0,
+        "p": 0.096
+      },
+      {
+        "home": 2,
+        "away": 1,
+        "p": 0.089
+      },
+      {
+        "home": 0,
+        "away": 0,
+        "p": 0.087
+      },
+      {
+        "home": 2,
+        "away": 0,
+        "p": 0.078
+      }
+    ]
+  },
+  "firstGoal": {
+    "lambdaTotal": 2.7,
+    "noGoal": 0.067,
+    "bands": [
+      {
+        "from": 0,
+        "to": 15,
+        "p": 0.362
+      },
+      {
+        "from": 15,
+        "to": 30,
+        "p": 0.231
+      },
+      {
+        "from": 30,
+        "to": 45,
+        "p": 0.147
+      },
+      {
+        "from": 45,
+        "to": 60,
+        "p": 0.094
+      },
+      {
+        "from": 60,
+        "to": 75,
+        "p": 0.06
+      },
+      {
+        "from": 75,
+        "to": 90,
+        "p": 0.038
+      }
+    ],
+    "firstHome": 0.454,
+    "firstAway": 0.478
+  },
+  "scorers": {
+    "home": [
+      {
+        "player": "Brian Brobbey",
+        "goals": 3,
+        "matches": 9,
+        "share": 0.188,
+        "rate": 0.25,
+        "anytime": 0.219,
+        "first": 0.092
+      },
+      {
+        "player": "Enzo Le Fée",
+        "goals": 3,
+        "matches": 12,
+        "share": 0.188,
+        "rate": 0.25,
+        "anytime": 0.219,
+        "first": 0.092
+      }
+    ],
+    "away": [
+      {
+        "player": "Alexander Isak",
+        "goals": 7,
+        "matches": 16,
+        "share": 0.292,
+        "rate": 0.4,
+        "anytime": 0.333,
+        "first": 0.15
+      },
+      {
+        "player": "Cody Gakpo",
+        "goals": 3,
+        "matches": 11,
+        "share": 0.125,
+        "rate": 0.17,
+        "anytime": 0.159,
+        "first": 0.064
+      },
+      {
+        "player": "Dominik Szoboszlai",
+        "goals": 3,
+        "matches": 15,
+        "share": 0.125,
+        "rate": 0.17,
+        "anytime": 0.159,
+        "first": 0.064
+      }
+    ]
+  },
+  "hasScorers": true,
+  "method": "poisson-blend-v1",
+  "provider": {
+    "oneX2": {
+      "home": 0.258,
+      "draw": 0.258,
+      "away": 0.484,
+      "predicted": "A"
+    },
+    "xg": {
+      "home": 1.19,
+      "away": 1.62
+    },
+    "over15": 0.762,
+    "over25": 0.527,
+    "over35": 0.301,
+    "btts": 0.546,
+    "score": "1-1",
+    "cornersOver95": 0.524,
+    "recommendations": {
+      "favorite": "A",
+      "favoriteProb": 0.484,
+      "over25": false,
+      "btts": false
+    },
+    "confidence": 0.4843,
+    "model": "dc-blend-v1",
+    "capturedAt": "2026-12-30T13:59:51.606Z",
+    "source": "Bzzoiro"
+  },
+  "afPrediction": null,
+  "afOdds": null,
+  "xgMarkets": {
+    "oneX2": {
+      "home": 0.269,
+      "draw": 0.269,
+      "away": 0.462
+    },
+    "doubleChance": {
+      "12": 0.731,
+      "1X": 0.538,
+      "X2": 0.731
+    },
+    "dnb": {
+      "home": 0.368,
+      "away": 0.632
+    },
+    "totals": {
+      "over15": 0.782,
+      "under15": 0.218,
+      "over25": 0.533,
+      "under25": 0.467,
+      "over35": 0.31,
+      "under35": 0.69
+    },
+    "btts": {
+      "yes": 0.57,
+      "no": 0.43
+    },
+    "cleanSheet": {
+      "home": 0.198,
+      "away": 0.304
+    },
+    "exactScores": [
+      {
+        "home": 1,
+        "away": 1,
+        "p": 0.118,
+        "share": 0.26280623608017817
+      },
+      {
+        "home": 1,
+        "away": 2,
+        "p": 0.094,
+        "share": 0.20935412026726058
+      },
+      {
+        "home": 0,
+        "away": 1,
+        "p": 0.086,
+        "share": 0.19153674832962136
+      },
+      {
+        "home": 0,
+        "away": 2,
+        "p": 0.079,
+        "share": 0.1759465478841871
+      },
+      {
+        "home": 0,
+        "away": 0,
+        "p": 0.072,
+        "share": 0.16035634743875277
+      }
+    ],
+    "providerPick": {
+      "home": 1,
+      "away": 1
+    },
+    "method": "poisson-xg-bzzoiro-v1",
+    "source": "derivado-xG-Bzzoiro"
+  },
+  "market": null,
+  "h2h": {
+    "totalMatches": 36,
+    "homeWins": 3,
+    "draws": 12,
+    "awayWins": 21,
+    "avgTotalGoals": 2.111111111111111,
+    "recent": [
+      {
+        "eventId": 209661,
+        "date": "2026-12-02T19:30:00+00:00",
+        "home": "Liverpool FC",
+        "away": "Sunderland",
+        "homeTeamId": 1,
+        "awayTeamId": 7,
+        "homeScore": 2,
+        "awayScore": 1
+      },
+      {
+        "eventId": 219415,
+        "date": "2026-07-25T22:00:00+00:00",
+        "home": "Liverpool FC",
+        "away": "Sunderland",
+        "homeTeamId": 1,
+        "awayTeamId": 7,
+        "homeScore": 4,
+        "awayScore": 2
+      },
+      {
+        "eventId": 261,
+        "date": "2026-02-11T20:15:00+00:00",
+        "home": "Sunderland",
+        "away": "Liverpool FC",
+        "homeTeamId": 7,
+        "awayTeamId": 1,
+        "homeScore": 0,
+        "awayScore": 1
+      },
+      {
+        "eventId": 139,
+        "date": "2025-12-03T20:15:00+00:00",
+        "home": "Liverpool FC",
+        "away": "Sunderland",
+        "homeTeamId": 1,
+        "awayTeamId": 7,
+        "homeScore": 1,
+        "awayScore": 1
+      },
+      {
+        "eventId": 366987,
+        "date": "2017-01-02T15:00:00+00:00",
+        "home": "Sunderland",
+        "away": "Liverpool FC",
+        "homeTeamId": 7,
+        "awayTeamId": 1,
+        "homeScore": 2,
+        "awayScore": 2
+      }
+    ],
+    "source": "Bzzoiro"
+  },
+  "discipline": {
+    "method": "stats-ratings-v1",
+    "home": {
+      "yellowOver35": null,
+      "redAnytime": null,
+      "foulsAvg": null
+    },
+    "away": {
+      "yellowOver35": null,
+      "redAnytime": null,
+      "foulsAvg": null
+    },
+    "sample": {
+      "scorers": 50,
+      "historyRows": 600
+    },
+    "source": "GoatLab",
+    "expectedTotal": 4.3
+  },
+  "setPieces": {
+    "method": "stats-ratings-v1",
+    "cornersOver95": null,
+    "shots": null,
+    "xgTotal": null,
+    "sample": {
+      "historyRows": 600
+    },
+    "source": "GoatLab",
+    "expectedTotal": 10.6
+  },
+  "statsForecast": {
+    "method": "stats-ratings-v2",
+    "home": {
+      "shots": 13.38,
+      "shotsOnTarget": 4.35,
+      "xg": 1.19,
+      "corners": 4.52,
+      "fouls": 11.02,
+      "yellowCards": 2.07,
+      "redCards": 0.08,
+      "offsides": 2.09,
+      "possession": 45.9
+    },
+    "away": {
+      "shots": 15.66,
+      "shotsOnTarget": 5.04,
+      "xg": 1.62,
+      "corners": 6.05,
+      "fouls": 11.93,
+      "yellowCards": 2.2,
+      "redCards": 0.11,
+      "offsides": 1.62,
+      "possession": 54.1
+    },
+    "sample": {
+      "home": 10,
+      "away": 10
+    },
+    "coverage": {
+      "home": {
+        "possession": 10,
+        "shots": 10,
+        "shotsOnTarget": 10,
+        "xg": 10,
+        "corners": 10,
+        "fouls": 10,
+        "yellowCards": 10,
+        "redCards": 10,
+        "offsides": 9
+      },
+      "away": {
+        "possession": 10,
+        "shots": 10,
+        "shotsOnTarget": 10,
+        "xg": 10,
+        "corners": 10,
+        "fouls": 10,
+        "yellowCards": 10,
+        "redCards": 10,
+        "offsides": 10
+      }
+    },
+    "league": {
+      "possession": 50,
+      "shots": 13.76,
+      "shotsOnTarget": 4.44,
+      "xg": 1.47,
+      "corners": 4.89,
+      "fouls": 11.48,
+      "yellowCards": 2.11,
+      "redCards": 0.13,
+      "offsides": 1.84
+    },
+    "sources": {
+      "home": {
+        "shots": "Bzzoiro",
+        "shotsOnTarget": "Bzzoiro",
+        "xg": "Bzzoiro",
+        "corners": "Bzzoiro",
+        "fouls": "Bzzoiro",
+        "yellowCards": "Bzzoiro",
+        "redCards": "Bzzoiro",
+        "offsides": "Bzzoiro",
+        "possession": "Bzzoiro"
+      },
+      "away": {
+        "shots": "Bzzoiro",
+        "shotsOnTarget": "Bzzoiro",
+        "xg": "Bzzoiro",
+        "corners": "Bzzoiro",
+        "fouls": "Bzzoiro",
+        "yellowCards": "Bzzoiro",
+        "redCards": "Bzzoiro",
+        "offsides": "Bzzoiro",
+        "possession": "Bzzoiro"
+      }
+    },
+    "origins": [
+      "Bzzoiro"
+    ],
+    "xgSource": "Bzzoiro",
+    "shortSample": false,
+    "source": "Bzzoiro"
+  },
+  "dominance": {
+    "method": "dominance-v1",
+    "cornersDuel": {
+      "home": 0.265,
+      "draw": 0.112,
+      "away": 0.624
+    },
+    "cardsDuel": {
+      "home": 0.376,
+      "draw": 0.199,
+      "away": 0.425
+    },
+    "lastGoal": {
+      "home": 0.454,
+      "away": 0.478,
+      "noGoal": 0.067
+    },
+    "cornerRace": {
+      "3": {
+        "home": 0.366,
+        "away": 0.634
+      },
+      "5": {
+        "home": 0.327,
+        "away": 0.673
+      },
+      "7": {
+        "home": 0.296,
+        "away": 0.704
+      }
+    },
+    "cornerMargin": {
+      "home3plus": 0.105,
+      "home12": 0.16,
+      "level": 0.112,
+      "away12": 0.245,
+      "away3plus": 0.378
+    },
+    "source": "GoatLab"
+  },
+  "weatherVenue": {
+    "weather": {
+      "temp": null,
+      "precipitation": null,
+      "weathercode": null,
+      "wind": 10.7,
+      "condition": "rain",
+      "sampledAt": "2027-01-05T20:15:00Z",
+      "source": "bzzoiro"
+    },
+    "venue": {
+      "stadium": "Stadium of Light",
+      "city": "Sunderland",
+      "capacity": 49000,
+      "tz": "Europe/London"
+    },
+    "referee": null,
+    "pitch": null,
+    "attendance": null,
+    "derby": null,
+    "neutral": null,
+    "travelKm": null
+  },
+  "availability": {
+    "status": null,
+    "unavailablePlayers": null,
+    "source": null
+  },
+  "context": {
+    "home": {
+      "team": "Sunderland AFC",
+      "recentSample": 5,
+      "debut": false,
+      "cleanSheets": {
+        "value": 2,
+        "sample": 5
+      },
+      "biggestWin": {
+        "value": 2,
+        "sample": 5
+      },
+      "unbeaten": {
+        "value": 4,
+        "sample": 5
+      },
+      "season": {
+        "position": 15,
+        "played": 17,
+        "gf": 16,
+        "ga": 25,
+        "provider": null
+      },
+      "player": {
+        "name": "Brian Brobbey",
+        "detail": "3 goles en 9 partidos",
+        "source": "líder del equipo en la temporada"
+      }
+    },
+    "away": {
+      "team": "Liverpool FC",
+      "recentSample": 5,
+      "debut": false,
+      "cleanSheets": {
+        "value": 1,
+        "sample": 5
+      },
+      "biggestWin": {
+        "value": 1,
+        "sample": 5
+      },
+      "unbeaten": {
+        "value": 3,
+        "sample": 5
+      },
+      "season": {
+        "position": 5,
+        "played": 17,
+        "gf": 24,
+        "ga": 17,
+        "provider": null
+      },
+      "player": {
+        "name": "Alexander Isak",
+        "detail": "7 goles en 16 partidos",
+        "source": "líder del equipo en la temporada"
+      }
+    }
+  },
+  "llmReview": null
+}

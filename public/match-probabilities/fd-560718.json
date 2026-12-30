@@ -4,7 +4,7 @@
   "away": "Chelsea FC",
   "competition": "premier",
   "kickoff": "2026-12-30T20:15:00Z",
-  "updatedAt": "2026-12-30T06:26:16.071Z",
+  "updatedAt": "2026-12-30T13:59:56.857Z",
   "schemaVersion": 5,
   "inputs": {
     "lambdas": {
@@ -50,7 +50,7 @@
       }
     },
     "scorers": {
-      "updatedAt": "2026-12-29T14:52:03.181Z",
+      "updatedAt": "2026-12-30T13:59:37.633Z",
       "provider": "Bzzoiro + Football-Data.org",
       "fallbackSource": null,
       "scorerSource": "leaderboard"
@@ -61,7 +61,7 @@
       "source": "bzzoiro"
     },
     "discipline": {
-      "updatedAt": "2026-12-29T14:52:03.181Z",
+      "updatedAt": "2026-12-30T13:59:37.633Z",
       "provider": "Bzzoiro + Football-Data.org"
     },
     "history": {
@@ -176,15 +176,6 @@
         "rate": 0.23,
         "anytime": 0.203,
         "first": 0.071
-      },
-      {
-        "player": "Leif Davis",
-        "goals": 3,
-        "matches": 17,
-        "share": 0.167,
-        "rate": 0.23,
-        "anytime": 0.203,
-        "first": 0.071
       }
     ],
     "away": [
@@ -221,8 +212,8 @@
   "method": "poisson-blend-v1",
   "provider": {
     "oneX2": {
-      "home": 0.195,
-      "draw": 0.23199999999999998,
+      "home": 0.192,
+      "draw": 0.235,
       "away": 0.573,
       "predicted": "A"
     },
@@ -230,10 +221,10 @@
       "home": 1.55,
       "away": 1.65
     },
-    "over15": 0.794,
-    "over25": 0.575,
-    "over35": 0.38,
-    "btts": 0.5770000000000001,
+    "over15": 0.774,
+    "over25": 0.551,
+    "over35": 0.363,
+    "btts": 0.545,
     "score": "1-1",
     "cornersOver95": 0.46399999999999997,
     "recommendations": {
@@ -242,9 +233,9 @@
       "over25": false,
       "btts": false
     },
-    "confidence": 0.5726,
+    "confidence": 0.5734,
     "model": "dc-blend-v1",
-    "capturedAt": "2026-12-30T06:26:11.207Z",
+    "capturedAt": "2026-12-30T13:59:46.792Z",
     "source": "Bzzoiro"
   },
   "afPrediction": null,
@@ -408,27 +399,27 @@
       "historyRows": 600
     },
     "source": "GoatLab",
-    "expectedTotal": 9.4
+    "expectedTotal": 9.3
   },
   "statsForecast": {
     "method": "stats-ratings-v2",
     "home": {
-      "shots": 11.65,
-      "shotsOnTarget": 3.73,
+      "shots": 11.63,
+      "shotsOnTarget": 3.72,
       "xg": 1.55,
-      "corners": 4.1,
-      "fouls": 12.56,
+      "corners": 4.09,
+      "fouls": 12.55,
       "yellowCards": 2.63,
       "redCards": 0.15,
       "offsides": 1.85,
       "possession": 46.15
     },
     "away": {
-      "shots": 14.93,
-      "shotsOnTarget": 5.1,
+      "shots": 14.91,
+      "shotsOnTarget": 5.09,
       "xg": 1.65,
       "corners": 5.25,
-      "fouls": 11.15,
+      "fouls": 11.14,
       "yellowCards": 2.29,
       "redCards": 0.09,
       "offsides": 1.82,
@@ -464,14 +455,14 @@
     },
     "league": {
       "possession": 50,
-      "shots": 13.82,
-      "shotsOnTarget": 4.44,
+      "shots": 13.75,
+      "shotsOnTarget": 4.42,
       "xg": 1.47,
-      "corners": 4.93,
-      "fouls": 11.49,
+      "corners": 4.91,
+      "fouls": 11.46,
       "yellowCards": 2.1,
-      "redCards": 0.14,
-      "offsides": 1.86
+      "redCards": 0.13,
+      "offsides": 1.85
     },
     "sources": {
       "home": {
@@ -507,9 +498,9 @@
   "dominance": {
     "method": "dominance-v1",
     "cornersDuel": {
-      "home": 0.293,
+      "home": 0.292,
       "draw": 0.124,
-      "away": 0.583
+      "away": 0.584
     },
     "cardsDuel": {
       "home": 0.468,
@@ -523,24 +514,24 @@
     },
     "cornerRace": {
       "3": {
-        "home": 0.386,
-        "away": 0.614
+        "home": 0.385,
+        "away": 0.615
       },
       "5": {
-        "home": 0.352,
-        "away": 0.648
+        "home": 0.35,
+        "away": 0.65
       },
       "7": {
-        "home": 0.325,
-        "away": 0.675
+        "home": 0.323,
+        "away": 0.677
       }
     },
     "cornerMargin": {
-      "home3plus": 0.113,
+      "home3plus": 0.112,
       "home12": 0.18,
       "level": 0.124,
-      "away12": 0.258,
-      "away3plus": 0.325
+      "away12": 0.259,
+      "away3plus": 0.326
     },
     "source": "GoatLab"
   },
@@ -630,10 +621,10 @@
     }
   },
   "llmReview": {
-    "flag": false,
-    "note": null,
+    "flag": true,
+    "note": "Los datos del modelo P parecen desviados: 1.17 y 1.993 en los primeros campos no corresponden a porcentajes estándar de probabilidad de victoria/empate/derrota, sino que parecen cuotas decimales. Además, los campos de goles esperados (0.21, 0.235, etc.) son extremadamente bajos para la Premier Leagu",
     "provider": "AGNES",
     "model": "agnes-3.0-flash",
-    "generatedAt": "2026-12-29T14:54:13.039Z"
+    "generatedAt": "2026-12-30T14:02:31.946Z"
   }
 }
