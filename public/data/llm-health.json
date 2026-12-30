@@ -1,265 +1,6 @@
 {
-  "updatedAt": "2026-12-30T14:05:42.886Z",
+  "updatedAt": "2026-12-30T19:41:20.038Z",
   "runs": [
-    {
-      "at": "2026-12-22T14:05:22.133Z",
-      "matchId": "fd-560711",
-      "attempts": 2,
-      "failures": [
-        {
-          "provider": "AGNES",
-          "model": "agnes-3.0-flash",
-          "kind": "validation",
-          "reason": "Análisis inválido",
-          "truncated": false,
-          "usage": {
-            "inputTokens": 1478,
-            "outputTokens": 1566
-          },
-          "retryAfterMs": 0,
-          "latencyMs": 6129
-        },
-        {
-          "provider": "MISTRAL",
-          "model": "codestral-2508",
-          "kind": "validation",
-          "reason": "Análisis inválido",
-          "truncated": false,
-          "usage": {
-            "inputTokens": 1440,
-            "outputTokens": 1429
-          },
-          "retryAfterMs": 0,
-          "latencyMs": 6710
-        },
-        {
-          "provider": "WORKERS_AI",
-          "model": "@cf/zai-org/glm-4.7-flash",
-          "kind": "transport",
-          "reason": "Respuesta truncada (techo 15000 tokens)",
-          "truncated": true,
-          "usage": {
-            "inputTokens": 1337,
-            "outputTokens": 15000
-          },
-          "retryAfterMs": 0,
-          "latencyMs": 116955
-        },
-        {
-          "provider": "AGNES",
-          "model": "agnes-3.0-flash",
-          "kind": "validation",
-          "reason": "Análisis inválido",
-          "truncated": false,
-          "usage": {
-            "inputTokens": 1478,
-            "outputTokens": 1213
-          },
-          "retryAfterMs": 0,
-          "latencyMs": 5025
-        },
-        {
-          "provider": "MISTRAL",
-          "model": "codestral-2508",
-          "kind": "validation",
-          "reason": "Análisis inválido",
-          "truncated": false,
-          "usage": {
-            "inputTokens": 1440,
-            "outputTokens": 1388
-          },
-          "retryAfterMs": 0,
-          "latencyMs": 7521
-        },
-        {
-          "provider": "WORKERS_AI",
-          "model": "@cf/zai-org/glm-4.7-flash",
-          "kind": "validation",
-          "reason": "Formato no permitido",
-          "truncated": false,
-          "usage": {
-            "inputTokens": 1337,
-            "outputTokens": 6222
-          },
-          "retryAfterMs": 0,
-          "latencyMs": 41481
-        }
-      ],
-      "ok": null,
-      "usage": {
-        "inputTokens": 1337,
-        "outputTokens": 6222
-      },
-      "truncated": true,
-      "maxTokens": 15000,
-      "batchSize": 1,
-      "callId": null
-    },
-    {
-      "at": "2026-12-22T14:06:27.764Z",
-      "task": "shorts",
-      "matchId": "aston-villa-vs-leeds-united-2026-12-26",
-      "attempts": 1,
-      "failures": [
-        {
-          "provider": "AGNES",
-          "model": "agnes-3.0-flash",
-          "kind": "validation",
-          "reason": "guion 2: falta Aston Villa FC; guion 2: falta Leeds United FC; guion 2: 54 palabras, mínimo 55; guion 3: falta Leeds United FC; guion 5: falta Leeds United FC; guion 5: 53 palabras, mínimo 55; guion 6: falta Aston Villa FC; guion 6: falta Leeds United FC",
-          "truncated": false,
-          "usage": {
-            "inputTokens": 7960,
-            "outputTokens": 2818
-          },
-          "retryAfterMs": 0,
-          "latencyMs": 8301
-        },
-        {
-          "provider": "AGNES",
-          "model": "agnes-3.0-flash",
-          "kind": "validation",
-          "reason": "guion 5: 4 cifras, máximo 3",
-          "truncated": false,
-          "usage": {
-            "inputTokens": 10135,
-            "outputTokens": 1256
-          },
-          "retryAfterMs": 0,
-          "latencyMs": 3504
-        }
-      ],
-      "ok": {
-        "provider": "AGNES",
-        "model": "agnes-3.0-flash",
-        "latencyMs": 1342
-      },
-      "usage": {
-        "inputTokens": 10000,
-        "outputTokens": 293
-      },
-      "truncated": false,
-      "maxTokens": 131072,
-      "batchSize": 1,
-      "callId": "d1cee99d-b4af-4c53-9bfb-3ea201d24e88"
-    },
-    {
-      "at": "2026-12-22T14:21:23.510Z",
-      "task": "shorts",
-      "matchId": "fulham-vs-brighton-hove-albion-2026-12-26",
-      "attempts": 2,
-      "failures": [
-        {
-          "provider": "AGNES",
-          "model": "agnes-3.0-flash",
-          "kind": "validation",
-          "reason": "guion 2: falta Brighton & Hove Albion FC; guion 5: 4 cifras, máximo 3; guion 8: 7 cifras, máximo 3; descripción: 61 palabras superan el techo de 45",
-          "truncated": false,
-          "usage": {
-            "inputTokens": 7894,
-            "outputTokens": 3040
-          },
-          "retryAfterMs": 0,
-          "latencyMs": 9260
-        },
-        {
-          "provider": "AGNES",
-          "model": "agnes-3.0-flash",
-          "kind": "validation",
-          "reason": "guion 5: 4 cifras, máximo 3; guion 8: 4 cifras, máximo 3; descripción: 58 palabras superan el techo de 45",
-          "truncated": false,
-          "usage": {
-            "inputTokens": 10301,
-            "outputTokens": 1025
-          },
-          "retryAfterMs": 0,
-          "latencyMs": 3452
-        },
-        {
-          "provider": "AGNES",
-          "model": "agnes-3.0-flash",
-          "kind": "validation",
-          "reason": "descripción: 46 palabras superan el techo de 45",
-          "truncated": false,
-          "usage": {
-            "inputTokens": 10319,
-            "outputTokens": 688
-          },
-          "retryAfterMs": 0,
-          "latencyMs": 2424
-        },
-        {
-          "provider": "MISTRAL",
-          "model": "ministral-8b-2512",
-          "kind": "validation",
-          "reason": "guion 1: 4 cifras, máximo 3; guion 5: 4 cifras, máximo 3; guion 7: 4 cifras, máximo 3; guion 8: falta Brighton & Hove Albion FC",
-          "truncated": false,
-          "usage": {
-            "inputTokens": 8005,
-            "outputTokens": 2403
-          },
-          "retryAfterMs": 0,
-          "latencyMs": 13918
-        },
-        {
-          "provider": "MISTRAL",
-          "model": "ministral-8b-2512",
-          "kind": "validation",
-          "reason": "guion 1: 4 cifras, máximo 3; guion 7: 4 cifras, máximo 3",
-          "truncated": false,
-          "usage": {
-            "inputTokens": 10477,
-            "outputTokens": 960
-          },
-          "retryAfterMs": 0,
-          "latencyMs": 6386
-        },
-        {
-          "provider": "MISTRAL",
-          "model": "ministral-8b-2512",
-          "kind": "validation",
-          "reason": "guion 1: 4 cifras, máximo 3; guion 7: 4 cifras, máximo 3",
-          "truncated": false,
-          "usage": {
-            "inputTokens": 10395,
-            "outputTokens": 539
-          },
-          "retryAfterMs": 0,
-          "latencyMs": 3572
-        },
-        {
-          "provider": "WORKERS_AI",
-          "model": "@cf/zai-org/glm-4.7-flash",
-          "kind": "transport",
-          "reason": "HTTP 408",
-          "truncated": false,
-          "usage": null,
-          "retryAfterMs": 0,
-          "latencyMs": 235204
-        },
-        {
-          "provider": "AGNES",
-          "model": "agnes-3.0-flash",
-          "kind": "validation",
-          "reason": "guion 1: el cero no se escribe en dígitos; guion 1: 5 cifras, máximo 3; guion 2: falta Brighton & Hove Albion FC; guion 3: falta Brighton & Hove Albion FC; guion 5: 4 cifras, máximo 3; guion 6: falta Brighton & Hove Albion FC; guion 6: 4 cifras, máximo 3; guion 8: falta Brighton & Hove Albion FC",
-          "truncated": false,
-          "usage": {
-            "inputTokens": 7894,
-            "outputTokens": 2964
-          },
-          "retryAfterMs": 0,
-          "latencyMs": 8642
-        }
-      ],
-      "ok": null,
-      "usage": {
-        "inputTokens": 10331,
-        "outputTokens": 491
-      },
-      "truncated": false,
-      "maxTokens": 131072,
-      "batchSize": 1,
-      "callId": null
-    },
     {
       "at": "2026-12-22T14:21:57.493Z",
       "task": "shorts",
@@ -6806,6 +6547,235 @@
       "maxTokens": 40000,
       "batchSize": 2,
       "callId": "a0e1ebb9-2f7b-41b1-9492-ba1a3a2061fc"
+    },
+    {
+      "at": "2026-12-30T19:37:52.148Z",
+      "matchId": "fd-560712",
+      "attempts": 2,
+      "failures": [
+        {
+          "provider": "AGNES",
+          "model": "agnes-3.0-flash",
+          "kind": "validation",
+          "reason": "Análisis inválido",
+          "truncated": false,
+          "usage": {
+            "inputTokens": 1429,
+            "outputTokens": 1576
+          },
+          "retryAfterMs": 0,
+          "latencyMs": 6054
+        },
+        {
+          "provider": "MISTRAL",
+          "model": "codestral-2508",
+          "kind": "validation",
+          "reason": "Análisis inválido",
+          "truncated": false,
+          "usage": {
+            "inputTokens": 1394,
+            "outputTokens": 1509
+          },
+          "retryAfterMs": 0,
+          "latencyMs": 6814
+        },
+        {
+          "provider": "WORKERS_AI",
+          "model": "@cf/zai-org/glm-4.7-flash",
+          "kind": "transport",
+          "reason": "Respuesta truncada (techo 15000 tokens)",
+          "truncated": true,
+          "usage": {
+            "inputTokens": 1293,
+            "outputTokens": 15000
+          },
+          "retryAfterMs": 0,
+          "latencyMs": 144955
+        },
+        {
+          "provider": "AGNES",
+          "model": "agnes-3.0-flash",
+          "kind": "validation",
+          "reason": "Análisis inválido",
+          "truncated": false,
+          "usage": {
+            "inputTokens": 1429,
+            "outputTokens": 1444
+          },
+          "retryAfterMs": 0,
+          "latencyMs": 5541
+        },
+        {
+          "provider": "MISTRAL",
+          "model": "codestral-2508",
+          "kind": "validation",
+          "reason": "Análisis inválido",
+          "truncated": false,
+          "usage": {
+            "inputTokens": 1394,
+            "outputTokens": 1444
+          },
+          "retryAfterMs": 0,
+          "latencyMs": 6516
+        },
+        {
+          "provider": "WORKERS_AI",
+          "model": "@cf/zai-org/glm-4.7-flash",
+          "kind": "transport",
+          "reason": "Respuesta truncada (techo 15000 tokens)",
+          "truncated": true,
+          "usage": {
+            "inputTokens": 1293,
+            "outputTokens": 15000
+          },
+          "retryAfterMs": 0,
+          "latencyMs": 156102
+        }
+      ],
+      "ok": null,
+      "usage": {
+        "inputTokens": 1293,
+        "outputTokens": 15000
+      },
+      "truncated": true,
+      "maxTokens": 15000,
+      "batchSize": 1,
+      "callId": null
+    },
+    {
+      "at": "2026-12-30T19:40:53.510Z",
+      "matchId": "fd-560721",
+      "attempts": 2,
+      "failures": [
+        {
+          "provider": "AGNES",
+          "model": "agnes-3.0-flash",
+          "kind": "validation",
+          "reason": "Análisis inválido",
+          "truncated": false,
+          "usage": {
+            "inputTokens": 1447,
+            "outputTokens": 1454
+          },
+          "retryAfterMs": 0,
+          "latencyMs": 5177
+        },
+        {
+          "provider": "MISTRAL",
+          "model": "codestral-2508",
+          "kind": "validation",
+          "reason": "Análisis inválido",
+          "truncated": false,
+          "usage": {
+            "inputTokens": 1412,
+            "outputTokens": 1425
+          },
+          "retryAfterMs": 0,
+          "latencyMs": 6472
+        },
+        {
+          "provider": "WORKERS_AI",
+          "model": "@cf/zai-org/glm-4.7-flash",
+          "kind": "transport",
+          "reason": "Respuesta truncada (techo 15000 tokens)",
+          "truncated": true,
+          "usage": {
+            "inputTokens": 1309,
+            "outputTokens": 15000
+          },
+          "retryAfterMs": 0,
+          "latencyMs": 114723
+        },
+        {
+          "provider": "AGNES",
+          "model": "agnes-3.0-flash",
+          "kind": "validation",
+          "reason": "Análisis inválido",
+          "truncated": false,
+          "usage": {
+            "inputTokens": 1447,
+            "outputTokens": 1487
+          },
+          "retryAfterMs": 0,
+          "latencyMs": 5464
+        },
+        {
+          "provider": "MISTRAL",
+          "model": "codestral-2508",
+          "kind": "validation",
+          "reason": "Análisis inválido",
+          "truncated": false,
+          "usage": {
+            "inputTokens": 1412,
+            "outputTokens": 1851
+          },
+          "retryAfterMs": 0,
+          "latencyMs": 8975
+        },
+        {
+          "provider": "WORKERS_AI",
+          "model": "@cf/zai-org/glm-4.7-flash",
+          "kind": "skipped",
+          "reason": "Pausado por el fusible o la lista de exclusión"
+        }
+      ],
+      "ok": null,
+      "usage": {
+        "inputTokens": 1412,
+        "outputTokens": 1851
+      },
+      "truncated": true,
+      "maxTokens": 15000,
+      "batchSize": 1,
+      "callId": null
+    },
+    {
+      "at": "2026-12-30T19:41:12.769Z",
+      "matchId": "fd-560717",
+      "attempts": 1,
+      "failures": [
+        {
+          "provider": "AGNES",
+          "model": "agnes-3.0-flash",
+          "kind": "validation",
+          "reason": "Análisis inválido",
+          "truncated": false,
+          "usage": {
+            "inputTokens": 1419,
+            "outputTokens": 883
+          },
+          "retryAfterMs": 0,
+          "latencyMs": 5312
+        },
+        {
+          "provider": "MISTRAL",
+          "model": "codestral-2508",
+          "kind": "validation",
+          "reason": "Análisis inválido",
+          "truncated": false,
+          "usage": {
+            "inputTokens": 1369,
+            "outputTokens": 1714
+          },
+          "retryAfterMs": 0,
+          "latencyMs": 7725
+        },
+        {
+          "provider": "WORKERS_AI",
+          "model": "@cf/zai-org/glm-4.7-flash",
+          "kind": "skipped",
+          "reason": "Pausado por el fusible o la lista de exclusión"
+        }
+      ],
+      "ok": null,
+      "usage": {
+        "inputTokens": 1369,
+        "outputTokens": 1714
+      },
+      "truncated": false,
+      "maxTokens": 15000,
+      "batchSize": 1,
+      "callId": null
     }
   ]
 }
