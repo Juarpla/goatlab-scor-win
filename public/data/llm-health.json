@@ -1,65 +1,6 @@
 {
-  "updatedAt": "2026-12-29T20:04:48.421Z",
+  "updatedAt": "2026-12-30T06:31:27.040Z",
   "runs": [
-    {
-      "at": "2026-12-22T01:06:28.819Z",
-      "task": "image-prompts",
-      "matchId": "everton-vs-sunderland-2026-12-26",
-      "instructionVersion": "12ad6002325eda4f8bc9df218cfac46afb8d94724c8d16596a588a4e395327f9",
-      "ok": {
-        "provider": "AGNES",
-        "model": "agnes-3.0-flash"
-      },
-      "failures": [],
-      "usage": {
-        "inputTokens": 2918,
-        "outputTokens": 992
-      }
-    },
-    {
-      "at": "2026-12-22T01:06:43.013Z",
-      "task": "image-prompts",
-      "matchId": "fulham-vs-brighton-hove-albion-2026-12-26",
-      "instructionVersion": "12ad6002325eda4f8bc9df218cfac46afb8d94724c8d16596a588a4e395327f9",
-      "ok": {
-        "provider": "MISTRAL",
-        "model": "codestral-2508"
-      },
-      "failures": [
-        {
-          "provider": "AGNES",
-          "model": "agnes-3.0-flash",
-          "kind": "validation",
-          "reason": "Se requieren 12 prompts",
-          "truncated": false,
-          "usage": {
-            "inputTokens": 3001,
-            "outputTokens": 1165
-          },
-          "retryAfterMs": 0,
-          "latencyMs": 4584
-        }
-      ],
-      "usage": {
-        "inputTokens": 3007,
-        "outputTokens": 2070
-      }
-    },
-    {
-      "at": "2026-12-22T01:06:50.949Z",
-      "task": "image-prompts",
-      "matchId": "ipswich-town-vs-brentford-2026-12-26",
-      "instructionVersion": "12ad6002325eda4f8bc9df218cfac46afb8d94724c8d16596a588a4e395327f9",
-      "ok": {
-        "provider": "AGNES",
-        "model": "agnes-3.0-flash"
-      },
-      "failures": [],
-      "usage": {
-        "inputTokens": 2963,
-        "outputTokens": 2299
-      }
-    },
     {
       "at": "2026-12-22T13:51:39.544Z",
       "matchId": "fd-560702",
@@ -6810,6 +6751,136 @@
       "maxTokens": 131072,
       "batchSize": 1,
       "callId": "22576ffa-f282-4cfd-b89b-b95fdb3c5dfa"
+    },
+    {
+      "at": "2026-12-30T06:26:21.307Z",
+      "matchId": "fd-560712",
+      "attempts": 1,
+      "failures": [],
+      "ok": {
+        "provider": "AGNES",
+        "model": "agnes-3.0-flash"
+      },
+      "usage": {
+        "inputTokens": 1430,
+        "outputTokens": 756
+      },
+      "truncated": false,
+      "maxTokens": 15000,
+      "batchSize": 1,
+      "callId": "f27954d3-3608-4320-b151-7e74fe78a47d"
+    },
+    {
+      "at": "2026-12-30T06:31:09.780Z",
+      "matchId": "fd-560721",
+      "attempts": 2,
+      "failures": [
+        {
+          "provider": "AGNES",
+          "model": "agnes-3.0-flash",
+          "kind": "validation",
+          "reason": "Análisis inválido",
+          "truncated": false,
+          "usage": {
+            "inputTokens": 1449,
+            "outputTokens": 1136
+          },
+          "retryAfterMs": 0,
+          "latencyMs": 4320
+        },
+        {
+          "provider": "MISTRAL",
+          "model": "codestral-2508",
+          "kind": "validation",
+          "reason": "Análisis inválido",
+          "truncated": false,
+          "usage": {
+            "inputTokens": 1414,
+            "outputTokens": 977
+          },
+          "retryAfterMs": 0,
+          "latencyMs": 7059
+        },
+        {
+          "provider": "WORKERS_AI",
+          "model": "@cf/zai-org/glm-4.7-flash",
+          "kind": "transport",
+          "reason": "Respuesta truncada (techo 15000 tokens)",
+          "truncated": true,
+          "usage": {
+            "inputTokens": 1311,
+            "outputTokens": 15000
+          },
+          "retryAfterMs": 0,
+          "latencyMs": 178631
+        },
+        {
+          "provider": "AGNES",
+          "model": "agnes-3.0-flash",
+          "kind": "validation",
+          "reason": "Análisis inválido",
+          "truncated": false,
+          "usage": {
+            "inputTokens": 1449,
+            "outputTokens": 1258
+          },
+          "retryAfterMs": 0,
+          "latencyMs": 4703
+        },
+        {
+          "provider": "MISTRAL",
+          "model": "codestral-2508",
+          "kind": "validation",
+          "reason": "Análisis inválido",
+          "truncated": false,
+          "usage": {
+            "inputTokens": 1414,
+            "outputTokens": 1449
+          },
+          "retryAfterMs": 0,
+          "latencyMs": 6851
+        },
+        {
+          "provider": "WORKERS_AI",
+          "model": "@cf/zai-org/glm-4.7-flash",
+          "kind": "validation",
+          "reason": "Análisis inválido",
+          "truncated": false,
+          "usage": {
+            "inputTokens": 1311,
+            "outputTokens": 4253
+          },
+          "retryAfterMs": 0,
+          "latencyMs": 46626
+        }
+      ],
+      "ok": null,
+      "usage": {
+        "inputTokens": 1311,
+        "outputTokens": 4253
+      },
+      "truncated": true,
+      "maxTokens": 15000,
+      "batchSize": 1,
+      "callId": null
+    },
+    {
+      "at": "2026-12-30T06:31:20.085Z",
+      "matchId": "fd-560717",
+      "attempts": 1,
+      "failures": [],
+      "ok": {
+        "provider": "AGNES",
+        "model": "agnes-3.0-flash"
+      },
+      "usage": {
+        "inputTokens": 1418,
+        "outputTokens": 1225
+      },
+      "truncated": false,
+      "maxTokens": 15000,
+      "batchSize": 1,
+      "callId": "17ff8f77-2d11-4376-9dd1-619ef8848b86"
     }
   ]
 }
