@@ -1,0 +1,630 @@
+{
+  "id": "fd-560740",
+  "home": "Crystal Palace FC",
+  "away": "Chelsea FC",
+  "competition": "premier",
+  "kickoff": "2027-01-06T19:30:00Z",
+  "updatedAt": "2026-12-31T14:15:27.879Z",
+  "schemaVersion": 5,
+  "inputs": {
+    "lambdas": {
+      "home": 1.53,
+      "away": 1.993
+    },
+    "lambdaSource": "Poisson",
+    "lambdasBlend": {
+      "home": 1.505,
+      "away": 1.807
+    },
+    "firstGoalSource": "Blend Poisson+xG",
+    "sample": {
+      "home": 6,
+      "away": 6
+    },
+    "standings": {
+      "Crystal Palace FC": {
+        "position": 19,
+        "team": "Crystal Palace FC",
+        "played": 18,
+        "won": 3,
+        "drawn": 4,
+        "lost": 11,
+        "goalsFor": 23,
+        "goalsAgainst": 41,
+        "goalDifference": -18,
+        "points": 13,
+        "form": null
+      },
+      "Chelsea FC": {
+        "position": 7,
+        "team": "Chelsea FC",
+        "played": 18,
+        "won": 9,
+        "drawn": 2,
+        "lost": 7,
+        "goalsFor": 37,
+        "goalsAgainst": 30,
+        "goalDifference": 7,
+        "points": 29,
+        "form": null
+      }
+    },
+    "scorers": {
+      "updatedAt": "2026-12-31T14:15:11.645Z",
+      "provider": "Bzzoiro + Football-Data.org",
+      "fallbackSource": null,
+      "scorerSource": "leaderboard"
+    },
+    "resultsWindowDays": 180,
+    "weather": {
+      "sampledAt": "2027-01-06T19:30:00Z",
+      "source": "bzzoiro"
+    },
+    "discipline": {
+      "updatedAt": "2026-12-31T14:15:11.645Z",
+      "provider": "Bzzoiro + Football-Data.org"
+    },
+    "history": {
+      "rows": 600
+    },
+    "venue": {
+      "city": "Londres",
+      "tz": "Europe/London"
+    }
+  },
+  "markets": {
+    "oneX2": {
+      "home": 0.289,
+      "draw": 0.234,
+      "away": 0.477
+    },
+    "doubleChance": {
+      "12": 0.766,
+      "1X": 0.523,
+      "X2": 0.711
+    },
+    "dnb": {
+      "home": 0.377,
+      "away": 0.623
+    },
+    "totals": {
+      "over15": 0.875,
+      "under15": 0.125,
+      "over25": 0.683,
+      "under25": 0.317,
+      "over35": 0.468,
+      "under35": 0.532
+    },
+    "btts": {
+      "yes": 0.686,
+      "no": 0.314
+    },
+    "cleanSheet": {
+      "home": 0.136,
+      "away": 0.217
+    },
+    "exactScores": [
+      {
+        "home": 1,
+        "away": 1,
+        "p": 0.099
+      },
+      {
+        "home": 1,
+        "away": 2,
+        "p": 0.09
+      },
+      {
+        "home": 2,
+        "away": 1,
+        "p": 0.069
+      },
+      {
+        "home": 2,
+        "away": 2,
+        "p": 0.069
+      },
+      {
+        "home": 1,
+        "away": 3,
+        "p": 0.06
+      }
+    ]
+  },
+  "firstGoal": {
+    "lambdaTotal": 3.31,
+    "noGoal": 0.036,
+    "bands": [
+      {
+        "from": 0,
+        "to": 15,
+        "p": 0.424
+      },
+      {
+        "from": 15,
+        "to": 30,
+        "p": 0.244
+      },
+      {
+        "from": 30,
+        "to": 45,
+        "p": 0.141
+      },
+      {
+        "from": 45,
+        "to": 60,
+        "p": 0.081
+      },
+      {
+        "from": 60,
+        "to": 75,
+        "p": 0.047
+      },
+      {
+        "from": 75,
+        "to": 90,
+        "p": 0.027
+      }
+    ],
+    "firstHome": 0.438,
+    "firstAway": 0.526
+  },
+  "scorers": {
+    "home": [
+      {
+        "player": "Jean-Philippe Mateta",
+        "goals": 5,
+        "matches": 8,
+        "share": 0.217,
+        "rate": 0.33,
+        "anytime": 0.279,
+        "first": 0.099
+      }
+    ],
+    "away": [
+      {
+        "player": "João Pedro",
+        "goals": 9,
+        "matches": 9,
+        "share": 0.243,
+        "rate": 0.44,
+        "anytime": 0.355,
+        "first": 0.133
+      },
+      {
+        "player": "Morgan Rogers",
+        "goals": 7,
+        "matches": 18,
+        "share": 0.189,
+        "rate": 0.34,
+        "anytime": 0.289,
+        "first": 0.103
+      },
+      {
+        "player": "Cole Palmer",
+        "goals": 4,
+        "matches": 18,
+        "share": 0.108,
+        "rate": 0.2,
+        "anytime": 0.177,
+        "first": 0.059
+      }
+    ]
+  },
+  "hasScorers": true,
+  "method": "poisson-blend-v1",
+  "provider": {
+    "oneX2": {
+      "home": 0.249,
+      "draw": 0.251,
+      "away": 0.501,
+      "predicted": "A"
+    },
+    "xg": {
+      "home": 1.48,
+      "away": 1.62
+    },
+    "over15": 0.773,
+    "over25": 0.561,
+    "over35": 0.359,
+    "btts": 0.575,
+    "score": "1-1",
+    "cornersOver95": 0.484,
+    "recommendations": {
+      "favorite": "A",
+      "favoriteProb": 0.501,
+      "over25": false,
+      "btts": false
+    },
+    "confidence": 0.501,
+    "model": "dc-blend-v1",
+    "capturedAt": "2026-12-31T14:15:21.559Z",
+    "source": "Bzzoiro"
+  },
+  "afPrediction": null,
+  "afOdds": null,
+  "xgMarkets": {
+    "oneX2": {
+      "home": 0.34,
+      "draw": 0.26,
+      "away": 0.401
+    },
+    "doubleChance": {
+      "12": 0.74,
+      "1X": 0.599,
+      "X2": 0.66
+    },
+    "dnb": {
+      "home": 0.459,
+      "away": 0.541
+    },
+    "totals": {
+      "over15": 0.826,
+      "under15": 0.174,
+      "over25": 0.599,
+      "under25": 0.401,
+      "over35": 0.375,
+      "under35": 0.625
+    },
+    "btts": {
+      "yes": 0.63,
+      "no": 0.37
+    },
+    "cleanSheet": {
+      "home": 0.198,
+      "away": 0.228
+    },
+    "exactScores": [
+      {
+        "home": 1,
+        "away": 1,
+        "p": 0.109,
+        "share": 0.2704714640198511
+      },
+      {
+        "home": 1,
+        "away": 2,
+        "p": 0.087,
+        "share": 0.21588089330024812
+      },
+      {
+        "home": 2,
+        "away": 1,
+        "p": 0.08,
+        "share": 0.19851116625310172
+      },
+      {
+        "home": 2,
+        "away": 2,
+        "p": 0.065,
+        "share": 0.16129032258064516
+      },
+      {
+        "home": 0,
+        "away": 1,
+        "p": 0.062,
+        "share": 0.15384615384615383
+      }
+    ],
+    "providerPick": {
+      "home": 1,
+      "away": 1
+    },
+    "method": "poisson-xg-bzzoiro-v1",
+    "source": "derivado-xG-Bzzoiro"
+  },
+  "market": null,
+  "h2h": {
+    "totalMatches": 36,
+    "homeWins": 4,
+    "draws": 5,
+    "awayWins": 27,
+    "avgTotalGoals": 2.7222222222222223,
+    "recent": [
+      {
+        "eventId": 209658,
+        "date": "2026-12-02T19:30:00+00:00",
+        "home": "Chelsea",
+        "away": "Crystal Palace",
+        "homeTeamId": 13,
+        "awayTeamId": 14,
+        "homeScore": 2,
+        "awayScore": 1
+      },
+      {
+        "eventId": 229,
+        "date": "2026-01-25T14:00:00+00:00",
+        "home": "Crystal Palace",
+        "away": "Chelsea",
+        "homeTeamId": 14,
+        "awayTeamId": 13,
+        "homeScore": 1,
+        "awayScore": 3
+      },
+      {
+        "eventId": 7,
+        "date": "2025-08-17T13:00:00+00:00",
+        "home": "Chelsea",
+        "away": "Crystal Palace",
+        "homeTeamId": 13,
+        "awayTeamId": 14,
+        "homeScore": 0,
+        "awayScore": 0
+      },
+      {
+        "eventId": 306845,
+        "date": "2025-01-04T15:00:00+00:00",
+        "home": "Crystal Palace",
+        "away": "Chelsea",
+        "homeTeamId": 14,
+        "awayTeamId": 13,
+        "homeScore": 1,
+        "awayScore": 1
+      },
+      {
+        "eventId": 306678,
+        "date": "2024-09-01T12:30:00+00:00",
+        "home": "Chelsea",
+        "away": "Crystal Palace",
+        "homeTeamId": 13,
+        "awayTeamId": 14,
+        "homeScore": 1,
+        "awayScore": 1
+      }
+    ],
+    "source": "Bzzoiro"
+  },
+  "discipline": {
+    "method": "stats-ratings-v1",
+    "home": {
+      "yellowOver35": null,
+      "redAnytime": null,
+      "foulsAvg": null
+    },
+    "away": {
+      "yellowOver35": null,
+      "redAnytime": null,
+      "foulsAvg": null
+    },
+    "sample": {
+      "scorers": 50,
+      "historyRows": 600
+    },
+    "source": "GoatLab",
+    "expectedTotal": 5.1
+  },
+  "setPieces": {
+    "method": "stats-ratings-v1",
+    "cornersOver95": null,
+    "shots": null,
+    "xgTotal": null,
+    "sample": {
+      "historyRows": 600
+    },
+    "source": "GoatLab",
+    "expectedTotal": 9.9
+  },
+  "statsForecast": {
+    "method": "stats-ratings-v2",
+    "home": {
+      "shots": 11.41,
+      "shotsOnTarget": 3.9,
+      "xg": 1.48,
+      "corners": 3.79,
+      "fouls": 12.83,
+      "yellowCards": 2.79,
+      "redCards": 0.14,
+      "offsides": 1.86,
+      "possession": 45.01
+    },
+    "away": {
+      "shots": 15.29,
+      "shotsOnTarget": 5.71,
+      "xg": 1.62,
+      "corners": 6.1,
+      "fouls": 10.86,
+      "yellowCards": 2.32,
+      "redCards": 0.11,
+      "offsides": 1.61,
+      "possession": 54.99
+    },
+    "sample": {
+      "home": 10,
+      "away": 10
+    },
+    "coverage": {
+      "home": {
+        "possession": 10,
+        "shots": 10,
+        "shotsOnTarget": 10,
+        "xg": 10,
+        "corners": 10,
+        "fouls": 10,
+        "yellowCards": 10,
+        "redCards": 10,
+        "offsides": 10
+      },
+      "away": {
+        "possession": 10,
+        "shots": 10,
+        "shotsOnTarget": 10,
+        "xg": 10,
+        "corners": 10,
+        "fouls": 10,
+        "yellowCards": 10,
+        "redCards": 10,
+        "offsides": 10
+      }
+    },
+    "league": {
+      "possession": 50,
+      "shots": 13.76,
+      "shotsOnTarget": 4.48,
+      "xg": 1.48,
+      "corners": 4.95,
+      "fouls": 11.45,
+      "yellowCards": 2.11,
+      "redCards": 0.14,
+      "offsides": 1.86
+    },
+    "sources": {
+      "home": {
+        "shots": "Bzzoiro",
+        "shotsOnTarget": "Bzzoiro",
+        "xg": "Bzzoiro",
+        "corners": "Bzzoiro",
+        "fouls": "Bzzoiro",
+        "yellowCards": "Bzzoiro",
+        "redCards": "Bzzoiro",
+        "offsides": "Bzzoiro",
+        "possession": "Bzzoiro"
+      },
+      "away": {
+        "shots": "Bzzoiro",
+        "shotsOnTarget": "Bzzoiro",
+        "xg": "Bzzoiro",
+        "corners": "Bzzoiro",
+        "fouls": "Bzzoiro",
+        "yellowCards": "Bzzoiro",
+        "redCards": "Bzzoiro",
+        "offsides": "Bzzoiro",
+        "possession": "Bzzoiro"
+      }
+    },
+    "origins": [
+      "Bzzoiro"
+    ],
+    "xgSource": "Bzzoiro",
+    "shortSample": false,
+    "source": "Bzzoiro"
+  },
+  "dominance": {
+    "method": "dominance-v1",
+    "cornersDuel": {
+      "home": 0.183,
+      "draw": 0.099,
+      "away": 0.718
+    },
+    "cardsDuel": {
+      "home": 0.491,
+      "draw": 0.178,
+      "away": 0.331
+    },
+    "lastGoal": {
+      "home": 0.438,
+      "away": 0.526,
+      "noGoal": 0.036
+    },
+    "cornerRace": {
+      "3": {
+        "home": 0.289,
+        "away": 0.711
+      },
+      "5": {
+        "home": 0.233,
+        "away": 0.767
+      },
+      "7": {
+        "home": 0.192,
+        "away": 0.808
+      }
+    },
+    "cornerMargin": {
+      "home3plus": 0.06,
+      "home12": 0.124,
+      "level": 0.099,
+      "away12": 0.247,
+      "away3plus": 0.47
+    },
+    "source": "GoatLab"
+  },
+  "weatherVenue": {
+    "weather": {
+      "temp": null,
+      "precipitation": null,
+      "weathercode": null,
+      "wind": 20.5,
+      "condition": null,
+      "sampledAt": "2027-01-06T19:30:00Z",
+      "source": "bzzoiro"
+    },
+    "venue": {
+      "stadium": "Selhurst Park",
+      "city": "Londres",
+      "capacity": 25486,
+      "tz": "Europe/London"
+    },
+    "referee": null,
+    "pitch": null,
+    "attendance": null,
+    "derby": null,
+    "neutral": null,
+    "travelKm": null
+  },
+  "availability": {
+    "status": null,
+    "unavailablePlayers": null,
+    "source": null
+  },
+  "context": {
+    "home": {
+      "team": "Crystal Palace FC",
+      "recentSample": 5,
+      "debut": false,
+      "cleanSheets": {
+        "value": 0,
+        "sample": 5
+      },
+      "biggestWin": {
+        "value": 1,
+        "sample": 5
+      },
+      "unbeaten": {
+        "value": 0,
+        "sample": 5
+      },
+      "season": {
+        "position": 19,
+        "played": 18,
+        "gf": 23,
+        "ga": 41,
+        "provider": null
+      },
+      "player": {
+        "name": "Jean-Philippe Mateta",
+        "detail": "5 goles en 8 partidos",
+        "source": "líder del equipo en la temporada"
+      }
+    },
+    "away": {
+      "team": "Chelsea FC",
+      "recentSample": 5,
+      "debut": false,
+      "cleanSheets": {
+        "value": 2,
+        "sample": 5
+      },
+      "biggestWin": {
+        "value": 4,
+        "sample": 5
+      },
+      "unbeaten": {
+        "value": 2,
+        "sample": 5
+      },
+      "season": {
+        "position": 7,
+        "played": 18,
+        "gf": 37,
+        "ga": 30,
+        "provider": null
+      },
+      "player": {
+        "name": "João Pedro",
+        "detail": "9 goles en 9 partidos",
+        "source": "líder del equipo en la temporada"
+      }
+    }
+  },
+  "llmReview": null
+}
