@@ -1,61 +1,6 @@
 {
-  "updatedAt": "2026-12-31T19:53:46.544Z",
+  "updatedAt": "2026-12-31T20:05:31.229Z",
   "runs": [
-    {
-      "at": "2026-12-24T13:41:57.447Z",
-      "matchId": "fd-560702",
-      "attempts": 1,
-      "failures": [
-        {
-          "provider": "AGNES",
-          "model": "agnes-3.0-flash",
-          "kind": "validation",
-          "reason": "Análisis inválido",
-          "truncated": false,
-          "usage": {
-            "inputTokens": 1458,
-            "outputTokens": 1294
-          },
-          "retryAfterMs": 0,
-          "latencyMs": 4589
-        },
-        {
-          "provider": "MISTRAL",
-          "model": "codestral-2508",
-          "kind": "validation",
-          "reason": "Análisis inválido",
-          "truncated": false,
-          "usage": {
-            "inputTokens": 1425,
-            "outputTokens": 1236
-          },
-          "retryAfterMs": 0,
-          "latencyMs": 6045
-        },
-        {
-          "provider": "WORKERS_AI",
-          "model": "@cf/zai-org/glm-4.7-flash",
-          "kind": "validation",
-          "reason": "Análisis inválido",
-          "truncated": false,
-          "usage": {
-            "inputTokens": 1319,
-            "outputTokens": 5970
-          },
-          "retryAfterMs": 0,
-          "latencyMs": 114620
-        }
-      ],
-      "ok": null,
-      "usage": {
-        "inputTokens": 1319,
-        "outputTokens": 5970
-      },
-      "truncated": false,
-      "maxTokens": 15000,
-      "batchSize": 1,
-      "callId": null
-    },
     {
       "at": "2026-12-24T13:43:24.836Z",
       "matchId": "fd-560705",
@@ -6989,6 +6934,124 @@
       },
       "truncated": false,
       "maxTokens": 15000,
+      "batchSize": 1,
+      "callId": null
+    },
+    {
+      "at": "2026-12-31T20:05:31.227Z",
+      "task": "shorts",
+      "matchId": "leeds-united-vs-everton-2027-01-01",
+      "attempts": 2,
+      "failures": [
+        {
+          "provider": "AGNES",
+          "model": "agnes-3.0-flash",
+          "kind": "validation",
+          "reason": "guion 1: 4 cifras, máximo 3; guion 3: falta Everton FC; guion 3: 4 cifras, máximo 3; guion 4: falta Everton FC; guion 4: proyección fuera de rango; guion 4: 4 cifras, máximo 3; guion 6: 4 cifras, máximo 3; guion 9: falta Everton FC",
+          "truncated": false,
+          "usage": {
+            "inputTokens": 7935,
+            "outputTokens": 2429
+          },
+          "retryAfterMs": 0,
+          "latencyMs": 8007
+        },
+        {
+          "provider": "AGNES",
+          "model": "agnes-3.0-flash",
+          "kind": "validation",
+          "reason": "guion 3: 4 cifras, máximo 3; guion 4: falta Everton FC; guion 4: proyección fuera de rango; guion 4: 4 cifras, máximo 3; guion 6: 4 cifras, máximo 3; guion 9: falta Everton FC",
+          "truncated": false,
+          "usage": {
+            "inputTokens": 10289,
+            "outputTokens": 868
+          },
+          "retryAfterMs": 0,
+          "latencyMs": 3053
+        },
+        {
+          "provider": "AGNES",
+          "model": "agnes-3.0-flash",
+          "kind": "validation",
+          "reason": "guion 3: 4 cifras, máximo 3; guion 4: proyección fuera de rango; guion 4: 4 cifras, máximo 3; guion 6: 4 cifras, máximo 3",
+          "truncated": false,
+          "usage": {
+            "inputTokens": 10166,
+            "outputTokens": 787
+          },
+          "retryAfterMs": 0,
+          "latencyMs": 2792
+        },
+        {
+          "provider": "MISTRAL",
+          "model": "ministral-8b-2512",
+          "kind": "validation",
+          "reason": "guion 1: 4 cifras, máximo 3; guion 2: 5 cifras, máximo 3; guion 3: 4 cifras, máximo 3; guion 4: 4 cifras, máximo 3; guion 6: el gancho no lleva cifras; guion 6: 6 cifras, máximo 3; guion 7: el gancho no lleva cifras; guion 7: 6 cifras, máximo 3",
+          "truncated": false,
+          "usage": {
+            "inputTokens": 8081,
+            "outputTokens": 2634
+          },
+          "retryAfterMs": 0,
+          "latencyMs": 40229
+        },
+        {
+          "provider": "MISTRAL",
+          "model": "ministral-8b-2512",
+          "kind": "validation",
+          "reason": "guion 1: 5 cifras, máximo 3; guion 2: cifra 2.2 no está en los hechos; guion 2: 4 cifras, máximo 3; guion 3: 4 cifras, máximo 3; guion 6: 4 cifras, máximo 3; guion 7: 5 cifras, máximo 3; guion 8: proyección fuera de rango; guion 8: proyección fuera de rango",
+          "truncated": false,
+          "usage": {
+            "inputTokens": 11250,
+            "outputTokens": 1949
+          },
+          "retryAfterMs": 0,
+          "latencyMs": 33013
+        },
+        {
+          "provider": "MISTRAL",
+          "model": "ministral-8b-2512",
+          "kind": "validation",
+          "reason": "guion 1: 4 cifras, máximo 3; guion 2: 5 cifras, máximo 3; guion 3: 4 cifras, máximo 3; guion 6: 4 cifras, máximo 3; guion 7: 5 cifras, máximo 3; guion 8: proyección fuera de rango; guion 8: proyección fuera de rango; guion 8: 4 cifras, máximo 3",
+          "truncated": false,
+          "usage": {
+            "inputTokens": 11052,
+            "outputTokens": 1667
+          },
+          "retryAfterMs": 0,
+          "latencyMs": 24527
+        },
+        {
+          "provider": "WORKERS_AI",
+          "model": "@cf/zai-org/glm-4.7-flash",
+          "kind": "transport",
+          "reason": "HTTP 408",
+          "truncated": false,
+          "usage": null,
+          "retryAfterMs": 0,
+          "latencyMs": 235170
+        },
+        {
+          "provider": "AGNES",
+          "model": "agnes-3.0-flash",
+          "kind": "validation",
+          "reason": "guion 1: 4 cifras, máximo 3; guion 1: 53 palabras, mínimo 55; guion 2: falta Leeds United FC; guion 2: falta Everton FC; guion 2: 54 palabras, mínimo 55; guion 4: falta Everton FC; guion 6: falta Leeds United FC; guion 6: falta Everton FC",
+          "truncated": false,
+          "usage": {
+            "inputTokens": 7935,
+            "outputTokens": 2352
+          },
+          "retryAfterMs": 0,
+          "latencyMs": 7147
+        }
+      ],
+      "ok": null,
+      "usage": {
+        "inputTokens": 10770,
+        "outputTokens": 1317
+      },
+      "truncated": false,
+      "maxTokens": 131072,
       "batchSize": 1,
       "callId": null
     }
