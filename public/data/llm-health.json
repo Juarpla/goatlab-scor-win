@@ -1,198 +1,6 @@
 {
-  "updatedAt": "2026-12-30T19:57:42.014Z",
+  "updatedAt": "2026-12-31T06:23:41.901Z",
   "runs": [
-    {
-      "at": "2026-12-22T23:08:46.162Z",
-      "matchId": "fd-560703",
-      "attempts": 1,
-      "failures": [
-        {
-          "provider": "AGNES",
-          "model": "agnes-3.0-flash",
-          "kind": "validation",
-          "reason": "Análisis inválido",
-          "truncated": false,
-          "usage": {
-            "inputTokens": 1443,
-            "outputTokens": 1302
-          },
-          "retryAfterMs": 0,
-          "latencyMs": 4718
-        },
-        {
-          "provider": "MISTRAL",
-          "model": "codestral-2508",
-          "kind": "validation",
-          "reason": "Análisis inválido",
-          "truncated": false,
-          "usage": {
-            "inputTokens": 1409,
-            "outputTokens": 1523
-          },
-          "retryAfterMs": 0,
-          "latencyMs": 7161
-        },
-        {
-          "provider": "WORKERS_AI",
-          "model": "@cf/zai-org/glm-4.7-flash",
-          "kind": "validation",
-          "reason": "Análisis inválido",
-          "truncated": false,
-          "usage": {
-            "inputTokens": 1305,
-            "outputTokens": 6059
-          },
-          "retryAfterMs": 0,
-          "latencyMs": 43706
-        }
-      ],
-      "ok": null,
-      "usage": {
-        "inputTokens": 1305,
-        "outputTokens": 6059
-      },
-      "truncated": false,
-      "maxTokens": 15000,
-      "batchSize": 1,
-      "callId": null
-    },
-    {
-      "at": "2026-12-22T23:15:44.731Z",
-      "task": "shorts",
-      "matchId": "fulham-vs-brighton-hove-albion-2026-12-26",
-      "attempts": 2,
-      "failures": [
-        {
-          "provider": "AGNES",
-          "model": "agnes-3.0-flash",
-          "kind": "validation",
-          "reason": "guion 2: falta Fulham FC; guion 2: falta Brighton & Hove Albion FC; guion 3: falta Fulham FC; guion 3: falta Brighton & Hove Albion FC; guion 4: falta Fulham FC; guion 6: 4 cifras, máximo 3; guion 8: falta Brighton & Hove Albion FC; guion 9: falta Fulham FC",
-          "truncated": false,
-          "usage": {
-            "inputTokens": 7894,
-            "outputTokens": 2841
-          },
-          "retryAfterMs": 0,
-          "latencyMs": 8065
-        },
-        {
-          "provider": "AGNES",
-          "model": "agnes-3.0-flash",
-          "kind": "validation",
-          "reason": "guion 8: proyección fuera de rango; guion 8: 4 cifras, máximo 3",
-          "truncated": false,
-          "usage": {
-            "inputTokens": 10080,
-            "outputTokens": 1176
-          },
-          "retryAfterMs": 0,
-          "latencyMs": 3914
-        },
-        {
-          "provider": "AGNES",
-          "model": "agnes-3.0-flash",
-          "kind": "validation",
-          "reason": "guion 8: proyección fuera de rango; guion 8: 4 cifras, máximo 3",
-          "truncated": false,
-          "usage": {
-            "inputTokens": 10074,
-            "outputTokens": 303
-          },
-          "retryAfterMs": 0,
-          "latencyMs": 1245
-        },
-        {
-          "provider": "MISTRAL",
-          "model": "ministral-8b-2512",
-          "kind": "validation",
-          "reason": "guion 1: 5 cifras, máximo 3; guion 5: 4 cifras, máximo 3; guion 7: 4 cifras, máximo 3",
-          "truncated": false,
-          "usage": {
-            "inputTokens": 8005,
-            "outputTokens": 2598
-          },
-          "retryAfterMs": 0,
-          "latencyMs": 21478
-        },
-        {
-          "provider": "MISTRAL",
-          "model": "ministral-8b-2512",
-          "kind": "validation",
-          "reason": "guion 1: 4 cifras, máximo 3; guion 7: 4 cifras, máximo 3",
-          "truncated": false,
-          "usage": {
-            "inputTokens": 10660,
-            "outputTokens": 779
-          },
-          "retryAfterMs": 0,
-          "latencyMs": 5492
-        },
-        {
-          "provider": "MISTRAL",
-          "model": "ministral-8b-2512",
-          "kind": "transport",
-          "reason": "HTTP 429",
-          "truncated": false,
-          "usage": null,
-          "retryAfterMs": 0,
-          "latencyMs": 201
-        },
-        {
-          "provider": "WORKERS_AI",
-          "model": "@cf/zai-org/glm-4.7-flash",
-          "kind": "validation",
-          "reason": "guion 2: falta Brighton & Hove Albion FC; guion 2: 5 cifras, máximo 3; guion 3: falta Fulham FC; guion 3: 6 cifras, máximo 3; guion 4: 4 cifras, máximo 3; guion 6: 4 cifras, máximo 3; guion 8: falta Brighton & Hove Albion FC; guion 8: 4 cifras, máximo 3",
-          "truncated": false,
-          "usage": {
-            "inputTokens": 7386,
-            "outputTokens": 9219
-          },
-          "retryAfterMs": 0,
-          "latencyMs": 57086
-        },
-        {
-          "provider": "WORKERS_AI",
-          "model": "@cf/zai-org/glm-4.7-flash",
-          "kind": "transport",
-          "reason": "HTTP 408",
-          "truncated": false,
-          "usage": null,
-          "retryAfterMs": 0,
-          "latencyMs": 235147
-        }
-      ],
-      "ok": {
-        "provider": "AGNES",
-        "model": "agnes-3.0-flash",
-        "latencyMs": 3436
-      },
-      "usage": {
-        "inputTokens": 10288,
-        "outputTokens": 916
-      },
-      "truncated": false,
-      "maxTokens": 131072,
-      "batchSize": 1,
-      "callId": "f4b402e3-6d6b-4683-83c8-bc676b9685f8"
-    },
-    {
-      "at": "2026-12-23T06:00:24.126Z",
-      "matchId": "fd-560711",
-      "attempts": 1,
-      "failures": [],
-      "ok": {
-        "provider": "AGNES",
-        "model": "agnes-3.0-flash"
-      },
-      "usage": {
-        "inputTokens": 1478,
-        "outputTokens": 1139
-      },
-      "truncated": false,
-      "maxTokens": 15000,
-      "batchSize": 1,
-      "callId": "2a9349dc-74d5-463e-9795-ab5d2c71e1ca"
-    },
     {
       "at": "2026-12-23T06:00:33.768Z",
       "matchId": "fd-560703",
@@ -6730,6 +6538,97 @@
         "inputTokens": 2907,
         "outputTokens": 1198
       }
+    },
+    {
+      "at": "2026-12-31T06:21:22.686Z",
+      "matchId": "fd-560724",
+      "attempts": 1,
+      "failures": [],
+      "ok": {
+        "provider": "AGNES",
+        "model": "agnes-3.0-flash"
+      },
+      "usage": {
+        "inputTokens": 1455,
+        "outputTokens": 1207
+      },
+      "truncated": false,
+      "maxTokens": 15000,
+      "batchSize": 1,
+      "callId": "9113dbad-ca73-46da-ab37-92e043780979"
+    },
+    {
+      "at": "2026-12-31T06:23:24.114Z",
+      "matchId": "fd-564807",
+      "attempts": 1,
+      "failures": [
+        {
+          "provider": "AGNES",
+          "model": "agnes-3.0-flash",
+          "kind": "validation",
+          "reason": "Análisis inválido",
+          "truncated": false,
+          "usage": {
+            "inputTokens": 1454,
+            "outputTokens": 1244
+          },
+          "retryAfterMs": 0,
+          "latencyMs": 4572
+        },
+        {
+          "provider": "MISTRAL",
+          "model": "codestral-2508",
+          "kind": "validation",
+          "reason": "Análisis inválido",
+          "truncated": false,
+          "usage": {
+            "inputTokens": 1416,
+            "outputTokens": 1665
+          },
+          "retryAfterMs": 0,
+          "latencyMs": 8683
+        },
+        {
+          "provider": "WORKERS_AI",
+          "model": "@cf/zai-org/glm-4.7-flash",
+          "kind": "validation",
+          "reason": "Análisis inválido",
+          "truncated": false,
+          "usage": {
+            "inputTokens": 1326,
+            "outputTokens": 7591
+          },
+          "retryAfterMs": 0,
+          "latencyMs": 102705
+        }
+      ],
+      "ok": null,
+      "usage": {
+        "inputTokens": 1326,
+        "outputTokens": 7591
+      },
+      "truncated": false,
+      "maxTokens": 15000,
+      "batchSize": 1,
+      "callId": null
+    },
+    {
+      "at": "2026-12-31T06:23:33.690Z",
+      "matchId": "fd-560727",
+      "attempts": 1,
+      "failures": [],
+      "ok": {
+        "provider": "AGNES",
+        "model": "agnes-3.0-flash"
+      },
+      "usage": {
+        "inputTokens": 1426,
+        "outputTokens": 782
+      },
+      "truncated": false,
+      "maxTokens": 15000,
+      "batchSize": 1,
+      "callId": "72dcea86-a5ce-46f0-b281-d6864c3559c5"
     }
   ]
 }
