@@ -1,61 +1,6 @@
 {
-  "updatedAt": "2027-01-01T14:53:38.327Z",
+  "updatedAt": "2027-01-01T15:05:43.666Z",
   "runs": [
-    {
-      "at": "2026-12-25T06:01:33.304Z",
-      "matchId": "fd-560703",
-      "attempts": 1,
-      "failures": [
-        {
-          "provider": "AGNES",
-          "model": "agnes-3.0-flash",
-          "kind": "validation",
-          "reason": "Análisis inválido",
-          "truncated": false,
-          "usage": {
-            "inputTokens": 1443,
-            "outputTokens": 930
-          },
-          "retryAfterMs": 0,
-          "latencyMs": 3229
-        },
-        {
-          "provider": "MISTRAL",
-          "model": "codestral-2508",
-          "kind": "validation",
-          "reason": "Análisis inválido",
-          "truncated": false,
-          "usage": {
-            "inputTokens": 1409,
-            "outputTokens": 1762
-          },
-          "retryAfterMs": 0,
-          "latencyMs": 8468
-        },
-        {
-          "provider": "WORKERS_AI",
-          "model": "@cf/zai-org/glm-4.7-flash",
-          "kind": "validation",
-          "reason": "Formato no permitido",
-          "truncated": false,
-          "usage": {
-            "inputTokens": 1306,
-            "outputTokens": 6578
-          },
-          "retryAfterMs": 0,
-          "latencyMs": 80229
-        }
-      ],
-      "ok": null,
-      "usage": {
-        "inputTokens": 1306,
-        "outputTokens": 6578
-      },
-      "truncated": false,
-      "maxTokens": 15000,
-      "batchSize": 1,
-      "callId": null
-    },
     {
       "at": "2026-12-25T06:01:44.302Z",
       "matchId": "fd-560716",
@@ -7116,6 +7061,124 @@
       "maxTokens": 40000,
       "batchSize": 2,
       "callId": "fa4e347f-dee8-4649-8d1a-5501e4af69fa"
+    },
+    {
+      "at": "2027-01-01T15:05:43.664Z",
+      "task": "shorts",
+      "matchId": "liverpool-vs-coventry-city-2027-01-02",
+      "attempts": 2,
+      "failures": [
+        {
+          "provider": "AGNES",
+          "model": "agnes-3.0-flash",
+          "kind": "validation",
+          "reason": "guion 1: 47 palabras, mínimo 55; guion 2: el cero no se escribe en dígitos; guion 2: 54 palabras, mínimo 55; guion 3: falta Coventry City FC; guion 3: cifra 2.4 no está en los hechos; guion 3: 53 palabras, mínimo 55; guion 5: falta Coventry City FC; guion 5: 48 palabras, mínimo 55",
+          "truncated": false,
+          "usage": {
+            "inputTokens": 7922,
+            "outputTokens": 2607
+          },
+          "retryAfterMs": 0,
+          "latencyMs": 7667
+        },
+        {
+          "provider": "AGNES",
+          "model": "agnes-3.0-flash",
+          "kind": "validation",
+          "reason": "guion 1: 48 palabras, mínimo 55; guion 2: 53 palabras, mínimo 55; guion 5: golpe 6 (cierre): 15 palabras, rango 3–14; guion 6: el cero no se escribe en dígitos; guion 6: 4 cifras, máximo 3; guion 6: 50 palabras, mínimo 55; guion 7: 49 palabras, mínimo 55; guion 8: golpe 6 (cierre): 15 palabras, rango 3–14",
+          "truncated": false,
+          "usage": {
+            "inputTokens": 10119,
+            "outputTokens": 1464
+          },
+          "retryAfterMs": 0,
+          "latencyMs": 4304
+        },
+        {
+          "provider": "AGNES",
+          "model": "agnes-3.0-flash",
+          "kind": "validation",
+          "reason": "guion 1: 45 palabras, mínimo 55; guion 2: 50 palabras, mínimo 55; guion 5: falta Coventry City FC; guion 5: 44 palabras, mínimo 55; guion 6: el cero no se escribe en dígitos; guion 6: 46 palabras, mínimo 55; guion 7: 46 palabras, mínimo 55; guion 8: falta Coventry City FC",
+          "truncated": false,
+          "usage": {
+            "inputTokens": 10050,
+            "outputTokens": 2022
+          },
+          "retryAfterMs": 0,
+          "latencyMs": 12186
+        },
+        {
+          "provider": "MISTRAL",
+          "model": "ministral-8b-2512",
+          "kind": "validation",
+          "reason": "hacen falta 10 guiones; falta la entrada de la descripción",
+          "truncated": false,
+          "usage": {
+            "inputTokens": 8059,
+            "outputTokens": 2497
+          },
+          "retryAfterMs": 0,
+          "latencyMs": 20912
+        },
+        {
+          "provider": "MISTRAL",
+          "model": "ministral-8b-2512",
+          "kind": "validation",
+          "reason": "guion 3: 5 cifras, máximo 3; guion 5: 4 cifras, máximo 3; guion 8: 4 cifras, máximo 3; guion 9: 4 cifras, máximo 3; guion 10: 4 cifras, máximo 3",
+          "truncated": false,
+          "usage": {
+            "inputTokens": 8422,
+            "outputTokens": 2539
+          },
+          "retryAfterMs": 0,
+          "latencyMs": 19356
+        },
+        {
+          "provider": "MISTRAL",
+          "model": "ministral-8b-2512",
+          "kind": "validation",
+          "reason": "guion 3: 5 cifras, máximo 3; guion 8: 4 cifras, máximo 3; guion 9: 4 cifras, máximo 3",
+          "truncated": false,
+          "usage": {
+            "inputTokens": 10832,
+            "outputTokens": 1290
+          },
+          "retryAfterMs": 0,
+          "latencyMs": 9998
+        },
+        {
+          "provider": "WORKERS_AI",
+          "model": "@cf/zai-org/glm-4.7-flash",
+          "kind": "transport",
+          "reason": "HTTP 408",
+          "truncated": false,
+          "usage": null,
+          "retryAfterMs": 0,
+          "latencyMs": 235196
+        },
+        {
+          "provider": "AGNES",
+          "model": "agnes-3.0-flash",
+          "kind": "validation",
+          "reason": "guion 1: 4 cifras, máximo 3; guion 2: 5 cifras, máximo 3; guion 5: 4 cifras, máximo 3; guion 6: el cero no se escribe en dígitos; guion 7: cifra 43 no está en los hechos; guion 7: 5 cifras, máximo 3; guion 7: porcentajes bloqueados: evaluation.published es false; guion 8: falta Coventry City FC",
+          "truncated": false,
+          "usage": {
+            "inputTokens": 7922,
+            "outputTokens": 1879
+          },
+          "retryAfterMs": 0,
+          "latencyMs": 6984
+        }
+      ],
+      "ok": null,
+      "usage": {
+        "inputTokens": 7369,
+        "outputTokens": 7222
+      },
+      "truncated": false,
+      "maxTokens": 131072,
+      "batchSize": 1,
+      "callId": null
     }
   ]
 }
