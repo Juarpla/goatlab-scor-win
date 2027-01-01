@@ -1,0 +1,621 @@
+{
+  "id": "fd-560734",
+  "home": "Manchester United FC",
+  "away": "Newcastle United FC",
+  "competition": "premier",
+  "kickoff": "2027-01-07T20:00:00Z",
+  "updatedAt": "2027-01-01T14:49:19.901Z",
+  "schemaVersion": 5,
+  "inputs": {
+    "lambdas": {
+      "home": 1.62,
+      "away": 1.457
+    },
+    "lambdaSource": "Poisson",
+    "lambdasBlend": {
+      "home": 1.665,
+      "away": 1.484
+    },
+    "firstGoalSource": "Blend Poisson+xG",
+    "sample": {
+      "home": 6,
+      "away": 6
+    },
+    "standings": {
+      "Manchester United FC": {
+        "position": 15,
+        "team": "Manchester United FC",
+        "played": 18,
+        "won": 4,
+        "drawn": 5,
+        "lost": 9,
+        "goalsFor": 25,
+        "goalsAgainst": 35,
+        "goalDifference": -10,
+        "points": 17,
+        "form": null
+      },
+      "Newcastle United FC": {
+        "position": 9,
+        "team": "Newcastle United FC",
+        "played": 18,
+        "won": 7,
+        "drawn": 5,
+        "lost": 6,
+        "goalsFor": 28,
+        "goalsAgainst": 25,
+        "goalDifference": 3,
+        "points": 26,
+        "form": null
+      }
+    },
+    "scorers": {
+      "updatedAt": "2027-01-01T14:49:02.295Z",
+      "provider": "Bzzoiro + Football-Data.org",
+      "fallbackSource": null,
+      "scorerSource": "leaderboard"
+    },
+    "resultsWindowDays": 180,
+    "weather": {
+      "sampledAt": "2027-01-07T20:00:00Z",
+      "source": "bzzoiro"
+    },
+    "discipline": {
+      "updatedAt": "2027-01-01T14:49:02.295Z",
+      "provider": "Bzzoiro + Football-Data.org"
+    },
+    "history": {
+      "rows": 600
+    },
+    "venue": {
+      "city": "Mánchester",
+      "tz": "Europe/London"
+    }
+  },
+  "markets": {
+    "oneX2": {
+      "home": 0.405,
+      "draw": 0.26,
+      "away": 0.334
+    },
+    "doubleChance": {
+      "12": 0.74,
+      "1X": 0.666,
+      "X2": 0.595
+    },
+    "dnb": {
+      "home": 0.548,
+      "away": 0.452
+    },
+    "totals": {
+      "over15": 0.823,
+      "under15": 0.177,
+      "over25": 0.594,
+      "under25": 0.406,
+      "over35": 0.37,
+      "under35": 0.63
+    },
+    "btts": {
+      "yes": 0.626,
+      "no": 0.374
+    },
+    "cleanSheet": {
+      "home": 0.233,
+      "away": 0.198
+    },
+    "exactScores": [
+      {
+        "home": 1,
+        "away": 1,
+        "p": 0.12
+      },
+      {
+        "home": 2,
+        "away": 1,
+        "p": 0.088
+      },
+      {
+        "home": 1,
+        "away": 2,
+        "p": 0.079
+      },
+      {
+        "home": 2,
+        "away": 2,
+        "p": 0.064
+      },
+      {
+        "home": 1,
+        "away": 0,
+        "p": 0.064
+      }
+    ]
+  },
+  "firstGoal": {
+    "lambdaTotal": 3.15,
+    "noGoal": 0.043,
+    "bands": [
+      {
+        "from": 0,
+        "to": 15,
+        "p": 0.408
+      },
+      {
+        "from": 15,
+        "to": 30,
+        "p": 0.242
+      },
+      {
+        "from": 30,
+        "to": 45,
+        "p": 0.143
+      },
+      {
+        "from": 45,
+        "to": 60,
+        "p": 0.085
+      },
+      {
+        "from": 60,
+        "to": 75,
+        "p": 0.05
+      },
+      {
+        "from": 75,
+        "to": 90,
+        "p": 0.03
+      }
+    ],
+    "firstHome": 0.506,
+    "firstAway": 0.451
+  },
+  "scorers": {
+    "home": [
+      {
+        "player": "Bruno Fernandes",
+        "goals": 8,
+        "matches": 18,
+        "share": 0.32,
+        "rate": 0.53,
+        "anytime": 0.413,
+        "first": 0.169
+      },
+      {
+        "player": "Bryan Mbeumo",
+        "goals": 5,
+        "matches": 18,
+        "share": 0.2,
+        "rate": 0.33,
+        "anytime": 0.283,
+        "first": 0.106
+      }
+    ],
+    "away": [
+      {
+        "player": "Harvey Barnes",
+        "goals": 10,
+        "matches": 18,
+        "share": 0.357,
+        "rate": 0.53,
+        "anytime": 0.411,
+        "first": 0.168
+      }
+    ]
+  },
+  "hasScorers": true,
+  "method": "poisson-blend-v1",
+  "provider": {
+    "oneX2": {
+      "home": 0.46299999999999997,
+      "draw": 0.248,
+      "away": 0.28800000000000003,
+      "predicted": "H"
+    },
+    "xg": {
+      "home": 1.71,
+      "away": 1.51
+    },
+    "over15": 0.805,
+    "over25": 0.617,
+    "over35": 0.41,
+    "btts": 0.629,
+    "score": "1-1",
+    "cornersOver95": 0.514,
+    "recommendations": {
+      "favorite": "H",
+      "favoriteProb": 0.463,
+      "over25": false,
+      "btts": false
+    },
+    "confidence": 0.4633,
+    "model": "dc-blend-v1",
+    "capturedAt": "2027-01-01T14:49:15.537Z",
+    "source": "Bzzoiro"
+  },
+  "afPrediction": null,
+  "afOdds": null,
+  "xgMarkets": {
+    "oneX2": {
+      "home": 0.416,
+      "draw": 0.253,
+      "away": 0.331
+    },
+    "doubleChance": {
+      "12": 0.747,
+      "1X": 0.669,
+      "X2": 0.584
+    },
+    "dnb": {
+      "home": 0.557,
+      "away": 0.443
+    },
+    "totals": {
+      "over15": 0.842,
+      "under15": 0.158,
+      "over25": 0.624,
+      "under25": 0.376,
+      "over35": 0.402,
+      "under35": 0.598
+    },
+    "btts": {
+      "yes": 0.648,
+      "no": 0.352
+    },
+    "cleanSheet": {
+      "home": 0.221,
+      "away": 0.181
+    },
+    "exactScores": [
+      {
+        "home": 1,
+        "away": 1,
+        "p": 0.11,
+        "share": 0.2743142144638404
+      },
+      {
+        "home": 2,
+        "away": 1,
+        "p": 0.088,
+        "share": 0.2194513715710723
+      },
+      {
+        "home": 1,
+        "away": 2,
+        "p": 0.078,
+        "share": 0.19451371571072318
+      },
+      {
+        "home": 2,
+        "away": 2,
+        "p": 0.067,
+        "share": 0.16708229426433915
+      },
+      {
+        "home": 2,
+        "away": 0,
+        "p": 0.058,
+        "share": 0.14463840399002495
+      }
+    ],
+    "providerPick": {
+      "home": 1,
+      "away": 1
+    },
+    "method": "poisson-xg-bzzoiro-v1",
+    "source": "derivado-xG-Bzzoiro"
+  },
+  "market": null,
+  "h2h": {
+    "totalMatches": 66,
+    "homeWins": 36,
+    "draws": 16,
+    "awayWins": 14,
+    "avgTotalGoals": 3,
+    "recent": [
+      {
+        "eventId": 209663,
+        "date": "2026-12-02T20:15:00+00:00",
+        "home": "Newcastle United",
+        "away": "Manchester United",
+        "homeTeamId": 4,
+        "awayTeamId": 17,
+        "homeScore": 2,
+        "awayScore": 1
+      },
+      {
+        "eventId": 291,
+        "date": "2026-03-04T20:15:00+00:00",
+        "home": "Newcastle United",
+        "away": "Manchester United",
+        "homeTeamId": 4,
+        "awayTeamId": 17,
+        "homeScore": 2,
+        "awayScore": 1
+      },
+      {
+        "eventId": 171,
+        "date": "2025-12-26T20:00:00+00:00",
+        "home": "Manchester United",
+        "away": "Newcastle United",
+        "homeTeamId": 17,
+        "awayTeamId": 4,
+        "homeScore": 1,
+        "awayScore": 0
+      },
+      {
+        "eventId": 306970,
+        "date": "2025-04-13T15:30:00+00:00",
+        "home": "Newcastle United",
+        "away": "Manchester United",
+        "homeTeamId": 4,
+        "awayTeamId": 17,
+        "homeScore": 4,
+        "awayScore": 1
+      },
+      {
+        "eventId": 306840,
+        "date": "2024-12-30T20:00:00+00:00",
+        "home": "Manchester United",
+        "away": "Newcastle United",
+        "homeTeamId": 17,
+        "awayTeamId": 4,
+        "homeScore": 0,
+        "awayScore": 2
+      }
+    ],
+    "source": "Bzzoiro"
+  },
+  "discipline": {
+    "method": "stats-ratings-v1",
+    "home": {
+      "yellowOver35": null,
+      "redAnytime": null,
+      "foulsAvg": null
+    },
+    "away": {
+      "yellowOver35": null,
+      "redAnytime": null,
+      "foulsAvg": null
+    },
+    "sample": {
+      "scorers": 50,
+      "historyRows": 600
+    },
+    "source": "GoatLab",
+    "expectedTotal": 4.4
+  },
+  "setPieces": {
+    "method": "stats-ratings-v1",
+    "cornersOver95": null,
+    "shots": null,
+    "xgTotal": null,
+    "sample": {
+      "historyRows": 600
+    },
+    "source": "GoatLab",
+    "expectedTotal": 10.1
+  },
+  "statsForecast": {
+    "method": "stats-ratings-v2",
+    "home": {
+      "shots": 14.93,
+      "shotsOnTarget": 4.9,
+      "xg": 1.71,
+      "corners": 4.82,
+      "fouls": 11.65,
+      "yellowCards": 2.1,
+      "redCards": 0.12,
+      "offsides": 1.67,
+      "possession": 51.24
+    },
+    "away": {
+      "shots": 13.93,
+      "shotsOnTarget": 4.72,
+      "xg": 1.51,
+      "corners": 5.25,
+      "fouls": 12.12,
+      "yellowCards": 2.29,
+      "redCards": 0.15,
+      "offsides": 2.08,
+      "possession": 48.76
+    },
+    "sample": {
+      "home": 10,
+      "away": 10
+    },
+    "coverage": {
+      "home": {
+        "possession": 10,
+        "shots": 10,
+        "shotsOnTarget": 10,
+        "xg": 10,
+        "corners": 10,
+        "fouls": 10,
+        "yellowCards": 10,
+        "redCards": 10,
+        "offsides": 10
+      },
+      "away": {
+        "possession": 10,
+        "shots": 10,
+        "shotsOnTarget": 10,
+        "xg": 10,
+        "corners": 10,
+        "fouls": 10,
+        "yellowCards": 10,
+        "redCards": 9,
+        "offsides": 10
+      }
+    },
+    "league": {
+      "possession": 50,
+      "shots": 13.82,
+      "shotsOnTarget": 4.49,
+      "xg": 1.49,
+      "corners": 4.93,
+      "fouls": 11.47,
+      "yellowCards": 2.11,
+      "redCards": 0.14,
+      "offsides": 1.87
+    },
+    "sources": {
+      "home": {
+        "shots": "Bzzoiro",
+        "shotsOnTarget": "Bzzoiro",
+        "xg": "Bzzoiro",
+        "corners": "Bzzoiro",
+        "fouls": "Bzzoiro",
+        "yellowCards": "Bzzoiro",
+        "redCards": "Bzzoiro",
+        "offsides": "Bzzoiro",
+        "possession": "Bzzoiro"
+      },
+      "away": {
+        "shots": "Bzzoiro",
+        "shotsOnTarget": "Bzzoiro",
+        "xg": "Bzzoiro",
+        "corners": "Bzzoiro",
+        "fouls": "Bzzoiro",
+        "yellowCards": "Bzzoiro",
+        "redCards": "Bzzoiro",
+        "offsides": "Bzzoiro",
+        "possession": "Bzzoiro"
+      }
+    },
+    "origins": [
+      "Bzzoiro"
+    ],
+    "xgSource": "Bzzoiro",
+    "shortSample": false,
+    "source": "Bzzoiro"
+  },
+  "dominance": {
+    "method": "dominance-v1",
+    "cornersDuel": {
+      "home": 0.384,
+      "draw": 0.126,
+      "away": 0.49
+    },
+    "cardsDuel": {
+      "home": 0.367,
+      "draw": 0.196,
+      "away": 0.437
+    },
+    "lastGoal": {
+      "home": 0.506,
+      "away": 0.451,
+      "noGoal": 0.043
+    },
+    "cornerRace": {
+      "3": {
+        "home": 0.46,
+        "away": 0.54
+      },
+      "5": {
+        "home": 0.448,
+        "away": 0.552
+      },
+      "7": {
+        "home": 0.438,
+        "away": 0.562
+      }
+    },
+    "cornerMargin": {
+      "home3plus": 0.175,
+      "home12": 0.209,
+      "level": 0.126,
+      "away12": 0.237,
+      "away3plus": 0.253
+    },
+    "source": "GoatLab"
+  },
+  "weatherVenue": {
+    "weather": {
+      "temp": null,
+      "precipitation": null,
+      "weathercode": null,
+      "wind": 2.4,
+      "condition": null,
+      "sampledAt": "2027-01-07T20:00:00Z",
+      "source": "bzzoiro"
+    },
+    "venue": {
+      "stadium": "Old Trafford",
+      "city": "Mánchester",
+      "capacity": 74310,
+      "tz": "Europe/London"
+    },
+    "referee": null,
+    "pitch": null,
+    "attendance": null,
+    "derby": null,
+    "neutral": null,
+    "travelKm": null
+  },
+  "availability": {
+    "status": null,
+    "unavailablePlayers": null,
+    "source": null
+  },
+  "context": {
+    "home": {
+      "team": "Manchester United FC",
+      "recentSample": 5,
+      "debut": false,
+      "cleanSheets": {
+        "value": 2,
+        "sample": 5
+      },
+      "biggestWin": {
+        "value": 2,
+        "sample": 5
+      },
+      "unbeaten": {
+        "value": 2,
+        "sample": 5
+      },
+      "season": {
+        "position": 15,
+        "played": 18,
+        "gf": 25,
+        "ga": 35,
+        "provider": null
+      },
+      "player": {
+        "name": "Bruno Fernandes",
+        "detail": "8 goles en 18 partidos",
+        "source": "líder del equipo en la temporada"
+      }
+    },
+    "away": {
+      "team": "Newcastle United FC",
+      "recentSample": 5,
+      "debut": false,
+      "cleanSheets": {
+        "value": 1,
+        "sample": 5
+      },
+      "biggestWin": {
+        "value": 3,
+        "sample": 5
+      },
+      "unbeaten": {
+        "value": 1,
+        "sample": 5
+      },
+      "season": {
+        "position": 9,
+        "played": 18,
+        "gf": 28,
+        "ga": 25,
+        "provider": null
+      },
+      "player": {
+        "name": "Harvey Barnes",
+        "detail": "10 goles en 18 partidos",
+        "source": "líder del equipo en la temporada"
+      }
+    }
+  },
+  "llmReview": null
+}
