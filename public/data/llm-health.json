@@ -1,41 +1,6 @@
 {
-  "updatedAt": "2027-01-01T06:59:02.789Z",
+  "updatedAt": "2027-01-01T07:11:55.054Z",
   "runs": [
-    {
-      "at": "2026-12-24T13:43:51.427Z",
-      "matchId": "fd-560708",
-      "attempts": 1,
-      "failures": [],
-      "ok": {
-        "provider": "AGNES",
-        "model": "agnes-3.0-flash"
-      },
-      "usage": {
-        "inputTokens": 2364,
-        "outputTokens": 1885
-      },
-      "charged": true,
-      "truncated": false,
-      "maxTokens": 40000,
-      "batchSize": 2,
-      "callId": "4ea07395-dee5-49a2-8e23-a99a0d452c3c"
-    },
-    {
-      "at": "2026-12-24T13:43:51.427Z",
-      "matchId": "fd-560711",
-      "attempts": 1,
-      "failures": [],
-      "ok": {
-        "provider": "AGNES",
-        "model": "agnes-3.0-flash"
-      },
-      "usage": null,
-      "charged": false,
-      "truncated": false,
-      "maxTokens": 40000,
-      "batchSize": 2,
-      "callId": "4ea07395-dee5-49a2-8e23-a99a0d452c3c"
-    },
     {
       "at": "2026-12-24T13:44:11.029Z",
       "matchId": "fd-560709",
@@ -7101,6 +7066,136 @@
       "maxTokens": 15000,
       "batchSize": 1,
       "callId": "051c05e2-9086-4b3f-ae88-8b9f34946749"
+    },
+    {
+      "at": "2027-01-01T07:11:44.295Z",
+      "task": "shorts",
+      "matchId": "liverpool-vs-coventry-city-2027-01-02",
+      "attempts": 2,
+      "failures": [
+        {
+          "provider": "AGNES",
+          "model": "agnes-3.0-flash",
+          "kind": "validation",
+          "reason": "guion 1: golpe 1 (gancho): 17 palabras, rango 4–14; guion 1: 4 cifras, máximo 3; guion 2: falta Coventry City FC; guion 2: 4 cifras, máximo 3; guion 3: 4 cifras, máximo 3; guion 4: golpe 1 (gancho): 15 palabras, rango 4–14; guion 4: falta Coventry City FC; guion 4: 5 cifras, máximo 3",
+          "truncated": false,
+          "usage": {
+            "inputTokens": 7963,
+            "outputTokens": 1994
+          },
+          "retryAfterMs": 0,
+          "latencyMs": 8200
+        },
+        {
+          "provider": "AGNES",
+          "model": "agnes-3.0-flash",
+          "kind": "validation",
+          "reason": "guion 1: 6 cifras, máximo 3; guion 2: 4 cifras, máximo 3; guion 3: 4 cifras, máximo 3; guion 4: 4 cifras, máximo 3; guion 6: proyección fuera de rango; guion 6: el cero no se escribe en dígitos; guion 6: 4 cifras, máximo 3; guion 7: falta Coventry City FC",
+          "truncated": false,
+          "usage": {
+            "inputTokens": 11046,
+            "outputTokens": 2958
+          },
+          "retryAfterMs": 0,
+          "latencyMs": 7706
+        },
+        {
+          "provider": "AGNES",
+          "model": "agnes-3.0-flash",
+          "kind": "validation",
+          "reason": "guion 1: 4 cifras, máximo 3; guion 2: 4 cifras, máximo 3; guion 4: 4 cifras, máximo 3; guion 6: proyección fuera de rango; guion 6: el cero no se escribe en dígitos; guion 6: 4 cifras, máximo 3; guion 8: 5 cifras, máximo 3; guion 9: 5 cifras, máximo 3",
+          "truncated": false,
+          "usage": {
+            "inputTokens": 10815,
+            "outputTokens": 2334
+          },
+          "retryAfterMs": 0,
+          "latencyMs": 5854
+        },
+        {
+          "provider": "MISTRAL",
+          "model": "ministral-8b-2512",
+          "kind": "validation",
+          "reason": "guion 3: 4 cifras, máximo 3; guion 6: el cero no se escribe en dígitos; guion 7: 4 cifras, máximo 3; guion 10: falta Liverpool FC; guion 10: falta Coventry City FC",
+          "truncated": false,
+          "usage": {
+            "inputTokens": 8100,
+            "outputTokens": 2261
+          },
+          "retryAfterMs": 0,
+          "latencyMs": 27986
+        },
+        {
+          "provider": "MISTRAL",
+          "model": "ministral-8b-2512",
+          "kind": "validation",
+          "reason": "guion 3: 4 cifras, máximo 3; guion 7: 4 cifras, máximo 3",
+          "truncated": false,
+          "usage": {
+            "inputTokens": 10372,
+            "outputTokens": 990
+          },
+          "retryAfterMs": 0,
+          "latencyMs": 9823
+        },
+        {
+          "provider": "MISTRAL",
+          "model": "ministral-8b-2512",
+          "kind": "transport",
+          "reason": "HTTP 429",
+          "truncated": false,
+          "usage": null,
+          "retryAfterMs": 0,
+          "latencyMs": 250
+        },
+        {
+          "provider": "WORKERS_AI",
+          "model": "@cf/zai-org/glm-4.7-flash",
+          "kind": "transport",
+          "reason": "HTTP 408",
+          "truncated": false,
+          "usage": null,
+          "retryAfterMs": 0,
+          "latencyMs": 235208
+        },
+        {
+          "provider": "AGNES",
+          "model": "agnes-3.0-flash",
+          "kind": "validation",
+          "reason": "guion 1: 4 cifras, máximo 3; guion 2: falta Liverpool FC; guion 2: falta Coventry City FC; guion 3: 4 cifras, máximo 3; guion 4: falta Coventry City FC; guion 5: 5 cifras, máximo 3; guion 6: proyección fuera de rango; guion 6: el cero no se escribe en dígitos",
+          "truncated": false,
+          "usage": {
+            "inputTokens": 7963,
+            "outputTokens": 2844
+          },
+          "retryAfterMs": 0,
+          "latencyMs": 8551
+        }
+      ],
+      "ok": null,
+      "usage": {
+        "inputTokens": 7384,
+        "outputTokens": 8206
+      },
+      "truncated": false,
+      "maxTokens": 131072,
+      "batchSize": 1,
+      "callId": null
+    },
+    {
+      "at": "2027-01-01T07:11:55.054Z",
+      "task": "image-prompts",
+      "matchId": "liverpool-vs-coventry-city-2027-01-02",
+      "instructionVersion": "12ad6002325eda4f8bc9df218cfac46afb8d94724c8d16596a588a4e395327f9",
+      "ok": {
+        "provider": "AGNES",
+        "model": "agnes-3.0-flash"
+      },
+      "failures": [],
+      "usage": {
+        "inputTokens": 2876,
+        "outputTokens": 2208
+      }
     }
   ]
 }
