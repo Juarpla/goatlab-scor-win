@@ -1,24 +1,6 @@
 {
-  "updatedAt": "2027-01-01T19:55:16.568Z",
+  "updatedAt": "2027-01-01T19:56:26.155Z",
   "runs": [
-    {
-      "at": "2026-12-25T13:31:16.409Z",
-      "matchId": "fd-560711",
-      "attempts": 1,
-      "failures": [],
-      "ok": {
-        "provider": "AGNES",
-        "model": "agnes-3.0-flash"
-      },
-      "usage": {
-        "inputTokens": 1476,
-        "outputTokens": 1437
-      },
-      "truncated": false,
-      "maxTokens": 15000,
-      "batchSize": 1,
-      "callId": "0b6f2932-c736-4e95-afae-fa742b08a711"
-    },
     {
       "at": "2026-12-25T13:31:23.162Z",
       "matchId": "fd-560708",
@@ -7254,6 +7236,53 @@
       "maxTokens": 15000,
       "batchSize": 1,
       "callId": null
+    },
+    {
+      "at": "2027-01-01T19:56:26.149Z",
+      "task": "shorts",
+      "matchId": "liverpool-vs-coventry-city-2027-01-02",
+      "attempts": 1,
+      "failures": [
+        {
+          "provider": "AGNES",
+          "model": "agnes-3.0-flash",
+          "kind": "validation",
+          "reason": "guion 2: falta Coventry City FC; guion 3: 4 cifras, máximo 3; guion 6: el cero no se escribe en dígitos; guion 8: falta Coventry City FC; guion 9: falta Coventry City FC",
+          "truncated": false,
+          "usage": {
+            "inputTokens": 7892,
+            "outputTokens": 2765
+          },
+          "retryAfterMs": 0,
+          "latencyMs": 9834
+        },
+        {
+          "provider": "AGNES",
+          "model": "agnes-3.0-flash",
+          "kind": "validation",
+          "reason": "guion 6: el cero no se escribe en dígitos",
+          "truncated": false,
+          "usage": {
+            "inputTokens": 9957,
+            "outputTokens": 1154
+          },
+          "retryAfterMs": 0,
+          "latencyMs": 3180
+        }
+      ],
+      "ok": {
+        "provider": "AGNES",
+        "model": "agnes-3.0-flash",
+        "latencyMs": 1250
+      },
+      "usage": {
+        "inputTokens": 9852,
+        "outputTokens": 277
+      },
+      "truncated": false,
+      "maxTokens": 131072,
+      "batchSize": 1,
+      "callId": "119560ea-1cb0-4ad1-8bc0-07d20f3e8ba8"
     }
   ]
 }
