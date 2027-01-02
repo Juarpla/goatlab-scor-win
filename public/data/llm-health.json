@@ -1,24 +1,6 @@
 {
-  "updatedAt": "2027-01-02T13:52:40.819Z",
+  "updatedAt": "2027-01-02T14:34:50.139Z",
   "runs": [
-    {
-      "at": "2026-12-26T05:53:47.399Z",
-      "matchId": "fd-560702",
-      "attempts": 1,
-      "failures": [],
-      "ok": {
-        "provider": "AGNES",
-        "model": "agnes-3.0-flash"
-      },
-      "usage": {
-        "inputTokens": 1459,
-        "outputTokens": 813
-      },
-      "truncated": false,
-      "maxTokens": 15000,
-      "batchSize": 1,
-      "callId": "139cad36-affa-4edf-bc26-daae44da2de0"
-    },
     {
       "at": "2026-12-26T05:55:04.711Z",
       "matchId": "fd-560705",
@@ -7491,6 +7473,128 @@
       "maxTokens": 15000,
       "batchSize": 1,
       "callId": "5319421e-209e-4ed5-913d-3eefae3424d1"
+    },
+    {
+      "at": "2027-01-02T14:34:50.136Z",
+      "task": "shorts",
+      "matchId": "arsenal-vs-ipswich-town-2027-01-02",
+      "attempts": 2,
+      "failures": [
+        {
+          "provider": "AGNES",
+          "model": "agnes-3.0-flash",
+          "kind": "validation",
+          "reason": "guion 1: 5 cifras, máximo 3; guion 3: 4 cifras, máximo 3; guion 5: 5 cifras, máximo 3; guion 7: 4 cifras, máximo 3; guion 8: falta Ipswich Town FC; guion 9: 6 cifras, máximo 3",
+          "truncated": false,
+          "usage": {
+            "inputTokens": 7907,
+            "outputTokens": 1828
+          },
+          "retryAfterMs": 0,
+          "latencyMs": 6919
+        },
+        {
+          "provider": "AGNES",
+          "model": "agnes-3.0-flash",
+          "kind": "validation",
+          "reason": "guion 1: 4 cifras, máximo 3; guion 1: 54 palabras, mínimo 55; guion 5: falta Ipswich Town FC; guion 7: 54 palabras, mínimo 55",
+          "truncated": false,
+          "usage": {
+            "inputTokens": 10335,
+            "outputTokens": 1609
+          },
+          "retryAfterMs": 0,
+          "latencyMs": 4361
+        },
+        {
+          "provider": "AGNES",
+          "model": "agnes-3.0-flash",
+          "kind": "validation",
+          "reason": "guion 1: 4 cifras, máximo 3",
+          "truncated": false,
+          "usage": {
+            "inputTokens": 9968,
+            "outputTokens": 587
+          },
+          "retryAfterMs": 0,
+          "latencyMs": 2122
+        },
+        {
+          "provider": "MISTRAL",
+          "model": "ministral-8b-2512",
+          "kind": "validation",
+          "reason": "guion 1: Emersonn va en un guion de jugadores; guion 1: proyección fuera de rango; guion 1: 4 cifras, máximo 3; guion 2: 5 cifras, máximo 3; guion 3: 7 cifras, máximo 3; guion 5: 5 cifras, máximo 3; guion 6: 4 cifras, máximo 3; guion 7: 5 cifras, máximo 3",
+          "truncated": false,
+          "usage": {
+            "inputTokens": 8049,
+            "outputTokens": 2546
+          },
+          "retryAfterMs": 0,
+          "latencyMs": 21082
+        },
+        {
+          "provider": "MISTRAL",
+          "model": "ministral-8b-2512",
+          "kind": "validation",
+          "reason": "guion 1: proyección fuera de rango; guion 1: 4 cifras, máximo 3; guion 2: 4 cifras, máximo 3; guion 3: 4 cifras, máximo 3; guion 5: falta Ipswich Town FC; guion 5: 4 cifras, máximo 3; guion 6: 4 cifras, máximo 3; guion 7: 4 cifras, máximo 3",
+          "truncated": false,
+          "usage": {
+            "inputTokens": 11045,
+            "outputTokens": 1629
+          },
+          "retryAfterMs": 0,
+          "latencyMs": 15674
+        },
+        {
+          "provider": "MISTRAL",
+          "model": "ministral-8b-2512",
+          "kind": "validation",
+          "reason": "guion 2: proyección fuera de rango; guion 2: 4 cifras, máximo 3; guion 5: 5 cifras, máximo 3; guion 6: proyección fuera de rango; guion 6: 4 cifras, máximo 3; guion 7: 4 cifras, máximo 3; guion 8: proyección fuera de rango; guion 8: 4 cifras, máximo 3",
+          "truncated": false,
+          "usage": {
+            "inputTokens": 10876,
+            "outputTokens": 1660
+          },
+          "retryAfterMs": 0,
+          "latencyMs": 13259
+        },
+        {
+          "provider": "WORKERS_AI",
+          "model": "@cf/zai-org/glm-4.7-flash",
+          "kind": "transport",
+          "reason": "HTTP 408",
+          "truncated": false,
+          "usage": null,
+          "retryAfterMs": 0,
+          "latencyMs": 235178
+        },
+        {
+          "provider": "AGNES",
+          "model": "agnes-3.0-flash",
+          "kind": "validation",
+          "reason": "guion 2: falta Ipswich Town FC; guion 2: 54 palabras, mínimo 55; guion 3: falta Arsenal FC; guion 3: falta Ipswich Town FC; guion 4: falta Arsenal FC; guion 5: falta Ipswich Town FC; guion 9: falta Ipswich Town FC",
+          "truncated": false,
+          "usage": {
+            "inputTokens": 7907,
+            "outputTokens": 2762
+          },
+          "retryAfterMs": 0,
+          "latencyMs": 7933
+        }
+      ],
+      "ok": {
+        "provider": "AGNES",
+        "model": "agnes-3.0-flash",
+        "latencyMs": 2533
+      },
+      "usage": {
+        "inputTokens": 9924,
+        "outputTokens": 992
+      },
+      "truncated": false,
+      "maxTokens": 131072,
+      "batchSize": 1,
+      "callId": "ea73d307-6e9e-42e8-9b96-823b166b2a77"
     }
   ]
 }
