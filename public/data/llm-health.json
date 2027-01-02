@@ -1,116 +1,6 @@
 {
-  "updatedAt": "2027-01-02T13:33:25.929Z",
+  "updatedAt": "2027-01-02T13:45:52.227Z",
   "runs": [
-    {
-      "at": "2026-12-25T13:50:17.800Z",
-      "matchId": "fd-560719",
-      "attempts": 2,
-      "failures": [
-        {
-          "provider": "AGNES",
-          "model": "agnes-3.0-flash",
-          "kind": "validation",
-          "reason": "Análisis inválido",
-          "truncated": false,
-          "usage": {
-            "inputTokens": 1519,
-            "outputTokens": 1166
-          },
-          "retryAfterMs": 0,
-          "latencyMs": 4479
-        },
-        {
-          "provider": "MISTRAL",
-          "model": "codestral-2508",
-          "kind": "validation",
-          "reason": "Análisis inválido",
-          "truncated": false,
-          "usage": {
-            "inputTokens": 1454,
-            "outputTokens": 1153
-          },
-          "retryAfterMs": 0,
-          "latencyMs": 5276
-        },
-        {
-          "provider": "WORKERS_AI",
-          "model": "@cf/zai-org/glm-4.7-flash",
-          "kind": "transport",
-          "reason": "The operation was aborted due to timeout",
-          "truncated": false,
-          "usage": null,
-          "retryAfterMs": 0,
-          "latencyMs": 180001
-        }
-      ],
-      "ok": {
-        "provider": "AGNES",
-        "model": "agnes-3.0-flash"
-      },
-      "usage": {
-        "inputTokens": 1519,
-        "outputTokens": 1094
-      },
-      "truncated": false,
-      "maxTokens": 15000,
-      "batchSize": 1,
-      "callId": "72576ee9-b0bc-4b01-aeec-eaa34c574819"
-    },
-    {
-      "at": "2026-12-25T13:51:47.141Z",
-      "matchId": "fd-560720",
-      "attempts": 1,
-      "failures": [
-        {
-          "provider": "AGNES",
-          "model": "agnes-3.0-flash",
-          "kind": "validation",
-          "reason": "Análisis inválido",
-          "truncated": false,
-          "usage": {
-            "inputTokens": 1433,
-            "outputTokens": 1446
-          },
-          "retryAfterMs": 0,
-          "latencyMs": 5246
-        },
-        {
-          "provider": "MISTRAL",
-          "model": "codestral-2508",
-          "kind": "validation",
-          "reason": "Análisis inválido",
-          "truncated": false,
-          "usage": {
-            "inputTokens": 1399,
-            "outputTokens": 1425
-          },
-          "retryAfterMs": 0,
-          "latencyMs": 6428
-        },
-        {
-          "provider": "WORKERS_AI",
-          "model": "@cf/zai-org/glm-4.7-flash",
-          "kind": "validation",
-          "reason": "Análisis inválido",
-          "truncated": false,
-          "usage": {
-            "inputTokens": 1288,
-            "outputTokens": 5229
-          },
-          "retryAfterMs": 0,
-          "latencyMs": 70988
-        }
-      ],
-      "ok": null,
-      "usage": {
-        "inputTokens": 1288,
-        "outputTokens": 5229
-      },
-      "truncated": false,
-      "maxTokens": 15000,
-      "batchSize": 1,
-      "callId": null
-    },
     {
       "at": "2026-12-25T22:56:04.787Z",
       "matchId": "fd-560720",
@@ -7429,6 +7319,139 @@
       "maxTokens": 40000,
       "batchSize": 2,
       "callId": "a32e7996-d770-4689-bbc8-c82da2d6f21e"
+    },
+    {
+      "at": "2027-01-02T13:45:45.360Z",
+      "task": "shorts",
+      "matchId": "arsenal-vs-ipswich-town-2027-01-02",
+      "attempts": 2,
+      "failures": [
+        {
+          "provider": "AGNES",
+          "model": "agnes-3.0-flash",
+          "kind": "validation",
+          "reason": "guion 2: falta Ipswich Town FC; guion 2: proyección fuera de rango; guion 2: 5 cifras, máximo 3; guion 3: falta Ipswich Town FC; guion 3: 4 cifras, máximo 3; guion 5: falta Ipswich Town FC; guion 6: falta Ipswich Town FC; guion 7: falta Ipswich Town FC",
+          "truncated": false,
+          "usage": {
+            "inputTokens": 7907,
+            "outputTokens": 2802
+          },
+          "retryAfterMs": 0,
+          "latencyMs": 8641
+        },
+        {
+          "provider": "AGNES",
+          "model": "agnes-3.0-flash",
+          "kind": "validation",
+          "reason": "guion 2: proyección fuera de rango; guion 2: 4 cifras, máximo 3; guion 3: falta Ipswich Town FC; guion 5: falta Ipswich Town FC; guion 6: falta Ipswich Town FC; guion 7: falta Ipswich Town FC; guion 7: proyección fuera de rango; guion 8: falta Ipswich Town FC",
+          "truncated": false,
+          "usage": {
+            "inputTokens": 10176,
+            "outputTokens": 1417
+          },
+          "retryAfterMs": 0,
+          "latencyMs": 4112
+        },
+        {
+          "provider": "AGNES",
+          "model": "agnes-3.0-flash",
+          "kind": "validation",
+          "reason": "guion 2: proyección fuera de rango; guion 2: 4 cifras, máximo 3; guion 6: 4 cifras, máximo 3; guion 7: proyección fuera de rango; guion 7: 4 cifras, máximo 3; guion 8: 4 cifras, máximo 3; guion 9: proyección fuera de rango",
+          "truncated": false,
+          "usage": {
+            "inputTokens": 10077,
+            "outputTokens": 1474
+          },
+          "retryAfterMs": 0,
+          "latencyMs": 3822
+        },
+        {
+          "provider": "MISTRAL",
+          "model": "ministral-8b-2512",
+          "kind": "validation",
+          "reason": "guion 1: Emersonn va en un guion de jugadores; guion 1: proyección fuera de rango; guion 1: 5 cifras, máximo 3; guion 2: 5 cifras, máximo 3; guion 5: 4 cifras, máximo 3; guion 6: el gancho no lleva cifras; guion 6: 6 cifras, máximo 3; guion 7: 4 cifras, máximo 3",
+          "truncated": false,
+          "usage": {
+            "inputTokens": 8049,
+            "outputTokens": 2554
+          },
+          "retryAfterMs": 0,
+          "latencyMs": 41631
+        },
+        {
+          "provider": "MISTRAL",
+          "model": "ministral-8b-2512",
+          "kind": "validation",
+          "reason": "guion 1: 5 cifras, máximo 3; guion 2: 4 cifras, máximo 3; guion 5: 4 cifras, máximo 3; guion 6: el gancho no lleva cifras; guion 6: 6 cifras, máximo 3",
+          "truncated": false,
+          "usage": {
+            "inputTokens": 11078,
+            "outputTokens": 1677
+          },
+          "retryAfterMs": 0,
+          "latencyMs": 15706
+        },
+        {
+          "provider": "MISTRAL",
+          "model": "ministral-8b-2512",
+          "kind": "validation",
+          "reason": "guion 1: Emersonn va en un guion de jugadores; guion 1: 5 cifras, máximo 3; guion 2: 4 cifras, máximo 3; guion 5: Emersonn va en un guion de jugadores; guion 5: 4 cifras, máximo 3; guion 6: 4 cifras, máximo 3",
+          "truncated": false,
+          "usage": {
+            "inputTokens": 10683,
+            "outputTokens": 1023
+          },
+          "retryAfterMs": 0,
+          "latencyMs": 10152
+        },
+        {
+          "provider": "WORKERS_AI",
+          "model": "@cf/zai-org/glm-4.7-flash",
+          "kind": "transport",
+          "reason": "HTTP 408",
+          "truncated": false,
+          "usage": null,
+          "retryAfterMs": 0,
+          "latencyMs": 235244
+        },
+        {
+          "provider": "AGNES",
+          "model": "agnes-3.0-flash",
+          "kind": "validation",
+          "reason": "guion 1: proyección fuera de rango; guion 1: proyección fuera de rango; guion 1: 5 cifras, máximo 3; guion 3: falta Ipswich Town FC; guion 6: falta Ipswich Town FC; guion 7: 4 cifras, máximo 3; guion 9: falta Ipswich Town FC; guion 10: falta Arsenal FC",
+          "truncated": false,
+          "usage": {
+            "inputTokens": 7907,
+            "outputTokens": 2874
+          },
+          "retryAfterMs": 0,
+          "latencyMs": 8453
+        }
+      ],
+      "ok": null,
+      "usage": {
+        "inputTokens": 10790,
+        "outputTokens": 1179
+      },
+      "truncated": false,
+      "maxTokens": 131072,
+      "batchSize": 1,
+      "callId": null
+    },
+    {
+      "at": "2027-01-02T13:45:52.227Z",
+      "task": "image-prompts",
+      "matchId": "arsenal-vs-ipswich-town-2027-01-02",
+      "instructionVersion": "12ad6002325eda4f8bc9df218cfac46afb8d94724c8d16596a588a4e395327f9",
+      "ok": {
+        "provider": "AGNES",
+        "model": "agnes-3.0-flash"
+      },
+      "failures": [],
+      "usage": {
+        "inputTokens": 2885,
+        "outputTokens": 1765
+      }
     }
   ]
 }
